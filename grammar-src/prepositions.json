@@ -1,0 +1,292 @@
+{
+  "id": "prepositions",
+  "title": "介词与常见搭配",
+  "group": "词法",
+  "level": "核心",
+  "summary": "介词短语是长句“变长”的主要原因，介词搭配又是完形、改错和写作的常年考点——词虽小，分量不小。",
+  "sections": [
+    {
+      "heading": "介词是什么：把名词“挂”到句子上",
+      "body": "介词（preposition）不能单独使用，后面必须带一个**宾语**，合起来构成**介词短语**。能作介词宾语的有：名词、代词（用宾格）、动名词，以及 what、whether、how 等引导的从句。\n\n介词短语在句子里主要做两件事：\n- 作**定语**，放在名词后面修饰它：the key **to success**\n- 作**状语**，修饰动词或整个句子：succeed **through hard work**\n\n它还可以作表语（The book is **of great value**）和宾补（keep everything **in order**）。\n\n两条规则必须记牢：\n- 介词后面的动词要用 **-ing** 形式：be good at **solving** problems\n- **to 有两个身份**：不定式符号（to do）和介词（to doing）。下面这些搭配里的 to 是介词，后面接名词或动名词：look forward to、be used to、be accustomed to、object to、be opposed to、contribute to、be devoted to、lead to、adapt to、pay attention to、the key to、access to、when it comes to",
+      "examples": [
+        {
+          "en": "Many students are not [[used to working]] in teams.",
+          "zh": "许多学生不习惯团队合作。",
+          "note": "be used to doing 意为“习惯于”，to 是介词。别和 used to do（过去常常）混淆。"
+        },
+        {
+          "en": "The key [[to reducing]] pollution lies in changing our lifestyle.",
+          "zh": "减少污染的关键在于改变我们的生活方式。",
+          "note": "the key to 中的 to 是介词；lies in 的 in 后面也用动名词。"
+        },
+        {
+          "en": "Much depends [[on whether]] the two sides are willing to compromise.",
+          "zh": "事情在很大程度上取决于双方是否愿意妥协。",
+          "note": "介词后面可以接 whether 引导的从句，但不能用 if。"
+        }
+      ]
+    },
+    {
+      "heading": "时间介词",
+      "body": "时间介词的核心是“点、天、段”：**at 管时间点，on 管某一天，in 管一段时间**。其余几组靠对比来记，见下表。\n\n注意：this、that、last、next、every 修饰的时间词，以及 tomorrow、yesterday 前面不加介词：last year、next Monday、every morning。",
+      "table": {
+        "head": ["介词", "用法", "例"],
+        "rows": [
+          ["at", "时间点、时刻", "at 8 o'clock, at noon, at night, at the age of 20, at the beginning of"],
+          ["on", "具体的某一天，或某一天的上午、下午、晚上", "on Monday, on May 1st, on a cold morning, on the eve of"],
+          ["in", "较长的时间段：月、季节、年、世纪；泛指上午、下午、晚上", "in May, in 2020, in the 21st century, in the morning"],
+          ["in 与 after", "in + 时间段：从现在算起多久之后（用于将来）；after + 时间段：从过去某时算起多久之后（用于过去）", "in two weeks / after two weeks"],
+          ["for 与 during", "for + 时间长度：持续多久；during + 某个时期：在……期间", "for three years / during the war"],
+          ["since 与 from", "since：自从……一直到现在（常与完成时连用）；from：只表示起点", "since 2010 / from Monday to Friday"],
+          ["by 与 until", "by：不迟于、到……为止已经；until：一直持续到", "by the end of this year / wait until midnight"],
+          ["within", "在……之内", "within a week"],
+          ["over", "在……期间（常与完成时连用）", "over the past decade"],
+          ["throughout", "贯穿整个……", "throughout the year"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The population of the city has doubled [[over]] the past two decades.",
+          "zh": "过去二十年间，这座城市的人口翻了一番。",
+          "note": "over / in the past + 时间段，谓语用现在完成时。"
+        },
+        {
+          "en": "The report must be submitted [[by]] the end of this month.",
+          "zh": "报告必须在本月底之前提交。",
+          "note": "by 表示“不迟于”这个期限。"
+        },
+        {
+          "en": "The new line will open [[in]] three months.",
+          "zh": "新线路将在三个月后开通。",
+          "note": "in + 时间段，从现在算起，用于将来时，意思是“……之后”。"
+        }
+      ]
+    },
+    {
+      "heading": "地点与方向介词",
+      "body": "地点介词的核心是 **at（点）、on（面）、in（体）**：把地方看成一个点用 at，看成一个表面用 on，看成一个有内部的空间用 in。其余常用的见下表。\n\n阅读中更常见的是这些介词的**抽象用法**，都是从空间意义引申出来的：\n- **beyond**（超出……的范围）：beyond our control（无法控制）、beyond doubt（毫无疑问）、beyond description（难以形容）\n- **under**（在……之下）：under discussion（在讨论中）、under construction（在建）、under pressure（承受压力）、under control（处于控制之下）\n- **above**（高于）：above all（最重要的是）、above average（高于平均水平）\n- **over**（越过）：get over（克服）、over time（随着时间的推移）\n- **through**（穿过）：through hard work（通过努力）\n- **within**（在……之内）：within reach（够得着）、within one's power（力所能及）",
+      "table": {
+        "head": ["介词", "核心含义", "例"],
+        "rows": [
+          ["at", "某一点（小地点、具体位置）", "at the station, at the entrance, at home"],
+          ["in", "在……内部（空间、范围、大地点）", "in the room, in Asia, in the field of medicine"],
+          ["on", "在……表面（有接触）", "on the wall, on the second floor, on the coast"],
+          ["above / below", "高于 / 低于（不一定在正上方、正下方）", "above sea level, below average"],
+          ["over / under", "在正上方、覆盖、越过 / 在正下方", "a bridge over the river, under the table"],
+          ["between / among", "在两者之间 / 在三者或更多之中", "between the two countries, among young people"],
+          ["across / through", "从表面横穿 / 从内部穿过", "across the street, through the forest"],
+          ["along / past / beyond", "沿着 / 经过 / 在……的另一边、超出", "along the river, walk past the bank, beyond the mountains"],
+          ["into / out of / onto", "进入 / 从……出来 / 到……上面", "walk into the room, get out of the car, step onto the stage"],
+          ["to / toward(s) / for", "到达 / 朝向 / 前往（目的地）", "go to Beijing, move toward the door, leave for London"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The cause of the disease is still [[beyond]] our understanding.",
+          "zh": "这种疾病的病因我们至今仍无法理解。",
+          "note": "beyond 表示“超出……的范围”，常要译成否定。"
+        },
+        {
+          "en": "A new subway line is currently [[under construction]].",
+          "zh": "一条新的地铁线路正在建设中。",
+          "note": "under + 名词表示“正在被……”，相当于被动进行：is being constructed。"
+        },
+        {
+          "en": "The idea is gaining popularity [[among]] young consumers.",
+          "zh": "这种观念在年轻消费者中越来越流行。",
+          "note": "among 用于三者或以上，或者一个群体之中。"
+        }
+      ]
+    },
+    {
+      "heading": "表示原因、让步、方式、关于等逻辑关系的介词",
+      "body": "下表这些介词（很多是几个词组成的短语介词）在议论文和说明文里承担逻辑关系。读懂它们，才读得懂句子之间是因果、让步还是对比；写作时用上它们，可以把两个简单句压成一句。\n\n几组要分清的：\n- **by / with / in 表示方式**：by + 手段或交通工具（by bus、by doing sth）；with + 具体的工具（with a knife）；in + 语言、材料、方式（in English、in ink、in this way）\n- **in terms of**：就……而言、从……的角度看。in terms of cost（就成本而言）\n- **with regard to / regarding / concerning / as to**：关于，比 about 正式\n- **regardless of**：不管、不论。regardless of age（不论年龄）\n- **but for**：要不是。它所在句子的谓语用虚拟语气：But for your help, we would have failed.",
+      "table": {
+        "head": ["含义", "介词 / 短语介词", "例"],
+        "rows": [
+          ["原因", "because of, due to, owing to, thanks to, on account of, as a result of", "owing to bad weather 由于天气恶劣"],
+          ["让步", "despite, in spite of, regardless of, for all", "despite the risks 尽管有风险"],
+          ["方式、手段", "by, with, through, in, by means of, via", "by means of a survey 通过问卷调查"],
+          ["关于、就……而言", "about, on, concerning, regarding, with regard to, as to, in terms of", "in terms of quality 就质量而言"],
+          ["目的", "for, for the sake of, for the purpose of, with a view to (doing)", "for the sake of safety 为了安全起见"],
+          ["依据", "according to, in accordance with, on the basis of, in the light of", "on the basis of evidence 根据证据"],
+          ["代替、而不是", "instead of, rather than, in place of", "instead of complaining 而不是抱怨"],
+          ["对比", "unlike, compared with, in contrast to, as opposed to", "in contrast to the past 与过去形成对比"],
+          ["条件、情况", "in case of, in the event of, with, without, but for", "in case of fire 万一发生火灾"],
+          ["除了", "except, except for, besides, apart from, other than, in addition to", "见下一节"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Owing to]] a shortage of funds, the project was suspended.",
+          "zh": "由于资金短缺，该项目被暂停。",
+          "note": "owing to 是介词，后面接名词短语。接句子要用 because。"
+        },
+        {
+          "en": "[[In terms of]] energy efficiency, the new model is far superior to the old one.",
+          "zh": "就能效而言，新型号远远优于旧型号。"
+        },
+        {
+          "en": "Everyone should have access to education [[regardless of]] family background.",
+          "zh": "每个人都应该有受教育的机会，不论家庭背景如何。"
+        }
+      ]
+    },
+    {
+      "heading": "except、besides、apart from、except for 的区别",
+      "body": "这几个词都能译成“除了”，但方向相反，考的就是这一点：\n- **besides** = in addition to：除了……**还有**（做加法，包括在内）\n- **except**：除了……**都**（做减法，排除在外）。前面常有 all、every、no、any、nothing 这类表示整体的词\n- **except for**：先肯定整体，再指出一处例外或美中不足，意思是“只是……”。排除的东西和前面说的不是同类\n- **apart from / aside from**：两种意思都有，既可以等于 besides，也可以等于 except for，靠上下文判断\n- **other than**：除了，多用在否定句里：no choice other than to wait\n\nexcept 后面还可以接从句：except that…、except when…。",
+      "examples": [
+        {
+          "en": "[[Besides]] English, she speaks French and Japanese.",
+          "zh": "除了英语，她还会说法语和日语。",
+          "note": "besides 做加法：她一共会三种语言。"
+        },
+        {
+          "en": "All the members attended the meeting [[except]] the chairman.",
+          "zh": "除了主席，所有成员都出席了会议。",
+          "note": "except 做减法：主席没有出席。"
+        },
+        {
+          "en": "The essay is excellent [[except for]] a few spelling mistakes.",
+          "zh": "这篇文章非常出色，只是有几处拼写错误。",
+          "note": "整体肯定，局部修正。“文章”和“拼写错误”不是同类，用 except for。"
+        }
+      ]
+    },
+    {
+      "heading": "高频搭配（一）：动词 + 介词",
+      "body": "搭配没有捷径，但可以按介词分组成串地记，并且借助介词的本义：to 表示方向和对象，from 表示来源和分离，on 表示依靠和针对，for 表示目的和原因，with 表示伴随和工具，in 表示范围，of 表示所属和内容。\n\n几组容易混的，要成对记：\n- **result in**（导致，后面接结果）/ **result from**（由……引起，后面接原因）\n- **consist of**（由……组成）/ **consist in**（在于）\n- **compare A with B**（把 A 和 B 作比较）/ **compare A to B**（把 A 比作 B）\n- **agree with** sb（同意某人）/ **agree to** a plan（同意计划）/ **agree on** sth（就……达成一致）\n- **substitute A for B**（用 A 代替 B）/ **replace A with B**（用 B 代替 A），方向相反\n- **provide A with B** = provide B for A",
+      "table": {
+        "head": ["介词", "动词 + 介词", "动词 + A + 介词 + B"],
+        "rows": [
+          ["to", "adapt to 适应，contribute to 促成，lead to 导致，respond to 回应，refer to 提到，object to 反对，appeal to 吸引、呼吁", "attribute A to B 把 A 归因于 B，owe A to B 把 A 归功于 B，expose A to B 使 A 接触 B，devote A to B 把 A 奉献给 B"],
+          ["on", "depend on 依靠，rely on 依赖，focus on 集中于，concentrate on 专注于，insist on 坚持，comment on 评论", "impose A on B 把 A 强加给 B，base A on B 以 B 作为 A 的基础，spend A on B 在 B 上花费 A"],
+          ["from", "suffer from 遭受，result from 由……引起，benefit from 受益于，differ from 不同于，derive from 源于，recover from 从……中恢复", "prevent / stop / keep A from doing 阻止 A 做，protect A from B 保护 A 免受 B，distinguish A from B 区分 A 和 B"],
+          ["for", "account for 解释、占，apply for 申请，call for 要求、呼吁，search for 寻找，compensate for 弥补，allow for 考虑到", "blame A for B 因 B 责备 A，substitute A for B 用 A 代替 B，mistake A for B 把 A 误认为 B，exchange A for B 用 A 换 B"],
+          ["with", "deal with 处理，cope with 应对，comply with 遵守，interfere with 干扰，compete with 与……竞争，coincide with 与……同时发生、相符", "provide A with B 给 A 提供 B，equip A with B 给 A 配备 B，associate A with B 把 A 和 B 联系起来，replace A with B 用 B 替换 A"],
+          ["in", "result in 导致，participate in 参加，engage in 从事，succeed in 成功做到，specialize in 专攻，persist in 坚持", "involve A in B 使 A 卷入 B，invest A in B 把 A 投入 B"],
+          ["of", "consist of 由……组成，approve of 赞成，dispose of 处理掉，think of 想到、认为", "inform A of B 把 B 通知 A，remind A of B 使 A 想起 B，accuse A of B 指控 A 犯有 B，deprive A of B 剥夺 A 的 B，convince A of B 使 A 相信 B"],
+          ["into", "look into 调查，turn into 变成，run into 偶遇、遭遇", "divide A into B 把 A 分成 B，translate A into B 把 A 译成 B，transform A into B 把 A 转变为 B，put A into practice 把 A 付诸实践"],
+          ["against", "guard against 提防，discriminate against 歧视，fight against 与……作斗争，vote against 投票反对", "protect A against B 保护 A 抵御 B，warn A against B 告诫 A 提防 B"],
+          ["at", "aim at 旨在，arrive at 到达、得出（结论），glance at 瞥一眼，stare at 盯着看", "aim A at B 把 A 对准 B，point A at B 把 A 指向 B"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Lack of sleep can [[result in]] poor concentration.",
+          "zh": "睡眠不足会导致注意力不集中。",
+          "note": "result in 后面是结果。反过来说：Poor concentration often results from lack of sleep."
+        },
+        {
+          "en": "Tourism [[accounts for]] nearly a third of the island's income.",
+          "zh": "旅游业占该岛收入的近三分之一。",
+          "note": "account for 后面接数量或比例时意为“占”，接原因时意为“解释、是……的原因”。"
+        },
+        {
+          "en": "Experts [[attribute]] the decline in reading [[to]] the spread of short videos.",
+          "zh": "专家把阅读量下降归因于短视频的流行。",
+          "note": "attribute A to B：A 是结果，B 是原因。"
+        }
+      ]
+    },
+    {
+      "heading": "高频搭配（二）：形容词 / 名词 + 介词",
+      "body": "形容词和名词的介词搭配见下表。两条规律：\n\n**名词的搭配往往和同根的动词、形容词一致**：depend on → dependent on → dependence on；respond to → response to。但也有不一致的，偏偏最常考：\n- independent **of**（不是 on）\n- influence 作动词直接跟宾语，作名词才说 have an influence **on**\n- access 作动词直接跟宾语，作名词才说 have access **to**\n- lack 作动词直接跟宾语，作名词说 a lack **of**，作形容词说 be lacking **in**\n\n**同一个形容词换了介词，意思就变**：\n- be concerned **about**（担心）/ be concerned **with**（与……有关）\n- be familiar **with**（人熟悉某事物）/ be familiar **to**（某事物为人所熟悉）\n- be known **for**（因……出名）/ be known **as**（作为……出名）/ be known **to**（为……所知）\n- be tired **of**（厌倦）/ be tired **from**（因……而疲劳）",
+      "table": {
+        "head": ["介词", "形容词 + 介词", "名词 + 介词"],
+        "rows": [
+          ["to", "similar to 与……相似，essential to 对……必不可少，sensitive to 对……敏感，relevant to 与……相关，superior to 优于，vulnerable to 易受……伤害，subject to 易受……影响，opposed to 反对", "access to 使用权、通道，approach to 方法，solution to 解决办法，key to 关键，response to 反应，threat to 威胁，damage to 损害，contribution to 贡献，exposure to 接触"],
+          ["of", "aware of 意识到，capable of 能够，proud of 以……为傲，short of 缺少，worthy of 值得，independent of 独立于，typical of 是……的典型特征，critical of 批评，ignorant of 不知道", "lack of 缺乏，shortage of 短缺，awareness of 意识，sense of 感觉，cause of 原因，source of 来源，risk of 风险，knowledge of 了解"],
+          ["for", "responsible for 对……负责，suitable for 适合，famous for 因……著名，eager for 渴望，grateful for 感激，eligible for 有资格获得", "reason for 原因，demand for 需求，need for 需要，respect for 尊重，responsibility for 责任，preference for 偏好，cure for 疗法"],
+          ["with", "familiar with 熟悉，satisfied with 对……满意，consistent with 与……一致，compatible with 与……兼容，popular with 受……欢迎，faced with 面临，equipped with 配备有", "contact with 联系，connection with 联系，relationship with 关系，trouble with 麻烦，problem with 问题"],
+          ["in", "interested in 对……感兴趣，involved in 参与，engaged in 从事，rich in 富含，lacking in 缺乏，absorbed in 专心于", "increase / rise / growth in 增长，decrease / decline / drop in 下降，change in 变化，interest in 兴趣，role in 作用，confidence in 信心，belief in 信念"],
+          ["on", "dependent on 依赖，keen on 热衷于，based on 基于，intent on 一心想", "effect / impact / influence on 影响，emphasis on 强调，research on 研究，ban on 禁令，tax on 税，restriction on 限制，pressure on 压力"],
+          ["at", "good at 擅长，bad at 不擅长，surprised at 对……惊讶，skilled at 熟练于", "attempt at 尝试，glance at 一瞥"],
+          ["about", "concerned about 担心，anxious about 焦虑，curious about 好奇，enthusiastic about 热心，optimistic about 乐观，doubtful about 怀疑", "concern about 担忧，doubt about 怀疑，complaint about 投诉，debate about 争论"],
+          ["from", "different from 不同于，free from 免于，absent from 缺席，far from 远非", "freedom from 免于，protection from 保护，departure from 背离，absence from 缺席"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Children are particularly [[vulnerable to]] air pollution.",
+          "zh": "儿童特别容易受到空气污染的伤害。"
+        },
+        {
+          "en": "There has been a sharp [[increase in]] the [[demand for]] organic food.",
+          "zh": "对有机食品的需求急剧增长。",
+          "note": "表示增减的名词（increase、rise、decline、drop）后面用 in，说明是哪方面的增减；demand 后面用 for。"
+        },
+        {
+          "en": "The findings are [[consistent with]] those of previous studies.",
+          "zh": "这些发现与以往研究的结果一致。"
+        }
+      ]
+    },
+    {
+      "heading": "介词短语：长句“变长”的主要原因",
+      "body": "一个名词后面可以挂一个介词短语，这个短语里的名词后面又可以再挂一个……句子就这样一层层加长。读长句时把介词短语一个个括起来，主干马上就露出来了。\n\n对每个介词短语都要问一句：**它修饰谁？**\n- 紧跟在名词后面，说明“哪一个、什么样的” → 定语，翻译时放到名词前面：the impact **of technology on education**（技术对教育的影响）\n- 说明动作的时间、地点、原因、方式 → 状语\n\n另外几种值得注意的介词结构：\n- **介词 + which / whom** 引导定语从句：the extent to which…、the way in which…\n- **with + 宾语 + 宾补**（with 复合结构）作状语，表示伴随或原因：With prices rising, …\n- **of + 抽象名词 = 形容词**：of great importance = very important；of little use = almost useless；of value = valuable\n- **表示地点的介词短语放在句首，后面主谓倒装**：Among the guests was a famous scientist.",
+      "examples": [
+        {
+          "en": "Researchers at a university in Canada have studied [[the effects of long-term exposure to noise on the mental health of children]] in urban areas.",
+          "zh": "加拿大一所大学的研究人员研究了长期接触噪音对城市地区儿童心理健康的影响。",
+          "note": "主干只有 Researchers have studied the effects，其余全是介词短语，一层套一层。抓住 the effects of A on B（A 对 B 的影响）这个框架就不会乱。"
+        },
+        {
+          "en": "[[With]] more people [[working]] from home, demand for office space has fallen.",
+          "zh": "随着越来越多的人在家办公，对办公场所的需求已经下降。",
+          "note": "with + 宾语 + 现在分词，表示伴随或原因。working 不是谓语。"
+        },
+        {
+          "en": "The discovery is [[of great significance]] to the treatment of cancer.",
+          "zh": "这一发现对癌症的治疗具有重大意义。",
+          "note": "of great significance = very significant。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "介词后面接名词、代词宾格或动名词；look forward to、be used to、object to、contribute to、lead to、the key to 中的 to 是介词，后面用 doing。",
+    "despite、in spite of、because of、due to、owing to 是介词，后面不能直接跟句子；要跟句子得换成 although、because，或者写成 despite the fact that。",
+    "besides 是“除了……还有”，except 是“除了……都”，except for 是对整体的局部修正——完形填空的经典考点。",
+    "成对的搭配要成对记：result in / result from、consist of / consist in、agree with / to / on、be concerned about / with、be familiar with / to。",
+    "discuss、emphasize、lack、access、contact、influence 作动词时直接跟宾语，对应的名词才带介词：不说 discuss about、emphasize on，但说 emphasis on、a lack of、access to。",
+    "考研长难句：先把介词短语括起来再找主干；翻译多层后置的介词短语时要调整语序，把它们译到中心名词前面。"
+  ],
+  "quiz": [
+    {
+      "q": "______ English and maths, students must also take at least one science course.",
+      "options": ["Besides", "Except", "Except for", "Instead of"],
+      "answer": 0,
+      "explain": "句中有 also，意思是“除了英语和数学，还要学一门理科课程”，是做加法，用 Besides。Except 和 Except for 是把后面的东西排除在外；Instead of 意为“代替、而不是”，和 also 矛盾。"
+    },
+    {
+      "q": "Scientists attribute the rise in sea levels ______ the melting of polar ice.",
+      "options": ["for", "with", "to", "on"],
+      "answer": 2,
+      "explain": "固定搭配 attribute A to B，意为“把 A 归因于 B”。同类搭配还有 owe A to B。blame A for B 才用 for，associate A with B 才用 with。"
+    },
+    {
+      "q": "She is looking forward to ______ her research at a leading laboratory.",
+      "options": ["continue", "continuing", "continued", "be continuing"],
+      "answer": 1,
+      "explain": "look forward to 中的 to 是介词，不是不定式符号，后面要接动名词 continuing。continue 和 be continuing 是把 to 当成了不定式符号。"
+    },
+    {
+      "q": "The failure of the project resulted ______ poor planning rather than bad luck.",
+      "options": ["in", "to", "of", "from"],
+      "answer": 3,
+      "explain": "主语 the failure 是结果，poor planning 和 bad luck 是在对比两种原因。“结果 + result from + 原因”，所以用 from。result in 的方向相反，是“原因 + result in + 结果”。result 不与 to、of 搭配。"
+    },
+    {
+      "q": "下面哪句话是正确的？",
+      "options": [
+        "We need to discuss about the budget before Friday.",
+        "Young people today have easy access to online resources.",
+        "The report emphasizes on the importance of early education.",
+        "Many rural schools lack of qualified teachers."
+      ],
+      "answer": 1,
+      "explain": "B 中 access 是名词，have access to 是正确搭配。A、C、D 中的 discuss、emphasize、lack 都是及物动词，直接跟宾语，应去掉 about、on、of。它们对应的名词才带介词：a discussion about、emphasis on、a lack of。"
+    }
+  ]
+}

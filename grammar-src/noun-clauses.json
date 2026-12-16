@@ -1,0 +1,243 @@
+{
+  "id": "noun-clauses",
+  "title": "名词性从句",
+  "group": "从句与句法",
+  "level": "核心",
+  "summary": "把一整个句子放到主语、宾语、表语、同位语的位置上——选引导词是语法题的常客，认出它是读懂长句主干的前提。",
+  "sections": [
+    {
+      "heading": "它是什么：一个“当名词用”的句子",
+      "body": "名词在句子里能坐四个位置：主语、宾语、表语、同位语。把这些位置上的名词换成一个句子，就得到四种**名词性从句**（noun clause）：\n- **主语从句**：**What they found** is surprising.（“他们的发现”作主语）\n- **宾语从句**：Everyone knows **that the plan failed**.（作 knows 的宾语）\n- **表语从句**：The problem is **that nobody listened**.（在 is 后面作表语）\n- **同位语从句**：the news **that the plan failed**（跟在名词 news 后面，说出消息的具体内容）\n\n不管哪一种，从句内部一律用**陈述语序**（主语在前、谓语在后），哪怕引导词是 what、how、why 这样的疑问词。\n\n阅读时，把整个从句当成一个“大名词”括起来，句子的主干马上就清楚了。",
+      "examples": [
+        {
+          "en": "[[What the survey reveals]] is a growing distrust of online news.",
+          "zh": "这项调查揭示的是人们对网络新闻越来越不信任。",
+          "note": "主语从句。整个 What the survey reveals 相当于一个名词，作 is 的主语。"
+        },
+        {
+          "en": "Many economists doubt [[whether the policy will reduce unemployment]].",
+          "zh": "许多经济学家怀疑这项政策能否降低失业率。",
+          "note": "宾语从句，作 doubt 的宾语。"
+        },
+        {
+          "en": "The idea [[that intelligence is fixed at birth]] has been widely challenged.",
+          "zh": "“智力生来就固定不变”这一观点已受到广泛质疑。",
+          "note": "同位语从句，说明 idea 的具体内容。主干是 The idea has been challenged。"
+        }
+      ]
+    },
+    {
+      "heading": "引导词分三类",
+      "body": "选对引导词是这一课的核心。先把引导词拿掉，看剩下的句子**缺不缺成分、缺的是什么**：\n- 什么都不缺，意思也确定 → **that**\n- 什么都不缺，但带有“是不是”的疑问 → **whether / if**\n- 缺主语、宾语、表语或定语 → **what / who / whom / which / whose**\n- 主谓宾齐全，只缺时间、地点、原因、方式 → **when / where / why / how**\n\n注意和定语从句不同：名词性从句里的 that **不作任何成分**，也没有词义，只起连接作用；作成分的活儿归 what 等 wh- 词。",
+      "table": {
+        "head": ["引导词", "本身的含义", "在从句里作成分吗", "能否省略"],
+        "rows": [
+          ["that", "没有实际意义", "不作成分", "引导宾语从句时常省略，其他位置不能省"],
+          ["whether / if", "是否", "不作成分", "不能省略"],
+          ["what / who / whom / which / whose", "什么 / 谁 / 哪个 / 谁的", "作主语、宾语、表语或定语", "不能省略"],
+          ["when / where / why / how", "何时 / 何地 / 为什么 / 怎样", "作状语", "不能省略"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The study shows [[that sleep plays a key role in memory]].",
+          "zh": "这项研究表明，睡眠对记忆起着关键作用。",
+          "note": "sleep plays a key role in memory 本身是完整的句子，that 只起连接作用。"
+        },
+        {
+          "en": "Researchers are trying to find out [[what causes the disease]].",
+          "zh": "研究人员正在努力查明是什么引发了这种疾病。",
+          "note": "从句 ___ causes the disease 缺主语，what 在从句里作主语。"
+        },
+        {
+          "en": "No one can predict [[how the market will react to the announcement]].",
+          "zh": "没有人能预测市场会对这一消息作何反应。",
+          "note": "从句用陈述语序 how the market will react，不能写成 how will the market react。"
+        }
+      ]
+    },
+    {
+      "heading": "主语从句与形式主语 it",
+      "body": "主语从句可以直接放在句首，谓语动词用**单数**。这时 that 不能省；表示“是否”只能用 whether，不能用 if。\n\n但英语不喜欢头重脚轻。主语从句一长，通常用 **it** 先占住主语的位置，把真正的主语甩到句尾。常见的四种句型：\n- **It is + 形容词 + that…**：It is clear / likely / obvious / essential that…\n- **It is + 名词 + that…**：It is a fact / a pity / no wonder / common knowledge that…\n- **It is + 过去分词 + that…**：It is said / believed / reported / estimated that…（据说 / 人们认为 / 据报道 / 据估计）\n- **It + 不及物动词 + that…**：It seems / appears / turns out / occurs to sb. that…\n\n阅读时看到 It is…that…，先别急着回上文找 it 指什么——它多半什么都不指，真正的内容在 that 后面。\n\n另外，It is important / necessary / essential / suggested that… 这类表示“应当”的句型，从句谓语用 **(should) + 动词原形**。",
+      "examples": [
+        {
+          "en": "[[That the climate is changing]] is no longer a matter of debate.",
+          "zh": "气候正在变化，这一点已不再有争议。",
+          "note": "that 引导主语从句放在句首，that 不能省略。"
+        },
+        {
+          "en": "[[It]] is widely believed [[that regular exercise improves memory]].",
+          "zh": "人们普遍认为，经常锻炼能增强记忆力。",
+          "note": "It 是形式主语，真正的主语是 that 从句。It is believed that 译成“人们认为”。"
+        },
+        {
+          "en": "[[It]] remains unclear [[whether the new drug is safe for children]].",
+          "zh": "这种新药对儿童是否安全，目前仍不清楚。"
+        }
+      ]
+    },
+    {
+      "heading": "宾语从句：三个考点",
+      "body": "宾语从句跟在及物动词、介词或某些形容词（sure、afraid、aware、glad）后面。that 引导宾语从句时常常省略，但有三个考点要盯住。\n\n**一、时态呼应**\n- 主句是现在时或将来时：从句该用什么时态就用什么时态\n- 主句是过去时：从句用相应的过去时态（一般过去、过去进行、过去完成、过去将来）\n- 从句讲的是客观真理或至今不变的事实：始终用一般现在时\n\n**二、否定转移**\n\n主语是第一人称，谓语是 think、believe、suppose、expect、imagine 的一般现在时，后面宾语从句里的否定要挪到主句上：说 I don't think he is right，不说 I think he is not right。翻译时再把否定挪回去：“我认为他不对”。\n\n**三、形式宾语 it**\n\n宾语从句后面还有宾语补足语时，用 it 占位，把从句放到最后：**动词 + it + 形容词 / 名词 + that 从句**。常见的有 make it clear that、find it strange that、think it necessary that、take it for granted that；还有 see to it that（务必做到）。\n\n两个小规则：and 连接两个宾语从句时，**第二个 that 不能省**；介词后面一般不接 that 从句，表示“是否”只用 whether。",
+      "examples": [
+        {
+          "en": "The teacher explained that light [[travels]] faster than sound.",
+          "zh": "老师解释说，光的传播速度比声音快。",
+          "note": "主句是过去时，但从句讲的是客观事实，仍用一般现在时。"
+        },
+        {
+          "en": "I [[don't think]] the plan will work without public support.",
+          "zh": "我认为没有公众的支持，这个计划行不通。",
+          "note": "否定转移：形式上否定的是 think，实际否定的是从句。"
+        },
+        {
+          "en": "The report [[makes it clear that]] rural schools need more funding.",
+          "zh": "这份报告清楚地表明，农村学校需要更多经费。",
+          "note": "it 是形式宾语，clear 是宾语补足语，真正的宾语是 that 从句。"
+        },
+        {
+          "en": "The study showed that sleep affects mood [[and that]] the effect is stronger in teenagers.",
+          "zh": "研究表明，睡眠会影响情绪，而且这种影响在青少年身上更明显。",
+          "note": "第二个宾语从句的 that 不能省，否则读者分不清 and 后面是不是另起了一句。"
+        }
+      ]
+    },
+    {
+      "heading": "表语从句",
+      "body": "表语从句放在系动词（be、seem、remain、appear 等）后面，说明主语“是什么”。主语通常是 fact、problem、question、reason、trouble、point 这类概括性的名词。\n\n几个固定句型：\n- **The reason (why…) is that…**：原因是……。按考试的标准用 that，不用 because\n- **That / This is because…**：这是因为……（后面是原因）\n- **That / This is why…**：这就是为什么……（后面是结果）\n- **The question is whether…**：问题在于是否……（只用 whether，不用 if）\n- **It looks / seems as if…**：看起来好像……",
+      "examples": [
+        {
+          "en": "The reason why the project failed is [[that the team underestimated its cost]].",
+          "zh": "这个项目失败的原因是团队低估了成本。",
+          "note": "reason 作主语，表语从句用 that 引导。"
+        },
+        {
+          "en": "Many teenagers stay up late, and [[that is why]] they feel tired in class.",
+          "zh": "许多青少年熬夜，这就是他们上课时感到疲倦的原因。",
+          "note": "that is why 后面是结果；如果后面是原因，要说 that is because。"
+        },
+        {
+          "en": "The real question is [[whether consumers are willing to pay more for green products]].",
+          "zh": "真正的问题在于消费者是否愿意为环保产品多花钱。"
+        }
+      ]
+    },
+    {
+      "heading": "同位语从句，以及它和定语从句的区别",
+      "body": "同位语从句跟在一个**抽象名词**后面，说出这个名词的具体内容。两者指的是同一回事：the fact = that the earth is round。\n\n常带同位语从句的名词要认熟：fact、idea、belief、evidence、possibility、conclusion、news、hope、doubt、suggestion、assumption、claim、notion、view、theory、proof。\n\n引导词绝大多数是 **that**，它不作成分，也不能省略。少数情况下用 whether、how、why 等（the question whether…、no idea how…）。\n\n它和 that 引导的定语从句长得一模一样，区别看下表。最快的判断办法：**把 that 后面的句子单独拿出来读，完整就是同位语从句，缺主语或宾语就是定语从句。**\n\n阅读里还有一种麻烦情况：主语带着同位语从句、谓语却很短时，同位语从句会被甩到谓语后面，和名词隔开。",
+      "table": {
+        "head": ["比较项", "同位语从句", "定语从句"],
+        "rows": [
+          ["that 作不作成分", "不作成分，从句本身完整", "作主语或宾语，从句缺一个成分"],
+          ["that 能否换成 which", "不能", "先行词指物时可以"],
+          ["that 能否省略", "不能", "作宾语时可以"],
+          ["和前面名词的关系", "说出名词的具体内容，二者可以划等号", "修饰、限定名词，说明是“哪一个”"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is growing evidence [[that air pollution damages the brain]].",
+          "zh": "越来越多的证据表明，空气污染会损害大脑。",
+          "note": "air pollution damages the brain 是完整的句子，that 不作成分——同位语从句。"
+        },
+        {
+          "en": "The evidence [[that the lawyer presented]] failed to convince the jury.",
+          "zh": "律师出示的证据没能说服陪审团。",
+          "note": "the lawyer presented ___ 缺宾语，that 作 presented 的宾语——定语从句。"
+        },
+        {
+          "en": "The possibility cannot be ruled out [[that the data were entered incorrectly]].",
+          "zh": "不能排除数据录入有误的可能性。",
+          "note": "同位语从句与 possibility 被谓语隔开了，读的时候要把它接回 possibility 后面。"
+        }
+      ]
+    },
+    {
+      "heading": "两组必考辨析：what 与 that，whether 与 if",
+      "body": "**what 与 that**\n\n两者都能引导名词性从句，区别只有一条：**what 在从句里作成分，that 不作成分**。从句缺主语、宾语或表语用 what，不缺用 that。\n\nwhat 引导的从句可以理解成 the thing(s) that…（“……的东西 / 事情”）：what he said = the thing that he said。what 本身已经包含了先行词，所以它前面不能再有名词或代词——不能说 all what、everything what，要说 all that、everything that。\n\n**whether 与 if**\n\n在动词后面的宾语从句里，两者一般可以互换。下面几种情况**只能用 whether**：\n- 主语从句放在句首\n- 表语从句、同位语从句\n- 介词后面\n- 后面紧跟 or not\n- 后面接不定式（whether to do）",
+      "examples": [
+        {
+          "en": "[[What]] worries parents most is [[that]] children spend too much time on screens.",
+          "zh": "最让家长担心的是孩子花在屏幕上的时间太多。",
+          "note": "___ worries parents most 缺主语，用 what；children spend too much time on screens 不缺成分，用 that。"
+        },
+        {
+          "en": "Success depends on [[whether]] the team can adapt to change.",
+          "zh": "成功取决于团队能否适应变化。",
+          "note": "介词 on 后面，只能用 whether。"
+        },
+        {
+          "en": "The committee has not decided [[whether to]] approve the project.",
+          "zh": "委员会尚未决定是否批准这个项目。",
+          "note": "后面接不定式，只能用 whether。"
+        }
+      ]
+    },
+    {
+      "heading": "whoever / whatever 引导的名词性从句",
+      "body": "**whoever、whatever、whichever** 也能引导名词性从句，带有“任何”的意思：\n- whoever = anyone who（任何……的人）\n- whatever = anything that（任何……的东西）\n- whichever = any one that（任何一个……的）\n\n用 whoever 还是 whomever，看它在**从句里**作主语还是宾语，和主句无关：give it to whoever needs it（whoever 是 needs 的主语，尽管前面有介词 to）。\n\n这几个词还能引导让步状语从句（= no matter who / what / which）。区别很好认：名词性从句是主句的主语或宾语，拿掉后主句不完整；让步状语从句用逗号隔开，拿掉后主句照样成立。\n\n阅读时，句首如果是 That、What、Whether、Whoever 引导的从句，一直读到第二个谓语动词，它前面的全是主语。",
+      "examples": [
+        {
+          "en": "[[Whoever controls the data]] controls the market.",
+          "zh": "谁掌握了数据，谁就掌握了市场。",
+          "note": "Whoever controls the data 是主语从句，第二个 controls 才是主句谓语。"
+        },
+        {
+          "en": "Young children tend to believe [[whatever they are told]].",
+          "zh": "年幼的孩子往往别人说什么就信什么。",
+          "note": "whatever = anything that，整个从句作 believe 的宾语。"
+        },
+        {
+          "en": "[[Whatever the critics say]], the film has been a commercial success.",
+          "zh": "无论评论家怎么说，这部电影在商业上是成功的。",
+          "note": "这一句是让步状语从句：Whatever = No matter what，拿掉后主句仍然完整。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "选引导词只看一件事：从句缺不缺成分。不缺用 that，缺主语、宾语、表语用 what——这是四六级语法和改错里出现最多的一组。",
+    "名词性从句一律用陈述语序：I wonder what he said，不是 what did he say。写作和翻译里最容易犯这个错。",
+    "主语从句、表语从句、同位语从句、介词后面、or not 和不定式之前，表示“是否”只用 whether，不用 if。",
+    "The reason…is that…，不用 because；That is why 接结果，That is because 接原因。",
+    "同位语从句与定语从句：that 后面的句子完整是同位语从句，缺成分是定语从句。考研长难句里同位语从句常被谓语隔开，要接回前面的抽象名词。",
+    "考研翻译：It is said / believed / reported that… 译成“据说 / 人们认为 / 据报道”；what 从句常译成“……的东西”“所……的”。"
+  ],
+  "quiz": [
+    {
+      "q": "______ makes the book so popular is its simple and vivid language.",
+      "options": ["That", "What", "Which", "Whether"],
+      "answer": 1,
+      "explain": "主语从句 ___ makes the book so popular 缺主语，要用既能引导从句又能作成分的 what（= the thing that）。that 不作成分；which 要有明确的选择范围；whether 表示“是否”，意思不通。"
+    },
+    {
+      "q": "The fact ______ many graduates cannot find suitable jobs has attracted wide public attention.",
+      "options": ["which", "what", "that", "whether"],
+      "answer": 2,
+      "explain": "many graduates cannot find suitable jobs 是一个完整的句子，说明 fact 的具体内容，是同位语从句，用 that。which 引导定语从句时必须在从句里作成分；what 前面不能有名词。"
+    },
+    {
+      "q": "The future of the project depends on ______ the local government is willing to provide funding.",
+      "options": ["whether", "if", "that", "what"],
+      "answer": 0,
+      "explain": "介词 on 后面的宾语从句表示“是否”，只能用 whether，不能用 if。介词后面一般不接 that 从句；从句不缺成分，也不能用 what。"
+    },
+    {
+      "q": "下面哪句话里的 that 引导的是同位语从句？",
+      "options": [
+        "The news that she told me was surprising.",
+        "The news that the bridge had collapsed shocked the whole city.",
+        "It was in 2010 that the company was founded.",
+        "He was so tired that he fell asleep at once."
+      ],
+      "answer": 1,
+      "explain": "B 中 the bridge had collapsed 是完整的句子，说的就是 news 的内容，that 不作成分，是同位语从句。A 中 she told me ___ 缺宾语，是定语从句；C 是强调句；D 是 so…that 结果状语从句。"
+    },
+    {
+      "q": "The scholarship will be awarded to ______ submits the most original research proposal.",
+      "options": ["whomever", "who", "anyone", "whoever"],
+      "answer": 3,
+      "explain": "介词 to 后面是一个宾语从句，引导词在从句里作 submits 的主语，所以用主格 whoever（= anyone who）。whomever 是宾格；anyone 后面缺关系代词 who；who 不能表示“任何……的人”。"
+    }
+  ]
+}

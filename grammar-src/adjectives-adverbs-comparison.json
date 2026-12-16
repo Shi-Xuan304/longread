@@ -1,0 +1,271 @@
+{
+  "id": "adjectives-adverbs-comparison",
+  "title": "形容词、副词与比较结构",
+  "group": "词法",
+  "level": "核心",
+  "summary": "比较结构是考研长难句和翻译的固定考点，no more than 和 not more than 一字之差，意思大不相同——这一课把形容词、副词的位置和各种比较句型一次理清。",
+  "sections": [
+    {
+      "heading": "形容词的位置：定语、表语、补语与后置定语",
+      "body": "形容词在句子里出现在三个位置：\n- **定语**：放在名词前修饰它。a **serious** problem\n- **表语**：放在系动词后说明主语。The problem is **serious**.\n- **补语**：放在宾语后说明宾语。We consider the problem **serious**.\n\n大多数形容词三个位置都能放，但有两类例外：\n- **只能作表语或补语**的形容词，多以 a- 开头：alive、asleep、awake、alone、afraid、aware、alike、ashamed。不说 an asleep baby，要说 a sleeping baby。\n- **只能作定语**的形容词：main、chief、former、only、mere、elder、inner、outer。不说 The reason is main。\n\n**-ing 形容词和 -ed 形容词**：-ing 说事物“令人……的”，-ed 说人“感到……的”。The result is surprising. / We were surprised at the result.\n\n**形容词放在名词后面（后置定语）**的几种情况：\n- 修饰 something、anything、nothing、everyone 等复合不定代词：something **important**\n- 形容词后面带了介词短语或不定式，成了**形容词短语**：a country **rich in natural resources**、students **eager to learn**\n- 以 -able / -ible 结尾的形容词，与最高级、every、all、only 连用时：the best solution **possible**、every means **available**\n- 一些固定说法：the people **present**（在场的人）、the parties **concerned**（有关各方）、the person **responsible**（负责人）\n\n形容词短语作后置定语，可以看成省略了 who is / which is 的定语从句，阅读时按定语从句理解。",
+      "examples": [
+        {
+          "en": "The committee found the evidence [[insufficient]].",
+          "zh": "委员会认为证据不足。",
+          "note": "形容词作宾补，说明宾语 the evidence。"
+        },
+        {
+          "en": "Countries [[rich in oil]] are not necessarily wealthy.",
+          "zh": "石油资源丰富的国家不一定富裕。",
+          "note": "rich in oil 是形容词短语，后置修饰 countries，相当于 countries that are rich in oil。"
+        },
+        {
+          "en": "We should make full use of every resource [[available]].",
+          "zh": "我们应该充分利用一切可以利用的资源。",
+          "note": "available 与 every 连用，放在名词后面。"
+        }
+      ]
+    },
+    {
+      "heading": "多个形容词的顺序",
+      "body": "几个形容词同时修饰一个名词时，顺序基本固定，见下表。总的原则是：**越主观的越靠前，越是事物本身固有的属性越靠近名词**。\n\n有一句流传很广的口诀可以帮助记忆：“美小圆旧黄，法国木书房”——观点、大小、形状、新旧、颜色、产地、材料、用途、名词。\n\n实际写作中很少连用三个以上的形容词。记住“评价性的词在前，材料和用途贴着名词”就够用了。",
+      "table": {
+        "head": ["顺序", "类别", "例词"],
+        "rows": [
+          ["1", "限定词", "a, the, this, my, two, some"],
+          ["2", "观点、评价", "beautiful, useful, expensive, famous"],
+          ["3", "大小、长短、高低", "large, small, long, tall"],
+          ["4", "形状", "round, square, flat"],
+          ["5", "新旧、年龄", "new, old, young, ancient, modern"],
+          ["6", "颜色", "red, dark, green"],
+          ["7", "国籍、产地", "Chinese, French, local"],
+          ["8", "材料", "wooden, plastic, cotton, steel"],
+          ["9", "用途、类别", "medical, writing, sports, industrial"],
+          ["10", "中心名词", "table, building, equipment"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The museum displays [[a beautiful old Chinese wooden]] screen.",
+          "zh": "博物馆里陈列着一扇精美的中国古代木制屏风。",
+          "note": "观点 beautiful → 新旧 old → 国籍 Chinese → 材料 wooden。"
+        },
+        {
+          "en": "The company has developed [[an expensive new medical]] device.",
+          "zh": "这家公司研发了一种昂贵的新型医疗设备。",
+          "note": "观点 expensive → 新旧 new → 用途 medical。"
+        }
+      ]
+    },
+    {
+      "heading": "副词的种类与位置",
+      "body": "副词修饰动词、形容词、其他副词或整个句子，位置比形容词灵活，但有规律：\n- **方式副词**（carefully、quickly）：多放在动词或宾语之后，不能插在动词和宾语中间。She speaks English fluently，不说 speaks fluently English。\n- **频度副词**（always、usually、often、seldom、never）以及 already、just、still、also：放在实义动词之前，be 动词、助动词、情态动词之后。He often works late. / He is often late. / He has never been abroad.\n- **程度副词**（very、quite、rather、extremely、fairly、too）：放在所修饰的形容词或副词之前。**enough 是例外**，放在后面：fast enough。\n- **句子副词**（fortunately、obviously、surprisingly、generally）：多放在句首，用逗号隔开，表达作者对整句话的态度。\n- **时间、地点副词**：多放在句尾。\n\nhardly、scarcely、seldom、rarely、barely、little 是**否定副词**，句子里不能再加 not；它们放在句首时，句子要倒装。\n\n下表是几组长得像、意思不同的副词，完形填空常考。规律是：不带 -ly 的多表示具体意义，带 -ly 的多表示抽象意义或者干脆是另一个意思。",
+      "table": {
+        "head": ["不带 -ly", "带 -ly"],
+        "rows": [
+          ["hard 努力地", "hardly 几乎不"],
+          ["late 晚、迟", "lately 最近"],
+          ["high 高（具体高度）", "highly 高度地、非常"],
+          ["deep 深（具体深度）", "deeply 深深地（抽象）"],
+          ["wide 张大地、充分地", "widely 广泛地"],
+          ["close 靠近地", "closely 密切地、仔细地"],
+          ["near 近", "nearly 几乎"],
+          ["most 最", "mostly 主要地、大多"],
+          ["free 免费地", "freely 自由地"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The theory is [[widely]] accepted in the scientific community.",
+          "zh": "这一理论在科学界被广泛接受。",
+          "note": "widely 修饰过去分词 accepted，意为“广泛地”。"
+        },
+        {
+          "en": "Ten years ago, people could [[hardly]] imagine paying for everything with a phone.",
+          "zh": "十年前，人们几乎无法想象用手机支付一切。",
+          "note": "hardly 本身是否定词，意为“几乎不”，和 hard 没有关系。"
+        },
+        {
+          "en": "[[Unfortunately]], the funding was cut before the research could be completed.",
+          "zh": "遗憾的是，研究还没来得及完成，经费就被削减了。",
+          "note": "句首副词修饰整句话，表明作者的态度。"
+        }
+      ]
+    },
+    {
+      "heading": "比较级和最高级：构成与修饰词",
+      "body": "**构成**\n- 单音节词和部分双音节词（以 -y、-er、-ow、-le 结尾的）加 -er / -est：fast → faster → fastest；easy → easier → easiest；simple → simpler → simplest\n- 多音节词和大多数双音节词用 more / most：more important、most effective\n- 以 -ly 结尾的副词用 more / most：more quickly（early 例外，是 earlier）\n- 不能双重比较：more better、more easier 是错的\n- 不规则变化见下表\n\n**修饰比较级的词**\n- 表示“……得多”：much、far、a lot、a great deal、considerably、significantly\n- 表示“更加”：even、still\n- 表示“稍微”：a little、a bit、slightly、somewhat\n- 具体的数量放在比较级前面：two years older、20% higher\n- **very、quite、too、so 不能修饰比较级**，不说 very better\n\n**修饰最高级的词**：by far、much、nearly、almost、easily；还可以加序数词：the second largest city\n\n**最高级的范围**：in + 范围（in the world、in the class）；of + 同类（of all the students、of the three）\n\n**本身不用比较级的形容词**：perfect、unique、absolute、superior、inferior、senior、junior、prior。其中 superior、inferior、senior、junior、prior 表示比较时后面用 **to**，不用 than。",
+      "table": {
+        "head": ["原级", "比较级", "最高级"],
+        "rows": [
+          ["good / well", "better", "best"],
+          ["bad / badly / ill", "worse", "worst"],
+          ["many / much", "more", "most"],
+          ["little", "less", "least"],
+          ["far", "farther（距离）/ further（距离；程度上“进一步”）", "farthest / furthest"],
+          ["old", "older / elder（长幼）", "oldest / eldest"],
+          ["late", "later（时间更晚）/ latter（后者）", "latest（最新的）/ last（最后的）"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The new battery lasts [[much longer]] than the previous model.",
+          "zh": "新电池的续航时间比上一代长得多。",
+          "note": "much 修饰比较级。不能说 very longer。"
+        },
+        {
+          "en": "This is [[by far the most comprehensive]] study on the subject.",
+          "zh": "这无疑是关于这一课题最全面的一项研究，远超其他同类研究。",
+          "note": "by far 修饰最高级，放在 the 前面，意思是“遥遥领先、显然”。别和 so far（迄今为止）混淆。"
+        },
+        {
+          "en": "The new system is [[superior to]] the old one in every respect.",
+          "zh": "新系统在各个方面都优于旧系统。",
+          "note": "superior 本身有比较的意思，后面用 to，不说 more superior than。"
+        }
+      ]
+    },
+    {
+      "heading": "as…as 与倍数表达",
+      "body": "**as + 原级 + as** 表示“和……一样”；否定形式 **not as / so … as** 表示“不如”。\n- 第一个 as 是副词，后面跟形容词或副词的原级；第二个 as 是连词，后面跟比较的对象\n- 中间带名词时的词序：as + 形容词 + a / an + 单数名词 + as（as good a teacher as…）；as many + 复数名词 + as；as much + 不可数名词 + as\n\n由 as…as 构成的常用短语：\n- as…as possible：尽可能\n- as many as / as much as + 数量：多达\n- as far as…be concerned：就……而言\n- as long as：只要\n\n**倍数表达的三种句型**（倍数词放在最前面）：\n- 倍数 + **as + 原级 + as**：A is three times as large as B.\n- 倍数 + **比较级 + than**：A is three times larger than B.\n- 倍数 + **the + 名词 + of**：A is three times the size of B. 常用的名词有 size、length、height、width、depth、amount、number\n\n考试中这三种说法视为同义。倍数词包括 twice、three times、half、百分数等；其中 twice 和 half 一般只用于第一种和第三种句型。\n\n也可以用动词表示倍数：double（翻一番）、triple（增至三倍）。还要分清 increase **by** 50%（增加了 50%）和 increase **to** 50%（增加到 50%）。",
+      "examples": [
+        {
+          "en": "Online courses can be [[as effective as]] traditional classroom teaching.",
+          "zh": "在线课程可以和传统的课堂教学一样有效。"
+        },
+        {
+          "en": "The new stadium is [[three times as large as]] the old one.",
+          "zh": "新体育场的面积是旧体育场的三倍。",
+          "note": "也可以说 three times larger than the old one 或 three times the size of the old one。"
+        },
+        {
+          "en": "Wind farms now produce [[twice the amount of]] electricity they did five years ago.",
+          "zh": "风力发电场如今的发电量是五年前的两倍。",
+          "note": "倍数 + the amount of + 不可数名词。"
+        }
+      ]
+    },
+    {
+      "heading": "the more…the more 及其他常用比较句型",
+      "body": "- **the + 比较级…, the + 比较级…**：越……，就越……。前半句相当于条件，后半句是主句。两个分句都要把比较级（连同它修饰的名词）提到最前面：The more books you read, the wider your horizons become.\n- **比较级 + and + 比较级**：越来越……。more and more popular、higher and higher\n- **the + 比较级 + of the two**：两者中较……的那个。the taller of the two\n- **比较级 + than expected / thought / usual / necessary / ever**：比预想的（以为的、平时、必要的、以往任何时候）更……\n- **less + 原级 + than**：不如……。less expensive than = not as expensive as\n\n**用比较级表达最高级的意思**：\n- 比较级 + than any other + 单数名词：She works harder than any other student in her class.\n- 比较级 + than anyone else / anything else\n- 否定词 + 比较级：Nothing is more valuable than health. / I have never seen a better film.\n- 否定词 + as / so … as：No other city in the country is as crowded as the capital.\n\n**more than 的几种意思**：more than + 数词是“超过”；more than + 名词是“不仅仅是”（more than a teacher）；more than + 形容词是“非常”（more than happy）。",
+      "examples": [
+        {
+          "en": "[[The more]] choices people have, [[the harder]] it becomes for them to decide.",
+          "zh": "人们面临的选择越多，就越难作出决定。",
+          "note": "前半句把 more choices 整体提前；后半句的正常语序是 it becomes harder for them to decide。"
+        },
+        {
+          "en": "Nothing is [[more harmful]] to a child's curiosity [[than]] constant criticism.",
+          "zh": "对孩子的好奇心伤害最大的，莫过于不断的批评。",
+          "note": "否定词 + 比较级 = 最高级的意思，译成“没有比……更……的”“最……”。"
+        },
+        {
+          "en": "The task proved far [[more complicated than expected]].",
+          "zh": "事实证明，这项任务比预想的复杂得多。",
+          "note": "than expected = than it was expected，省略了主语和 be。"
+        }
+      ]
+    },
+    {
+      "heading": "no more than、not more than、no less than 与 more A than B",
+      "body": "这几组结构是考研翻译和阅读的重点。规律只有一条：**no + 比较级，是把“差别”否定掉，两边一样；not + 比较级，只是普通的否定，“不比……更”**。下表是汇总。\n\n**后面接数量时**，no more than 和 no less than 带有说话人的态度（嫌少、嫌多），not more than 和 not less than 只是客观地说上限和下限。\n\n**more A than B**：同一个人或事物的两种性质相比，译成“**与其说是 B，不如说是 A**”。这时不管形容词多短都用 more，不加 -er：He is more lucky than clever. 同义的说法有 **not so much B as A** 和 **A rather than B**。\n\n其他几个容易理解错的结构：\n- **no better than**：和……一样差，简直就是\n- **none other than**：不是别人，正是\n- **more than + 含 can 的从句**：超出……的能力，要译成否定。The pressure was more than he could bear.（压力大得他承受不了。）\n- **cannot / never … too + 形容词，cannot … + 比较级**：再……也不为过。You cannot be too careful.（越小心越好。）/ I couldn't agree more.（我完全同意。）\n- **know better than to do**：明白事理，不至于去做",
+      "table": {
+        "head": ["结构", "含义", "例"],
+        "rows": [
+          ["no more than + 数量", "仅仅、只有（嫌少）", "no more than ten minutes 只有十分钟"],
+          ["not more than + 数量", "不超过、至多", "not more than ten minutes 不超过十分钟"],
+          ["no less than + 数量", "多达（嫌多）", "no less than 500 people 多达五百人"],
+          ["not less than + 数量", "不少于、至少", "not less than 500 people 至少五百人"],
+          ["A is no more X than B", "A 和 B 一样不 X（两者都否定）", "He is no more diligent than his brother. 他和他弟弟一样不用功。"],
+          ["A is not more X than B", "A 不比 B 更 X", "He is not more diligent than his brother. 他不比他弟弟更用功。"],
+          ["A is no less X than B", "A 和 B 一样 X（两者都肯定）", "She is no less talented than her sister. 她和她姐姐一样有才华。"],
+          ["more A than B", "与其说 B，不如说 A", "more brave than wise 与其说明智，不如说勇敢"],
+          ["not so much A as B", "与其说 A，不如说 B", "not so much a teacher as a friend 与其说是老师，不如说是朋友"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The whole process takes [[no more than]] five minutes.",
+          "zh": "整个过程只需要五分钟。",
+          "note": "no more than = only，强调时间短。"
+        },
+        {
+          "en": "Memorizing isolated facts is [[no more]] real learning [[than]] collecting bricks is building a house.",
+          "zh": "死记零散的知识点算不上真正的学习，正如收集砖块算不上盖房子。",
+          "note": "A is no more X than B is Y：than 后面是一个明显不成立的事，用来说明前面的事同样不成立。译成“……不是……，正如……不是……”。"
+        },
+        {
+          "en": "The decline in sales is [[more]] a result of poor marketing [[than]] of poor quality.",
+          "zh": "销量下滑与其说是质量差造成的，不如说是营销不力的结果。",
+          "note": "more A than B：肯定的是 A（营销不力），否定的是 B（质量差）。"
+        }
+      ]
+    },
+    {
+      "heading": "比较对象要对等",
+      "body": "比较句最常见的错误不在句型，而在**比较的双方不是同类**。写完比较句，把 than 或 as 两边的东西拿出来对一对：\n- **用 that / those 替代**：than、as 后面重复出现的名词，单数或不可数用 that，复数用 those。The climate here is milder than **that** of the north.\n- **用 other 或 else 把自己排除出去**：和同一范围内的其他成员比较，要加 other 或 else，否则就成了“自己比自己强”。China is larger than **any other** country in Asia.（中国在亚洲之内，要加 other）/ China is larger than **any** country in Africa.（中国不在非洲，不加 other）\n- **用助动词替代重复的谓语**：than、as 后面可以用 do / does / did、be 动词、have 或情态动词代替前面的谓语。She earns more than her husband **does**. 在正式文体中，than 后面的主语较长时常常倒装：…than **do** most of their competitors.\n- **than、as 后面的省略**：主语和 be 动词常被省去。than (it was) expected、as (it was) planned、than (they were) ten years ago。阅读时把省掉的部分补回来，句子就好懂了。",
+      "examples": [
+        {
+          "en": "The salaries of software engineers are generally higher than [[those]] of school teachers.",
+          "zh": "软件工程师的薪水普遍高于中小学教师。",
+          "note": "比的是薪水和薪水。those = the salaries，不能省。"
+        },
+        {
+          "en": "Shanghai has a larger population than [[any other]] city in China.",
+          "zh": "上海的人口比中国其他任何城市都多。",
+          "note": "上海本身是中国的城市，必须加 other；any other 后面的 city 用单数。"
+        },
+        {
+          "en": "Young people today spend far more time online than their parents [[did]] at the same age.",
+          "zh": "如今的年轻人上网的时间远远多于他们的父母在同样年纪时。",
+          "note": "did 代替 spent time online，时态随 at the same age 用过去时。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "系动词后面用形容词，不用副词；修饰动词、形容词、分词用副词。remain stable、increase rapidly、widely accepted 这类搭配是改错的基础考点。",
+    "much、far、even、still、a lot、slightly 可以修饰比较级；very、quite、too、so 不行；by far 修饰最高级。",
+    "比较对象必须对等：than、as 后面用 that（单数、不可数）或 those（复数）替代前面的名词；在同一范围内比较要加 other。",
+    "倍数表达三种句型：倍数 + as…as、倍数 + 比较级 + than、倍数 + the size / amount / length of，翻译和图表作文都用得上。",
+    "考研翻译：no more…than 译成“和……一样不”，no less…than 译成“和……一样”，more A than B 和 not so much B as A 译成“与其说 B，不如说 A”。",
+    "hard / hardly、late / lately、high / highly、close / closely、most / mostly 意思不同；hardly、scarcely、seldom、rarely 本身是否定词，不再加 not，放在句首时句子要倒装。"
+  ],
+  "quiz": [
+    {
+      "q": "The population of this city is three times ______ the neighboring city.",
+      "options": ["as large as", "as large as that of", "larger as that of", "as larger than"],
+      "answer": 1,
+      "explain": "倍数句型是“倍数 + as + 原级 + as”。比较的是两座城市的人口，than 或 as 后面要用 that 替代 the population，所以是 as large as that of。A 项把“人口”和“城市”拿来比，比较对象不对等；C、D 两项把 as…as 和 -er…than 两种结构混在了一起。"
+    },
+    {
+      "q": "The new treatment turned out to be ______ more effective than the traditional one.",
+      "options": ["very", "quite", "far", "too"],
+      "answer": 2,
+      "explain": "空格后是比较级 more effective。能修饰比较级的是 much、far、even、a lot 等。very、quite、too 只修饰原级，不能直接修饰比较级。"
+    },
+    {
+      "q": "The more carefully you plan your time, ______ you will feel.",
+      "options": ["the less stressed", "less stressed", "the least stressed", "more less stressed"],
+      "answer": 0,
+      "explain": "句型是 the + 比较级…, the + 比较级…，后半句也必须以“the + 比较级”开头，所以选 the less stressed。B 少了 the；C 是最高级；D 是双重比较，本身就是错的。"
+    },
+    {
+      "q": "The village is quite close—it is ______ a ten-minute walk from here.",
+      "options": ["no less than", "not less than", "more than", "no more than"],
+      "answer": 3,
+      "explain": "前半句说村子很近，所以后面要强调路程短：“只有十分钟的路”，no more than = only。no less than 是“多达、足足”，not less than 是“至少”，more than 是“超过”，都在强调路程长，与 quite close 矛盾。"
+    },
+    {
+      "q": "句子 She is more shy than cold. 的意思是？",
+      "options": [
+        "她既害羞又冷漠。",
+        "她比冷漠的人更害羞。",
+        "与其说她冷漠，不如说她害羞。",
+        "与其说她害羞，不如说她冷漠。"
+      ],
+      "answer": 2,
+      "explain": "more A than B 用来比较同一个人的两种性质，肯定的是 A，否定的是 B，译成“与其说 B，不如说 A”。这里 A 是 shy，B 是 cold。shy 虽然是单音节词，在这个结构里也用 more，不用 shyer，这正是识别它的标志。D 把方向弄反了。"
+    }
+  ]
+}

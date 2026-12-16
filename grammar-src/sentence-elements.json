@@ -1,0 +1,210 @@
+{
+  "id": "sentence-elements",
+  "title": "句子成分",
+  "group": "英语基础",
+  "level": "基础",
+  "summary": "长难句再长，也只是主干上挂了一堆修饰语——认清八种成分，任何句子都拆得开。",
+  "sections": [
+    {
+      "heading": "成分是什么：词在句子里担任的“职务”",
+      "body": "词性是一个词的“身份”，成分是它在某个句子里的“职务”。同一个名词，在这句话里作主语，在另一句话里可以作宾语、表语或同位语。\n\n英语句子有八种成分，分成两层：\n- **主干成分**：主语、谓语、宾语、表语、宾语补足语。它们撑起句子的骨架，去掉了句子就不成立。\n- **修饰成分**：定语、状语、同位语。它们补充细节，去掉后句子照样完整。\n\n读长句的方法归结为一句话：**先找主干，再看修饰**。",
+      "table": {
+        "head": ["成分", "回答什么问题", "常由什么充当"],
+        "rows": [
+          ["主语", "谁 / 什么（是句子陈述的对象）", "名词、代词、动名词、不定式、从句"],
+          ["谓语", "做什么 / 是什么 / 怎么样", "动词（含助动词、情态动词）"],
+          ["宾语", "动作的对象是谁 / 什么", "名词、代词、动名词、不定式、从句"],
+          ["表语", "主语是什么 / 怎么样", "形容词、名词、介词短语、从句"],
+          ["宾语补足语", "宾语怎么样 / 做什么", "形容词、名词、不定式、分词"],
+          ["定语", "哪一个 / 什么样的（修饰名词）", "形容词、名词、介词短语、分词、从句"],
+          ["状语", "何时、何地、为何、如何（修饰动词或全句）", "副词、介词短语、不定式、分词、从句"],
+          ["同位语", "它具体是谁 / 是什么（解释名词）", "名词短语、从句"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Researchers]] [[have found]] a link between sleep and memory.",
+          "zh": "研究人员发现了睡眠与记忆之间的联系。",
+          "note": "主语 Researchers + 谓语 have found + 宾语 a link；between sleep and memory 是定语，修饰 link。"
+        }
+      ]
+    },
+    {
+      "heading": "主语和谓语：每个句子的核心",
+      "body": "**主语**是句子陈述的对象，通常在句首。它不一定是一个词——动名词短语、不定式短语、整个从句都能作主语，所以主语可以很长。\n\n**谓语**说明主语做什么或是什么，只能由**动词**充当。谓语动词要带上时态、语态、情态的标记，所以常常是一组词：has been done、will be discussed、may have changed，它们合起来算一个谓语。\n\n找主干的第一步永远是找谓语动词。找到它，前面是主语，后面是宾语或表语。",
+      "examples": [
+        {
+          "en": "[[Reducing food waste]] requires efforts from both producers and consumers.",
+          "zh": "减少食物浪费需要生产者和消费者双方的努力。",
+          "note": "动名词短语作主语，谓语用单数 requires。"
+        },
+        {
+          "en": "[[What surprised the researchers]] was the speed of the change.",
+          "zh": "让研究人员吃惊的是变化的速度。",
+          "note": "整个 what 从句作主语，真正的谓语是 was。"
+        },
+        {
+          "en": "The proposal [[is being reviewed]] by a panel of experts.",
+          "zh": "这项提案正由一个专家小组审议。",
+          "note": "现在进行时的被动语态，三个词合起来是一个谓语。"
+        }
+      ]
+    },
+    {
+      "heading": "宾语、表语与宾语补足语",
+      "body": "**宾语**是动作的承受者，跟在及物动词或介词后面。\n\n**表语**跟在系动词（be、become、seem、remain 等）后面，说明主语的身份或特征。它和宾语的区别是：表语说的就是主语本身，宾语则是另一个人或物。\n\n**宾语补足语**（简称宾补）跟在宾语后面，补充说明宾语的状态或动作。宾语和宾补之间有逻辑上的主谓关系——在中间加个 be，能读成一句通顺的话。",
+      "examples": [
+        {
+          "en": "The new evidence supports [[the theory]].",
+          "zh": "新证据支持这一理论。",
+          "note": "the theory 是 supports 的宾语，和主语 evidence 不是同一个东西。"
+        },
+        {
+          "en": "The results of the experiment remain [[controversial]].",
+          "zh": "这项实验的结果仍有争议。",
+          "note": "controversial 是表语，说的就是主语 the results 的特征。"
+        },
+        {
+          "en": "Many parents consider online games [[a waste of time]].",
+          "zh": "许多家长认为网络游戏是浪费时间。",
+          "note": "online games 是宾语，a waste of time 是宾补；中间加 are 成立：Online games are a waste of time."
+        }
+      ]
+    },
+    {
+      "heading": "定语：修饰名词的一切",
+      "body": "凡是修饰名词的成分都叫定语。短的放在名词前（前置定语），长的放在名词后（后置定语）。中文的定语一律在名词前面，所以**后置定语是中国学生读英语的头号障碍**。\n\n前置定语：形容词、名词、分词、数词、所有格，如 a **growing urban** population。\n\n后置定语常见五种：\n- 介词短语：the impact **of social media**\n- 现在分词短语：people **living in cities**\n- 过去分词短语：the method **used in the study**\n- 不定式短语：the best way **to solve the problem**\n- 定语从句：the factors **that affect our decisions**\n\n翻译时，通常把后置定语挪到名词前面，加上“的”。",
+      "examples": [
+        {
+          "en": "The number [[of students]] [[studying abroad]] has doubled in ten years.",
+          "zh": "出国留学的学生人数十年间翻了一番。",
+          "note": "两层后置定语：of students 修饰 number，studying abroad 修饰 students。主干是 The number has doubled。"
+        },
+        {
+          "en": "Products [[made from recycled materials]] are becoming more popular.",
+          "zh": "用回收材料制成的产品越来越受欢迎。",
+          "note": "过去分词短语作后置定语。made 不是谓语，真正的谓语是 are becoming。"
+        }
+      ]
+    },
+    {
+      "heading": "状语：修饰动词和整个句子",
+      "body": "状语说明动作发生的时间、地点、原因、目的、条件、方式、结果、让步或程度。它位置灵活，句首、句中、句尾都能放。\n\n状语可以是一个副词、一个介词短语、一个不定式或分词短语，也可以是一个从句。\n\n怎么区分定语和状语？看它修饰谁：修饰名词的是定语，修饰动词、形容词或整个句子的是状语。",
+      "examples": [
+        {
+          "en": "[[To attract more visitors]], the museum extended its opening hours.",
+          "zh": "为了吸引更多参观者，博物馆延长了开放时间。",
+          "note": "不定式短语放在句首，作目的状语。"
+        },
+        {
+          "en": "[[Encouraged by the early results]], the team decided to expand the trial.",
+          "zh": "受到初步结果的鼓舞，团队决定扩大试验范围。",
+          "note": "过去分词短语作原因状语，它的逻辑主语就是句子的主语 the team。"
+        },
+        {
+          "en": "The city has changed dramatically [[over the past two decades]].",
+          "zh": "过去二十年间，这座城市发生了巨大的变化。",
+          "note": "介词短语作时间状语；dramatically 是副词作程度状语。"
+        }
+      ]
+    },
+    {
+      "heading": "同位语和插入语",
+      "body": "**同位语**紧跟在名词后面，用另一个名词短语解释它“就是谁、就是什么”，两者指的是同一个东西，常用逗号或破折号隔开。\n\n**同位语从句**跟在 fact、idea、belief、evidence、possibility、news 这类抽象名词后面，用 that 引导，说明这个名词的具体内容。\n\n**插入语**是插在句子中间的补充说明，如 however、in fact、for example、I think、according to…，用逗号或破折号隔开。它不属于句子结构，找主干时直接跳过。",
+      "examples": [
+        {
+          "en": "Dr. Lin, [[a leading expert on climate change]], will give a lecture tonight.",
+          "zh": "气候变化领域的顶尖专家林博士今晚将作一场讲座。",
+          "note": "同位语解释 Dr. Lin 是谁。跳过它，主干是 Dr. Lin will give a lecture。"
+        },
+        {
+          "en": "The belief [[that intelligence is fixed at birth]] has been challenged by recent research.",
+          "zh": "认为智力生来就固定不变的观点已经受到近期研究的质疑。",
+          "note": "同位语从句说明 belief 的具体内容。主干是 The belief has been challenged。"
+        },
+        {
+          "en": "The policy, [[however]], has failed to achieve its goal.",
+          "zh": "然而，这项政策没能达到目标。",
+          "note": "however 是插入语，把主语和谓语隔开了。"
+        }
+      ]
+    },
+    {
+      "heading": "谓语与非谓语：一个简单句只有一个谓语",
+      "body": "拆长句最重要的一条规则：**一个简单句有且只有一个谓语**（用 and、but、or 连接的并列谓语算一套）。句子里多出来的动词只有两条出路：\n- 前面加连词或关系词，成为**从句**的谓语\n- 变成**非谓语**形式：to do、doing、done\n\n非谓语动词不能独立作谓语，它们在句中作主语、宾语、定语、状语或补语。\n\n怎么分辨谓语和非谓语？\n- to do 和单独的 doing（前面没有 be）一定不是谓语\n- done 最容易混，因为规则动词的过去式和过去分词长得一样。判断方法：看它后面有没有宾语，再看句子里是不是另有谓语。后面紧跟 by 短语的，多半是过去分词作定语。",
+      "examples": [
+        {
+          "en": "The measures [[adopted]] by the city last year [[have reduced]] traffic accidents by 20%.",
+          "zh": "该市去年采取的措施使交通事故减少了 20%。",
+          "note": "adopted 后面跟 by…，表示被动，是过去分词作定语；真正的谓语是 have reduced。"
+        },
+        {
+          "en": "Companies [[hoping]] to enter the market [[must meet]] strict safety standards.",
+          "zh": "希望进入这一市场的公司必须达到严格的安全标准。",
+          "note": "hoping 前面没有 be，是非谓语，作定语；must meet 才是谓语。"
+        }
+      ]
+    },
+    {
+      "heading": "长句找主干：四步法",
+      "body": "- **第一步，括掉修饰语**：把介词短语、从句、非谓语短语、插入语（两个逗号之间的部分）用括号括起来。\n- **第二步，找谓语动词**：剩下的词里，有时态变化、不带 to、不是单独的 -ing 的那个动词，就是谓语。\n- **第三步，定主语和宾语（或表语）**：谓语前面的核心名词是主语，后面的是宾语或表语。\n- **第四步，把修饰语挂回去**：逐个看括号里的内容修饰谁。\n\n主语和谓语常常被一长串定语隔开，这叫**主谓分隔**，考研长难句最爱这么写。越是这样，越要坚持先找谓语。",
+      "examples": [
+        {
+          "en": "The [[idea]] that technology alone can solve environmental problems, popular among investors in recent years, [[ignores]] the role of human behavior.",
+          "zh": "认为单靠技术就能解决环境问题的想法近年来在投资者中颇为流行，但它忽视了人类行为所起的作用。",
+          "note": "主干是 The idea ignores the role。that 从句是同位语从句，popular among… 是后置定语，of human behavior 修饰 role。"
+        },
+        {
+          "en": "A report [[released]] last week by an international research group [[warns]] that cities which fail to invest in public transport will face worsening congestion.",
+          "zh": "一个国际研究小组上周发布的一份报告警告说，不投资公共交通的城市将面临日益严重的拥堵。",
+          "note": "主干是 A report warns that…。released 是过去分词作定语；宾语从句里的主干是 cities will face congestion，which… 是定语从句。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "考研长难句和翻译：先找谓语动词定主干。主语和谓语被长定语、同位语、插入语隔开，是最常见的命题手法。",
+    "写作中最常见的结构错误是一句话里有两个谓语却没有连词，如 There are many students like online courses，应在 like 前加 who。",
+    "规则动词的 -ed 形式可能是谓语（过去式），也可能是后置定语（过去分词）；后面紧跟 by 短语，或者句中另有谓语时，它多半是定语。",
+    "主谓一致看主语的核心词，不看离谓语最近的名词：The number of applicants has risen 的主语是 number。",
+    "动名词、不定式、从句作主语时，谓语动词用单数。",
+    "两个逗号或两个破折号之间的内容通常是插入语或同位语，找主干时先跳过。"
+  ],
+  "quiz": [
+    {
+      "q": "The rapid development of high-speed railways ______ the way people travel in China.",
+      "options": ["changing", "to change", "has changed", "having changed"],
+      "answer": 2,
+      "explain": "句子的主语是 The rapid development，后面缺谓语动词，只有 has changed 是谓语形式。changing、to change、having changed 都是非谓语，不能独立作谓语。people travel in China 是修饰 the way 的定语从句，它的谓语不能算作主句的谓语。"
+    },
+    {
+      "q": "The books ______ by the school library last term are popular with students.",
+      "options": ["purchased", "were purchased", "purchasing", "have purchased"],
+      "answer": 0,
+      "explain": "句子已经有谓语 are，空格处不能再出现谓语，只能用非谓语。books 和 purchase 是被动关系，用过去分词 purchased 作后置定语。were purchased 和 have purchased 是谓语形式，会造成一句两个谓语；purchasing 表示主动，书不会自己去“购买”。"
+    },
+    {
+      "q": "句子 The discovery that plants can communicate with each other surprised many biologists. 的主句谓语是哪个？",
+      "options": ["can communicate", "discovery", "communicate with", "surprised"],
+      "answer": 3,
+      "explain": "主干是 The discovery surprised many biologists。that plants can communicate with each other 是同位语从句，说明 discovery 的内容，can communicate 只是从句的谓语。discovery 是名词，作主语。"
+    },
+    {
+      "q": "______ too much time on social media can harm teenagers' sleep.",
+      "options": ["Spend", "Spending", "Spent", "Spends"],
+      "answer": 1,
+      "explain": "can harm 是谓语，前面需要一个主语。动词要作主语必须变成动名词，所以用 Spending。Spend 和 Spends 是谓语形式，不能作主语；Spent 是过去分词，也不能作主语。"
+    },
+    {
+      "q": "下面哪句话的结构是正确的？",
+      "options": [
+        "There are many people believe that money brings happiness.",
+        "Many people believing that money brings happiness.",
+        "Many people believe that money brings happiness.",
+        "Many people who believe that money brings happiness."
+      ],
+      "answer": 2,
+      "explain": "C 的主干是 Many people believe + 宾语从句，结构完整。A 中 are 和 believe 两个谓语之间没有连接词，应在 believe 前加 who；B 中 believing 是非谓语，全句没有谓语；D 中 who believe… 是定语从句，主句只有主语，没有谓语。"
+    }
+  ]
+}

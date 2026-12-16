@@ -1,0 +1,341 @@
+{
+  "id": "word-formation",
+  "title": "构词法：前缀、后缀与词根",
+  "group": "英语基础",
+  "level": "基础",
+  "summary": "四六级、考研词汇大多是由“零件”拼出来的——认识常见的前缀、后缀和词根，背单词就从死记变成推理，阅读遇到生词也能猜。",
+  "sections": [
+    {
+      "heading": "三种构词方式：派生、合成、转化",
+      "body": "英语造新词主要靠三种办法：\n- **派生**：在词根或单词上加前缀、后缀。un- + fair → unfair；develop + -ment → development\n- **合成**：把两个词拼成一个。class + room → classroom\n- **转化**：词形不变，直接换词性。water（水）→ to water（浇水）\n\n其中派生最重要，四六级和考研的长单词绝大多数是派生词。记住一条总规律：**前缀改变词义，一般不改变词性；后缀改变词性，一般不改变核心词义**。\n\n一个长单词可以拆成“前缀 + 词根 + 后缀”三段：\n- **un-predict-able**：不 + 预言 + 能……的 → 不可预测的\n- **inter-nation-al**：在……之间 + 国家 + ……的 → 国际的\n- **in-vis-ible**：不 + 看 + 能……的 → 看不见的\n\n这一课的表格比较多，不必一次背完。先通读一遍建立印象，以后背单词、读文章时遇到长词，回来对一对，用得多了自然就记住了。",
+      "examples": [
+        {
+          "en": "The side effects of the drug are largely [[unpredictable]].",
+          "zh": "这种药的副作用在很大程度上无法预测。",
+          "note": "un-（不）+ pre-（预先）+ dict（说）+ -able（能……的）。"
+        },
+        {
+          "en": "Social media has [[reshaped]] the way news is produced and consumed.",
+          "zh": "社交媒体重塑了新闻的生产方式和消费方式。",
+          "note": "re-（重新）+ shape（塑造）。前缀改了词义，词性仍是动词。"
+        }
+      ]
+    },
+    {
+      "heading": "否定与反向前缀",
+      "body": "表示“不、非、相反”的前缀数量最多，也最常考。\n\nin- 会随后面的字母变形：在 b、m、p 前变成 im-，在 l 前变成 il-，在 r 前变成 ir-。\n\n两个提醒：\n- **in- / im- 还有另一个意思“向内、进入”**：import（进口）、income（收入）、insight（洞察）、invest（投资）。是哪个意思，要结合词根和上下文判断。\n- **invaluable 不是“没有价值”**，而是“价值高到无法估量”，即“极其宝贵的”。“没有价值”是 valueless 或 worthless。",
+      "table": {
+        "head": ["前缀", "含义", "例词"],
+        "rows": [
+          ["un-", "不；做相反的动作", "unfair 不公平的，unaware 未意识到的，unlock 开锁，unfold 展开"],
+          ["in- / im- / il- / ir-", "不、非", "inadequate 不充分的，impossible 不可能的，illegal 非法的，irregular 不规则的，irrelevant 不相关的"],
+          ["dis-", "不；相反；除去", "disagree 不同意，disappear 消失，disorder 混乱，discourage 使泄气"],
+          ["non-", "非", "nonprofit 非营利的，nonverbal 非语言的，nonsense 胡说"],
+          ["mis-", "错误地", "misunderstand 误解，mislead 误导，misuse 滥用"],
+          ["de-", "向下；除去；相反", "decrease 减少，devalue 贬值，decode 解码，deforestation 毁林"],
+          ["anti-", "反对、抗", "antisocial 反社会的，antibiotic 抗生素，antiwar 反战的"],
+          ["counter- / contra-", "相反、对抗", "counterattack 反击，counterpart 对应的人或物，contradict 反驳，contrast 对比"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The report was criticized for containing [[misleading]] statistics.",
+          "zh": "这份报告因含有误导性的统计数据而受到批评。",
+          "note": "mis-（错误地）+ lead（引导）→ 把人引错方向 → 误导。"
+        },
+        {
+          "en": "It is [[illegal]] in many countries to use a phone while driving.",
+          "zh": "在许多国家，开车时使用手机是违法的。",
+          "note": "legal 以 l 开头，否定前缀 in- 变成 il-。"
+        },
+        {
+          "en": "His advice proved [[invaluable]] to the young researchers.",
+          "zh": "事实证明，他的建议对这些年轻的研究人员来说极其宝贵。",
+          "note": "invaluable 意为“无法估价的、极宝贵的”，是褒义词。"
+        }
+      ]
+    },
+    {
+      "heading": "表示方向、时间、数量、程度的前缀",
+      "body": "这些前缀的意思很具体，认得它们，一大批单词可以直接“读”出意思。成对的前缀（pre- / post-、in- / ex-、over- / under-、micro- / macro-）放在一起记。\n\n前缀一般不改变词性，但 **en- / em-** 是个例外：它加在名词或形容词前面，构成动词，意思是“使……”。",
+      "table": {
+        "head": ["类别", "前缀", "含义", "例词"],
+        "rows": [
+          ["时间", "pre- / fore-", "在前、预先", "predict 预言，previous 先前的，precaution 预防措施，forecast 预报，foresee 预见"],
+          ["时间", "post-", "在后", "postwar 战后的，postpone 推迟，postgraduate 研究生"],
+          ["时间", "re-", "再、又；回", "reconsider 重新考虑，recycle 回收利用，recall 回想，restore 恢复"],
+          ["方向", "in- / im- 与 ex- / e-", "向内 / 向外", "import 进口 / export 出口，include 包括 / exclude 排除，immigrate 移入 / emigrate 移出"],
+          ["方向", "inter-", "在……之间、相互", "international 国际的，interact 相互作用，interrupt 打断，interfere 干涉"],
+          ["方向", "trans-", "穿过、转移", "transport 运输，transform 转变，translate 翻译，transplant 移植"],
+          ["方向", "sub-", "在下、次一级", "subway 地铁，submarine 潜水艇，subconscious 潜意识的，subtitle 字幕"],
+          ["方向", "super- / sur-", "在上、超过", "superior 更优的，supervise 监督，surface 表面，surpass 超过"],
+          ["方向", "com- / con- / col- / cor- / co-", "共同、一起", "combine 结合，connect 连接，collaborate 合作，correspond 对应，coexist 共存"],
+          ["程度", "over- / under-", "过度、在上 / 不足、在下", "overestimate 高估 / underestimate 低估，overcome 克服，undergo 经历，underlie 构成……的基础"],
+          ["程度", "out-", "超过；向外", "outnumber 数量上超过，outweigh 比……更重要，outperform 胜过，outcome 结果，output 产出"],
+          ["程度", "hyper- / ultra- / extra-", "超、极度；在……之外", "hypersensitive 过敏的，hypertension 高血压，ultraviolet 紫外线的，extraordinary 非凡的"],
+          ["数量", "uni- / mono-", "一、单", "uniform 一致的、制服，unique 独特的，unify 统一，monopoly 垄断，monotonous 单调的"],
+          ["数量", "bi- / du-", "二、双", "bilingual 双语的，bilateral 双边的，dual 双重的，duplicate 复制"],
+          ["数量", "tri-", "三", "triangle 三角形，triple 三倍的"],
+          ["数量", "multi- / poly-", "多", "multiple 多重的，multicultural 多元文化的，multinational 跨国的，polytechnic 理工学院"],
+          ["数量", "semi- / hemi-", "半", "semiconductor 半导体，semifinal 半决赛，hemisphere 半球"],
+          ["数量", "micro- / macro-", "微小 / 宏大", "microscope 显微镜，microwave 微波，macroeconomics 宏观经济学"],
+          ["其他", "auto-", "自己、自动", "automatic 自动的，autonomy 自治，autobiography 自传"],
+          ["其他", "en- / em-", "使……（构成动词）", "enable 使能够，enlarge 扩大，ensure 确保，enrich 使丰富，empower 授权"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The benefits of the project far [[outweigh]] its costs.",
+          "zh": "这个项目的好处远远大于成本。",
+          "note": "out-（超过）+ weigh（称重）→ 分量超过 → 比……更重要。议论文写作的高频词。"
+        },
+        {
+          "en": "Economists had [[underestimated]] the impact of the crisis on small businesses.",
+          "zh": "经济学家低估了这场危机对小企业的影响。",
+          "note": "under-（不足）+ estimate（估计）。反义词是 overestimate。"
+        },
+        {
+          "en": "Scholarships [[enable]] students from poor families to complete their education.",
+          "zh": "奖学金使贫困家庭的学生得以完成学业。",
+          "note": "en- + able（能够的）→ 使能够。形容词变成了动词。"
+        }
+      ]
+    },
+    {
+      "heading": "后缀：改变词性",
+      "body": "后缀的主要作用是改变词性。背一个词时，顺手把它的“一家人”都带上：compete（动词）→ competition（名词）→ competitive（形容词）→ competitor（名词，指人）→ competitively（副词），一次记五个。\n\n同一个词根加不同的后缀，意思可能差得很远。下面这几组是完形填空和阅读的常客：\n- economic 经济的 / economical 节约的、划算的\n- historic 有历史意义的 / historical 历史上的、与历史有关的\n- sensible 明智的 / sensitive 敏感的\n- considerable 相当大的 / considerate 体贴的\n- respectable 值得尊敬的 / respectful 恭敬的 / respective 各自的\n- industrial 工业的 / industrious 勤奋的\n- comprehensive 全面的 / comprehensible 可以理解的\n- successful 成功的 / successive 连续的",
+      "table": {
+        "head": ["词性", "后缀", "含义", "例词"],
+        "rows": [
+          ["名词", "-er / -or / -ist / -ant / -ee", "做某事的人（-ee 是承受动作的人）", "consumer, investor, economist, applicant, employee"],
+          ["名词", "-tion / -sion / -ment / -al / -ure / -ance / -ence", "行为、过程、结果", "production, expansion, achievement, proposal, failure, performance, existence"],
+          ["名词", "-ness / -ity / -cy / -th / -dom / -ship / -hood", "性质、状态、身份", "awareness, diversity, accuracy, growth, freedom, leadership, childhood"],
+          ["名词", "-ism / -ology / -ics", "主义、学科", "capitalism, psychology, economics"],
+          ["形容词", "-able / -ible", "能……的、可……的", "sustainable, affordable, accessible, visible"],
+          ["形容词", "-ful / -less", "充满……的 / 没有……的", "meaningful, harmful / countless, jobless"],
+          ["形容词", "-al / -ic / -ous / -ive / -ary / -ent / -ant", "具有……性质的", "global, scientific, ambitious, creative, primary, dependent, significant"],
+          ["动词", "-ize / -ise / -ify / -en / -ate", "使……化、使成为", "modernize, classify, widen, threaten, activate"],
+          ["副词", "-ly / -ward(s) / -wise", "方式、方向", "consequently, backward, otherwise, likewise"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The country is seeking a more [[sustainable]] model of economic growth.",
+          "zh": "该国正在寻求一种更可持续的经济增长模式。",
+          "note": "sustain（维持）+ -able（能……的）→ 能维持下去的 → 可持续的。"
+        },
+        {
+          "en": "It is more [[economical]] to buy in bulk, especially during an [[economic]] downturn.",
+          "zh": "大批量购买更划算，在经济不景气的时候尤其如此。",
+          "note": "economical 是“省钱的、划算的”，economic 是“经济（方面）的”。"
+        },
+        {
+          "en": "A good manager is [[sensitive]] to the needs of the staff and [[sensible]] in handling complaints.",
+          "zh": "好的管理者对员工的需求很敏感，处理投诉时又很明智。",
+          "note": "sensitive to 对……敏感；sensible 明智的、合情理的。"
+        }
+      ]
+    },
+    {
+      "heading": "常见词根（一）：表示动作的拉丁词根",
+      "body": "词根是单词的核心，承载基本意义。同一个词根配上不同的前缀，就得到一串意思相关的词：port 是“运”，im-port 是往里运（进口），ex-port 是往外运（出口），trans-port 是从一处运到另一处（运输）。\n\n词根在不同的单词里拼写会略有变化，如 vis / vid、mit / miss、ced / cess，这是拉丁语动词变形留下的痕迹，认得出是同一个就行。\n\n下表是四六级、考研词汇里出现最多的一批动作类词根。",
+      "table": {
+        "head": ["词根", "含义", "例词"],
+        "rows": [
+          ["spect / spic", "看", "inspect 检查，prospect 前景，perspective 视角，respect 尊重，retrospect 回顾，conspicuous 显眼的"],
+          ["vis / vid", "看", "visible 看得见的，vision 视力、愿景，revise 修订，supervise 监督，evidence 证据，provide 提供"],
+          ["dict / dic", "说", "predict 预言，contradict 反驳，dictate 口述、命令，indicate 表明，dedicate 奉献"],
+          ["scrib / script", "写", "describe 描述，prescribe 开处方，subscribe 订阅，manuscript 手稿，transcript 文字记录、成绩单"],
+          ["port", "拿、运", "import 进口，export 出口，transport 运输，support 支持，portable 便携的"],
+          ["duc / duct", "引导", "introduce 引入，reduce 减少，produce 生产，conduct 实施、引导，educate 教育，induce 诱发"],
+          ["mit / miss", "送、放", "transmit 传送，emit 排放，submit 提交，admit 承认、准许进入，permit 允许，mission 使命，dismiss 解雇、不予理会"],
+          ["ced / ceed / cess", "走", "precede 先于，proceed 继续进行，exceed 超过，succeed 成功、继承，recession 衰退，access 通道、使用权，process 过程"],
+          ["pos / pon", "放", "expose 暴露，impose 强加，compose 组成，oppose 反对，deposit 存款，postpone 推迟，component 组成部分"],
+          ["tract", "拉", "attract 吸引，distract 分散注意力，extract 提取，contract 合同、收缩，abstract 抽象的，subtract 减去"],
+          ["ject", "扔", "reject 拒绝，inject 注射，project 项目、投射，object 反对、物体，subject 主题、使遭受"],
+          ["press", "压", "pressure 压力，express 表达，impress 给……留下印象，depress 使沮丧，suppress 压制，compress 压缩"],
+          ["struct", "建造", "structure 结构，construct 建造，instruct 指导，destruction 破坏，infrastructure 基础设施，obstruct 阻碍"],
+          ["ven / vent", "来", "prevent 预防，convention 大会、惯例，intervene 干预，advent 到来，revenue 收入，invent 发明"],
+          ["vert / vers", "转", "convert 转变，reverse 颠倒，diverse 多样的，controversy 争议，advertise 做广告，version 版本"],
+          ["tain / ten", "拿住、保持", "contain 包含，maintain 维持，sustain 支撑，retain 保留，obtain 获得，content 内容"],
+          ["sist / sta / stit", "站立", "resist 抵抗，consist 组成，insist 坚持，persist 持续，stable 稳定的，constitute 构成，institution 机构"],
+          ["cept / ceive / cap", "拿、取", "accept 接受，concept 概念，except 除了，perceive 察觉，deceive 欺骗，capture 捕获，capacity 容量"],
+          ["fer", "带、拿", "transfer 转移，refer 提到，infer 推断，differ 不同，confer 商讨、授予，fertile 肥沃的"],
+          ["fac / fect / fic", "做", "factor 因素，manufacture 制造，facilitate 促进，effect 效果，affect 影响，defect 缺陷，efficient 高效的，sufficient 充足的，artificial 人造的"],
+          ["mov / mot / mob", "动", "remove 移除，motion 运动，promote 促进，motivate 激励，emotion 情感，mobile 可移动的"],
+          ["clud / clus", "关闭", "include 包括，exclude 排除，conclude 得出结论，exclusive 独有的"],
+          ["rupt", "断裂", "interrupt 打断，disrupt 扰乱，erupt 爆发，corrupt 腐败的，bankrupt 破产的，abrupt 突然的"],
+          ["pend / pens", "悬挂；称量、支付", "depend 依靠，suspend 暂停、悬挂，pending 待定的，expense 费用，compensate 补偿，pension 养老金"],
+          ["tend / tens / tent", "伸展", "extend 延伸，intend 打算，tendency 趋势，tension 紧张，intense 强烈的，attention 注意"],
+          ["plic / ply / plex", "折叠", "apply 应用，imply 暗示，multiply 乘、成倍增加，complicated 复杂的，complex 复杂的，explicit 明确的，implicit 含蓄的"],
+          ["sequ / secut", "跟随", "sequence 顺序，consequence 后果，subsequent 随后的，consecutive 连续的，execute 执行"],
+          ["grad / gress", "步、走", "gradual 逐渐的，graduate 毕业，upgrade 升级，progress 进步，aggressive 好斗的、积极进取的"],
+          ["cur / curs", "跑、流", "current 当前的、水流，currency 货币，occur 发生，recur 再次发生，curriculum 课程，excursion 短途旅行"],
+          ["voc / vok", "声音、喊", "vocal 声音的，vocabulary 词汇，advocate 倡导，provoke 激起，evoke 唤起"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The factory was fined for [[emitting]] toxic gases into the air.",
+          "zh": "这家工厂因向空气中排放有毒气体而被罚款。",
+          "note": "e-（向外）+ mit（送）→ 向外送 → 排放。名词是 emission。"
+        },
+        {
+          "en": "Heavy rain [[disrupted]] train services across the region.",
+          "zh": "大雨扰乱了整个地区的列车运行。",
+          "note": "dis-（分开）+ rupt（断裂）→ 使断开 → 扰乱、使中断。"
+        },
+        {
+          "en": "From a historical [[perspective]], the change was inevitable.",
+          "zh": "从历史的角度看，这一变化是不可避免的。",
+          "note": "per-（穿过、彻底）+ spect（看）→ 看透的角度 → 视角、观点。"
+        }
+      ]
+    },
+    {
+      "heading": "常见词根（二）：希腊词根与表示事物、性质的词根",
+      "body": "希腊词根多出现在学科名称和科技词汇里，意思很稳定，两个希腊词根常常直接拼成一个词：bio（生命）+ logy（学科）= biology，tele（远）+ phone（声音）= telephone，geo（地）+ graphy（写、描述）= geography。\n\n科技类、社科类阅读里的专业词汇看起来吓人，其实大多可以这样拆开。",
+      "table": {
+        "head": ["词根", "含义", "例词"],
+        "rows": [
+          ["bio", "生命", "biology 生物学，biography 传记，antibiotic 抗生素，biodiversity 生物多样性"],
+          ["graph / gram", "写、画", "photograph 照片，geography 地理，graphic 图形的，paragraph 段落，diagram 图表，program 程序"],
+          ["tele", "远", "telescope 望远镜，television 电视，telecommunication 电信，telecommute 远程办公"],
+          ["chron", "时间", "chronic 慢性的、长期的，chronological 按时间顺序的，synchronize 使同步"],
+          ["log / logy", "言语；学科", "logic 逻辑，dialogue 对话，apology 道歉，analogy 类比，psychology 心理学，ecology 生态学"],
+          ["psych", "心理、精神", "psychology 心理学，psychological 心理的，psychiatrist 精神科医生"],
+          ["geo", "地", "geography 地理，geology 地质学，geometry 几何"],
+          ["therm", "热", "thermometer 温度计，thermal 热的，geothermal 地热的"],
+          ["phon", "声音", "telephone 电话，microphone 麦克风，symphony 交响乐，phonetic 语音的"],
+          ["photo", "光", "photograph 照片，photosynthesis 光合作用，photocopy 复印"],
+          ["meter / metr", "测量", "thermometer 温度计，diameter 直径，geometry 几何，symmetry 对称"],
+          ["dem", "人民", "democracy 民主，epidemic 流行病，demographic 人口统计的"],
+          ["path", "感情；疾病", "sympathy 同情，empathy 共情，apathy 冷漠，pathology 病理学"],
+          ["aud", "听", "audience 听众，audio 音频的，audible 听得见的，auditorium 礼堂"],
+          ["man / manu", "手", "manual 手工的、手册，manufacture 制造，manuscript 手稿，manipulate 操纵，manage 管理"],
+          ["vit / viv", "生命、活", "vital 至关重要的，vitamin 维生素，survive 幸存，revive 复苏，vivid 生动的"],
+          ["sens / sent", "感觉", "sensitive 敏感的，sensation 感觉、轰动，consent 同意，resent 怨恨，sentiment 情绪，consensus 共识"],
+          ["cred", "相信", "credit 信用，credible 可信的，incredible 难以置信的，credential 资格证书"],
+          ["cogn", "知道", "recognize 认出、承认，cognitive 认知的，cognition 认知"],
+          ["sci", "知道", "science 科学，conscious 有意识的，conscience 良心，subconscious 潜意识的"],
+          ["gen", "产生、出生", "generate 产生，gene 基因，genetic 遗传的，generation 一代，genuine 真正的"],
+          ["temp / tempor", "时间", "temporary 暂时的，contemporary 当代的，tempo 节奏"],
+          ["ann / enn", "年", "annual 每年的，anniversary 周年纪念，centennial 一百周年的"],
+          ["equ", "相等", "equal 相等的，equivalent 等价的，adequate 足够的，equation 方程式，equator 赤道"],
+          ["fin", "结束、界限", "final 最后的，finite 有限的，infinite 无限的，define 下定义，confine 限制"],
+          ["nov", "新", "novel 新颖的、小说，innovate 创新，renovate 翻新"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Stress at work can lead to [[chronic]] fatigue.",
+          "zh": "工作压力可能导致慢性疲劳。",
+          "note": "chron（时间）→ 持续时间长的 → 慢性的、长期的。"
+        },
+        {
+          "en": "Many employees now [[telecommute]] two or three days a week.",
+          "zh": "如今许多员工每周有两三天远程办公。",
+          "note": "tele（远）+ commute（通勤）→ 远程办公。"
+        },
+        {
+          "en": "The loss of [[biodiversity]] threatens the stability of ecosystems.",
+          "zh": "生物多样性的丧失威胁着生态系统的稳定。",
+          "note": "bio（生命）+ diversity（多样性）。diverse 本身又来自 di-（分开）+ vers（转）。"
+        }
+      ]
+    },
+    {
+      "heading": "合成与转化",
+      "body": "**合成词**把两个词拼在一起，意思通常能从两部分推出来。阅读中最需要留意的是带连字符的**合成形容词**，它们放在名词前作定语，一个词顶一个从句：a time-consuming task = a task that consumes a lot of time。常见的构成方式见下表。\n\n**转化**是词形不变、词性改变。最常见的是名词直接当动词用，意思往往是“用这个东西做相应的事”。考研阅读和翻译里的“熟词僻义”，很多就是这么来的：\n- 名词 → 动词：house refugees（收容难民）、fund a project（资助项目）、shoulder responsibility（承担责任）、voice concerns（表达担忧）、weather a crisis（挺过危机）、fuel growth（推动增长）、bridge the gap（缩小差距）\n- 动词 → 名词：a sharp rise（急剧上升）、have a say（有发言权）、a must（必须做的事）\n- 形容词 → 动词：slow the spread（减缓传播）、narrow the gap（缩小差距）\n- 形容词 → 名词：the rich（富人）、the elderly（老年人）、the unemployed（失业者）",
+      "table": {
+        "head": ["构成", "例词", "含义"],
+        "rows": [
+          ["名词 + 名词", "workforce, lifespan, network, workplace", "劳动力、寿命、网络、工作场所"],
+          ["动词 + 副词 → 名词", "breakthrough, drawback, setback, breakdown, feedback", "突破、缺点、挫折、崩溃、反馈"],
+          ["副词 + 动词 → 名词", "outcome, input, output, upgrade", "结果、投入、产出、升级"],
+          ["名词 + 过去分词", "man-made, state-owned, computer-aided", "人造的、国有的、计算机辅助的"],
+          ["名词 + 现在分词", "time-consuming, energy-saving, eye-catching", "耗时的、节能的、引人注目的"],
+          ["形容词 / 副词 + 分词", "well-known, long-lasting, far-reaching, widespread", "著名的、持久的、影响深远的、普遍的"],
+          ["形容词 + 名词-ed", "open-minded, short-sighted, middle-aged", "思想开明的、目光短浅的、中年的"],
+          ["名词 + 形容词", "world-famous, user-friendly, cost-effective", "世界闻名的、方便用户的、划算的"],
+          ["数词 + 单数名词", "a five-year plan, a two-hour lecture", "五年计划、两小时的讲座"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The stadium can [[house]] up to 50,000 spectators.",
+          "zh": "这座体育场最多可容纳五万名观众。",
+          "note": "can 后面是动词。house 作动词意为“容纳、给……提供住处”，是从名词“房子”转化来的。"
+        },
+        {
+          "en": "Rising oil prices have [[fueled]] fears of inflation.",
+          "zh": "油价上涨加剧了人们对通货膨胀的担忧。",
+          "note": "fuel 作名词是“燃料”，作动词是“给……添燃料”，引申为“助长、加剧”。"
+        },
+        {
+          "en": "The reform will have [[far-reaching]] effects on higher education.",
+          "zh": "这项改革将对高等教育产生深远的影响。",
+          "note": "far（远）+ reaching（到达）→ 影响深远的。"
+        }
+      ]
+    },
+    {
+      "heading": "用构词法猜词：三步走",
+      "body": "阅读中遇到生词，按这个顺序处理：\n- **第一步，看词尾定词性**：-tion 是名词，-ize 是动词，-ous 是形容词。先弄清它在句子里充当什么成分。\n- **第二步，拆前缀和词根**：找出认识的部分，把各部分的意思串起来。\n- **第三步，放回上下文验证**：拆出来的字面意思往往比较“原始”，要结合句子调整成通顺的说法。\n\n几个示范：\n- **irreversible**：ir-（不）+ re-（回）+ vers（转）+ -ible（能……的）→ 不能转回去的 → 不可逆转的\n- **unprecedented**：un-（不）+ pre-（前）+ ced（走）+ -ent + -ed → 前面没有人走过的 → 史无前例的\n- **interdependent**：inter-（相互）+ depend（依靠）+ -ent → 相互依存的\n- **deforestation**：de-（除去）+ forest（森林）+ -ation（名词后缀）→ 毁林、森林砍伐\n- **biodegradable**：bio（生物）+ de-（向下）+ grad（步、级）+ -able → 能被生物一步步分解的 → 可生物降解的\n\n构词法是猜词的线索，不是公式，有两点要小心：\n- **不是所有词都能照字面拆**：invaluable 不是“没价值”，inflammable 是“易燃的”而不是“不可燃的”，understand 的意思也不是 under 加 stand。\n- **字面义和实际义有距离**：prospect 字面是“向前看”，实际是“前景”；manuscript 字面是“手写”，实际是“手稿”。所以第三步不能省。",
+      "examples": [
+        {
+          "en": "Climate change may cause [[irreversible]] damage to coral reefs.",
+          "zh": "气候变化可能对珊瑚礁造成不可逆转的破坏。"
+        },
+        {
+          "en": "The pandemic led to an [[unprecedented]] decline in international travel.",
+          "zh": "这场疫情导致国际旅行出现了前所未有的下滑。"
+        },
+        {
+          "en": "Scientists are developing [[biodegradable]] materials to replace plastic.",
+          "zh": "科学家正在研发可生物降解的材料来替代塑料。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "四六级选词填空和考研完形：先用后缀判断空格需要的词性，再在同词性的选项里按词义筛选。",
+    "阅读理解的词义猜测题常考能用前缀和词根拆解的词；拆完一定要代回原句核对，命题人会拿字面义设干扰项。",
+    "形近派生词是完形常客：economic / economical、sensible / sensitive、considerable / considerate、respectable / respectful / respective、successful / successive。",
+    "in- / im- 既可表示“不”，也可表示“向内”；invaluable 和 priceless 都是“极其宝贵的”，不是“没有价值的”。",
+    "考研翻译和阅读的熟词僻义多来自词性转化：house（容纳）、weather（挺过）、shoulder（承担）、voice（表达）、fuel（助长）作动词时要按动词理解。",
+    "写作时注意词性配套：名词前用形容词（economic growth），修饰动词用副词（grow rapidly），不要写出 economy growth、grow rapid 这样的搭配。"
+  ],
+  "quiz": [
+    {
+      "q": "Many of the changes caused by global warming are ______; once the ice sheets melt, they cannot be restored.",
+      "options": ["reversible", "irreversible", "reversal", "reversely"],
+      "answer": 1,
+      "explain": "后半句说冰盖一旦融化就无法恢复，所以这些变化是“不可逆的”。ir- 是 in- 在字母 r 前的变体，表示否定。reversible 意思正好相反；reversal 是名词，reversely 是副词，放在 are 后面都不合适。"
+    },
+    {
+      "q": "The speaker's voice was almost inaudible at the back of the hall. 根据构词法，inaudible 的意思是？",
+      "options": ["看不见的", "难以置信的", "不能接受的", "听不见的"],
+      "answer": 3,
+      "explain": "in-（不）+ aud（听）+ -ible（能……的）→ 听不见的，主语 voice 也印证了这一点。“看不见的”是 invisible（vis 看），“难以置信的”是 incredible（cred 相信），“不能接受的”是 unacceptable（cept 拿）。"
+    },
+    {
+      "q": "The government plans to ______ the laws protecting personal data.",
+      "options": ["strong", "strength", "strengthen", "strongly"],
+      "answer": 2,
+      "explain": "plans to 后面要接动词原形，而且后面有宾语 the laws。-en 是动词后缀，strength（力量）+ -en → strengthen（加强）。strong 是形容词，strength 是名词，strongly 是副词。"
+    },
+    {
+      "q": "The manager is very ______ of her staff and always takes their feelings into account.",
+      "options": ["considerate", "considerable", "considering", "consideration"],
+      "answer": 0,
+      "explain": "后半句说她总是顾及员工的感受，所以是“体贴的”。be considerate of sb 意为“体谅某人”。considerable 是“相当大的、相当多的”，意思不符；consideration 是名词，不能用 very 修饰。"
+    },
+    {
+      "q": "下面哪个单词里的 in- / im- 不表示否定？",
+      "options": ["inadequate", "impossible", "import", "informal"],
+      "answer": 2,
+      "explain": "import 是 im-（向内）+ port（运）→ 运进来 → 进口，这里的 im- 表示方向。其余三个的前缀都表示“不”：inadequate 不充分的，impossible 不可能的，informal 非正式的。"
+    }
+  ]
+}

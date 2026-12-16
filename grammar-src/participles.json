@@ -1,0 +1,257 @@
+{
+  "id": "participles",
+  "title": "非谓语动词（三）：分词与独立主格",
+  "group": "非谓语动词",
+  "level": "进阶",
+  "summary": "分词是长难句里最常见的“压缩句”：把一个从句压成一个短语。看懂它靠一条原则——主动用 doing，被动用 done。",
+  "sections": [
+    {
+      "heading": "两种分词的本质区别",
+      "body": "分词（participle）有两种：**现在分词 doing** 和**过去分词 done**。别被名字误导，它们的区别主要不在时间，而在**语态和状态**：现在分词表示主动、正在进行，过去分词表示被动、已经完成（见下表）。\n\n判断用哪一个，方法只有一条：**找到分词修饰的那个名词（逻辑主语），看它和分词的动作是什么关系**。名词自己做这个动作，用 doing；名词承受这个动作，用 done。\n\n两点补充：\n- **不及物动词的过去分词**没有被动意思，只表示“已完成”：fallen leaves（落叶）、retired workers（退休工人）、an escaped prisoner（逃犯）、developed countries（发达国家）\n- **表示情绪的分词形容词**：-ing 是“令人……的”，说的是引起情绪的事物；-ed 是“感到……的”，说的是有这种情绪的人。interesting / interested、surprising / surprised、confusing / confused、disappointing / disappointed、exhausting / exhausted 都是这样。人的表情、声音、眼神也用 -ed：a puzzled look（困惑的表情）",
+      "table": {
+        "head": ["", "现在分词 doing", "过去分词 done"],
+        "rows": [
+          ["语态", "主动：名词是动作的发出者", "被动：名词是动作的承受者"],
+          ["状态", "正在进行", "已经完成"],
+          ["例一", "a developing country 发展中国家", "a developed country 发达国家"],
+          ["例二", "falling prices 不断下跌的价格", "fallen leaves 落叶"],
+          ["例三", "a confusing question 令人困惑的问题", "confused students 感到困惑的学生"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Rising]] sea levels threaten millions of people [[living]] in coastal areas.",
+          "zh": "不断上升的海平面威胁着生活在沿海地区的数百万人。",
+          "note": "海平面自己在升、人们自己在住，都是主动，用现在分词。"
+        },
+        {
+          "en": "The [[polluted]] river has become a symbol of the cost of rapid growth.",
+          "zh": "这条被污染的河已成为快速增长所付代价的象征。",
+          "note": "河是被污染的，用过去分词。"
+        },
+        {
+          "en": "The results were [[disappointing]], and the investors felt [[disappointed]].",
+          "zh": "结果令人失望，投资者感到很失望。",
+          "note": "结果“令人失望”，人“感到失望”。"
+        }
+      ]
+    },
+    {
+      "heading": "作定语：前置与后置",
+      "body": "分词作定语，位置有讲究：\n- **单个分词**放在名词**前面**：a growing demand、limited resources\n- **分词短语**（分词后面还带着别的词）放在名词**后面**，作用相当于一个定语从句\n\n后置的分词短语和定语从句可以互相转换：\n- the people **living** in cities = the people **who live** in cities\n- the samples **collected** last year = the samples **that were collected** last year\n\n同样是表被动的后置定语，三种形式表示的时间不同：\n- **done**：已经完成。the bridge built last year（去年建成的桥）\n- **being done**：正在进行。the bridge being built now（正在建的桥）\n- **to be done**：将要发生。the bridge to be built next year（明年要建的桥）",
+      "examples": [
+        {
+          "en": "Students [[taking]] online courses often complain about a lack of interaction.",
+          "zh": "上网课的学生常常抱怨缺少互动。",
+          "note": "= students who take online courses"
+        },
+        {
+          "en": "The information [[collected]] from over 3,000 households reveals a clear pattern.",
+          "zh": "从三千多户家庭收集来的信息显示出一种清晰的规律。",
+          "note": "= the information that was collected…；主句的谓语是 reveals。"
+        },
+        {
+          "en": "The issues [[being discussed]] at the summit concern every coastal nation.",
+          "zh": "峰会上正在讨论的议题关系到每一个沿海国家。",
+          "note": "being discussed 表示“正在被讨论”。"
+        }
+      ]
+    },
+    {
+      "heading": "作状语：一个被压缩的状语从句",
+      "body": "分词短语作状语，可以表示时间、原因、条件、让步、伴随和结果，相当于一个状语从句。把状语从句“压缩”成分词短语分三步：\n- **去掉连词**（when、because、if…）\n- **去掉从句主语**（前提是它和主句主语相同）\n- **把动词变成分词**：主动变 doing，被动变 done\n\n例如：Because he did not know the language, he felt isolated. → Not knowing the language, he felt isolated.\n\n两点补充：\n- 为了让意思更明确，连词可以**保留**：when / while / if / unless / once / although + 分词（When asked…、If given…、While working…）\n- 放在句末、前面有逗号的 **doing** 短语，常表示主句动作带来的**自然结果**：…, causing / leading to / making / leaving / resulting in…。这是阅读和写作里的高频结构",
+      "table": {
+        "head": ["表示", "分词短语作状语", "相当于"],
+        "rows": [
+          ["时间", "Asked about the delay, the manager refused to comment.", "When he was asked about the delay…"],
+          ["原因", "Not knowing the language, he felt isolated.", "Because he did not know the language…"],
+          ["条件", "Given more time, we could do better.", "If we were given more time…"],
+          ["让步", "Although warned of the risks, he invested anyway.", "Although he was warned of the risks…"],
+          ["伴随", "She sat by the window, reading a report.", "…and she was reading a report"],
+          ["结果", "The factory closed, leaving 500 people jobless.", "…and this left 500 people jobless"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Faced with]] rising costs, many restaurants have raised their prices.",
+          "zh": "面对不断上涨的成本，许多餐馆都提高了价格。",
+          "note": "表原因。be faced with 是“面临”，所以用过去分词 faced。"
+        },
+        {
+          "en": "[[When asked]] about their career plans, most respondents mentioned job security.",
+          "zh": "被问及职业规划时，大多数受访者都提到了工作的稳定性。",
+          "note": "保留了连词 when；受访者是“被问”，用过去分词。"
+        },
+        {
+          "en": "The river burst its banks, [[forcing]] thousands of residents to leave their homes.",
+          "zh": "河水决堤，迫使数千居民离开家园。",
+          "note": "句末的 doing 短语表示结果。"
+        }
+      ]
+    },
+    {
+      "heading": "逻辑主语必须一致：警惕悬垂分词",
+      "body": "分词作状语时，它没有自己的主语，默认的逻辑主语就是**主句的主语**。所以选 doing 还是 done，方法是：**把主句主语放到分词前面读一读**，看是它“做”还是它“被做”。\n\n如果分词的动作根本不是主句主语发出或承受的，这个分词就“悬”在那里，没有着落，叫**悬垂分词**（dangling participle）。这是写作里常见的语病，也是改错题的考点。\n\n错误：Walking along the river, a rare bird was seen.（“走”的是人，不是鸟）\n\n改正的办法有三种：\n- **改主句的主语**：Walking along the river, we saw a rare bird.\n- **改成状语从句**：When we were walking along the river, a rare bird was seen.\n- **给分词加上自己的主语**，变成独立主格（见后文）\n\n再看一例。错误：Having finished the experiment, the report was written at once. 做完实验的是人，不是报告，应改为 Having finished the experiment, the students wrote the report at once.",
+      "examples": [
+        {
+          "en": "[[Using]] satellite images, researchers tracked the movement of the ice sheet.",
+          "zh": "研究人员利用卫星图像追踪了冰盖的移动。",
+          "note": "researchers 是 use 的发出者，逻辑主语一致，用现在分词。"
+        },
+        {
+          "en": "[[Used]] properly, social media can strengthen real-world friendships.",
+          "zh": "如果使用得当，社交媒体能够增进现实中的友谊。",
+          "note": "social media 是“被使用”的，用过去分词。"
+        }
+      ]
+    },
+    {
+      "heading": "作宾补，以及 with 复合结构",
+      "body": "分词还可以放在宾语后面作补足语。选 doing 还是 done，看的是**宾语**和分词的关系：\n- **感官动词** see、hear、watch、notice、find + 宾语 + doing（宾语正在做）/ done（宾语被……）\n- **have / get + 宾语 + done**：让别人做某事（have my computer repaired），或遭遇某事（had his wallet stolen）\n- **keep / leave + 宾语 + doing / done**：keep sb waiting（让某人一直等）、leave the question unanswered（让问题悬而未决）\n- **make oneself understood / heard**：让别人听懂自己、听见自己\n\n**with 复合结构**的原理相同：**with + 宾语 + 分词**，在句中作伴随、原因或条件状语。\n- with + 宾语 + doing：宾语主动、正在做。with prices rising\n- with + 宾语 + done：宾语被动、已完成。with the problem solved\n- with + 宾语 + to do：事情还没做。with a lot of work to do",
+      "examples": [
+        {
+          "en": "The researchers had the samples [[analyzed]] by an independent laboratory.",
+          "zh": "研究人员请一家独立实验室对样本做了分析。",
+          "note": "have sth done：样本是“被分析”的。"
+        },
+        {
+          "en": "[[With]] living costs [[rising]], many young people are delaying marriage.",
+          "zh": "随着生活成本不断上涨，许多年轻人推迟了结婚。",
+          "note": "with + 宾语 + doing：生活成本自己在涨，用现在分词。"
+        },
+        {
+          "en": "The new evidence left many questions [[unanswered]].",
+          "zh": "新证据使许多问题仍然没有答案。",
+          "note": "leave + 宾语 + done：问题是“未被回答”的。"
+        }
+      ]
+    },
+    {
+      "heading": "分词的完成式和被动式",
+      "body": "普通的 doing 表示动作和谓语**同时**发生。如果要强调分词的动作发生在谓语**之前**，就用完成式 **having done**；如果既在之前、又是被动，用 **having been done**。\n\n几点说明：\n- 否定词 not 放在最前面：**Not having received** a reply, …\n- having done 只作状语，不作定语。不说 the man having stolen the car，要说 the man who had stolen the car\n- 过去分词 done 本身就能表示“被动 + 完成”，多数情况下用 done 就够了；用 having been done 是为了特别强调先后顺序",
+      "table": {
+        "head": ["形式", "主动", "被动"],
+        "rows": [
+          ["一般式", "doing", "done（已完成）/ being done（正在进行）"],
+          ["完成式", "having done", "having been done"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Having analyzed]] the data, the team reached a surprising conclusion.",
+          "zh": "分析完数据之后，团队得出了一个出人意料的结论。",
+          "note": "先分析、后得出结论，用完成式。"
+        },
+        {
+          "en": "[[Having been warned]] repeatedly, the company still ignored the safety rules.",
+          "zh": "尽管多次受到警告，这家公司依然无视安全规定。",
+          "note": "公司是“被警告”，而且发生在 ignored 之前。"
+        },
+        {
+          "en": "[[Not having received]] a reply, she decided to write again.",
+          "zh": "因为没有收到回复，她决定再写一封信。",
+          "note": "否定词 not 放在 having 前面。"
+        }
+      ]
+    },
+    {
+      "heading": "独立主格与评注性分词短语",
+      "body": "前面说过，分词的逻辑主语必须和主句主语一致。如果**不一致**怎么办？把分词自己的主语留下来，放在分词前面，这就是**独立主格结构**：\n\n**名词 / 代词 + 分词（或形容词、副词、介词短语）**\n\n它不是句子（没有真正的谓语动词），所以和主句之间只用逗号，**不用连词**。常见的类型：\n- 名词 + doing：Weather permitting, …（天气允许的话）\n- 名词 + done：All things considered, …（综合各方面考虑）\n- 名词 + 形容词 / 介词短语：He stood there, his face pale. / He came in, a book in his hand.\n- There being… / It being…：There being no further questions, the meeting ended.\n\n前面讲的 with 复合结构，可以看成“with + 独立主格”。\n\n还有一批分词短语已经变成了固定说法，用来表明说话人的角度或提出条件，叫**评注性分词短语**。它们**不要求**逻辑主语和主句主语一致，不算悬垂分词（见下表）。",
+      "table": {
+        "head": ["短语", "意思"],
+        "rows": [
+          ["generally / strictly / frankly / broadly speaking", "一般 / 严格 / 坦率 / 宽泛地说"],
+          ["judging from / by", "从……来看"],
+          ["considering", "考虑到"],
+          ["given (that)", "考虑到、鉴于"],
+          ["provided / providing (that)", "只要、假如"],
+          ["supposing (that)", "假设"],
+          ["taking … into account", "把……考虑在内"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Weather permitting]], the rocket will be launched on Friday.",
+          "zh": "如果天气允许，火箭将于周五发射。",
+          "note": "weather 是 permitting 的主语，和主句主语 the rocket 不同，所以保留下来。"
+        },
+        {
+          "en": "The negotiations ended, [[both sides claiming]] victory.",
+          "zh": "谈判结束了，双方都宣称自己取得了胜利。",
+          "note": "独立主格作伴随状语，逗号后面没有连词。"
+        },
+        {
+          "en": "[[Judging from]] the latest figures, the economy is recovering faster than expected.",
+          "zh": "从最新数据来看，经济复苏的速度比预期的要快。",
+          "note": "做判断的是说话人，不是 the economy，但这是固定的评注性短语，不算错。"
+        }
+      ]
+    },
+    {
+      "heading": "长难句：-ed 是谓语还是后置定语？",
+      "body": "规则动词的过去式和过去分词都是 -ed。长句里名词后面跟着一个 -ed 形式时，很容易把分词误当成谓语，句子就读不通了。区分的办法有三条：\n- **数谓语**：一个简单句只有一个谓语。如果后面还有一个明确的谓语动词（或 is、has、will 之类），前面那个 -ed 就是过去分词作定语\n- **看后面有没有宾语**：及物动词作谓语，后面应该有宾语；过去分词作定语，后面通常跟的是 by、in、for、to 等介词短语或不定式\n- **看逻辑关系**：名词是动作的承受者，就是过去分词\n\n读的时候可以把“名词 + 过去分词短语”先括起来，当成一个整体，再去找谓语。",
+      "examples": [
+        {
+          "en": "The method [[adopted]] by the committee [[proved]] effective.",
+          "zh": "委员会采用的方法被证明是有效的。",
+          "note": "adopted 后面没有宾语，而是 by 短语，是过去分词作定语；真正的谓语是 proved。"
+        },
+        {
+          "en": "Companies [[forced]] to cut costs often reduce spending on training first.",
+          "zh": "被迫削减成本的公司往往最先压缩培训开支。",
+          "note": "公司是“被迫”的，forced 是后置定语；谓语是 reduce。"
+        },
+        {
+          "en": "The scientists [[interviewed]] for the report expressed serious concerns about funding.",
+          "zh": "为这份报告接受采访的科学家们对经费问题深表担忧。",
+          "note": "科学家是“被采访”的；interviewed 后面没有宾语，谓语是 expressed。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "选 doing 还是 done，只看逻辑主语和动作的关系：主动用 doing，被动用 done；作状语时逻辑主语就是主句主语。",
+    "悬垂分词是写作里的高频语病：句首用了分词短语，主句主语就必须是这个动作的发出者或承受者。",
+    "两个“句子”之间只有逗号、没有连词时，其中一个的动词必须是非谓语——这是判断填谓语形式还是填分词的关键。",
+    "have sth done、with + 宾语 + doing / done、leave / keep + 宾语 + 分词是完形和翻译的常考结构。",
+    "generally speaking、judging from、considering、given (that)、provided (that) 是固定用法，不必追究逻辑主语。",
+    "考研长难句：名词后面紧跟 -ed 形式时，先别急着当谓语，往后找找有没有真正的谓语动词。"
+  ],
+  "quiz": [
+    {
+      "q": "______ out of the city centre by rising rents, many small bookshops have moved online.",
+      "options": ["Driving", "Driven", "To drive", "Having driven"],
+      "answer": 1,
+      "explain": "主句主语 bookshops 是 drive out（赶出去）的承受者，后面还有 by 短语，是被动关系，用过去分词 Driven。Driving 和 Having driven 都是主动，后面应该有宾语。"
+    },
+    {
+      "q": "The storm lasted three days, ______ more than two hundred flights to be cancelled.",
+      "options": ["caused", "to cause", "causing", "having been caused"],
+      "answer": 2,
+      "explain": "逗号后面没有连词，不能再用谓语形式 caused。句末用现在分词短语表示主句带来的自然结果，风暴是 cause 的发出者，用 causing。having been caused 是被动，意思不通。"
+    },
+    {
+      "q": "______ the report three times, he finally found the error in the second table.",
+      "options": ["Having read", "Read", "Being read", "To read"],
+      "answer": 0,
+      "explain": "he 是 read 的发出者，用主动；先读了三遍、后发现错误，分词的动作在谓语之前，用完成式 Having read。Read 和 Being read 都是被动，意思成了“他被读”。"
+    },
+    {
+      "q": "Weather ______, the outdoor concert will be held as scheduled on Saturday.",
+      "options": ["permits", "permitted", "to permit", "permitting"],
+      "answer": 3,
+      "explain": "weather 和主句主语 the concert 不同，构成独立主格 Weather permitting（天气允许的话）。独立主格不是句子，不能用谓语形式 permits；天气是“允许”的发出者，用现在分词，不用过去分词。"
+    },
+    {
+      "q": "下面哪句话有“悬垂分词”的错误？",
+      "options": [
+        "Having finished the survey, the researchers began to analyze the data.",
+        "Generally speaking, women live longer than men.",
+        "Walking through the old town, the narrow streets reminded her of her childhood.",
+        "Compared with traditional classrooms, online courses offer more flexibility."
+      ],
+      "answer": 2,
+      "explain": "C 中“走过老城”的是她，而主句主语却是 the narrow streets，分词没有着落，应改为 Walking through the old town, she was reminded of her childhood by the narrow streets. A 的逻辑主语是 the researchers，D 的 online courses 是被比较的对象，都一致。B 是固定的评注性短语，不受这条规则限制。"
+    }
+  ]
+}

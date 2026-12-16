@@ -1,0 +1,220 @@
+{
+  "id": "subjunctive",
+  "title": "虚拟语气",
+  "group": "动词",
+  "level": "进阶",
+  "summary": "虚拟语气是六级和考研的重头戏——它的秘密就是“把时态往过去退一步”，用形式上的错位告诉读者：这不是事实。",
+  "sections": [
+    {
+      "heading": "虚拟语气是什么：用“退一步”的时态表示“不是真的”",
+      "body": "英语的谓语动词除了有时态、语态，还有**语气**（mood）。平时说的句子大多是**陈述语气**，讲的是事实，或者有可能成为事实的事。**虚拟语气**（subjunctive mood）则表示说话人认为这件事：\n- **与事实相反，或者不大可能实现**（“如果我是你”“要是当初……就好了”）\n- **只是一种愿望、建议、要求**，还不是事实（“我建议他去”）\n\n第一类虚拟的标志是**时态后退一步**：说现在的事用过去式，说过去的事用过去完成式。时态和实际时间“错位”，就是在提醒读者——这不是真的。第二类虚拟的标志是 **(should) + 动词原形**。\n\n先分清真假条件句：if 从句讲的事**有可能发生**，是真实条件句，用陈述语气（主将从现）；讲的事**与事实相反或几乎不可能**，才用虚拟语气。",
+      "examples": [
+        {
+          "en": "If the government [[invests]] more in education, the next generation will benefit.",
+          "zh": "如果政府加大教育投入，下一代将会受益。",
+          "note": "有可能实现，是真实条件句，用陈述语气。"
+        },
+        {
+          "en": "If I [[were]] you, I [[would accept]] the offer.",
+          "zh": "如果我是你，我会接受这份工作。",
+          "note": "“我”不可能是“你”，与现在的事实相反，用虚拟语气。"
+        }
+      ]
+    },
+    {
+      "heading": "if 非真实条件句的三种时间",
+      "body": "非真实条件句按“假设的是什么时候的事”分为三种，从句和主句的动词形式各有固定搭配。记忆方法：**从句退一步，主句用 would（could / might）**。\n\n两点细节：\n- 虚拟语气里 be 的过去式不分人称，一律用 **were**（If I were…、If he were…）\n- 主句不一定是 would，表示“能”用 could，表示“可能”用 might",
+      "table": {
+        "head": ["假设的时间", "if 从句", "主句"],
+        "rows": [
+          ["与现在的事实相反", "过去式（be 用 were）", "would / could / might + 动词原形"],
+          ["与过去的事实相反", "had + 过去分词", "would / could / might + have + 过去分词"],
+          ["与将来的事实相反（可能性极小）", "过去式；were to do；should do", "would / could / might + 动词原形"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "If people [[had]] unlimited time, they [[would probably waste]] most of it.",
+          "zh": "假如人们有无限的时间，他们大概会把其中大部分浪费掉。",
+          "note": "与现在的事实相反：人的时间实际上是有限的。"
+        },
+        {
+          "en": "If the factory [[had installed]] the filters earlier, the river [[would not have been polluted]].",
+          "zh": "如果工厂早点安装过滤装置，这条河就不会被污染了。",
+          "note": "与过去的事实相反：实际上没有早装，河已经被污染。"
+        },
+        {
+          "en": "If the polar ice [[were to melt]] completely, sea levels [[would rise]] by dozens of metres.",
+          "zh": "假如极地冰层全部融化，海平面将上升数十米。",
+          "note": "were to do 表示对将来的假设，可能性极小。"
+        }
+      ]
+    },
+    {
+      "heading": "混合条件句，以及省略 if 的倒装",
+      "body": "**混合条件句**：从句和主句假设的时间不一样，各自按自己的时间选形式。最常见的是“过去的条件，现在的结果”——从句用 had done，主句用 would do。句子里往往有 now、today 这样的词作提示。\n\n**省略 if 的倒装**：当 if 从句里有 **were、had、should** 时，可以把 if 去掉，把这三个词提到主语前面，意思不变，语气更正式：\n- If I were you → Were I you\n- If he had known → Had he known\n- If it should rain → Should it rain\n\n两点注意：\n- 否定句倒装时，not 留在原位，不能缩写后提前：Had he not helped me（不说 Hadn't he helped me）\n- 阅读时看到句子以 Were / Had / Should 开头、句末却不是问号，这就是省略了 if 的虚拟条件句\n\n常用句型：**Were it not for… / Had it not been for…**（要不是……）。",
+      "examples": [
+        {
+          "en": "If she [[had studied]] medicine, she [[would be]] a doctor now.",
+          "zh": "如果她当年学的是医学，现在就是一名医生了。",
+          "note": "混合条件句：从句说过去（had studied），主句说现在（would be … now）。"
+        },
+        {
+          "en": "[[Had the warning been issued]] in time, hundreds of lives could have been saved.",
+          "zh": "要是警报发布得及时，数百人的生命本可以得救。",
+          "note": "= If the warning had been issued in time…"
+        },
+        {
+          "en": "[[Should you need]] any further information, please contact our office.",
+          "zh": "如需更多信息，请与我们办公室联系。",
+          "note": "= If you should need…，正式信函的常用句式。"
+        }
+      ]
+    },
+    {
+      "heading": "含蓄条件句：条件藏在别处",
+      "body": "有时句子里没有 if 从句，假设的条件藏在一个介词短语、一个副词或上下文里，主句照样用虚拟语气。这叫**含蓄条件句**，是考试爱考的“变形”。\n- **without / but for**（要是没有、要不是）：相当于 if it were not for / if it had not been for\n- **otherwise / or**（否则）：前半句讲事实，后半句用虚拟\n- **but**（可是）：前半句用虚拟，but 后面讲事实，用陈述语气\n- **主语或其他成分**也可以暗含条件：A wiser leader would have acted differently.（换了更明智的领导者，就会采取不同的做法）\n\n判断主句用哪种形式，还是看时间：假设现在的情况用 would do，假设过去的情况用 would have done。",
+      "examples": [
+        {
+          "en": "[[But for]] the Internet, remote work [[would have been]] impossible during the pandemic.",
+          "zh": "要不是有互联网，疫情期间远程办公根本不可能实现。",
+          "note": "but for 暗含条件，说的是过去，主句用 would have been。"
+        },
+        {
+          "en": "[[Without]] sunlight, most plants [[could not survive]].",
+          "zh": "没有阳光，大多数植物就无法生存。",
+          "note": "假设的是现在（一般情况），主句用 could + 动词原形。"
+        },
+        {
+          "en": "The team worked through the night; [[otherwise]], they [[would have missed]] the deadline.",
+          "zh": "团队通宵工作，否则就赶不上截止日期了。",
+          "note": "前半句是事实，otherwise 后面是与事实相反的假设。"
+        }
+      ]
+    },
+    {
+      "heading": "wish、if only、as if、would rather 后面的虚拟",
+      "body": "这几个词后面的从句，也用“时态后退一步”的办法表示非事实：\n- **wish (that)…**：但愿、要是……就好了。表达的是难以实现或已无法改变的愿望\n- **if only…**：要是……该多好。比 wish 语气更强，常单独成句\n- **as if / as though…**：好像、仿佛。如果说的情况很可能是真的，也可以用陈述语气：It looks as if it is going to rain.\n- **would rather (that)…**：宁愿某人做某事\n\n注意和 hope 区分：hope 表示有可能实现的希望，后面用陈述语气（I hope you will succeed），不用虚拟。",
+      "table": {
+        "head": ["结构", "与现在相反", "与过去相反", "与将来相反"],
+        "rows": [
+          ["wish / if only", "过去式（be 用 were）", "had + 过去分词", "would / could + 动词原形"],
+          ["as if / as though", "过去式（be 用 were）", "had + 过去分词", "would / could + 动词原形"],
+          ["would rather", "过去式", "had + 过去分词", "过去式"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Many graduates [[wish they had chosen]] a different major.",
+          "zh": "许多毕业生后悔当初没选别的专业。",
+          "note": "对过去的遗憾，用 had done。"
+        },
+        {
+          "en": "He talks about the city [[as if he had lived]] there for years.",
+          "zh": "他谈起那座城市来，就好像在那儿住过多年似的。",
+          "note": "实际上他没住过，与过去的事实相反。"
+        },
+        {
+          "en": "I [[would rather you told]] me the truth now.",
+          "zh": "我宁愿你现在就把真相告诉我。",
+          "note": "would rather 后接从句，用过去式表示现在或将来的愿望。"
+        }
+      ]
+    },
+    {
+      "heading": "表建议、要求、命令：(should) + 动词原形",
+      "body": "这是另一类虚拟语气，表示“应当去做、但还不是事实”的事。只要句子里出现了表示**建议、要求、命令、坚持**的词，相关的 that 从句就用 **(should) + 动词原形**，should 经常省略。\n\n这条规则对动词、名词、形容词都适用（见下表）。省略 should 之后的几个细节最常考：\n- 第三人称单数**不加 -s**：that he go，不是 that he goes\n- be 动词用**原形 be**：that the plan be approved\n- 否定直接在动词前加 **not**：that he not be told\n\n**两个例外**：suggest 作“表明、暗示”讲，insist 作“坚持说（某事是事实）”讲时，说的是事实，从句用陈述语气，不用虚拟。",
+      "table": {
+        "head": ["词类", "常见的词", "例句"],
+        "rows": [
+          ["动词", "suggest, advise, recommend, propose, insist, demand, require, request, order, command, urge", "They demanded that he (should) resign."],
+          ["名词", "suggestion, advice, recommendation, proposal, demand, requirement, request, order", "His proposal is that we (should) start at once."],
+          ["形容词", "essential, important, necessary, vital, imperative, urgent, advisable, desirable", "It is vital that she (should) be informed."],
+          ["过去分词", "It is suggested / required / recommended / requested that…", "It is required that everyone (should) wear a mask."]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The committee recommended that the project [[(should) be postponed]].",
+          "zh": "委员会建议将该项目推迟。",
+          "note": "省略 should 后是 be postponed，不是 is / was postponed。"
+        },
+        {
+          "en": "It is essential that every citizen [[have]] equal access to education.",
+          "zh": "每个公民都享有平等的受教育机会，这一点至关重要。",
+          "note": "主语是单数，但省略了 should，所以用原形 have，不用 has。"
+        },
+        {
+          "en": "The latest figures suggest that consumer confidence [[is recovering]].",
+          "zh": "最新数据表明，消费者信心正在恢复。",
+          "note": "这里 suggest 是“表明”，讲的是事实，不用虚拟。"
+        }
+      ]
+    },
+    {
+      "heading": "It is (high) time that… 与 lest、for fear that",
+      "body": "最后是几个零散但常考的句型：\n- **It is (high / about) time (that) + 过去式**：早该做某事了（言下之意是现在还没做）。从句用过去式；也可用 should + 动词原形，但这里的 should 不能省略\n- **lest / for fear that + (should) + 动词原形**：以免、唯恐。lest 本身已含否定意味，后面不要再加 not\n- **in case + (should) + 动词原形**：以防万一。in case 后面也常直接用陈述语气的一般现在时或一般过去时",
+      "examples": [
+        {
+          "en": "[[It is high time]] that governments [[took]] plastic pollution seriously.",
+          "zh": "各国政府早就该认真对待塑料污染问题了。",
+          "note": "It is high time that 后面用过去式 took。"
+        },
+        {
+          "en": "He wrote down the address [[lest he (should) forget]] it.",
+          "zh": "他把地址记了下来，以免忘掉。",
+          "note": "lest 后面用 (should) + 动词原形，不说 lest he forgot。"
+        },
+        {
+          "en": "She lowered her voice [[for fear that]] she [[should wake]] the baby.",
+          "zh": "她压低了声音，生怕吵醒孩子。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "看到主句是 would / could / might have done，立刻去找条件：可能是 if … had done，也可能是 Had… 倒装、but for、without 或 otherwise。",
+    "句子以 Were / Had / Should 开头而句末不是问号，是省略 if 的虚拟条件句——考研长难句和六级翻译里常见。",
+    "suggest、insist、demand、require、recommend、propose 及其名词形式，以及 It is essential / necessary / important that… 的从句用 (should) + 动词原形；最常考省略 should 之后的 be 和不加 -s 的原形。",
+    "suggest 表“表明”、insist 表“坚持说”时不用虚拟，要靠句意判断。",
+    "wish 后面说现在用过去式、说过去用 had done；It is high time that 后面用过去式。",
+    "混合条件句靠时间状语判断：从句说的是过去而主句有 now，就用“had done + would do”。"
+  ],
+  "quiz": [
+    {
+      "q": "If the firefighters ______ a few minutes later, the whole building would have burned down.",
+      "options": ["arrived", "had arrived", "would arrive", "have arrived"],
+      "answer": 1,
+      "explain": "主句 would have burned down 是“would have + 过去分词”，说明是对过去的假设，if 从句要用 had + 过去分词。arrived 用于假设现在的情况；would 不能出现在这种 if 从句里。"
+    },
+    {
+      "q": "______ for the timely investment, the company would have gone bankrupt last year.",
+      "options": ["Had it not been", "Hadn't it been", "Was it not", "Without"],
+      "answer": 0,
+      "explain": "主句是 would have gone，句中又有 last year，说的是过去，条件句应为 If it had not been for…，省略 if 后倒装为 Had it not been for…。倒装时 not 不能缩写后提前，所以 Hadn't it been 错；Was it not 形式不对；Without 后面不能再跟 for。"
+    },
+    {
+      "q": "The doctor recommended that the patient ______ in bed for at least a week.",
+      "options": ["stays", "would stay", "stay", "has stayed"],
+      "answer": 2,
+      "explain": "recommend 表示建议，后面的 that 从句用 (should) + 动词原形。省略 should 后是原形 stay，主语虽然是第三人称单数也不加 -s。"
+    },
+    {
+      "q": "It is high time that we ______ serious measures to reduce food waste.",
+      "options": ["take", "will take", "have taken", "took"],
+      "answer": 3,
+      "explain": "It is high time that… 后面的从句用过去式，表示“早该做而还没做”。take、will take、have taken 都不符合这个句型。"
+    },
+    {
+      "q": "下面哪句话是正确的？",
+      "options": [
+        "His pale face suggested that he was ill.",
+        "I wish I can speak French as fluently as you do.",
+        "If I had known the truth, I will tell you at once.",
+        "But for your help, I would fail the exam last term."
+      ],
+      "answer": 0,
+      "explain": "A 中 suggest 的意思是“表明”，说的是事实，不用虚拟语气，句子正确。B 中 wish 后面要用虚拟，应改为 could speak。C 是对过去的假设，主句应为 would have told。D 有 last term，是对过去的假设，应改为 would have failed。"
+    }
+  ]
+}

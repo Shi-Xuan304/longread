@@ -1,0 +1,212 @@
+{
+  "id": "parts-of-speech",
+  "title": "词性：十大词类",
+  "group": "英语基础",
+  "level": "基础",
+  "summary": "认出一个词的词性，才知道它在句子里干什么——这是拆长句、猜生词的第一步。",
+  "sections": [
+    {
+      "heading": "为什么先学词性",
+      "body": "英语句子的每个位置只接受特定词性的词：主语、宾语的位置放名词，谓语的位置放动词，名词前面放形容词。位置和词性是绑定的。\n\n所以认词性有两个直接的用处：\n- **拆句子**：知道哪个是动词，就找到了谓语；知道哪些是形容词、副词、介词短语，就知道哪些是可以先跳过的修饰语。\n- **猜生词**：一个词不认识，但只要看出它是名词还是动词，句子结构就不会读错，意思也能猜个大概。\n\n词典里单词后面标的 n.、v.、adj.、adv. 就是词性。背单词时别跳过它——succeed、success、successful、successfully 意思相近，但能放的位置完全不同。",
+      "examples": [
+        {
+          "en": "The steady [[growth]] of the electric car market has surprised many analysts.",
+          "zh": "电动汽车市场的稳步增长出乎许多分析人士的意料。",
+          "note": "growth 夹在 the steady 和 of 之间，这个位置只能是名词。"
+        },
+        {
+          "en": "The electric car market has [[grown]] steadily over the past decade.",
+          "zh": "过去十年里，电动汽车市场稳步增长。",
+          "note": "has 后面是谓语动词的位置，用动词 grow 的过去分词；修饰它的 steadily 是副词。"
+        }
+      ]
+    },
+    {
+      "heading": "十大词类一览",
+      "body": "英语单词按功能分成十类。前六类是**实词**，有实在的意思，能独立充当句子成分；后四类是**虚词**，不能单独作成分，负责把实词组织起来。\n\n读文章时，实词决定“说了什么”，虚词决定“谁和谁是什么关系”。考试最常考两件事：名词、动词、形容词、副词之间的转换，以及介词和连词的选择。",
+      "table": {
+        "head": ["词类", "缩写", "作用", "例词"],
+        "rows": [
+          ["名词 noun", "n.", "表示人、事物、概念的名称", "student, policy, freedom"],
+          ["代词 pronoun", "pron.", "代替名词", "it, they, this, which"],
+          ["动词 verb", "v.", "表示动作或状态", "increase, exist, become"],
+          ["形容词 adjective", "adj.", "修饰名词，说明性质或特征", "economic, available, huge"],
+          ["副词 adverb", "adv.", "修饰动词、形容词、副词或整个句子", "rapidly, extremely, however"],
+          ["数词 numeral", "num.", "表示数目或顺序", "three, third, hundred"],
+          ["冠词 article", "art.", "放在名词前，表示泛指或特指", "a, an, the"],
+          ["介词 preposition", "prep.", "放在名词前，说明它与其他词的关系", "in, of, despite"],
+          ["连词 conjunction", "conj.", "连接词、短语或句子", "and, but, because, although"],
+          ["感叹词 interjection", "interj.", "表示感叹", "oh, well, alas"]
+        ]
+      }
+    },
+    {
+      "heading": "四大实词：名、动、形、副各管什么位置",
+      "body": "句子的意思主要由这四类词承担，分工很清楚：\n- **名词**：作主语、宾语、表语，也跟在介词后面。它前面常有冠词（a、the）、物主代词（my、their）或形容词。\n- **动词**：作谓语。前面可能有助动词或情态动词（have、will、can），及物动词后面跟宾语。\n- **形容词**：放在名词前修饰它，或放在系动词（be、become、seem、remain）后说明主语。\n- **副词**：修饰动词、形容词、其他副词或整个句子，位置最灵活。\n\n后两类的分工一句话记住：**形容词只修饰名词，名词以外的都归副词管**。",
+      "examples": [
+        {
+          "en": "The new policy will [[significantly]] reduce carbon emissions.",
+          "zh": "这项新政策将大幅减少碳排放。",
+          "note": "significantly 夹在 will 和 reduce 之间，修饰动词，是副词。"
+        },
+        {
+          "en": "A [[significant]] reduction in emissions requires global cooperation.",
+          "zh": "要大幅减排，需要全球合作。",
+          "note": "significant 在冠词 a 和名词 reduction 之间，修饰名词，是形容词。"
+        },
+        {
+          "en": "[[Surprisingly]], the cheaper drug proved more effective.",
+          "zh": "出人意料的是，便宜的那种药反而更有效。",
+          "note": "句首的副词加逗号，修饰整个句子，表达作者的态度。"
+        }
+      ]
+    },
+    {
+      "heading": "介词、连词、冠词：小词管结构",
+      "body": "虚词数量少，出现频率却极高，而且决定句子的结构：\n- **冠词**（a / an / the）：看到它，后面一定会出现一个名词，中间夹着的都是修饰语。\n- **介词**：后面必须跟名词、代词或动名词，合起来构成介词短语，作定语或状语。\n- **连词**：并列连词（and、but、or、so）连接对等的成分；从属连词（because、although、if、when、that）引导从句。\n\n最容易混的是**介词和连词**。规则只有一条：**介词后面接名词，连词后面接句子**。意思相同的词往往一个是介词、一个是连词，见下表。",
+      "table": {
+        "head": ["意思", "介词（+ 名词 / 动名词）", "连词（+ 句子）"],
+        "rows": [
+          ["尽管", "despite, in spite of", "although, though, even though"],
+          ["因为", "because of, due to, owing to", "because, since, as"],
+          ["在……期间", "during", "while"],
+          ["如果没有 / 除非", "without", "unless"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Despite]] the high cost, many families choose private schools.",
+          "zh": "尽管费用高昂，许多家庭还是选择私立学校。",
+          "note": "despite 是介词，后面是名词短语 the high cost。"
+        },
+        {
+          "en": "[[Although]] the cost is high, many families choose private schools.",
+          "zh": "尽管费用高昂，许多家庭还是选择私立学校。",
+          "note": "although 是连词，后面是有主语有谓语的完整句子 the cost is high。"
+        }
+      ]
+    },
+    {
+      "heading": "一词多性：位置变了，词性和意思都变",
+      "body": "英语里大量常用词兼有几种词性，意思也跟着变。判断它是什么词性，不看单词本身，看它在句子里的位置。\n\n有些词连重音也变：作名词时重音在前，作动词时重音在后，如 record、present、object、conduct、increase。\n\n考研阅读和翻译里的“熟词僻义”，多数就是你只背了它的一种词性。",
+      "table": {
+        "head": ["单词", "作名词", "作动词", "作形容词 / 副词"],
+        "rows": [
+          ["present", "礼物；目前", "呈现、提出、颁发", "adj. 目前的；在场的"],
+          ["record", "记录、纪录；唱片", "记录、录制", "adj. 创纪录的"],
+          ["close", "结束、结尾", "关闭；结束", "adj. 近的、亲密的；adv. 靠近地"],
+          ["object", "物体；目标；宾语", "反对（object to）", "—"],
+          ["conduct", "行为、品行", "实施、进行；引导", "—"],
+          ["subject", "主题；学科；实验对象", "使遭受（subject A to B）", "adj. 易受……影响的（subject to）"],
+          ["content", "内容；含量", "使满足", "adj. 满足的"],
+          ["mean", "平均值；means 方法、手段", "意味着；打算", "adj. 吝啬的、刻薄的"],
+          ["sound", "声音", "听起来", "adj. 健全的、合理的"],
+          ["long", "—", "渴望（long for）", "adj. 长的；adv. 长久地"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The team will [[present]] its findings at an international conference next month.",
+          "zh": "该团队将于下个月在一个国际会议上发表研究结果。",
+          "note": "will 后面是动词原形，present 意为“展示、发表”。"
+        },
+        {
+          "en": "The [[present]] system fails to meet the needs of rural patients.",
+          "zh": "现行制度无法满足农村患者的需求。",
+          "note": "the 和名词 system 之间是形容词，present 意为“目前的”。"
+        },
+        {
+          "en": "Unemployment has reached a [[record]] high in several regions.",
+          "zh": "好几个地区的失业率已创下历史新高。",
+          "note": "record 修饰名词 high（高点），意为“创纪录的”。"
+        }
+      ]
+    },
+    {
+      "heading": "靠词尾认词性",
+      "body": "许多后缀只属于某一种词性。生词不认识，看词尾至少能知道它是名词、动词还是形容词，这就足够把句子结构拆对。常见词尾见下表。\n\n几个陷阱要留意：\n- **以 -ly 结尾的不都是副词**：friendly、lovely、lively、likely、costly、timely、elderly 是形容词。其中不少是“名词 + ly”构成的（friend → friendly、cost → costly、time → timely），而副词是“形容词 + ly”。\n- **有些副词不带 -ly**：hard、fast、late、well、far。而 hardly（几乎不）、lately（最近）和 hard、late 意思完全不同。\n- **-al 也可能是名词**：proposal、arrival、survival、approval。\n- **-ive 也可能是名词**：alternative（替代品）、representative（代表）、objective（目标）、initiative（主动权；倡议）。",
+      "table": {
+        "head": ["词性", "常见词尾", "例词"],
+        "rows": [
+          ["名词", "-tion / -sion, -ment, -ness, -ity, -ance / -ence, -ship, -ism, -er / -or / -ist", "pollution, development, awareness, ability, importance, friendship, tourism, researcher"],
+          ["动词", "-ize / -ise, -ify, -en, -ate", "realize, simplify, strengthen, motivate"],
+          ["形容词", "-able / -ible, -al, -ful, -less, -ous, -ive, -ic, -ent / -ant", "reliable, cultural, harmful, endless, various, effective, economic, efficient"],
+          ["副词", "形容词 + -ly, -ward(s), -wise", "gradually, afterwards, otherwise"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The government introduced a series of [[costly]] reforms.",
+          "zh": "政府推行了一系列代价高昂的改革。",
+          "note": "costly 以 -ly 结尾，却是形容词，修饰名词 reforms。"
+        },
+        {
+          "en": "Researchers are seeking a cheaper [[alternative]] to plastic packaging.",
+          "zh": "研究人员正在寻找一种更便宜的东西来替代塑料包装。",
+          "note": "alternative 以 -ive 结尾，但它前面是 a cheaper、后面是介词 to，是名词，意为“替代品”。"
+        }
+      ]
+    },
+    {
+      "heading": "靠位置判断词性：读生词的实用方法",
+      "body": "词尾看不出来时，看它前后是什么。最管用的几条：\n- **冠词 / 物主代词 / 形容词 + ___**，后面没有别的名词 → 名词\n- **冠词 + ___ + 名词** → 形容词（也可能是名词作定语）\n- **主语 + ___ + 宾语**，或在 to、will、can、must 之后 → 动词\n- **be / become / seem / remain + ___** → 形容词（也可能是名词）\n- **介词 + ___** → 名词或动名词\n- **___ + 形容词 / 副词**，或夹在助动词与实义动词之间 → 副词\n\n阅读时遇到生词，先别急着查。判断出词性，再结合上下文猜个大概意思，多数时候就够读懂句子了。",
+      "examples": [
+        {
+          "en": "Scientists were puzzled by the [[anomaly]] in the data.",
+          "zh": "数据中的异常现象让科学家们感到困惑。",
+          "note": "冠词 the 之后、介词 in 之前，一定是名词。让科学家困惑的“数据里的某种东西”，可以猜到是“异常”。"
+        },
+        {
+          "en": "Regular exercise can [[mitigate]] the effects of stress.",
+          "zh": "经常锻炼可以减轻压力带来的影响。",
+          "note": "can 之后、宾语 the effects 之前，一定是动词。锻炼对压力的影响，多半是“减轻”。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "四六级选词填空（十五选十）：第一步是判断空格需要什么词性，再把选项按词性分组，能直接排除一大半。",
+    "介词后接名词或动名词，连词后接句子：despite / although、because of / because、during / while 是改错和写作的高频错误点。",
+    "以 -ly 结尾的形容词（friendly、likely、costly、timely）不能直接修饰动词；要表达“友好地”得说 in a friendly way。",
+    "hard / hardly、late / lately、high / highly、near / nearly、most / mostly 是成对的易混副词，意思不同，完形填空常考。",
+    "考研阅读和翻译常考一词多性：address（处理）、house（容纳）、weather（经受住）、book（预订）、water（浇水）作动词时，别按名词去理解。",
+    "写作中常见的词性错误：名词动词混用（effect / affect）、形容词当副词用（grow rapid）、形容词当名词用（the important of education）。"
+  ],
+  "quiz": [
+    {
+      "q": "Engineers ran a series of tests to check the ______ of the new system.",
+      "options": ["reliable", "reliably", "reliability", "rely"],
+      "answer": 2,
+      "explain": "空格前是冠词 the，后面是介词 of，中间只能是名词。-ity 是名词后缀。reliable 是形容词，reliably 是副词，rely 是动词，都不能放在这个位置。"
+    },
+    {
+      "q": "______ strong opposition from local residents, the city council approved the plan.",
+      "options": ["Although", "Despite", "Even though", "However"],
+      "answer": 1,
+      "explain": "空格后面是名词短语 strong opposition from local residents，没有谓语动词，所以要用介词 despite。although 和 even though 是连词，后面必须接句子；however 是副词，不能带名词。"
+    },
+    {
+      "q": "Local residents were ______ affected by the closure of the factory.",
+      "options": ["severely", "severe", "severity", "more severe"],
+      "answer": 0,
+      "explain": "空格夹在 were 和过去分词 affected 之间，修饰动词，要用副词 severely。severe 和 more severe 是形容词，severity 是名词。"
+    },
+    {
+      "q": "The company plans to ______ its production process to cut costs.",
+      "options": ["simple", "simply", "simplicity", "simplify"],
+      "answer": 3,
+      "explain": "plans to 后面要接动词原形，而且后面有宾语 its production process。-ify 是动词后缀，simplify 意为“简化”。simple 是形容词，simply 是副词，simplicity 是名词。"
+    },
+    {
+      "q": "下面哪句话里的 close 是形容词？",
+      "options": [
+        "The shop will close at nine tonight.",
+        "The two countries have maintained close economic ties.",
+        "The meeting was brought to a close.",
+        "The reporter followed close behind the rescue team."
+      ],
+      "answer": 1,
+      "explain": "B 中 close 位于名词短语 economic ties 之前，修饰名词，是形容词，意为“密切的”。A 中 will 后面的 close 是动词；C 中 a close 是名词，意为“结束”；D 中 close 修饰动词 followed，是副词。"
+    }
+  ]
+}

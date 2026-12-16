@@ -1,0 +1,260 @@
+{
+  "id": "adverbial-clauses",
+  "title": "状语从句",
+  "group": "从句与句法",
+  "level": "核心",
+  "summary": "交代时间、原因、条件、让步的从句——句子之间的逻辑关系全靠它，完形和阅读里判断逻辑、写作里连句成段都要用。",
+  "sections": [
+    {
+      "heading": "它是什么：九类状语从句总览",
+      "body": "状语从句是“当副词用”的句子，用来说明主句的动作在什么时间、什么地方、因为什么、在什么条件下发生。它由**从属连词**引导，可以放在主句前面（后面通常加逗号），也可以放在主句后面。\n\n阅读时的用法很简单：看到从属连词，就知道从这里到下一个逗号（或下一个谓语动词之前）是从句，句子真正要说的事在主句里。先分清主从，再看连词表示什么逻辑关系。\n\n状语从句按意思分九类。下表先建立整体印象，后面几节专讲容易混的。",
+      "table": {
+        "head": ["类别", "常用引导词", "一句话提示"],
+        "rows": [
+          ["时间", "when, while, as, before, after, since, until, once, as soon as, the moment", "从句用一般现在时表示将来"],
+          ["地点", "where, wherever", "where 前面没有先行词，别和定语从句混"],
+          ["原因", "because, since, as, now that, in that", "语气 because 最强"],
+          ["条件", "if, unless, as long as, provided (that), in case", "同样用一般现在时表示将来"],
+          ["让步", "although, though, even if, even though, while, no matter wh-, wh-ever", "不能和 but 连用"],
+          ["目的", "so that, in order that, lest, for fear that", "从句里常有 can、could、may、might"],
+          ["结果", "so…that, such…that, so that", "so 接形容词或副词，such 接名词"],
+          ["方式", "as, as if, as though", "as if 后面常用虚拟语气"],
+          ["比较", "than, as…as, the more…the more", "than 和 as 后面常有省略"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Where there is little rainfall]], farmers have to rely on underground water.",
+          "zh": "在降雨稀少的地方，农民不得不依靠地下水。",
+          "note": "地点状语从句。where 前面没有先行词，这是它和定语从句的区别。"
+        },
+        {
+          "en": "Some companies treat user data [[as if it were their own property]].",
+          "zh": "有些公司对待用户数据，就好像那是它们自己的财产。",
+          "note": "方式状语从句。as if 后面的内容与事实相反，用虚拟语气 were。"
+        },
+        {
+          "en": "[[The more]] time people spend on social media, [[the less]] satisfied they tend to feel with their own lives.",
+          "zh": "人们花在社交媒体上的时间越多，对自己的生活往往就越不满意。",
+          "note": "“the + 比较级…, the + 比较级…”表示“越……越……”，前一半是从句，后一半是主句。"
+        }
+      ]
+    },
+    {
+      "heading": "时间状语从句：三个要点",
+      "body": "**一、when / while / as**\n- **when**：最通用，从句的动作可以是一瞬间，也可以是一段时间\n- **while**：从句的动作必须是持续的，常用进行时，强调“在……期间”\n- **as**：两个动作同时进行或同步变化，“一边……一边”“随着”\n\n**二、主将从现**\n\n时间状语从句（以及条件状语从句）里不用将来时。主句是将来时，从句用一般现在时或现在完成时。\n\n**三、“一……就……”的几种说法**\n- as soon as、once（一旦）\n- the moment、the minute、the instant——名词短语当连词用，后面直接跟句子\n- **no sooner…than…**、**hardly / scarcely…when…**：主句用过去完成时，than / when 后面用一般过去时；搭配是固定的，不能混用。no sooner、hardly 放在句首时，主句要部分倒装\n\n另外，not…until… 表示“直到……才……”；since 表示“自从”时，从句用一般过去时，主句用现在完成时。",
+      "examples": [
+        {
+          "en": "[[Once]] a habit is formed, it is difficult to break.",
+          "zh": "习惯一旦养成，就很难改掉。"
+        },
+        {
+          "en": "[[The moment]] the results were published, the company's share price began to fall.",
+          "zh": "结果一公布，这家公司的股价就开始下跌。",
+          "note": "the moment 相当于 as soon as，后面不需要再加 when 或 that。"
+        },
+        {
+          "en": "[[No sooner had]] the new policy been announced [[than]] housing prices started to rise.",
+          "zh": "新政策刚一宣布，房价就开始上涨。",
+          "note": "no sooner 放在句首，主句倒装为“had + 主语 + 过去分词”；与它搭配的是 than，不是 when。"
+        },
+        {
+          "en": "The committee will make its decision after it [[has reviewed]] all the evidence.",
+          "zh": "委员会将在审阅全部证据之后作出决定。",
+          "note": "主将从现：从句不说 will have reviewed。"
+        }
+      ]
+    },
+    {
+      "heading": "原因状语从句：because / since / as / for",
+      "body": "四个词都能译成“因为”，区别在语气强弱和位置，见下表。\n\n还有三个常见的：\n- **now that**：既然（指新出现的情况）\n- **in that**：因为，在于（书面语，放在主句后面，说明“在哪一点上”）\n- **not because…but because…**：不是因为……而是因为……\n\n中文说“因为……所以……”，英文里 because 和 so 只能用一个。",
+      "table": {
+        "head": ["词", "语气", "位置", "用法要点"],
+        "rows": [
+          ["because", "最强", "多在主句后", "说明直接原因，是句子的重点；回答 why 的提问；可以用在强调句里"],
+          ["since", "较弱", "多在句首", "原因是双方都知道的事实，译作“既然”"],
+          ["as", "最弱", "多在句首", "顺带说明原因，重点在主句，译作“由于”"],
+          ["for", "补充说明", "只能在主句后，前面有逗号", "并列连词；对前面的话补充理由，或给出推断的依据"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Since]] fossil fuels are limited, we must develop alternative sources of energy.",
+          "zh": "既然化石燃料是有限的，我们就必须开发替代能源。",
+          "note": "since 表示双方都知道的原因，重点在主句。"
+        },
+        {
+          "en": "The lake must be seriously polluted, [[for]] no fish have been seen in it for years.",
+          "zh": "这个湖肯定污染严重，因为已经多年没人在湖里见过鱼了。",
+          "note": "for 不是说明直接原因，而是给出推断的依据，只能放在后面。"
+        },
+        {
+          "en": "Humans differ from other animals [[in that]] they can use language to exchange complex ideas.",
+          "zh": "人类与其他动物的不同之处在于，人类能用语言交流复杂的思想。"
+        }
+      ]
+    },
+    {
+      "heading": "条件状语从句：if 之外的几个词",
+      "body": "条件状语从句同样遵守“主将从现”。除了 if，下面这些词更容易考：\n- **unless** = if…not，“除非；如果不”\n- **as long as / so long as**：只要\n- **provided (that) / providing (that) / on condition that**：前提是，条件是（比 if 正式，强调“必须满足这一条”）\n- **in case**：万一；以防。表示为了防备某种可能而提前做某事，从句用一般现在时或 should + 动词原形\n- **suppose / supposing (that)**：假设\n- **only if**：只有……才（放在句首时主句倒装）\n\nunless 本身已含否定，从句里一般不再用 not。\n\nin case 不等于 if。Take an umbrella in case it rains 是“带上伞，以防下雨”——不管下不下都带；换成 if it rains，就成了“下雨才带”。",
+      "examples": [
+        {
+          "en": "Coral reefs will disappear [[unless]] ocean temperatures stop rising.",
+          "zh": "除非海水温度停止上升，否则珊瑚礁将会消失。"
+        },
+        {
+          "en": "Students may borrow the equipment [[provided that]] they return it within a week.",
+          "zh": "学生可以借用这些设备，前提是一周之内归还。"
+        },
+        {
+          "en": "The researchers stored the samples in two separate places [[in case]] one set was damaged.",
+          "zh": "研究人员把样本分存在两个地方，以防其中一套受损。"
+        }
+      ]
+    },
+    {
+      "heading": "让步状语从句：although 这一组",
+      "body": "让步的意思是“虽然 A，但 B 照样成立”，重点永远在主句。\n- **although / though**：虽然。**不能和 but 连用**，但可以和 yet、still 连用。though 更口语，还能放在句末当副词（“不过”）\n- **even though**：尽管（从句说的是事实，语气比 although 强）\n- **even if**：即使（从句说的是假设，不一定是事实）\n- **while**：放在句首，相当于 although\n- **whereas / while**：放在两个分句之间，表示对比，“而”。严格说这是对比而不是让步，但考试常把它们放在一起考\n- **no matter + wh-** = **wh-ever**：无论……。no matter what = whatever，no matter how = however\n- **whether…or…**：无论……还是……\n\nhowever 引导让步状语从句时，后面紧跟形容词或副词：however hard he tries。\n\nwh-ever 既能引导让步状语从句，也能引导名词性从句；no matter wh- 只能引导让步状语从句。所以 Whoever comes is welcome 里的 whoever 不能换成 no matter who。",
+      "examples": [
+        {
+          "en": "[[Although]] online courses are convenient, they cannot fully replace face-to-face teaching.",
+          "zh": "虽然网络课程很方便，但它们无法完全取代面对面的教学。",
+          "note": "中文译出了“但”，英文里不能加 but。"
+        },
+        {
+          "en": "[[Even if]] the technology becomes cheaper, not everyone will have access to it.",
+          "zh": "即使这项技术变得更便宜，也不是人人都能用上。",
+          "note": "even if 说的是假设的情况；如果技术已经便宜了，要用 even though。"
+        },
+        {
+          "en": "[[However carefully]] a survey is designed, some bias is unavoidable.",
+          "zh": "无论一项调查设计得多么仔细，某些偏差都难以避免。",
+          "note": "However carefully = No matter how carefully。"
+        },
+        {
+          "en": "Some people save every penny they earn, [[whereas]] others spend money as fast as they make it.",
+          "zh": "有些人把挣来的每一分钱都存起来，而另一些人挣多少花多少。"
+        }
+      ]
+    },
+    {
+      "heading": "目的与结果：so that、so…that、such…that",
+      "body": "**so that 表目的还是表结果**\n- 表目的（“以便，为了”）：从句里通常有 can、could、may、might、will、would，so that 前面不加逗号，可以换成 in order that\n- 表结果（“结果，以致”）：从句里没有情态动词，说的是已经发生的事实，so that 前面常有逗号\n\n其他表目的的引导词：in order that（可以放在句首）、lest / for fear that（以免，从句用 should + 动词原形）、in case（以防）。\n\n**so…that 与 such…that**\n\n都表示“如此……以致……”，区别在中间放什么：\n- **so + 形容词 / 副词 + that**\n- **so + 形容词 + a / an + 单数名词 + that**\n- **so + many / much / few / little（少）+ 名词 + that**\n- **such + a / an + 形容词 + 单数名词 + that**\n- **such + 形容词 + 复数名词 / 不可数名词 + that**\n\n一句话：so 管形容词和副词，such 管名词；名词前面是 many、much、few、little 这四个表数量的词时用 so。",
+      "examples": [
+        {
+          "en": "The instructions are written in plain language [[so that]] everyone can follow them.",
+          "zh": "说明书是用浅显的语言写的，以便人人都能看懂。",
+          "note": "有情态动词 can，前面没有逗号——表目的。"
+        },
+        {
+          "en": "The bridge was badly damaged, [[so that]] it had to be closed for months.",
+          "zh": "那座桥严重受损，结果不得不关闭数月。",
+          "note": "前面有逗号，说的是已经发生的事——表结果。"
+        },
+        {
+          "en": "It was [[such a complex issue that]] no single theory could explain it.",
+          "zh": "这个问题如此复杂，以至于没有哪一种理论能够单独解释它。",
+          "note": "也可以说 so complex an issue that。"
+        }
+      ]
+    },
+    {
+      "heading": "一词多义：as 与 while",
+      "body": "as 和 while 是阅读里最容易看错的两个连词，因为它们各有好几个意思。判断的依据是上下文的逻辑和句子的结构。\n\n**while 的三个意思**\n- **当……时**：从句的动词是持续性的\n- **虽然**：while 在句首，前后两句意思有转折\n- **而**：while 在两个分句中间，前后两句结构对称、内容对比\n\n**as 的意思更多**，见下表。",
+      "table": {
+        "head": ["as 的含义", "例子", "识别线索"],
+        "rows": [
+          ["当……时；一边……一边", "She took notes as she listened.", "两个动作同时进行"],
+          ["随着", "As the population ages, health costs rise.", "从句里有表示变化的动词"],
+          ["因为，由于", "As the data were incomplete, the report was delayed.", "多在句首，说明已知的原因"],
+          ["按照；像……一样", "Leave the settings as they are.", "表方式，常在主句后面"],
+          ["尽管", "Strange as it may seem, the plan worked.", "形容词、副词或名词提到了 as 前面"],
+          ["和……一样", "The task is not as easy as it looks.", "as…as 比较结构"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[While]] the new system saves time, it raises serious concerns about privacy.",
+          "zh": "虽然新系统节省时间，但它引发了对隐私的严重担忧。",
+          "note": "while 在句首，前后转折——“虽然”。"
+        },
+        {
+          "en": "Urban incomes have doubled over the past decade, [[while]] rural incomes have barely changed.",
+          "zh": "过去十年城市收入翻了一番，而农村收入几乎没有变化。",
+          "note": "while 在句中，两边对比——“而”。"
+        },
+        {
+          "en": "[[As]] cities expand, wildlife loses more and more of its natural habitat.",
+          "zh": "随着城市扩张，野生动物失去了越来越多的自然栖息地。",
+          "note": "expand 表示变化，as 译成“随着”。"
+        }
+      ]
+    },
+    {
+      "heading": "状语从句的省略",
+      "body": "下面两个条件同时满足时，可以把从句里的“主语 + be”一起省掉：\n- 从句的主语和主句的主语相同（或者从句的主语是 it）\n- 从句的谓语里有 be 动词\n\n省略之后，连词后面直接跟现在分词、过去分词、形容词、介词短语或名词：\n- when / while / once / if / unless / although / as if + **doing**（主动）\n- when / if / once / unless / although + **done**（被动）\n- if necessary、if possible、when in doubt、though tired\n\n选 doing 还是 done，看主句主语和这个动词的关系：主语自己做这个动作用 doing，主语是动作的承受者用 done。\n\n阅读时反过来做：看到“连词 + 分词”，就把主句的主语和 be 补回去。",
+      "examples": [
+        {
+          "en": "[[When asked]] about their career plans, most students gave vague answers.",
+          "zh": "被问到职业规划时，大多数学生的回答含糊不清。",
+          "note": "= When they were asked…。学生是“被问”，用过去分词。"
+        },
+        {
+          "en": "[[While waiting]] for test results, patients often experience intense anxiety.",
+          "zh": "在等待检查结果期间，患者常常感到极度焦虑。",
+          "note": "= While they are waiting…。患者主动“等”，用现在分词。"
+        },
+        {
+          "en": "The figures should be checked again [[if necessary]].",
+          "zh": "如有必要，这些数字应当再核对一遍。",
+          "note": "= if it is necessary。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "时间和条件状语从句不用将来时：主句用将来时，从句用一般现在时（主将从现）。",
+    "although / though 不和 but 连用，because 不和 so 连用——中文成对出现的关联词，英文只留一个。",
+    "no sooner 配 than，hardly / scarcely 配 when，主句用过去完成时；否定词放在句首时主句要倒装。",
+    "so 修饰形容词和副词，such 修饰名词；名词前面有 many、much、few、little 时用 so。",
+    "状语从句省略的前提是主从句主语一致。主动用 doing，被动用 done——四六级语法题和改错的常客。",
+    "阅读遇到 while、as、since 别只想一个意思：while 在句首多是“虽然”，在句中多是“而”；since 后面的句子与时间无关时是“既然”。"
+  ],
+  "quiz": [
+    {
+      "q": "The construction work will not begin until the funding ______.",
+      "options": ["will arrive", "arrives", "arrived", "would arrive"],
+      "answer": 1,
+      "explain": "until 引导时间状语从句，主句是将来时，从句用一般现在时表示将来（主将从现），不能用 will arrive。arrived 和 would arrive 与主句的将来时不呼应。"
+    },
+    {
+      "q": "It was ______ that the opening ceremony had to be put off.",
+      "options": ["such a bad weather", "so bad weather", "so bad a weather", "such bad weather"],
+      "answer": 3,
+      "explain": "weather 是不可数名词，前面不能加 a，排除 A 和 C。“形容词 + 不可数名词”前面用 such，不用 so——so 后面只能直接跟形容词、副词，或者 many / much / few / little + 名词。"
+    },
+    {
+      "q": "______ the evidence is not yet conclusive, most scientists accept the theory.",
+      "options": ["Although", "Since", "Unless", "As if"],
+      "answer": 0,
+      "explain": "“证据尚不确凿”与“多数科学家接受该理论”之间是让步关系，用 Although。Since 表原因、Unless 表条件，逻辑都不通；As if 表方式，放在这里讲不通。"
+    },
+    {
+      "q": "When ______ about the cause of the accident, the driver remained silent.",
+      "options": ["asking", "to ask", "asked", "having asked"],
+      "answer": 2,
+      "explain": "这是状语从句的省略，补全是 When he was asked…。主句主语 the driver 是“被问”的人，用过去分词 asked。asking 和 having asked 都表示司机主动去问别人，与句意不符；when 后面不接不定式。"
+    },
+    {
+      "q": "下面哪句话里的 while 表示“虽然”？",
+      "options": [
+        "While I was waiting for the bus, it began to rain.",
+        "While the method is simple, it is not always reliable.",
+        "He likes coffee, while his wife prefers tea.",
+        "Please keep quiet while others are studying."
+      ],
+      "answer": 1,
+      "explain": "B 中 while 在句首，“方法简单”与“并不总是可靠”之间有转折，意思是“虽然”。A、D 中从句是持续的动作，while 表示“当……时”；C 中 while 在两个对称的分句之间，表示对比“而”。"
+    }
+  ]
+}

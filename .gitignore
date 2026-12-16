@@ -1,0 +1,5 @@
+# 构建时的中间文件和下载缓存，网页不需要；按 README 可重新生成
+tools/cache/
+data/dict.tsv
+__pycache__/
+.claude/settings.local.json

@@ -1,0 +1,274 @@
+{
+  "id": "nouns-articles",
+  "title": "名词、冠词与限定词",
+  "group": "词法",
+  "level": "基础",
+  "summary": "名词可不可数、前面用什么冠词和限定词、谓语用单数还是复数——中文里没有这套规则，所以它是改错和写作里丢分最多的地方。",
+  "sections": [
+    {
+      "heading": "可数与不可数：先分清这一条",
+      "body": "英语名词分**可数**和**不可数**两类，这决定了三件事：能不能加 a / an，能不能变复数，谓语用单数还是复数。\n- 可数名词的单数**不能光着出现**，前面必须有冠词或其他限定词：a book、the book、my book，不能只写 book。\n- 不可数名词没有复数形式，不能加 a / an，作主语时谓语用单数。要表示数量，用“量词 + of”：a piece of advice、two items of equipment。\n\n麻烦在于，有些东西在中文里明明“可以数”，对应的英语名词却不可数。下表这些是考试反复考的。其中 knowledge 虽然不可数，但有 a good knowledge of（对……很了解）这个固定说法。",
+      "table": {
+        "head": ["类别", "常考的不可数名词"],
+        "rows": [
+          ["信息、知识类", "information, advice, news, knowledge, evidence, research, feedback, progress"],
+          ["总称类", "equipment, furniture, luggage, baggage, clothing, jewelry, machinery, scenery, traffic, software, homework"],
+          ["抽象概念类", "fun, luck, damage, pollution, health, wealth, behavior, permission, weather"],
+          ["物质材料类", "water, air, paper, glass, wood, iron, money, cash"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The report offers practical [[advice]] on how to save energy at home.",
+          "zh": "这份报告就如何在家中节能提供了实用的建议。",
+          "note": "advice 不可数，不能说 an advice 或 advices。“一条建议”是 a piece of advice。"
+        },
+        {
+          "en": "Much of the [[equipment]] in the laboratory [[is]] out of date.",
+          "zh": "实验室里的许多设备都过时了。",
+          "note": "equipment 不可数，用 much 修饰，谓语用单数 is。"
+        },
+        {
+          "en": "There is not enough [[evidence]] to support the claim.",
+          "zh": "没有足够的证据支持这一说法。"
+        }
+      ]
+    },
+    {
+      "heading": "一词两用：可数和不可数意思不同",
+      "body": "不少名词既可数又不可数，但意思不一样。一般规律是：不可数时表示物质或抽象概念，可数时表示具体的一个东西、一次事件或一个种类。\n\n另外，有些名词的复数形式有自己的意思，不能按单数去理解：goods（货物）、customs（海关）、manners（礼貌）、arms（武器）、savings（积蓄）、earnings（收入）、surroundings（环境）、contents（目录；所装的东西）。",
+      "table": {
+        "head": ["单词", "不可数", "可数"],
+        "rows": [
+          ["paper", "纸", "a paper 报纸、论文、试卷"],
+          ["glass", "玻璃", "a glass 玻璃杯；glasses 眼镜"],
+          ["work", "工作", "a work 作品；works 著作、工厂"],
+          ["experience", "经验", "an experience 一次经历"],
+          ["time", "时间", "a time 一段时光；times 次数、时代"],
+          ["room", "空间、余地", "a room 房间"],
+          ["business", "生意、商业", "a business 一家企业"],
+          ["success / failure", "成功 / 失败", "a success / a failure 成功（失败）的人或事"],
+          ["damage", "损害", "damages 赔偿金"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is still [[room]] for improvement in the design.",
+          "zh": "这个设计还有改进的余地。",
+          "note": "room 不可数，意为“空间、余地”。"
+        },
+        {
+          "en": "Studying abroad was [[a valuable experience]] for her.",
+          "zh": "出国留学对她来说是一段宝贵的经历。",
+          "note": "experience 作“经历”讲可数；作“经验”讲不可数：She has rich experience in teaching."
+        },
+        {
+          "en": "The company was ordered to pay [[damages]] to the victims.",
+          "zh": "这家公司被责令向受害者支付赔偿金。",
+          "note": "damages 是“赔偿金”，不是“多处损害”。"
+        }
+      ]
+    },
+    {
+      "heading": "复数：不规则变化与拉丁、希腊复数",
+      "body": "规则变化加 -s 或 -es，这里只列容易错的。学术文章里有一批外来词保留了拉丁语、希腊语的复数形式，阅读时必须认得，否则会把复数当成单数，主谓一致也跟着判断错。\n\n还有三类名词，单复数不能只看词尾：\n- **形式是单数、意思是复数**：people、police、cattle 作主语时，谓语用复数。\n- **以 -s 结尾、实际是单数**：news，以及学科名称 mathematics、physics、economics、politics，谓语用单数。\n- **data 和 media** 本是复数，正式文体中谓语多用复数（The data show…）；现在也常被当作不可数名词，用单数。",
+      "table": {
+        "head": ["类型", "单数 → 复数"],
+        "rows": [
+          ["元音变化", "man → men, woman → women, foot → feet, tooth → teeth, mouse → mice"],
+          ["加 -en / -ren", "child → children, ox → oxen"],
+          ["单复数同形", "sheep, deer, fish, species, series, means, aircraft, Chinese, Japanese"],
+          ["-f / -fe → -ves", "life → lives, knife → knives, leaf → leaves, half → halves, shelf → shelves（但 roofs, beliefs, chiefs）"],
+          ["-o 结尾加 -es", "hero → heroes, potato → potatoes, tomato → tomatoes（但 photos, pianos, radios）"],
+          ["-is → -es（希腊）", "analysis → analyses, basis → bases, crisis → crises, thesis → theses, hypothesis → hypotheses"],
+          ["-on → -a（希腊）", "phenomenon → phenomena, criterion → criteria"],
+          ["-um → -a（拉丁）", "datum → data, medium → media, bacterium → bacteria, curriculum → curricula"],
+          ["-us → -i（拉丁）", "stimulus → stimuli, nucleus → nuclei, fungus → fungi"],
+          ["-ix / -ex → -ices（拉丁）", "index → indices（也作 indexes）, appendix → appendices"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "These [[phenomena]] [[have]] puzzled scientists for decades.",
+          "zh": "这些现象几十年来一直困扰着科学家。",
+          "note": "phenomena 是复数，单数是 phenomenon，所以用 these 和 have。"
+        },
+        {
+          "en": "The [[criteria]] for admission [[vary]] from university to university.",
+          "zh": "录取标准因大学而异。",
+          "note": "criteria 是 criterion 的复数，谓语 vary 不加 s。"
+        },
+        {
+          "en": "The [[police]] [[have]] not yet identified the driver involved in the accident.",
+          "zh": "警方尚未查明肇事司机的身份。",
+          "note": "police 没有复数词尾，但表示的是一群人，谓语用复数。"
+        }
+      ]
+    },
+    {
+      "heading": "所有格：'s 与 of",
+      "body": "表示“……的”有两种形式：\n- **'s 所有格**：多用于有生命的人和动物，也用于时间、距离、国家、城市、机构。如 the government's decision、today's newspaper、China's economy。\n- **of 所有格**：多用于无生命的事物和抽象概念。如 the cover of the book、the cause of the accident。\n\n写法上注意：\n- 以 -s 结尾的复数名词只加撇号：the students' opinions、ten minutes' walk\n- 不规则复数照常加 's：children's books、women's rights\n- 两人共有，只在最后一个名字上加：Tom and Mary's room；各自所有，两个都加：Tom's and Mary's rooms\n- **双重所有格**：a friend of my father's、a book of mine。意思是“若干个当中的一个”，前面用 a、some、this、that 等词。",
+      "examples": [
+        {
+          "en": "[[Today's]] young people face greater pressure than their parents did.",
+          "zh": "如今的年轻人面临的压力比他们的父辈当年更大。",
+          "note": "表示时间的名词可以用 's 所有格。"
+        },
+        {
+          "en": "The campus is [[ten minutes' walk]] from the subway station.",
+          "zh": "校园离地铁站步行十分钟。",
+          "note": "minutes 已经以 s 结尾，只加撇号。也可以说 a ten-minute walk。"
+        },
+        {
+          "en": "A colleague [[of mine]] recommended this book.",
+          "zh": "我的一位同事推荐了这本书。",
+          "note": "双重所有格：of + 名词性物主代词，不说 a colleague of me。"
+        }
+      ]
+    },
+    {
+      "heading": "冠词：a / an、the 与零冠词",
+      "body": "选冠词时问自己一个问题：**对方知道我说的是哪一个吗？**知道，用 the；不知道、第一次提到、任意一个，用 a / an 或者不用冠词。\n\n**a / an**（只用于可数名词单数）\n- 第一次提到，或泛指“某一个、任何一个”\n- 表示“一”或“每”：twice a week、80 kilometers an hour\n- 用 a 还是 an 看**读音**，不看字母：an hour、an honest man、an MBA；a university、a European country、a one-way street\n\n**the**\n- 上文提过、双方都知道，或者被后面的修饰语限定了：the book on the desk、the reason why he left\n- 独一无二的事物：the sun、the earth、the Internet、the environment\n- 最高级、序数词、only、same 之前：the most important、the first、the only way、the same\n- the + 形容词，表示一类人：the poor、the elderly、the young（谓语用复数）\n- 乐器、江河海洋、山脉，以及含有普通名词的国名：play the piano、the Yangtze River、the Pacific、the Alps、the United States\n\n**零冠词**（不用冠词）\n- 复数名词和不可数名词表示泛指：Computers have changed our lives. / Knowledge is power.\n- 三餐、球类、学科、语言、季节、月份、星期：have breakfast、play football、study physics\n- by + 交通工具：by bus、by air\n- 有些固定搭配里，有没有 the 意思不同：go to school（上学）/ go to the school（去那所学校）；in charge of（负责）/ in the charge of（由……负责）；in front of（在……的前面）/ in the front of（在……内部的前部）",
+      "examples": [
+        {
+          "en": "She bought [[a]] laptop last week, but [[the]] laptop broke down within days.",
+          "zh": "她上周买了一台笔记本电脑，可那台电脑没几天就坏了。",
+          "note": "第一次提到用 a，再次提到就成了“双方都知道的那一台”，用 the。"
+        },
+        {
+          "en": "[[The unemployed]] often find it hard to regain their confidence.",
+          "zh": "失业者往往很难重拾信心。",
+          "note": "the + 形容词表示一类人，谓语用复数 find。"
+        },
+        {
+          "en": "[[Education]] plays a key role in reducing poverty.",
+          "zh": "教育在减少贫困方面起着关键作用。",
+          "note": "抽象名词表示泛指，不加冠词。一旦被限定就要加 the：the education of girls in rural areas。"
+        }
+      ]
+    },
+    {
+      "heading": "泛指一类事物的几种说法",
+      "body": "写议论文经常要泛指“某一类东西”。可数名词有三种说法，不可数名词只有一种：\n- **复数名词，不加冠词**（最常用、最稳妥）：Smartphones have changed the way we communicate.\n- **a / an + 单数名词**（任意一个，代表全类）：A smartphone is more than a communication tool.\n- **the + 单数名词**（正式，多指发明、物种、乐器）：The smartphone is one of the most influential inventions of this century.\n- **不可数名词，不加冠词**：Technology is changing rapidly.\n\n写作里最常见的两个冠词错误：\n- 可数名词单数光着用：Student should work hard.（应改为 Students 或 A student）\n- 泛指时多加了 the：The society is developing fast.（泛指社会，应去掉 the）",
+      "examples": [
+        {
+          "en": "[[Robots]] are replacing human workers in many factories.",
+          "zh": "在许多工厂里，机器人正在取代工人。",
+          "note": "复数名词不加冠词，泛指所有机器人。"
+        },
+        {
+          "en": "[[The telephone]] was invented in the nineteenth century.",
+          "zh": "电话发明于十九世纪。",
+          "note": "the + 单数名词指“电话”这一类发明，不是某一部电话。"
+        },
+        {
+          "en": "[[Society]] benefits when more people have access to education.",
+          "zh": "更多的人能接受教育，整个社会都会受益。",
+          "note": "society 泛指“社会”时不加冠词。"
+        }
+      ]
+    },
+    {
+      "heading": "限定词：some / any、each / every、both / either / neither",
+      "body": "限定词放在名词前面，限定它的范围或数量，包括冠词、指示词（this、that）、物主代词（my、their）和各种数量词。冠词、指示词、物主代词三者只能选一个：不能说 the my book、a this problem。\n\n**some / any**\n- some 用于肯定句；any 用于否定句、疑问句、条件句\n- any 用在肯定句里，意思是“任何一个”：Any student can apply.\n- some + 可数名词单数，意思是“某一个”：for some reason\n\n**each / every**\n- each 强调个体，用于两个或两个以上，可以单独作代词：each of them\n- every 强调全体，用于三个或三个以上，不能单独使用：不说 every of them，要说 every one of them\n- 两者后面都接单数名词，谓语用单数\n- every 可以表示间隔：every two weeks、every other day\n\n**both / either / neither**（只用于两者）\n- both 是“两个都”，接复数名词，谓语用复数\n- either 是“两个中的任何一个”，neither 是“两个都不”，接单数名词，谓语用单数\n- 说的是三者或三者以上时，要换成 all、any、none，见下表",
+      "table": {
+        "head": ["范围", "都", "任何一个", "都不"],
+        "rows": [
+          ["两者", "both", "either", "neither"],
+          ["三者及以上", "all", "any", "none"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Neither]] proposal [[was]] accepted by the committee.",
+          "zh": "两项提案委员会都没有接受。",
+          "note": "neither + 单数名词，谓语用单数。一共只有两项提案。"
+        },
+        {
+          "en": "[[Each]] of the three laboratories [[has]] its own safety rules.",
+          "zh": "这三个实验室各有各的安全规定。",
+          "note": "each of + 复数名词作主语，谓语仍用单数。"
+        },
+        {
+          "en": "There are shops on [[either]] side of the street.",
+          "zh": "街道两边都有商店。",
+          "note": "on either side = on both sides，注意 either 后面的 side 是单数。"
+        }
+      ]
+    },
+    {
+      "heading": "数量词：many / much、few / little 及主谓一致",
+      "body": "选数量词，先看名词可数不可数，常用的见下表。\n\n几个要点：\n- **few / little 本身就是否定**，意思是“几乎没有”；**a few / a little** 是肯定，意思是“有一些”。\n- **quite a few** 是“相当多”；**only a few** 是“只有少数几个”。\n- **a number of + 复数名词**（许多……），谓语用复数；**the number of + 复数名词**（……的数量），谓语用单数。\n- **分数、百分数、most、half、the rest + of + 名词**：谓语的单复数看 of 后面的名词。Half of the water is polluted. / Half of the rivers are polluted.\n- **many a + 单数名词**意思是“许多”，谓语却用单数：Many a student has made this mistake.",
+      "table": {
+        "head": ["修饰对象", "多", "一些（肯定）", "几乎没有（否定）"],
+        "rows": [
+          ["可数名词复数", "many, a large number of, quite a few", "a few, several", "few"],
+          ["不可数名词", "much, a great deal of, a large amount of", "a little", "little"],
+          ["两者皆可", "a lot of, lots of, plenty of, a large quantity of", "some", "hardly any"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Few]] people realize how much water is needed to produce a single cup of coffee.",
+          "zh": "很少有人意识到生产一杯咖啡需要多少水。",
+          "note": "few 是否定意思：几乎没有人意识到。"
+        },
+        {
+          "en": "[[A number of]] studies [[have]] confirmed the link between diet and mood.",
+          "zh": "许多研究已经证实了饮食与情绪之间的联系。",
+          "note": "a number of = many，主语是 studies，谓语用复数。"
+        },
+        {
+          "en": "[[The number of]] people working from home [[has]] increased sharply.",
+          "zh": "在家办公的人数急剧增加。",
+          "note": "主语是 the number（数量），谓语用单数。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "advice、information、equipment、furniture、knowledge、evidence、research、progress、news 不可数：不加 a / an，不加 -s，谓语用单数。改错和写作必查。",
+    "a number of + 复数名词，谓语用复数；the number of + 复数名词，谓语用单数——主谓一致题的头号考点。",
+    "phenomena、criteria、bacteria、media、data、analyses、crises、hypotheses 都是复数形式，阅读中别当成单数。",
+    "few / little 表否定，a few / a little 表肯定；few 修饰可数名词，little 修饰不可数名词。完形填空常借上下文的肯定否定来考。",
+    "可数名词单数前必须有限定词；泛指一类事物时，复数名词和不可数名词前不加 the。这是写作里最高发的冠词错误。",
+    "both / either / neither 只用于两者，all / any / none 用于三者及以上；either、neither、each 作主语或修饰主语时，谓语用单数。"
+  ],
+  "quiz": [
+    {
+      "q": "The teacher gave us ______ on how to prepare for the interview.",
+      "options": ["some advices", "an advice", "some advice", "many advice"],
+      "answer": 2,
+      "explain": "advice 是不可数名词，不能加 -s，不能加 an，也不能用修饰可数名词的 many。some 既可修饰可数名词也可修饰不可数名词，some advice 正确。"
+    },
+    {
+      "q": "It takes about ______ hour and a half to get to the airport by ______ subway.",
+      "options": ["a；the", "an；不填", "a；不填", "an；the"],
+      "answer": 1,
+      "explain": "用 a 还是 an 看读音：hour 的 h 不发音，开头是元音，用 an。“by + 交通工具”表示出行方式时不加冠词：by subway、by bus、by air。"
+    },
+    {
+      "q": "He is a quiet man and has ______ friends in the city, so he often feels lonely.",
+      "options": ["few", "a few", "little", "a little"],
+      "answer": 0,
+      "explain": "friends 是可数名词复数，排除 little 和 a little。后半句说他常常感到孤独，说明朋友“几乎没有”，要用表示否定的 few。a few 是“有几个”，与 so he often feels lonely 的因果关系矛盾。"
+    },
+    {
+      "q": "______ of the two solutions is perfect, so we have to look for a third one.",
+      "options": ["Both", "None", "Either", "Neither"],
+      "answer": 3,
+      "explain": "后半句说要找第三个方案，说明前两个都不理想，需要否定词；范围是两者，用 Neither。None 用于三者及以上；Both 作主语谓语要用复数 are，而且意思相反；Either 表示“任何一个都完美”，与后半句矛盾。"
+    },
+    {
+      "q": "下面哪句话的语法是正确的？",
+      "options": [
+        "The criteria for the award is very strict.",
+        "Many a student have complained about the new timetable.",
+        "The rich are not always happier than the poor.",
+        "She has made a great progress in English."
+      ],
+      "answer": 2,
+      "explain": "C 中 the rich、the poor 是“the + 形容词”表示一类人，谓语用复数 are，正确。A 中 criteria 是复数，谓语应为 are；B 中 many a + 单数名词，谓语应用单数 has；D 中 progress 不可数，不能加 a，应为 great progress。"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "emphasis",
+  "title": "强调句与强调手段",
+  "group": "从句与句法",
+  "level": "进阶",
+  "summary": "作者想让你重点看哪里——认出 It is…that… 和其他强调手段，阅读能抓住重点，写作能把观点说得有力。",
+  "sections": [
+    {
+      "heading": "强调句型的构成",
+      "body": "想突出句子里的某个成分，最常用的办法是强调句型（也叫分裂句）：\n\n**It is / was + 被强调的部分 + that / who + 句子的其余部分**\n\n它能强调主语、宾语和状语（时间、地点、原因、方式、目的），但**不能强调谓语动词**。下表用同一句话 The government introduced the tax in 2015 to reduce pollution 来演示。\n\n四条规则：\n- 被强调的是人，用 that 或 who 都行；被强调的是其他任何成分，**一律用 that**——即使强调的是时间或地点，也不用 when、where\n- 原句是现在时或将来时用 It is，原句是过去时用 It was\n- 强调主语时，that 后面的谓语和被强调的主语保持一致：It is the parents who **are** responsible.\n- 强调原因状语从句时只能用 because，不能用 since 或 as",
+      "table": {
+        "head": ["被强调的成分", "强调句"],
+        "rows": [
+          ["主语", "It was the government that introduced the tax in 2015 to reduce pollution."],
+          ["宾语", "It was the tax that the government introduced in 2015 to reduce pollution."],
+          ["时间状语", "It was in 2015 that the government introduced the tax to reduce pollution."],
+          ["目的状语", "It was to reduce pollution that the government introduced the tax in 2015."]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[It is]] curiosity, not intelligence, [[that]] drives most scientific discoveries.",
+          "zh": "推动大多数科学发现的是好奇心，而不是智力。",
+          "note": "强调主语 curiosity；drives 用单数，与 curiosity 一致。"
+        },
+        {
+          "en": "[[It was]] because the soil had been overused [[that]] crop yields began to decline.",
+          "zh": "正是因为土壤被过度使用，作物产量才开始下降。",
+          "note": "强调原因状语从句，because 不能换成 since 或 as。"
+        }
+      ]
+    },
+    {
+      "heading": "怎么判断是不是强调句",
+      "body": "It is…that… 开头的句子不一定都是强调句。检验办法只有一个：\n\n**把 It is / was 和 that 去掉，剩下的部分（必要时调一下语序）还是一个完整、通顺的句子，就是强调句；否则不是。**\n\n最容易混的是 **it 作形式主语、that 引导主语从句**的句型（It is clear that…）。去掉 It is 和 that 之后，clear 没处安放，句子不成立，所以它不是强调句。\n\n另一个陷阱是时间。It was 2015 when…（那是 2015 年，当时……）里的 it 指时间，when 引导的是从句；It was **in** 2015 that… 才是强调句。差别就在那个介词：去掉 It was…that 之后，in 2015 能回到原句当状语，光秃秃的 2015 不能。",
+      "table": {
+        "head": ["句子", "去掉 It is / was…that 之后", "结论"],
+        "rows": [
+          ["It was in the lab that he made the discovery.", "He made the discovery in the lab.（完整）", "强调句"],
+          ["It is clear that he made the discovery in the lab.", "clear he made the discovery in the lab（不成句）", "it 作形式主语 + 主语从句"],
+          ["It was in 2015 that the company was founded.", "The company was founded in 2015.（完整）", "强调句"],
+          ["It was 2015 when the company was founded.", "The company was founded 2015.（缺介词）", "不是强调句，it 指时间"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[It is]] in childhood [[that]] most lifelong habits are formed.",
+          "zh": "大多数伴随终生的习惯正是在童年时期养成的。",
+          "note": "去掉 It is…that：Most lifelong habits are formed in childhood. 句子完整，是强调句。"
+        },
+        {
+          "en": "It is well known that most lifelong habits are formed in childhood.",
+          "zh": "众所周知，大多数伴随终生的习惯是在童年时期养成的。",
+          "note": "去掉 It is…that 之后 well known 无处安放。这是形式主语 it + 主语从句，不是强调句。"
+        }
+      ]
+    },
+    {
+      "heading": "not…until 的强调形式",
+      "body": "not…until…（直到……才……）有三种写法，考试喜欢把它们放在一起考，见下表。\n\n强调句的要点：\n- not 跟着 until 一起搬到 It was 后面：**It was not until…that…**\n- that 后面的句子用**肯定形式、正常语序**——not 已经搬走了，也不需要倒装\n\n最常见的错误是把强调句和倒装句搅在一起，写出 It was not until…that did he… 这样的句子。记住：有 It was…that 就不倒装，倒装就没有 It was…that。",
+      "table": {
+        "head": ["写法", "句子", "要点"],
+        "rows": [
+          ["正常语序", "People did not realize the value of clean air until the smog arrived.", "not 在主句谓语里"],
+          ["强调句", "It was not until the smog arrived that people realized the value of clean air.", "that 后面用肯定式，不倒装"],
+          ["倒装句", "Not until the smog arrived did people realize the value of clean air.", "主句部分倒装，没有 It was 和 that"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[It was not until]] she lived abroad [[that]] she understood how deeply culture shapes behaviour.",
+          "zh": "直到在国外生活之后，她才明白文化对行为的影响有多深。"
+        },
+        {
+          "en": "[[It was not until]] the second round of tests [[that]] the fault was finally located.",
+          "zh": "直到第二轮测试，故障才最终被找到。"
+        }
+      ]
+    },
+    {
+      "heading": "强调句的疑问形式",
+      "body": "**一般疑问句**：把 is / was 提到 it 前面。\n\nIs / Was it + 被强调的部分 + that…?\n\n**特殊疑问句**：被强调的部分就是疑问词，先把它放到句首，后面接 is / was it that，再接**陈述语序**。\n\n疑问词 + is / was it that + 主语 + 谓语…?\n\n**放进名词性从句里**：从句要用陈述语序，所以变成“疑问词 + it is / was that…”。\n\n做题时遇到 what is it that、why was it that 这样一串词觉得多余，就把 is it that 拿掉再读：What makes…? 意思完全一样，只是少了强调的语气。",
+      "examples": [
+        {
+          "en": "[[What is it that]] makes some languages harder to learn than others?",
+          "zh": "究竟是什么使得有些语言比别的语言更难学？",
+          "note": "拿掉 is it that 就是 What makes some languages harder to learn than others?"
+        },
+        {
+          "en": "[[Was it]] the price or the quality [[that]] made customers turn away?",
+          "zh": "让顾客流失的到底是价格还是质量？"
+        },
+        {
+          "en": "Psychologists want to know [[why it is that]] people remember bad news longer than good news.",
+          "zh": "心理学家想知道，究竟为什么人们对坏消息记得比好消息更久。",
+          "note": "在宾语从句里用陈述语序 why it is that，不是 why is it that。"
+        }
+      ]
+    },
+    {
+      "heading": "用 do / does / did 强调谓语",
+      "body": "强调句型不能强调谓语动词。要强调谓语，在动词原形前面加 **do / does / did**，译成“确实”“的确”“务必”。\n\n限制条件：\n- 只用于**肯定句**（陈述句和祈使句）\n- 只有一般现在时（do / does）和一般过去时（did）两种时态\n- 后面的动词一律用原形\n\n阅读里，这种 do 常出现在让步或对比的语境中：作者先承认某件事“确实”存在，接着往往要转折。",
+      "examples": [
+        {
+          "en": "Early education [[does have]] a lasting effect on a child's character.",
+          "zh": "早期教育确实会对孩子的性格产生持久的影响。"
+        },
+        {
+          "en": "The reform [[did reduce]] costs, but it also lowered the quality of service.",
+          "zh": "这项改革的确降低了成本，但也降低了服务质量。",
+          "note": "did reduce 先让一步，重点在 but 后面。"
+        },
+        {
+          "en": "[[Do check]] your sources before you quote any figures.",
+          "zh": "引用任何数据之前，务必核对一下来源。"
+        }
+      ]
+    },
+    {
+      "heading": "what 从句强调：What matters is…",
+      "body": "另一种常见的强调办法，是用 what 从句把要强调的内容“压”到句末（英语的句末是天然的重音位置）：\n\n**What + 从句 + is / was + 被强调的部分**\n\n- What matters / counts is…（重要的是……）\n- What we need is…（我们需要的是……）\n- What surprised researchers was…（令研究者吃惊的是……）\n- What…do / does / did is (to) do…（……所做的是……）——用来强调动作\n\n类似的还有 All (that)…is…（……的只是……）、The only thing…is…。\n\n这种句子在议论文里特别多，常和 not…but… 连用，一否一肯，把作者的观点摆得很清楚。写作时拿来用，比 It is important that… 有力得多。",
+      "examples": [
+        {
+          "en": "[[What matters]] is not how much you read but how well you understand it.",
+          "zh": "重要的不是你读了多少，而是你理解得多透。"
+        },
+        {
+          "en": "[[What the city needs]] is a reliable public transport system, not more parking lots.",
+          "zh": "这座城市需要的是可靠的公共交通系统，而不是更多的停车场。"
+        },
+        {
+          "en": "[[What]] the new law does [[is]] shift the burden of proof onto employers.",
+          "zh": "这部新法律所做的，是把举证责任转移给雇主。",
+          "note": "what…does is + 动词原形，强调的是动作 shift。"
+        }
+      ]
+    },
+    {
+      "heading": "其他强调手段",
+      "body": "除了句型，英语还有不少“小词”可以加重语气。阅读时不必细究语法，认出它们是在加强语气就够了；完形填空和翻译则要求准确理解。",
+      "table": {
+        "head": ["手段", "例子", "含义与用法"],
+        "rows": [
+          ["the very + 名词", "the very idea; at the very beginning", "正是那个；就在。very 在这里是形容词"],
+          ["at all", "no evidence at all", "用在否定句、疑问句、条件句中：根本，丝毫"],
+          ["on earth / in the world", "What on earth happened?", "放在疑问词后面：究竟，到底"],
+          ["反身代词", "The author himself admits it.", "本人，亲自；本身"],
+          ["加强语气的副词", "indeed, simply, really, absolutely, by far", "的确；简直；绝对；by far 用在最高级或比较级前面"],
+          ["倒装", "Never before has the gap been so wide.", "把要强调的成分提到句首"],
+          ["重复", "again and again; for years and years", "用重复表示程度深、时间长"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "This is [[the very]] problem that the committee was set up to solve.",
+          "zh": "这正是成立该委员会所要解决的问题。"
+        },
+        {
+          "en": "The findings offer no support [[at all]] for the earlier theory.",
+          "zh": "这些研究结果丝毫不能支持先前的理论。"
+        },
+        {
+          "en": "Why [[on earth]] would anyone pay so much for a brand name?",
+          "zh": "究竟为什么会有人愿意为一个品牌名花这么多钱？"
+        }
+      ]
+    },
+    {
+      "heading": "阅读和翻译里怎么处理",
+      "body": "作者动用强调手段，是在告诉你“这才是重点”。所以：\n- **阅读**：强调句里被强调的那部分，往往就是题目要问的信息。读到 It is…that…，把 It is 和 that 之间的内容圈出来\n- **含 not…but… 的强调句**（It is not A but B that…）：A 是被否定的常见看法，B 是作者的观点\n- **翻译**：强调句型译成“正是……”“……的是……”；do / does / did 译成“确实”“的确”；not until 的强调译成“直到……才……”\n\n被强调的部分有时很长，that 离 It is 很远。这时先找到 that，再用“去掉 It is…that”的办法确认。",
+      "examples": [
+        {
+          "en": "[[It is]] not the amount of information available but the ability to judge its reliability [[that]] distinguishes a critical reader from a passive one.",
+          "zh": "把批判性读者与被动读者区分开来的，不是能获得多少信息，而是判断信息可靠性的能力。",
+          "note": "被强调的部分是 not A but B，有十几个词。去掉 It is…that：Not the amount…but the ability…distinguishes a critical reader from a passive one. 句子成立，是强调句。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "强调句的连接词只用 that（强调人时也可用 who）。强调时间、地点也不能用 when、where——这是四六级最常见的陷阱。",
+    "判断强调句：去掉 It is / was 和 that，句子仍然完整就是强调句；否则多半是 it 作形式主语。",
+    "It was not until…that… 后面用肯定式、不倒装；Not until… 放在句首才倒装。两种结构不能混用。",
+    "强调句的特殊疑问句是“疑问词 + is / was it that + 陈述语序”；放进宾语从句后变成“疑问词 + it is / was that”。",
+    "强调谓语用 do / does / did + 动词原形，只用于肯定句。did 后面不能再用过去式。",
+    "考研翻译：强调句译成“正是……才……”“……的是……”，被强调的部分通常也是阅读题的考点。"
+  ],
+  "quiz": [
+    {
+      "q": "It was by analysing thousands of medical records ______ the researchers identified the risk factor.",
+      "options": ["how", "which", "that", "when"],
+      "answer": 2,
+      "explain": "去掉 It was 和空格处的词：The researchers identified the risk factor by analysing thousands of medical records. 句子完整，所以是强调句，强调的是方式状语，连接词只能用 that。"
+    },
+    {
+      "q": "It was not until the factory was closed ______ the river became clean again.",
+      "options": ["that", "when", "then", "did"],
+      "answer": 0,
+      "explain": "It was not until…that… 是 not…until 的强调形式，that 后面用肯定式和正常语序。when 是受 until 从句的时间意义干扰；did 用在倒装句 Not until…did the river become… 里，而且后面要跟动词原形。"
+    },
+    {
+      "q": "______ that caused the sudden drop in sales last quarter?",
+      "options": ["What it was", "What was it", "It was what", "Was what it"],
+      "answer": 1,
+      "explain": "强调句的特殊疑问形式是“疑问词 + was it + that…”。What it was 是陈述语序，只能用在从句里（如 I wonder what it was that…）。"
+    },
+    {
+      "q": "下面哪句话是强调句？",
+      "options": [
+        "It is obvious that the plan needs more funding.",
+        "It was midnight when the rescue team arrived.",
+        "It is the lack of funding that has delayed the plan.",
+        "It is a pity that the plan was delayed."
+      ],
+      "answer": 2,
+      "explain": "C 去掉 It is…that 之后是 The lack of funding has delayed the plan，句子完整，强调的是主语。A、D 去掉之后 obvious、a pity 无处安放，是 it 作形式主语；B 的 it 指时间，when 引导时间状语从句。"
+    },
+    {
+      "q": "Although the new traffic rules were widely criticized, they ______ the number of accidents last year.",
+      "options": ["did reduced", "does reduce", "do reduced", "did reduce"],
+      "answer": 3,
+      "explain": "last year 说明是过去的事，强调谓语用“did + 动词原形”。did 后面不能再用过去式 reduced；does 的时态和人称都不对。"
+    }
+  ]
+}

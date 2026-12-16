@@ -1,0 +1,302 @@
+{
+  "id": "discourse-markers",
+  "title": "逻辑连接词：读懂文章的路标",
+  "group": "阅读实战",
+  "level": "核心",
+  "summary": "however、therefore、for example 这些小词是作者留下的路标——跟着它们读，才能抓住文章结构、作者态度和出题点。",
+  "sections": [
+    {
+      "heading": "路标的作用，和四条阅读技巧",
+      "body": "文章不是句子的堆砌。作者用 however、therefore、for example 这类词告诉读者：下一句和上一句是什么关系——拐弯、推出结论、举个例子，还是先退一步再反驳。这些词叫**逻辑连接词**（discourse markers），相当于路上的指示牌。认得路标，生词再多也能跟上作者的思路；不认得，每个句子都看懂了，也可能抓不住文章到底想说什么。\n\n四条技巧，做阅读时随时用：\n- **转折之后是重点。** however、but、yet 后面才是作者真正要说的话；转折前面往往是别人的看法或一般的认识。主旨题、态度题的答案多在转折之后\n- **让步之后必有转折。** 看到 admittedly、it is true that、although、despite，作者只是先承认对方有点道理，后面一定会把话拉回来。拉回来的那一半才是他的立场\n- **举例是为了证明前面的观点。** for example 后面的内容本身不重要，重要的是它前面那句话。题目问“作者举这个例子是想说明什么”，答案在例子之前，偶尔在例子之后的总结句里\n- **因果是出题点。** 细节题和推断题最爱问原因和结果。读到因果词，分清哪边是因、哪边是果",
+      "examples": [
+        {
+          "en": "It is widely assumed that multitasking saves time. [[However]], recent experiments suggest that switching between tasks actually reduces efficiency.",
+          "zh": "人们普遍以为一心多用能节省时间。然而，最近的实验表明，在任务之间来回切换其实会降低效率。",
+          "note": "It is widely assumed 提示前一句是“大家以为”，作者的观点在 However 之后。"
+        },
+        {
+          "en": "[[Admittedly]], electric cars are still expensive to buy, [[but]] their running costs are far lower than those of petrol cars.",
+          "zh": "诚然，电动汽车的购买价格仍然很高，但它们的使用成本远低于汽油车。",
+          "note": "先让步再转折。作者的立场是 but 后面那一半。"
+        }
+      ]
+    },
+    {
+      "heading": "转折与对比",
+      "body": "这两类词都告诉你“方向变了”，但有区别：\n- **转折**：后一句和前一句意思相反或出乎意料，重点在后一句\n- **对比**：把两个对象并排放在一起比较，两边同样重要\n\n容易混的一对：**on the contrary** 用来否定前面的说法，“不是那样，恰恰相反”；**by contrast** 用来比较两个不同的对象，“相比之下”。",
+      "table": {
+        "head": ["词 / 短语", "含义", "位置与用法"],
+        "rows": [
+          ["but / yet", "但是；然而", "并列连词，可以直接连接两个分句；yet 更书面"],
+          ["however", "然而", "连接副词，可放句首、句中（两个逗号之间）或句末"],
+          ["nevertheless / nonetheless", "尽管如此，仍然", "连接副词；前面让步，后面强调结论不变"],
+          ["while / whereas", "而", "从属连词，连接两个分句，对比两种情况"],
+          ["by contrast / in contrast", "相比之下", "多在句首，后加逗号；比较两个不同的对象"],
+          ["on the contrary", "恰恰相反", "否定前一句的说法，给出相反的事实"],
+          ["conversely", "反过来", "引出方向相反的另一种情况"],
+          ["on the other hand", "另一方面", "引出同一个问题的另一面"],
+          ["rather than", "而不是", "连接两个对等的成分，要前者不要后者"],
+          ["instead", "相反；取而代之", "副词，在句首或句末；instead of 后接名词或动名词"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The treatment is costly and time-consuming. [[Nevertheless]], most patients consider it worthwhile.",
+          "zh": "这种疗法费钱又费时。尽管如此，大多数患者认为它是值得的。"
+        },
+        {
+          "en": "Boys tended to work alone; girls, [[by contrast]], preferred to solve the problems in groups.",
+          "zh": "男孩往往独自完成任务；相比之下，女孩更喜欢分组解决问题。",
+          "note": "比较的是两个不同的对象：男孩和女孩。"
+        },
+        {
+          "en": "The drug did not ease the pain. [[On the contrary]], it made the symptoms worse.",
+          "zh": "这种药并没有减轻疼痛。恰恰相反，它使症状加重了。",
+          "note": "前一句是否定句，on the contrary 引出与预期相反的事实。"
+        }
+      ]
+    },
+    {
+      "heading": "因果",
+      "body": "因果关系有三种表达方式，隐蔽程度一个比一个高：\n- **连接词**：therefore、thus、as a result——一眼就能认出来\n- **介词短语**：because of、owing to、due to——后面跟名词，表示原因\n- **动词和动词短语**：lead to、result from、attribute…to——最隐蔽，也最爱考\n\n读到因果动词，马上分清方向。记两句话：\n- 主语是**原因**：cause、lead to、result in、give rise to、contribute to、bring about\n- 主语是**结果**：result from、stem from、arise from、be due to、be attributed to\n\n题目里的选项常常把因果颠倒过来，作为干扰项。",
+      "table": {
+        "head": ["词 / 短语", "含义", "位置与用法"],
+        "rows": [
+          ["therefore / thus / hence", "因此", "连接副词，后接结果；hence 后面可以直接跟名词"],
+          ["consequently / as a result", "结果；因此", "多在句首，后加逗号，后接结果"],
+          ["accordingly", "因此；相应地", "后接根据上述情况而采取的做法"],
+          ["because of / owing to / due to", "由于", "介词短语，后接名词或动名词，表示原因"],
+          ["lead to / result in / give rise to", "导致，引起", "主语是原因，后面是结果"],
+          ["result from / stem from / arise from", "源于，由……引起", "主语是结果，from 后面是原因"],
+          ["attribute A to B", "把 A 归因于 B", "A 是结果，B 是原因；被动式为 A is attributed to B"],
+          ["in that / now that", "因为；既然", "从属连词，后接表示原因的从句"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Many of the errors [[stem from]] poor communication between departments.",
+          "zh": "许多差错源于部门之间沟通不畅。",
+          "note": "主语 errors 是结果，from 后面是原因。"
+        },
+        {
+          "en": "Experts [[attribute]] the rise in obesity [[to]] changes in diet and lifestyle.",
+          "zh": "专家把肥胖率的上升归因于饮食和生活方式的改变。",
+          "note": "attribute 后面先说结果，to 后面是原因。"
+        },
+        {
+          "en": "Rainfall was far below average; [[consequently]], crop yields fell by a third.",
+          "zh": "降雨量远低于平均水平，结果作物产量下降了三分之一。"
+        }
+      ]
+    },
+    {
+      "heading": "让步",
+      "body": "让步就是“先承认，再反驳”。套路是固定的：\n\n**承认 A（次要的，对方的理由）+ 转折 + 强调 B（作者的立场）**\n\n所以读到让步词，心里要有预期：后面会有 but、however、yet、still 之类的词，作者真正想说的在那后面。考研阅读的态度题和主旨题，常把让步部分的内容做成干扰项——它确实是原文说过的话，但不是作者的观点。\n\n语法上要分清三种词性：although、though、while 是连词，后面接句子；despite、in spite of、notwithstanding 是介词，后面接名词；admittedly、granted 是副词，单独放在句首。",
+      "table": {
+        "head": ["词 / 短语", "含义", "位置与用法"],
+        "rows": [
+          ["although / though / even though", "虽然，尽管", "从属连词，后接从句；不能再加 but"],
+          ["while", "虽然", "在句首时常表让步"],
+          ["despite / in spite of", "尽管", "介词，后接名词或动名词；接句子要用 despite the fact that"],
+          ["notwithstanding", "尽管", "很正式；介词，可以放在名词前面，也可以放在名词后面"],
+          ["admittedly", "诚然，不可否认", "句首，承认对方有理，后面常跟 but 或 however"],
+          ["granted (that)", "诚然；就算", "句首，先让一步"],
+          ["it is true that…but…", "的确……但是……", "典型的先让后转"],
+          ["of course / certainly / may…but…", "当然；也许……但是……", "和后面的 but 呼应时表示让步"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Granted]], the new system has its flaws, but it is still far more efficient than the old one.",
+          "zh": "诚然，新系统有缺陷，但它仍然比旧系统高效得多。"
+        },
+        {
+          "en": "[[Despite]] repeated warnings from scientists, little has been done to protect the wetlands.",
+          "zh": "尽管科学家一再发出警告，保护这片湿地的工作却几乎没有开展。",
+          "note": "despite 是介词，后面是名词短语 repeated warnings，不能接句子。"
+        },
+        {
+          "en": "[[It is true that]] online learning offers flexibility, [[but]] it demands a high level of self-discipline.",
+          "zh": "在线学习的确灵活，但它要求学习者有很强的自律能力。"
+        }
+      ]
+    },
+    {
+      "heading": "递进补充、举例说明",
+      "body": "这一组词告诉你“方向没变”，作者还在说同一件事。\n- **递进、补充**：在前面的论据上再加一条，后加的那条往往分量更重。读到这里知道观点没变，可以适当加快速度\n- **举例**：前面是观点，后面是例子。例子读不懂没关系，回头把观点读懂\n- **说明、换言之**：用更简单、更具体的话把前面的意思再说一遍。前一句有生词或者太抽象，答案就在 in other words、that is 后面——猜词义的题常靠它\n\n两个用法细节：such as 后面只接名词，不接完整的句子；for example / for instance 后面接完整的句子，或者作插入语。",
+      "table": {
+        "head": ["类别", "词 / 短语", "含义", "用法提示"],
+        "rows": [
+          ["递进", "moreover / furthermore", "此外，而且", "多在句首，后加逗号；书面语"],
+          ["递进", "in addition", "另外", "in addition to + 名词：除……之外（还有）"],
+          ["递进", "besides", "此外；再说", "较口语；作介词时意为“除……之外（还有）”"],
+          ["递进", "what is more", "更重要的是，而且", "插入语，放在句首"],
+          ["举例", "for instance / for example", "例如", "句首或句中，后面是完整的句子"],
+          ["举例", "such as", "比如，诸如", "后接名词或动名词，用来列举"],
+          ["举例", "a case in point", "一个恰当的例子", "常见说法：A case in point is…；…is a case in point"],
+          ["说明", "namely", "即，也就是", "后面列出前面所指的具体内容"],
+          ["说明", "that is (to say)", "也就是说", "把前面的话说得更具体"],
+          ["说明", "in other words", "换句话说", "用更简单的话重述前文"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Regular exercise strengthens the heart. [[Moreover]], it has been shown to reduce anxiety and improve sleep.",
+          "zh": "经常锻炼能增强心脏功能。此外，研究表明它还能减轻焦虑、改善睡眠。"
+        },
+        {
+          "en": "Some wild animals have adapted remarkably well to city life. Foxes in large cities are [[a case in point]].",
+          "zh": "有些野生动物非常好地适应了城市生活，大城市里的狐狸就是一个恰当的例子。",
+          "note": "例子是为前一句的观点服务的。"
+        },
+        {
+          "en": "The demand for the product is inelastic; [[in other words]], people keep buying it even when the price rises.",
+          "zh": "这种产品的需求缺乏弹性，换句话说，即使涨价，人们还是照样买。",
+          "note": "不认识 inelastic 没关系，in other words 后面就是解释。"
+        }
+      ]
+    },
+    {
+      "heading": "顺序、时间与总结",
+      "body": "**顺序和时间词**帮你理清事情的先后，或者数清作者列了几条理由。细节题问“第二个原因是什么”“某事之后发生了什么”，靠它们定位。\n\n还要留意一点：initially、at first、originally、traditionally、once 这些表示“起初、过去”的词，常常预告后面有转折——“起初……后来却……”，重点在后来。\n\n**总结词**后面是一段或全文的结论。做主旨题、给段落找中心句，直接去找这些词。",
+      "table": {
+        "head": ["类别", "词 / 短语", "含义", "用法提示"],
+        "rows": [
+          ["顺序", "first / to begin with / in the first place", "首先", "列举论点的起点"],
+          ["顺序", "initially / at first / originally", "起初", "常暗示后来情况有变化"],
+          ["顺序", "subsequently / afterwards / later", "随后，后来", "按时间往后推进"],
+          ["顺序", "meanwhile / in the meantime", "与此同时", "两件事同时进行"],
+          ["顺序", "eventually / finally / ultimately", "最终", "eventually 强调经过一段过程之后"],
+          ["总结", "in short / in brief / in a word", "简而言之", "用一句话概括上文"],
+          ["总结", "overall / on the whole", "总的来说", "给出总体评价"],
+          ["总结", "to sum up / in summary", "总之", "多见于段末或文末"],
+          ["总结", "in conclusion", "最后，总之", "引出最终结论"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Initially]], the villagers opposed the project; [[eventually]], however, they came to see its benefits.",
+          "zh": "起初，村民们反对这个项目；但最终，他们还是看到了它的好处。",
+          "note": "initially 预告了后面的转折，重点在 eventually 之后。"
+        },
+        {
+          "en": "The firm launched its app in March. [[Subsequently]], it expanded into three neighbouring markets.",
+          "zh": "这家公司三月份推出了应用程序，随后又把业务扩展到三个邻近的市场。"
+        },
+        {
+          "en": "[[In short]], the evidence does not support the claim that homework improves performance in primary school.",
+          "zh": "简而言之，现有证据并不支持“家庭作业能提高小学生成绩”这一说法。"
+        }
+      ]
+    },
+    {
+      "heading": "强调与态度",
+      "body": "放在句首、用逗号隔开的副词，往往是作者在对后面那句话表态。它们是态度题最直接的线索，分三类：\n- **加强语气**：indeed、in fact、above all\n- **表示确定程度**：obviously（很确定）→ presumably（大概）→ arguably（可以这么说）\n- **表示评价**：surprisingly、unfortunately、fortunately\n\n两个容易理解错的词：\n- **arguably** 不是“有争议地”，而是“可以说，可以认为”。作者其实是赞成这个说法的，只是不把话说死\n- **in fact / actually** 除了加强语气，还常常带有转折意味，用来纠正前文给人的印象",
+      "table": {
+        "head": ["词 / 短语", "含义", "透露的态度"],
+        "rows": [
+          ["indeed", "的确；甚至", "肯定前文，或者把话说得更进一步"],
+          ["in fact / actually", "事实上", "加强语气；也常用来纠正前文的印象"],
+          ["obviously / clearly / undoubtedly", "显然；无疑", "作者十分肯定"],
+          ["surprisingly / remarkably", "令人惊讶的是", "事实与预期不符"],
+          ["unfortunately / regrettably", "不幸的是；遗憾的是", "作者持否定或惋惜的态度"],
+          ["arguably", "可以说", "作者倾向于赞成，但留有余地"],
+          ["presumably / supposedly", "大概；据说", "作者有所保留；supposedly 常含怀疑"],
+          ["apparently / seemingly", "看来；表面上", "实际情况可能并非如此"],
+          ["above all / in particular", "最重要的是；尤其", "标出重点"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Arguably]], the invention of printing did more to spread knowledge than any other single event.",
+          "zh": "可以说，印刷术的发明在传播知识方面所起的作用超过了其他任何单一事件。",
+          "note": "作者赞成这个判断，arguably 只是让语气不那么绝对。"
+        },
+        {
+          "en": "[[Surprisingly]], the group that received no reward performed better than the group that was paid.",
+          "zh": "令人惊讶的是，没有得到奖励的那一组比拿了报酬的那一组表现更好。"
+        },
+        {
+          "en": "The reform was popular with voters. [[In fact]], it did little to improve public services.",
+          "zh": "这项改革很受选民欢迎。但事实上，它对改善公共服务几乎没起什么作用。",
+          "note": "这里的 in fact 带有转折意味，纠正“受欢迎就等于有效”的印象。"
+        }
+      ]
+    },
+    {
+      "heading": "连词与连接副词：写作和改错的易错点",
+      "body": "英语有一条硬规则：**两个完整的句子不能只用一个逗号连起来。**要么用连词，要么用分号或句号。\n\n问题在于，however、therefore 这些词意思上像连词，语法上却只是**副词**，没有连接句子的能力。\n- **并列连词**（and、but、or、so、yet、for）和**从属连词**（because、although、while、whereas、if、unless）：可以连接两个分句\n- **连接副词**（however、therefore、thus、hence、moreover、furthermore、nevertheless、consequently、otherwise、instead、meanwhile）：不能连接两个分句。它们前面要用**句号或分号**，后面通常加逗号；或者前面再加一个 and、but\n- **介词**（despite、in spite of、because of、owing to、due to）：后面只能接名词或动名词，不能接句子\n\n另外，中文“虽然……但是……”“因为……所以……”成对使用，英文里 although 和 but、because 和 so 只能留一个。",
+      "table": {
+        "head": ["类型", "代表词", "能否连接两个句子", "标点"],
+        "rows": [
+          ["并列连词", "and, but, or, so, yet, for", "能", "逗号 + 连词"],
+          ["从属连词", "because, although, while, whereas, unless", "能", "从句在前加逗号，在后一般不加"],
+          ["连接副词", "however, therefore, thus, moreover, nevertheless, consequently", "不能", "前面用句号或分号，后面加逗号"],
+          ["介词", "despite, in spite of, because of, owing to", "不能，后面只接名词或动名词", "短语在句首时后面加逗号"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The plan was expensive[[; however,]] the board approved it.",
+          "zh": "这个计划花费很高，然而董事会还是批准了。",
+          "note": "however 前面用分号（或句号）。写成 The plan was expensive, however the board approved it 是典型的逗号粘连错误。"
+        },
+        {
+          "en": "The plan was expensive, [[but]] the board approved it.",
+          "zh": "这个计划花费很高，但董事会还是批准了。",
+          "note": "but 是连词，前面用逗号即可。"
+        },
+        {
+          "en": "Demand has fallen sharply, [[and therefore]] prices are expected to drop.",
+          "zh": "需求大幅下降，因此预计价格将会下跌。",
+          "note": "therefore 前面加了连词 and，就可以用逗号。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "主旨题和态度题：先圈出 however、but、yet，答案多在转折之后；although、admittedly 后面的让步内容常被做成干扰项。",
+    "“作者举这个例子是为了说明什么”：回到 for example 前面的那句话找答案，不要在例子内部找。",
+    "因果动词要分清方向：lead to、result in、give rise to 后面是结果；result from、stem from 后面是原因；attribute A to B 里 B 是原因。",
+    "写作和改错：however、therefore、thus、moreover 不能用逗号连接两个句子，前面要用分号或句号；although 不和 but 连用。",
+    "despite、in spite of、because of、owing to 后面接名词或动名词，不接句子；要接句子就用 although、because。",
+    "完形填空的逻辑词题：先判断空格前后两句是顺接、转折还是因果，再选词。"
+  ],
+  "quiz": [
+    {
+      "q": "The experiment was carefully designed; ______, the results were disappointing.",
+      "options": ["therefore", "moreover", "nevertheless", "for instance"],
+      "answer": 2,
+      "explain": "“设计周密”和“结果令人失望”之间是转折关系，用 nevertheless（尽管如此）。therefore 表因果，moreover 表递进，for instance 表举例，逻辑都不通。"
+    },
+    {
+      "q": "______ the heavy rain, the outdoor concert went ahead as planned.",
+      "options": ["Although", "However", "Even though", "Despite"],
+      "answer": 3,
+      "explain": "空格后面的 the heavy rain 是名词短语，不是句子，所以要用介词 despite。although 和 even though 是连词，后面必须接“主语 + 谓语”；however 是副词，不能引出名词短语。"
+    },
+    {
+      "q": "下面哪个句子的连接词和标点使用正确？",
+      "options": [
+        "The price rose sharply, however sales did not fall.",
+        "The price rose sharply; however, sales did not fall.",
+        "Although the price rose sharply, but sales did not fall.",
+        "The price rose sharply, therefore sales fell."
+      ],
+      "answer": 1,
+      "explain": "however 和 therefore 是连接副词，不能用逗号连接两个句子，A、D 都是逗号粘连。C 中 although 和 but 重复。B 在 however 前面用分号、后面用逗号，是正确写法。"
+    },
+    {
+      "q": "The shortage of water in the region ______ decades of overuse and poor management.",
+      "options": ["stems from", "results in", "gives rise to", "leads to"],
+      "answer": 0,
+      "explain": "主语“缺水”是结果，“数十年的过度使用和管理不善”是原因，要用“结果 + stem from + 原因”。results in、gives rise to、leads to 都是“原因 + 动词 + 结果”，方向反了。"
+    },
+    {
+      "q": "“Admittedly, standardized tests are an efficient way to compare large numbers of students. But they tell us little about creativity or perseverance.” 作者对标准化考试的主要态度是：",
+      "options": ["完全肯定，认为它高效", "认为它有明显的局限", "没有表明态度", "主张立即废除"],
+      "answer": 1,
+      "explain": "Admittedly 是让步，作者只是先承认考试有“高效”这个优点；But 之后才是他的重点：考试反映不出创造力和毅力，也就是有局限。A 取自让步部分，是典型的干扰项；D 原文没有说到这一步。"
+    }
+  ]
+}

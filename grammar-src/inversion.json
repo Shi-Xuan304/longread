@@ -1,0 +1,218 @@
+{
+  "id": "inversion",
+  "title": "倒装",
+  "group": "从句与句法",
+  "level": "进阶",
+  "summary": "谓语跑到了主语前面——四六级语法的固定考点，考研长难句里“读不顺”的句子有不少是它造成的。",
+  "sections": [
+    {
+      "heading": "什么是倒装：完全倒装与部分倒装",
+      "body": "英语的正常语序是“主语 + 谓语”。把谓语（或谓语的一部分）挪到主语前面，就是**倒装**（inversion）。疑问句是最熟悉的倒装；这一课讲的是陈述句里的倒装。\n\n倒装分两种：\n- **完全倒装**：整个谓语动词都跑到主语前面。Here comes the bus.\n- **部分倒装**：只把助动词、情态动词或 be 提到主语前面，实义动词留在原位。Never have I seen such a thing. 句子里没有助动词时，要借 do / does / did，后面的动词用原形\n\n为什么要倒装？一是语法规定（否定词放在句首就必须倒），二是为了强调句首的内容，三是为了让句子平衡——主语太长，就把它放到后面去。\n\n判断是哪一种很简单：主语前面是**实义动词**，是完全倒装；主语前面是**助动词**，主语后面还跟着实义动词，是部分倒装。",
+      "examples": [
+        {
+          "en": "Among the survivors [[was]] a three-year-old child.",
+          "zh": "幸存者当中有一个三岁的孩子。",
+          "note": "完全倒装。正常语序是 A three-year-old child was among the survivors。"
+        },
+        {
+          "en": "Rarely [[do]] consumers [[read]] the full terms before signing a contract.",
+          "zh": "消费者在签合同之前很少会把全部条款读完。",
+          "note": "部分倒装。否定副词 Rarely 放在句首，借助动词 do，read 用原形。"
+        }
+      ]
+    },
+    {
+      "heading": "完全倒装：地点、方向和表语放在句首",
+      "body": "完全倒装有三种常见情况。共同点是：句首不是主语，而是一个表示位置、方向或状态的成分，谓语多是 be、come、go、lie、stand、sit、exist、remain 这类不及物动词。\n- **here / there / now / then 开头**：Here comes the train. There goes the bell.\n- **地点状语或方向副词开头**：in front of…、at the centre of…、on the wall…、out、in、up、down、away\n- **表语前置**：“形容词 / 分词 / 介词短语 + be + 主语”。主语很长，或者要承接上文时常用：Gone are the days when…；Equally important is…；Present at the meeting were…\n\n三条注意：\n- 主语是**代词**时不倒装：Here it comes，不说 Here comes it\n- 谓语的单复数由**后面的主语**决定\n- 完全倒装的谓语一般用一般现在时或一般过去时，不用进行时",
+      "examples": [
+        {
+          "en": "[[Gone are the days]] when a single skill could guarantee a lifelong job.",
+          "zh": "靠一门技能就能保住一辈子饭碗的日子已经一去不复返了。",
+          "note": "表语 Gone 前置。主语 the days 带着一个很长的定语从句，放在后面句子才平衡。"
+        },
+        {
+          "en": "At the heart of the debate [[lies]] a simple question: who should pay for the damage?",
+          "zh": "这场争论的核心是一个简单的问题：损失应该由谁来承担？",
+          "note": "地点短语放在句首。lies 用单数，因为主语是 a simple question。"
+        },
+        {
+          "en": "More important than the result [[is]] the process through which it was achieved.",
+          "zh": "比结果更重要的是取得结果的过程。",
+          "note": "正常语序：The process through which it was achieved is more important than the result。"
+        }
+      ]
+    },
+    {
+      "heading": "否定词放句首：部分倒装",
+      "body": "这是考试里出现最多的倒装。规则只有一句话：**否定词或含否定意义的短语放在句首，后面的句子用部分倒装**（也就是一般疑问句的语序）。\n\n常见的否定词和短语见下表。几个细节：\n- **not until**：until 后面的词或从句不倒装，倒装的是后面的主句——“主倒从不倒”\n- **not only…but also…**：not only 所在的分句倒装，but also 后面的分句不倒装\n- **no sooner…than / hardly…when**：前半句倒装，并用过去完成时\n- 否定词只是修饰主语时不倒装：Not all students agree. / Hardly anyone noticed the change.",
+      "table": {
+        "head": ["类型", "常见词和短语", "含义"],
+        "rows": [
+          ["否定副词", "never, seldom, rarely, little, hardly, scarcely, barely, nowhere", "从不；很少；几乎不；无处"],
+          ["含 no 的介词短语", "by no means, in no way, at no time, under no circumstances, on no account, in no case", "决不；在任何时候都不；无论如何都不"],
+          ["not 开头的结构", "not until…, not only…, not once, not a single + 名词", "直到……才；不仅；一次也没有"],
+          ["固定搭配", "no sooner…than…, hardly / scarcely…when…", "刚一……就……"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Not until]] the factory closed [[did]] local residents realize how much they had depended on it.",
+          "zh": "直到工厂关闭，当地居民才意识到自己曾经多么依赖它。",
+          "note": "until 从句 the factory closed 不倒装；主句倒装为 did local residents realize。"
+        },
+        {
+          "en": "[[Not only does]] regular reading enlarge a learner's vocabulary, but it also improves the ability to concentrate.",
+          "zh": "经常阅读不仅能扩大学习者的词汇量，还能提高专注力。",
+          "note": "只有 not only 所在的分句倒装。"
+        },
+        {
+          "en": "[[Under no circumstances should]] personal information be shared without the user's consent.",
+          "zh": "在任何情况下，未经用户同意都不得分享其个人信息。"
+        }
+      ]
+    },
+    {
+      "heading": "only + 状语放句首",
+      "body": "only 后面跟**状语**（副词、介词短语或状语从句）并放在句首时，主句用部分倒装。\n- Only + 副词：Only then… / Only recently…\n- Only + 介词短语：Only in this way… / Only by doing… / Only after…\n- Only + 状语从句：Only when… / Only if… / Only after…（从句不倒，主句倒）\n\nonly 修饰的是**主语**时不倒装：Only a few experts understand the problem.",
+      "examples": [
+        {
+          "en": "[[Only by]] reducing emissions [[can]] we slow down global warming.",
+          "zh": "只有减少排放，我们才能减缓全球变暖。"
+        },
+        {
+          "en": "[[Only when]] people feel secure [[are]] they willing to take risks.",
+          "zh": "人只有在感到安全的时候才愿意冒险。",
+          "note": "when 从句用正常语序，主句倒装为 are they willing。"
+        },
+        {
+          "en": "Only a small number of users ever change the default settings.",
+          "zh": "只有少数用户会去更改默认设置。",
+          "note": "only 修饰主语，不倒装。"
+        }
+      ]
+    },
+    {
+      "heading": "so / neither / nor 与 so…that 的倒装",
+      "body": "**“也……”和“也不……”**\n- 前面是肯定句，后面说“某人也一样”：**so + 助动词 + 主语**\n- 前面是否定句，后面说“某人也不”：**neither / nor + 助动词 + 主语**\n\n助动词的时态跟前一句走，单复数看后面的主语。\n\n别和不倒装的“so + 主语 + 助动词”混了，后者是对前一句话的肯定：“确实如此”。前后是**两个不同的主语**才倒装。\n\n**so…that 和 such…that**\n\n把“so + 形容词 / 副词”或者 such 提到句首来强调时，主句也要倒装，that 从句不变：\n- So + 形容词 / 副词 + 助动词或 be + 主语 + that…\n- Such + be + 主语 + that…",
+      "examples": [
+        {
+          "en": "Prices have risen sharply over the past year, and [[so have]] wages.",
+          "zh": "过去一年物价大幅上涨，工资也是如此。"
+        },
+        {
+          "en": "The first experiment did not produce clear results, [[nor did]] the second.",
+          "zh": "第一次实验没有得出明确的结果，第二次也没有。"
+        },
+        {
+          "en": "[[So rapidly has]] the technology developed that the law can hardly keep up with it.",
+          "zh": "这项技术发展得如此之快，法律几乎跟不上它。",
+          "note": "正常语序是 The technology has developed so rapidly that…。"
+        },
+        {
+          "en": "[[Such was]] the force of the storm that hundreds of trees were uprooted.",
+          "zh": "风暴的威力如此之大，数百棵树被连根拔起。"
+        }
+      ]
+    },
+    {
+      "heading": "虚拟条件句省略 if",
+      "body": "虚拟条件句的 if 从句里如果有 **were、had、should**，可以把 if 省掉，把这三个词提到主语前面。这种写法很正式，阅读和翻译里经常遇到。\n- If I were… → **Were** I…；If it were not for… → **Were it not for**…（要不是）\n- If…had done… → **Had**…done…；If it had not been for… → **Had it not been for**…\n- If…should do… → **Should**…do…（万一）\n\n否定句里 not 留在原位，不能缩写后提前：Had he not helped…，不说 Hadn't he helped…\n\n识别方法：句首是 Had / Were / Should，句末却不是问号，后面还跟着一个带 would / could / might 的主句——这就是省略了 if。",
+      "examples": [
+        {
+          "en": "[[Had]] the warning [[been taken]] seriously, the disaster could have been avoided.",
+          "zh": "要是当初认真对待那个警告，这场灾难本来是可以避免的。",
+          "note": "= If the warning had been taken seriously…"
+        },
+        {
+          "en": "[[Were it not for]] government subsidies, many small farms would go out of business.",
+          "zh": "要不是有政府补贴，许多小农场就会倒闭。"
+        },
+        {
+          "en": "[[Should]] any problem arise, please contact the technical staff at once.",
+          "zh": "万一出现任何问题，请立即联系技术人员。",
+          "note": "= If any problem should arise…"
+        }
+      ]
+    },
+    {
+      "heading": "as / though 引导的让步倒装",
+      "body": "as 表示“尽管”时，必须把从句里的表语、状语或动词原形提到 as 前面。though 可以这样用，也可以不倒装；although 不能倒装。\n- **形容词 + as + 主语 + be**：Young as he is…\n- **副词 + as + 主语 + 动词**：Hard as they tried… / Much as I admire…\n- **名词（不带冠词）+ as + 主语 + be**：Child as he is…\n- **动词原形 + as + 主语 + may / might / will**：Try as he might…\n\n这其实不是主谓倒装，只是把一个成分提前了。阅读时看到“形容词 / 副词 + as + 主语 + 谓语，主句”，直接读成 Although…。",
+      "examples": [
+        {
+          "en": "[[Simple as]] the idea sounds, it took decades to put into practice.",
+          "zh": "这个想法听起来虽然简单，付诸实践却花了几十年。",
+          "note": "= Although the idea sounds simple…"
+        },
+        {
+          "en": "[[Much as]] we rely on technology, we should not let it think for us.",
+          "zh": "尽管我们非常依赖技术，却不应该让它替我们思考。"
+        },
+        {
+          "en": "[[Try as]] they might, the researchers could not repeat the result.",
+          "zh": "无论研究人员怎么努力，都无法重复出那个结果。"
+        }
+      ]
+    },
+    {
+      "heading": "阅读里遇到倒装，怎样还原语序",
+      "body": "倒装句读不顺，是因为主语不在你以为的位置上。三步还原：\n- **认出信号**：句首是否定词、only + 状语、so / such、地点短语、形容词或分词，后面紧跟着助动词或 be；或者句首是 Had / Were / Should 而句子不是问句\n- **找到真正的主语**：助动词或 be 后面的那个名词短语\n- **放回原位**：按“主语 + 助动词 + 实义动词 + 其他”重读一遍；省略了 if 的，把 if 补上\n\n翻译时，中文一般不保留倒装，但要把强调的语气译出来：“只有……才……”“直到……才……”“决不……”。",
+      "examples": [
+        {
+          "en": "[[Only after]] the data from all three trials had been compared [[did]] the researchers realize that the drug actually made the symptoms worse.",
+          "zh": "直到把三次试验的数据全部比较之后，研究人员才意识到这种药实际上加重了症状。",
+          "note": "还原：The researchers realized that the drug actually made the symptoms worse only after the data from all three trials had been compared."
+        },
+        {
+          "en": "Hidden beneath these statistics [[is]] a trend that policymakers can no longer afford to ignore.",
+          "zh": "这些统计数字背后隐藏着一个决策者再也不能忽视的趋势。",
+          "note": "还原：A trend that policymakers can no longer afford to ignore is hidden beneath these statistics. 主语太长，所以倒装。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "否定词、only + 状语放在句首用部分倒装；句中没有助动词就补 do / does / did，后面的动词用原形。",
+    "not until 和 only when 引导从句时“主倒从不倒”：倒装的是主句，不是 until / when 后面的从句。",
+    "No sooner had…than…、Hardly had…when…：前半句用过去完成时并倒装，than 和 when 不能互换。",
+    "so do I 是“我也一样”，so I do 是“我确实如此”；前句是否定时用 neither / nor，不用 so。",
+    "考研阅读和翻译：句首出现 Had / Were / Should 且不是问句，立刻补上 if，按虚拟条件句理解。",
+    "完全倒装时谓语的单复数看后面的主语；主语是代词时不倒装。"
+  ],
+  "quiz": [
+    {
+      "q": "Not until the experiment was repeated ______ the error in the original data.",
+      "options": ["the team noticed", "did the team notice", "the team did notice", "noticed the team"],
+      "answer": 1,
+      "explain": "Not until 放在句首，主句要部分倒装：助动词 did 提到主语前面，动词用原形 notice。A、C 没有倒装；D 把实义动词整个提前，是完全倒装的形式，这里不适用。"
+    },
+    {
+      "q": "Only in this way ______ the gap between rich and poor regions.",
+      "options": ["can we narrow", "we can narrow", "we narrow", "narrow we can"],
+      "answer": 0,
+      "explain": "“Only + 介词短语”放在句首，主句部分倒装，情态动词 can 提到主语 we 前面。B、C 没有倒装；D 的语序不成立。"
+    },
+    {
+      "q": "______ the report been published earlier, the public would have been better prepared.",
+      "options": ["If", "Should", "Were", "Had"],
+      "answer": 3,
+      "explain": "主句 would have been 表示对过去的虚拟，从句应为 If the report had been published…；省略 if 后 had 提前，就是 Had the report been published。空格后面是 been published，填 If 则缺少助动词 had；Should 和 Were 后面都不能接 been。"
+    },
+    {
+      "q": "Many developing countries cannot afford the new vaccine, and ______.",
+      "options": [
+        "so can some developed ones",
+        "neither some developed ones can",
+        "neither can some developed ones",
+        "some developed ones can't too"
+      ],
+      "answer": 2,
+      "explain": "前句是否定句，表示“也不”用“neither / nor + 助动词 + 主语”。A 的 so 用于肯定句；B 没有倒装；D 否定句里的“也”要用 either，不用 too。"
+    },
+    {
+      "q": "“Hidden behind the impressive growth figures were serious environmental costs.” 这句话的主语是：",
+      "options": ["the impressive growth figures", "serious environmental costs", "Hidden", "growth"],
+      "answer": 1,
+      "explain": "这是表语前置引起的完全倒装，正常语序是 Serious environmental costs were hidden behind the impressive growth figures. 谓语 were 用复数，也说明主语是 costs；growth figures 只是介词 behind 的宾语。"
+    }
+  ]
+}

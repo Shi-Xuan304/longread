@@ -1,0 +1,238 @@
+{
+  "id": "modal-verbs",
+  "title": "情态动词",
+  "group": "动词",
+  "level": "核心",
+  "summary": "情态动词不讲动作本身，讲的是说话人的态度——“一定”“可能”“本该”之间的差别，正是阅读态度题和完形填空的考点。",
+  "sections": [
+    {
+      "heading": "情态动词的共同规矩",
+      "body": "情态动词（modal verb）本身不表示动作，而是给后面的动词加上说话人的**态度**：能不能、许不许、该不该、有多大可能。\n\n它们在用法上有几条共同的规矩：\n- 后面接**动词原形**：can solve，不说 can solves / can to solve\n- **没有人称和数的变化**：he can，不说 he cans\n- **否定直接加 not**，疑问直接提到主语前：cannot、should not；Can he…?\n- **两个情态动词不能连用**：不说 will can，要说 will be able to；不说 may must，要说 may have to\n\nought to、have to、used to、be able to 这几个带 to 的可以看作“半情态动词”，其中 have to 和 be able to 有人称和时态变化。",
+      "examples": [
+        {
+          "en": "No single country [[can solve]] the problem of climate change alone.",
+          "zh": "没有哪个国家能够独自解决气候变化问题。",
+          "note": "情态动词 + 动词原形。"
+        },
+        {
+          "en": "In the future, robots [[will be able to]] perform most routine tasks.",
+          "zh": "将来，机器人将能够完成大部分常规性工作。",
+          "note": "will 后面不能再接 can，要换成 be able to。"
+        }
+      ]
+    },
+    {
+      "heading": "每个情态动词的核心含义",
+      "body": "多数情态动词有两层意思：一层讲**能力、许可、义务**这类“事理”，一层讲**推测**（后面单独讲）。先看下表掌握核心含义。\n\n几组必须分清的对比：\n- **must 与 have to**：must 是说话人主观认为“必须”；have to 是客观情况迫使“不得不”，而且有时态变化（had to、will have to）\n- **mustn't 与 needn't / don't have to**：mustn't 是“禁止、绝不可以”；needn't 和 don't have to 是“不必”。所以 Must I…? 的否定回答是 No, you needn't / don't have to，不是 mustn't\n- **could 与 was able to**：表示过去“有能力”，两者都行；表示过去某一次“成功做成了”，只能用 was / were able to（= managed to）",
+      "table": {
+        "head": ["情态动词", "核心含义", "例句"],
+        "rows": [
+          ["can / could", "能力；许可；理论上的可能（could 更委婉，或指过去）", "She can read ancient Greek."],
+          ["may / might", "许可（较正式）；可能（might 把握更小）", "You may use a dictionary."],
+          ["must", "必须（主观要求）；一定（推测）", "All visitors must sign in."],
+          ["have to", "不得不（客观需要）", "He had to walk home."],
+          ["should / ought to", "应该（义务、建议）；按理应当（推测）", "You should cite your sources."],
+          ["will / would", "意愿；习惯和倾向（would 指过去的习惯，或表委婉）", "He would read for hours."],
+          ["shall", "征求对方意见（用于 I / we）；法规条文中的“应当”", "Shall we start?"],
+          ["need", "需要（作情态动词时只用于否定句和疑问句）", "You needn't hurry."],
+          ["dare", "敢（作情态动词时多用于否定句和疑问句）", "She dare not ask."]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Visitors [[must not]] touch the exhibits.",
+          "zh": "参观者不得触摸展品。",
+          "note": "must not 表示禁止。"
+        },
+        {
+          "en": "You [[don't have to]] agree with the author, but you should understand his argument.",
+          "zh": "你不必赞同作者，但应该理解他的论证。",
+          "note": "don't have to 是“不必”，和 must not 意思完全不同。"
+        },
+        {
+          "en": "Despite the heavy smoke, the firefighters [[were able to]] rescue everyone inside.",
+          "zh": "尽管浓烟滚滚，消防员还是成功救出了里面的所有人。",
+          "note": "过去某一次成功做到，用 were able to，不用 could。"
+        }
+      ]
+    },
+    {
+      "heading": "need 与 dare：一个词，两种身份",
+      "body": "need 和 dare 既可以当情态动词，也可以当普通的实义动词，两套用法不能混着用。\n\n作**情态动词**时，后接动词原形，没有人称变化，而且基本只出现在否定句和疑问句里。作**实义动词**时，和 want 一样用：有第三人称单数，后接 to do，否定和疑问要借助 do / does / did。\n\n最常见的错误是把两套混起来，写出 He needs not go 或 He doesn't need go 这样的句子。",
+      "table": {
+        "head": ["", "情态动词用法", "实义动词用法"],
+        "rows": [
+          ["need 肯定", "（一般不用）", "He needs to rest."],
+          ["need 否定", "He needn't come.", "He doesn't need to come."],
+          ["need 疑问", "Need he come?", "Does he need to come?"],
+          ["dare 否定", "He dare not speak.", "He doesn't dare (to) speak."],
+          ["dare 固定说法", "How dare you…?（你竟敢……）", "dare to do sth"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "You [[needn't memorize]] every word; grasping the main idea is enough.",
+          "zh": "你不必记住每个单词，抓住大意就够了。",
+          "note": "情态动词 need 的否定：needn't + 动词原形。"
+        },
+        {
+          "en": "Few employees [[dare to question]] the manager's decisions.",
+          "zh": "很少有员工敢质疑经理的决定。",
+          "note": "肯定句里 dare 一般作实义动词，后接 to do。"
+        }
+      ]
+    },
+    {
+      "heading": "表推测：把握有多大",
+      "body": "情态动词的第二层意思是**推测**：说话人对一件事是否属实有多大把握。按把握从大到小排：\n\n**must（一定）→ should / ought to（按理应该）→ may（可能）→ might / could（也许）→ can't / couldn't（不可能）**\n\n三条规则：\n- **must 表推测只用于肯定句**。否定的推测“不可能”用 can't，不用 mustn't（mustn't 是“禁止”）\n- **can 表推测多用于否定句和疑问句**：Can it be true? / It can't be true.\n- **may not 是“可能不”，can't 是“不可能”**，把握程度差得很远\n\n推测现在的状态用“情态动词 + be”，推测正在进行的动作用“情态动词 + be doing”，推测过去的事用“情态动词 + have done”（见下一节）。",
+      "table": {
+        "head": ["情态动词", "把握程度", "中文语气"],
+        "rows": [
+          ["must", "几乎肯定", "一定、准是"],
+          ["should / ought to", "比较有把握", "按理应该、想必"],
+          ["may", "一半一半", "可能"],
+          ["might / could", "把握较小", "也许、说不定"],
+          ["may not / might not", "可能不是", "可能不、未必"],
+          ["can't / couldn't", "几乎肯定不是", "不可能"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "With so much supporting evidence, the theory [[must be]] correct.",
+          "zh": "有这么多证据支持，这个理论一定是正确的。",
+          "note": "must be 表示很有把握的肯定推测。"
+        },
+        {
+          "en": "These results [[may not]] apply to older adults.",
+          "zh": "这些结果未必适用于老年人。",
+          "note": "may not 是“可能不”，不是“不可以”。"
+        },
+        {
+          "en": "He [[can't be]] in the office; I saw him leave an hour ago.",
+          "zh": "他不可能在办公室，我一小时前看见他走了。",
+          "note": "否定推测用 can't，不用 mustn't。"
+        }
+      ]
+    },
+    {
+      "heading": "“情态动词 + have done”全家族",
+      "body": "这是情态动词里考得最多的一块。结构都是 **情态动词 + have + 过去分词**，说的都是**过去**的事，但分成两类：\n\n**第一类：对过去的推测**——事情到底发生没有，说话人并不确定。must have done、can't have done、may / might have done 属于这一类。\n\n**第二类：与过去的事实相反**——事情的真相说话人很清楚，他是在表达责备、后悔或遗憾。should have done、needn't have done、could have done 属于这一类，带有虚拟语气的味道。\n\n解题时先判断：说话人是“不确定、在猜”，还是“知道真相、在评价”？",
+      "table": {
+        "head": ["结构", "含义", "例句"],
+        "rows": [
+          ["must have done", "过去一定做了", "He must have missed the train."],
+          ["can't / couldn't have done", "过去不可能做了", "She can't have said that."],
+          ["may / might have done", "过去可能做了", "They may have lost their way."],
+          ["should / ought to have done", "本该做却没做", "I should have checked the figures."],
+          ["shouldn't have done", "本不该做却做了", "He shouldn't have signed it."],
+          ["needn't have done", "本不必做却做了", "You needn't have come so early."],
+          ["could have done", "本来能做却没做（也可表示“过去可能做了”）", "You could have asked for help."]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The ground is wet; it [[must have rained]] during the night.",
+          "zh": "地面是湿的，夜里一定下过雨。",
+          "note": "根据眼前的迹象推断过去。"
+        },
+        {
+          "en": "The company [[should have tested]] the product more thoroughly before releasing it.",
+          "zh": "这家公司本该在产品发布前做更充分的测试。",
+          "note": "实际上没有充分测试，含责备之意。"
+        },
+        {
+          "en": "You [[needn't have printed]] the report; an electronic copy would have been enough.",
+          "zh": "你其实不必把报告打印出来，电子版就够了。",
+          "note": "实际上已经打印了，只是没必要。"
+        }
+      ]
+    },
+    {
+      "heading": "would rather、had better、used to 及其他",
+      "body": "几个带有情态意味的固定结构，后面都接**动词原形**：\n- **would rather do (than do)**：宁愿做（而不愿做）。否定是 would rather not do。后面如果接从句，从句要用虚拟语气：would rather sb did（指现在、将来）/ had done（指过去）\n- **had better do**：最好做。否定是 had better not do。这里的 had 不表示过去\n- **used to do**：过去常常做（现在不这样了）\n- **may / might as well do**：不妨做\n- **cannot … too …**：再……也不为过。cannot be too careful = 越小心越好\n- **cannot help doing / cannot but do**：忍不住做 / 不得不做\n\n**used to 有三个“长得像”的结构**，要分清：\n- used to do：过去常常\n- be / get used to doing：习惯于（to 是介词，后接名词或动名词）\n- be used to do：被用来做（use 的被动）",
+      "examples": [
+        {
+          "en": "Many young people [[would rather rent]] a flat than take on a heavy mortgage.",
+          "zh": "许多年轻人宁愿租房，也不愿背上沉重的房贷。",
+          "note": "would rather do A than do B，两个动词都用原形。"
+        },
+        {
+          "en": "People [[used to rely]] on newspapers for news; now they [[are used to getting]] it from their phones.",
+          "zh": "人们过去靠报纸获取新闻，如今已习惯于从手机上看新闻。",
+          "note": "前一个是“过去常常”，后一个是“习惯于”，后面接动名词。"
+        },
+        {
+          "en": "We [[cannot be too careful]] when handling personal data.",
+          "zh": "处理个人数据时，我们再小心也不为过。",
+          "note": "cannot … too … 不是“不能太……”，而是“越……越好”。"
+        }
+      ]
+    },
+    {
+      "heading": "学术文章里的谨慎语气：may、might、could",
+      "body": "严谨的作者很少把话说死。研究结果只是“可能说明”，而不是“证明”；某个因素“可能导致”某种结果，而不是“必然导致”。这种有意留有余地的写法叫**模糊限制**（hedging），最常用的工具就是 may、might、could、can、would，以及 seem、appear、tend to、be likely to、suggest。\n\n这对做阅读题非常重要：\n- **态度题**：作者满篇用 may、might、could，说明他的态度是谨慎的、有保留的，而不是 certain 或 confident\n- **细节题和推断题**：原文说 may cause，选项说 will certainly cause、always causes 或 is the cause of，这就是“把可能说成必然”，是典型的错误选项\n- **写作**：自己下结论时也用 may、tend to 留点余地，比满篇 must、all、always 更像成熟的议论文",
+      "examples": [
+        {
+          "en": "These findings [[may suggest]] a link between sleep and memory, but further research is needed.",
+          "zh": "这些发现可能表明睡眠与记忆之间存在联系，但还需要进一步研究。",
+          "note": "may 加 suggest，双重谨慎。作者并没有说“证明了”。"
+        },
+        {
+          "en": "Excessive screen time [[could affect]] children's ability to concentrate.",
+          "zh": "过长的屏幕使用时间可能会影响儿童集中注意力的能力。",
+          "note": "could 表示“有可能”，不是“能够”。"
+        },
+        {
+          "en": "A higher minimum wage [[might not]] benefit all low-income workers.",
+          "zh": "提高最低工资未必能让所有低收入劳动者受益。",
+          "note": "might not 是“未必”，不能理解成“一定不会”。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "must 表推测只用于肯定句，否定推测用 can't：“过去不可能做了”是 can't have done，不是 mustn't have done。",
+    "should have done（该做没做）、needn't have done（做了但没必要）、must have done（一定做了）、could have done（能做没做）是完形和翻译的高频考点，先判断是“猜测”还是“责备、遗憾”。",
+    "mustn't 是“禁止”，needn't / don't have to 才是“不必”；Must I…? 的否定回答用 needn't。",
+    "used to do、be used to doing、be used to do 三者意思不同，常在改错和完形里混考。",
+    "考研阅读：原文用 may / might / could 的地方，选项换成 must、always、all、certainly，是把可能说成必然，一般是错项。",
+    "would rather 后接动词原形；接从句时用虚拟语气（would rather you did / had done）。"
+  ],
+  "quiz": [
+    {
+      "q": "The lights in his office are off and his coat is gone. He ______ home already.",
+      "options": ["must go", "must have gone", "should go", "can't have gone"],
+      "answer": 1,
+      "explain": "灯关了、外套不见了，据此对“已经发生的事”做有把握的推测，用 must have done。must go 是“必须走”，不是对过去的推测；can't have gone 意思正相反。"
+    },
+    {
+      "q": "— Must I hand in the report today? — No, you ______. Tomorrow will be fine.",
+      "options": ["mustn't", "can't", "needn't", "shouldn't"],
+      "answer": 2,
+      "explain": "Must I…? 的否定回答表示“不必”，用 needn't 或 don't have to。mustn't 是“禁止”，与后一句“明天交也行”矛盾。"
+    },
+    {
+      "q": "I ______ so many sandwiches for the picnic; more than half of them were left uneaten.",
+      "options": ["needn't have made", "must have made", "can't have made", "might have made"],
+      "answer": 0,
+      "explain": "后半句说一多半没吃完，可见三明治确实做了，只是没必要做那么多：needn't have done 表示“本不必做却做了”。must have made 和 might have made 是推测，说话人对自己做过的事无须推测；can't have made 与事实矛盾。"
+    },
+    {
+      "q": "She ______ the exam easily, but she spent the whole week playing video games and failed.",
+      "options": ["must have passed", "may pass", "can't have passed", "could have passed"],
+      "answer": 3,
+      "explain": "but 之后说她整周打游戏、结果没及格，可见“轻松通过”是本来能做到却没做到的事，用 could have done。must have passed 是“肯定通过了”，与 failed 矛盾；can't have passed 是“不可能通过”，与 but 的转折不合；may pass 说的是将来。"
+    },
+    {
+      "q": "原文：Regular exercise may reduce the risk of depression. 下面哪一项对这句话的理解最准确？",
+      "options": [
+        "经常锻炼一定能降低患抑郁症的风险。",
+        "经常锻炼有可能降低患抑郁症的风险。",
+        "经常锻炼的人不会得抑郁症。",
+        "经常锻炼本该降低患抑郁症的风险，但实际上没有。"
+      ],
+      "answer": 1,
+      "explain": "may 表示可能性，是作者留有余地的说法，对应“有可能”。A 把 may 换成了“一定”，C 说得更绝对，都是把可能说成必然，是阅读题里典型的错误选项。D 对应的是 should have reduced，原文没有这层意思。"
+    }
+  ]
+}

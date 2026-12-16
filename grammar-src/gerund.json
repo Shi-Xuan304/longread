@@ -1,0 +1,241 @@
+{
+  "id": "gerund",
+  "title": "非谓语动词（二）：动名词",
+  "group": "非谓语动词",
+  "level": "核心",
+  "summary": "动名词就是“当名词用的动词”——哪些动词和短语后面只能跟 doing，尤其是 to 作介词的那一批，是四六级最稳定的考点之一。",
+  "sections": [
+    {
+      "heading": "动名词是什么：把动作当成一件事来说",
+      "body": "动名词（gerund）的形式是 **动词 + ing**，作用是把一个动作“打包”成一件事，当**名词**用。所以名词能待的位置——主语、宾语、表语、介词后面——它都能待。\n\n同时它还保留着动词的本性：后面可以带宾语（reading **novels**）、带状语（reading **carefully**）。\n\n**动名词的气质**：和指向“将来、具体某一次”的不定式相对，动名词多指**抽象的、经常性的、已经发生或正在进行的**动作。比较：\n- I like swimming.（泛指喜欢游泳这项活动）\n- I'd like to swim this afternoon.（具体指今天下午想去游）\n\n动名词的否定是在前面加 not：**not doing**。",
+      "examples": [
+        {
+          "en": "[[Learning a language]] requires patience rather than talent.",
+          "zh": "学习一门语言需要的是耐心，而不是天赋。",
+          "note": "learning 带着自己的宾语 a language，整体作主语。"
+        },
+        {
+          "en": "She apologized for [[not replying]] sooner.",
+          "zh": "她为没有早点回复而道歉。",
+          "note": "否定形式 not doing，放在介词 for 后面作宾语。"
+        }
+      ]
+    },
+    {
+      "heading": "作主语、表语和定语",
+      "body": "**作主语**：表示一件事，谓语动词用**单数**。写作里用动名词短语开头，是替代 If we… / When people… 的简洁写法。有几个固定句型用 it 或 there 开头：\n- It is no use / no good doing：做……没有用\n- It is a waste of time doing：做……是浪费时间\n- There is no point (in) doing：做……毫无意义\n- There is no doing：无法……（There is no denying that… 不可否认……）\n\n**作表语**：说明主语的内容，主语和表语可以对调。One of his duties is training new staff. = Training new staff is one of his duties.\n\n**作定语**：放在名词前，表示这个名词的**用途**。a swimming pool = a pool for swimming；类似的有 a waiting room、a washing machine、reading materials、working conditions、a shopping centre。",
+      "examples": [
+        {
+          "en": "[[Relying]] entirely on imported energy puts a country at risk.",
+          "zh": "完全依赖进口能源会使一个国家面临风险。",
+          "note": "动名词短语作主语，谓语 puts 用单数。"
+        },
+        {
+          "en": "[[It is no use complaining]] about a decision that has already been made.",
+          "zh": "对已经做出的决定抱怨是没有用的。",
+          "note": "it 是形式主语，真正的主语是 complaining…"
+        },
+        {
+          "en": "One of the biggest challenges for new teachers is [[keeping]] students motivated.",
+          "zh": "新教师面临的最大挑战之一，是让学生保持学习动力。",
+          "note": "动名词作表语，说明 challenge 的内容。"
+        }
+      ]
+    },
+    {
+      "heading": "只跟动名词作宾语的动词",
+      "body": "有一批动词后面只能接动名词，不能接不定式。它们大多表示对一件**已经存在或正在做的事**的态度：喜欢它、避开它、停下它、承认它、考虑它。\n\n可以用这几句顺口溜帮助记忆：\n- **喜欢考虑避免错过**：enjoy、consider、avoid、miss\n- **完成练习建议冒险**：finish、practise、suggest、risk\n- **承认否认不介意**：admit、deny、mind\n- **推迟想象忍不住**：delay / postpone、imagine、can't help\n\n另有一些固定搭配也接 doing：\n- have difficulty / trouble / a hard time (in) doing\n- spend time / money (in) doing\n- be busy doing、be worth doing、feel like doing\n- prevent / stop / keep sb from doing\n\n注意 allow、permit、advise、forbid：后面直接接动作时用 doing（allow smoking），有“人”作宾语时用 sb to do（allow sb to smoke）。",
+      "table": {
+        "head": ["意思", "动词"],
+        "rows": [
+          ["喜欢、厌恶、介意", "enjoy, appreciate, dislike, mind, resent, feel like"],
+          ["避免、推迟", "avoid, escape, miss, delay, postpone, put off, resist, can't help"],
+          ["完成、停止、继续", "finish, quit, give up, keep (on)"],
+          ["建议、考虑、想象", "suggest, consider, imagine"],
+          ["承认、否认", "admit, deny"],
+          ["冒险、练习、涉及", "risk, practise, involve"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The minister avoided [[answering]] the question directly.",
+          "zh": "部长回避了对这个问题的正面回答。",
+          "note": "avoid 后面只接动名词。"
+        },
+        {
+          "en": "Running a business involves [[taking]] risks.",
+          "zh": "经营企业就免不了要冒风险。",
+          "note": "involve doing：包含、需要做某事。"
+        },
+        {
+          "en": "Many students have difficulty [[concentrating]] for more than twenty minutes.",
+          "zh": "许多学生很难集中注意力超过二十分钟。",
+          "note": "have difficulty (in) doing，in 常省略。"
+        }
+      ]
+    },
+    {
+      "heading": "介词后面只跟动名词——当心 to",
+      "body": "介词后面如果要接动词，只能用**动名词**：by doing、without doing、instead of doing、before / after doing、on doing（一……就）、be good at doing、be interested in doing、insist on doing、succeed in doing、be capable of doing。\n\n难点在 **to**。to 有两个身份：\n- **不定式符号**：后面接动词原形（want to go）\n- **介词**：后面接名词或动名词（look forward to going）\n\n下表中的短语里，to 都是**介词**，后面必须用 doing。判断方法：这个 to 后面能不能直接放一个名词？能说 look forward to **the trip**，所以这里的 to 是介词。",
+      "table": {
+        "head": ["短语", "意思"],
+        "rows": [
+          ["look forward to", "期待"],
+          ["be / get used to, be accustomed to", "习惯于"],
+          ["contribute to, lead to", "促成；导致"],
+          ["object to, be opposed to", "反对"],
+          ["be devoted to, be dedicated to, be committed to", "致力于"],
+          ["pay attention to", "注意"],
+          ["stick to, adhere to", "坚持"],
+          ["get down to", "开始认真做"],
+          ["be addicted to", "沉迷于"],
+          ["the key to, an approach to, a solution to", "……的关键；……的方法；……的解决办法"],
+          ["in addition to", "除……之外"],
+          ["when it comes to", "说到、谈到"],
+          ["with a view to", "为了"],
+          ["prefer doing to doing", "比起……更喜欢……"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Scientists are looking forward to [[testing]] the theory in space.",
+          "zh": "科学家们期待着在太空中检验这一理论。",
+          "note": "look forward to 的 to 是介词，后面不能接动词原形。"
+        },
+        {
+          "en": "She has devoted her entire career to [[improving]] rural health care.",
+          "zh": "她把整个职业生涯都献给了改善农村医疗的事业。",
+          "note": "devote … to doing，to 是介词。"
+        },
+        {
+          "en": "[[On arriving]] at the scene, the reporters began interviewing witnesses.",
+          "zh": "记者们一到现场，就开始采访目击者。",
+          "note": "on doing 表示“一……就……”。"
+        }
+      ]
+    },
+    {
+      "heading": "接 to do 还是 doing，意思不一样",
+      "body": "有几个动词两种形式都能接，但意思不同。总的规律和前面讲的“气质”一致：**to do 指向还没做的事，doing 指向已经做过或正在做的事**。\n\n另外，like、love、hate、prefer、begin、start、continue 接两种形式意思差别不大；need、want、require 接 doing 时是主动形式表被动（The car needs washing. = needs to be washed）。",
+      "table": {
+        "head": ["动词", "+ to do", "+ doing"],
+        "rows": [
+          ["remember", "记得要去做（还没做）", "记得做过（已经做了）"],
+          ["forget", "忘了要去做（没做）", "忘了做过（已经做了）"],
+          ["regret", "遗憾地（告知、说）", "后悔做了"],
+          ["stop", "停下来去做另一件事", "停止正在做的事"],
+          ["try", "努力、设法做", "试着做做看"],
+          ["mean", "打算做", "意味着"],
+          ["go on", "接着做另一件事", "继续做同一件事"],
+          ["can't help", "不能帮忙做", "忍不住做"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Remember [[to back up]] your files before updating the system.",
+          "zh": "更新系统前，记得备份文件。",
+          "note": "备份还没做，用 to do。"
+        },
+        {
+          "en": "I clearly remember [[locking]] the door when I left.",
+          "zh": "我清楚地记得离开时锁了门。",
+          "note": "锁门已经做过，用 doing。"
+        },
+        {
+          "en": "Missing the deadline would mean [[losing]] the contract.",
+          "zh": "错过截止日期就意味着丢掉这份合同。",
+          "note": "mean doing 是“意味着”；mean to do 是“打算”。"
+        }
+      ]
+    },
+    {
+      "heading": "逻辑主语、被动式和完成式",
+      "body": "**逻辑主语**：动名词的动作如果不是句子主语发出的，要在前面加上**物主代词或名词所有格**，说明是谁做的：his coming、Mary's leaving。\n- 动名词短语作**主语**时，必须用所有格：His arriving late annoyed everyone.\n- 作**宾语**时，口语里也常用宾格：Do you mind me / my opening the window?\n\n**被动式 being done**：动名词的逻辑主语是动作的**承受者**时用被动。“没人喜欢被打断”是 Nobody likes being interrupted。\n\n**完成式 having done**：强调动名词的动作**发生在谓语之前**，常见于 deny、admit、regret、be accused of 之后。被动的完成式是 having been done。",
+      "table": {
+        "head": ["形式", "主动", "被动"],
+        "rows": [
+          ["一般式", "doing", "being done"],
+          ["完成式", "having done", "having been done"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her parents objected to [[her studying]] abroad alone.",
+          "zh": "她父母反对她独自出国留学。",
+          "note": "her 是 studying 的逻辑主语。"
+        },
+        {
+          "en": "No one enjoys [[being treated]] as a number.",
+          "zh": "没有人喜欢被当成一个数字来对待。",
+          "note": "逻辑主语是动作的承受者，用被动式。"
+        },
+        {
+          "en": "The official denied [[having leaked]] the information to the press.",
+          "zh": "这名官员否认曾向媒体泄露信息。",
+          "note": "“泄露”发生在“否认”之前，用完成式。"
+        }
+      ]
+    },
+    {
+      "heading": "动名词还是现在分词？",
+      "body": "动名词和现在分词长得一模一样，都是 -ing 形式，但性质不同：**动名词相当于名词，现在分词相当于形容词或副词**。阅读长句时分清它们，才能找准句子主干。\n\n**在名词前作定语**：\n- 动名词表示**用途**：a sleeping bag = a bag for sleeping（睡袋）\n- 现在分词表示名词**正在做的动作**：a sleeping baby = a baby who is sleeping（熟睡的婴儿）\n\n**在 be 后面**：\n- 动名词作表语，说明主语“是什么”，可以和主语对调：Her job is designing websites.\n- 现在分词构成进行时，说明主语“正在做什么”：She is designing a website.\n\n**在句首**：\n- 后面直接跟谓语动词——动名词作主语\n- 后面有逗号，逗号后是一个完整的句子——现在分词作状语",
+      "examples": [
+        {
+          "en": "[[Walking]] to work saves money and keeps you fit.",
+          "zh": "步行上班既省钱又能保持健康。",
+          "note": "Walking to work 后面直接跟谓语 saves，是动名词作主语。"
+        },
+        {
+          "en": "[[Walking]] to work, she noticed a new bookshop on the corner.",
+          "zh": "步行上班的路上，她注意到街角新开了一家书店。",
+          "note": "逗号后面是完整的句子，Walking to work 是现在分词作时间状语。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "look forward to、be used to、object to、contribute to、be devoted to、pay attention to、lead to 中的 to 是介词，后面接 doing——改错和完形的常客。",
+    "remember / forget / regret / stop / try / mean 接 to do 和接 doing 意思不同：to do 是还没做的事，doing 是做过的事。",
+    "avoid、consider、suggest、deny、risk、involve、mind、postpone、can't help 后面只接 doing，不接 to do。",
+    "动名词（短语）作主语，谓语用单数；写作里用它开头能让句子更紧凑。",
+    "逻辑主语是动作的承受者时用 being done，如 avoid being caught、without being told；need / want / require 后面的 doing 则是主动形式表被动。",
+    "句首的 -ing 短语后面直接跟谓语，是动名词作主语；后面有逗号再接完整的句子，是分词作状语。"
+  ],
+  "quiz": [
+    {
+      "q": "The company is committed to ______ its carbon emissions by half within ten years.",
+      "options": ["cut", "cutting", "be cut", "have cut"],
+      "answer": 1,
+      "explain": "be committed to（致力于）中的 to 是介词，后面接动名词。类似的还有 be devoted to、be dedicated to。"
+    },
+    {
+      "q": "Remember ______ off all the lights when you leave the lab tonight.",
+      "options": ["turning", "having turned", "to turn", "turned"],
+      "answer": 2,
+      "explain": "when you leave the lab tonight 说明关灯是还没做的事，remember to do 表示“记得要去做”。remember doing / having done 是“记得曾经做过”，用在这里说不通。"
+    },
+    {
+      "q": "The suspect denied ______ anywhere near the bank on the night of the robbery.",
+      "options": ["having been", "to be", "to have been", "be"],
+      "answer": 0,
+      "explain": "deny 后面只接动名词，排除两个不定式选项。“在银行附近”发生在“否认”之前，所以用动名词的完成式 having been。"
+    },
+    {
+      "q": "Nobody likes ______ in front of others, so give criticism in private.",
+      "options": ["laughing at", "to laugh at", "being laughed", "being laughed at"],
+      "answer": 3,
+      "explain": "nobody 是 laugh at 的承受者，要用被动式 being done；laugh at 是短语动词，变被动时介词 at 不能丢，所以是 being laughed at。前两项是主动，后面缺宾语。"
+    },
+    {
+      "q": "下面哪句话里的 -ing 形式是动名词？",
+      "options": [
+        "The girl standing by the window is my cousin.",
+        "Hearing the news, she burst into tears.",
+        "Protecting endangered species requires international cooperation.",
+        "The results of the survey are surprising."
+      ],
+      "answer": 2,
+      "explain": "C 中 Protecting endangered species 后面直接跟谓语 requires，是动名词短语作主语。A 是现在分词短语作后置定语（= who is standing），B 是现在分词短语作状语，D 的 surprising 是分词形容词作表语。"
+    }
+  ]
+}

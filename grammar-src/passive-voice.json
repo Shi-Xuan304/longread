@@ -1,0 +1,244 @@
+{
+  "id": "passive-voice",
+  "title": "被动语态",
+  "group": "动词",
+  "level": "核心",
+  "summary": "英语比中文爱用被动，学术文章尤其如此——认得出各种时态的被动形式，知道哪些动词根本没有被动，阅读和翻译都会顺很多。",
+  "sections": [
+    {
+      "heading": "被动语态是什么：be + 过去分词",
+      "body": "主动句的主语是动作的**发出者**：Scientists discovered the virus. 被动句的主语是动作的**承受者**：The virus was discovered (by scientists).\n\n被动语态的构成只有一个公式：**be + 过去分词**。分工很明确：\n- **be** 负责体现时态、人称和单复数（is / was / has been / will be…）\n- **过去分词**负责表达动作本身，始终不变\n- 动作的发出者如果要说出来，用 **by** 引出；多数时候干脆省略\n\n只有**及物动词**（后面能带宾语的动词）才有被动，因为被动句的主语就是原来的宾语。",
+      "examples": [
+        {
+          "en": "The vaccine [[was developed]] by a team of researchers in less than a year.",
+          "zh": "这种疫苗是由一个科研团队在不到一年的时间里研制出来的。",
+          "note": "by 引出动作的发出者。"
+        },
+        {
+          "en": "English [[is used]] as a working language in most international organizations.",
+          "zh": "在大多数国际组织中，英语被用作工作语言。",
+          "note": "是谁在用并不重要，所以没有 by 短语。"
+        }
+      ]
+    },
+    {
+      "heading": "各种时态和情态动词的被动形式",
+      "body": "变被动时，时态体现在 be 上。把主动句的时态“套”到 be 上，后面加过去分词就行。\n\n最容易丢的是两个小词：**进行时被动里的 being**（is being built）和**完成时被动里的 been**（has been built）。阅读时看到 being / been 后面跟着过去分词，就要反应过来这是被动。",
+      "table": {
+        "head": ["时态", "被动形式", "例句"],
+        "rows": [
+          ["一般现在时", "am / is / are done", "The website is updated every week."],
+          ["一般过去时", "was / were done", "The law was passed in 2015."],
+          ["一般将来时", "will be done", "The results will be published soon."],
+          ["现在进行时", "am / is / are being done", "A new bridge is being built."],
+          ["过去进行时", "was / were being done", "The road was being repaired then."],
+          ["现在完成时", "have / has been done", "The problem has been solved."],
+          ["过去完成时", "had been done", "All the tickets had been sold."],
+          ["将来完成时", "will have been done", "The work will have been finished by Friday."],
+          ["情态动词", "can / may / must / should be done", "The rules must be followed."],
+          ["情态动词 + 完成式", "must / should / could have been done", "The file must have been deleted."]
+        ]
+      },
+      "examples": [
+        {
+          "en": "A high-speed railway [[is being built]] between the two cities.",
+          "zh": "两座城市之间正在修建一条高速铁路。",
+          "note": "现在进行时的被动，别漏掉 being。"
+        },
+        {
+          "en": "Many traditional skills [[have been lost]] in the process of modernization.",
+          "zh": "许多传统技艺在现代化进程中失传了。",
+          "note": "现在完成时的被动，别漏掉 been。"
+        },
+        {
+          "en": "Personal data [[should be protected]] by stricter laws.",
+          "zh": "个人数据应当受到更严格的法律保护。",
+          "note": "情态动词的被动：情态动词 + be + 过去分词。"
+        }
+      ]
+    },
+    {
+      "heading": "什么时候用被动",
+      "body": "能用主动说清楚的，一般就用主动。下面几种情况才用被动：\n- **不知道动作是谁做的，或者没必要说**：My bike was stolen.（不知道是谁偷的）\n- **要突出动作的承受者**：把它放到主语的位置上\n- **追求客观的文体**：科技论文、新闻报道、公文里，作者不想让“我”“我们”出现，就用被动。描述实验过程的句子几乎全是被动句\n- **为了上下文衔接**：让前后两句的主语保持一致，读起来更连贯\n\n四六级和考研阅读多选自学术类和新闻类文章，所以被动句非常多。",
+      "examples": [
+        {
+          "en": "The participants [[were divided]] into two groups and [[were asked]] to complete a memory task.",
+          "zh": "参与者被分成两组，并被要求完成一项记忆任务。",
+          "note": "描述实验步骤的典型写法：由谁来分组并不重要。"
+        },
+        {
+          "en": "Over two hundred bird species [[have been recorded]] in the wetland.",
+          "zh": "这片湿地已记录到两百多种鸟类。",
+          "note": "突出的是“鸟类”，记录者无须说明。"
+        },
+        {
+          "en": "The bridge collapsed in 2018. It [[was rebuilt]] two years later.",
+          "zh": "这座桥于 2018 年倒塌，两年后得以重建。",
+          "note": "第二句用被动，让主语继续是“桥”，衔接自然。"
+        }
+      ]
+    },
+    {
+      "heading": "双宾语、宾补和短语动词怎么变被动",
+      "body": "**带双宾语的句子**（give sb sth）有两种变法，通常把“人”提上来作主语：\n- They gave every student a tablet. → Every student was given a tablet.\n- 也可以把“物”提上来，这时“人”前面要补上 to 或 for：A tablet was given to every student.\n\n**带宾语补足语的句子**，把宾语提上来，补足语留在原地不动：\n- They elected her chairperson. → She was elected chairperson.\n- People consider the plan unrealistic. → The plan is considered unrealistic.\n\n**使役动词和感官动词**（make、see、hear、watch、notice）在主动句里后面的不定式不带 to，变成被动后**要把 to 加回来**：\n- They made him wait. → He was made to wait.\n\n**短语动词**是一个整体，变被动时介词或副词**不能丢**：be taken care of、be referred to as、be looked down upon、be dealt with。",
+      "examples": [
+        {
+          "en": "Every participant [[was given]] a questionnaire at the beginning of the study.",
+          "zh": "研究开始时，每位参与者都拿到了一份问卷。",
+          "note": "双宾语句子变被动，“人”作主语，“物”留在动词后面。"
+        },
+        {
+          "en": "The witness [[was seen to leave]] the building shortly before the fire broke out.",
+          "zh": "有人看见这名证人在起火前不久离开了大楼。",
+          "note": "主动句是 Someone saw the witness leave…，变被动后要补上 to。"
+        },
+        {
+          "en": "This phenomenon [[is often referred to as]] the digital divide.",
+          "zh": "这种现象常被称为“数字鸿沟”。",
+          "note": "refer to … as … 变被动，to 和 as 都要保留。"
+        }
+      ]
+    },
+    {
+      "heading": "这些动词没有被动",
+      "body": "被动句的主语是原来的宾语，所以**不能带宾语的动词没有被动**。中文不说“事故被发生了”，英文也一样。但受中文“被”字的影响，下面这些词经常被误用成被动，是改错题的固定考点：\n- **表示“发生、出现”的不及物动词**：happen、occur、take place、break out、arise、appear、disappear、emerge\n- **表示“存在、持续、变化”的不及物动词**：exist、remain、last、rise、fall、die\n- **表示状态或关系的动词和短语**：consist of、belong to、have（拥有）、lack、cost、resemble、suit、fit\n- **系动词**：seem、appear、look、sound、taste、smell、feel、become、prove（结果是）\n\n注意区分意思相近的两对：**consist of**（由……组成）没有被动，而 **be composed of / be made up of** 本身就是被动形式。**rise**（上升）不及物、没有被动，**raise**（提高）及物、有被动。",
+      "examples": [
+        {
+          "en": "A serious accident [[took place]] at the chemical plant last night.",
+          "zh": "昨晚那家化工厂发生了一起严重事故。",
+          "note": "不能说 was taken place 或 was happened。"
+        },
+        {
+          "en": "The committee [[consists of]] twelve members from six countries.",
+          "zh": "委员会由来自六个国家的十二名成员组成。",
+          "note": "也可以说 is composed of / is made up of，但不能说 is consisted of。"
+        },
+        {
+          "en": "Food prices [[have risen]] sharply since the drought began.",
+          "zh": "自旱灾开始以来，食品价格大幅上涨。",
+          "note": "rise 不及物，不说 have been risen。"
+        }
+      ]
+    },
+    {
+      "heading": "主动形式表被动意义，以及 get 被动",
+      "body": "有几种结构，形式上是主动，意思却是被动，不要画蛇添足改成被动：\n- **sell、read、write、wash、cut、open、lock + 副词（well、easily、smoothly）**：说明主语本身的特性。The book sells well.（这本书卖得好）\n- **need / want / require / deserve + doing** = need to be done：The roof needs repairing.\n- **be worth doing**：The film is worth seeing.（不说 worth being seen）\n- **形容词 + to do**：The question is hard to answer.（不说 hard to be answered）\n- **be to blame**：应受责备\n\n另外，口语和非正式文体里常用 **get + 过去分词** 代替 be + 过去分词，强调动作的发生，尤其是突然的、意外的事：get hurt、get caught、get lost、get paid、get promoted、get married。",
+      "examples": [
+        {
+          "en": "Her latest novel [[sells well]] among young readers.",
+          "zh": "她的最新小说在年轻读者中很畅销。",
+          "note": "主动形式表被动意义，不说 is sold well。"
+        },
+        {
+          "en": "These outdated regulations [[need updating]].",
+          "zh": "这些过时的规定需要更新。",
+          "note": "need updating = need to be updated。"
+        },
+        {
+          "en": "Several workers [[got injured]] when the scaffolding collapsed.",
+          "zh": "脚手架倒塌时，有几名工人受了伤。",
+          "note": "get + 过去分词，强调突发事件。"
+        }
+      ]
+    },
+    {
+      "heading": "It is said that… 与 sb is said to do",
+      "body": "想说“据说”“人们认为”，又不想指明是谁说的，英语用 **It + be + 过去分词 + that 从句**，it 是形式主语。这类句型在新闻和学术文章中到处都是，翻译时有固定译法（见下表）。\n\n这个句型还能改写成 **主语 + be + 过去分词 + to do**，把 that 从句的主语提到句首：\n- It is said that he speaks six languages. = He is said to speak six languages.\n\n改写时，不定式的形式取决于从句动作发生的时间：\n- 和 is said 同时：**to do**\n- 正在进行：**to be doing**\n- 发生在 is said 之前：**to have done**（被动则是 to have been done）",
+      "table": {
+        "head": ["句型", "常见译法"],
+        "rows": [
+          ["It is said that…", "据说……"],
+          ["It is reported that…", "据报道……"],
+          ["It is believed / thought that…", "人们认为……"],
+          ["It is estimated that…", "据估计……"],
+          ["It is generally accepted that…", "人们普遍认为……"],
+          ["It is well known that…", "众所周知……"],
+          ["It must be pointed out that…", "必须指出……"],
+          ["It has been proved that…", "已经证明……"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[It is estimated that]] one third of the food produced worldwide is wasted.",
+          "zh": "据估计，全世界生产的粮食有三分之一被浪费掉了。"
+        },
+        {
+          "en": "The drug [[is believed to have]] few side effects.",
+          "zh": "人们认为这种药副作用很小。",
+          "note": "= It is believed that the drug has few side effects."
+        },
+        {
+          "en": "The ancient city [[is thought to have been destroyed]] by an earthquake.",
+          "zh": "人们认为这座古城毁于一场地震。",
+          "note": "“被毁”发生在过去，又是被动，所以用 to have been destroyed。"
+        }
+      ]
+    },
+    {
+      "heading": "阅读和翻译中怎么处理被动句",
+      "body": "英语多用被动，中文少用“被”字。把英文被动句一律译成“被……”，译文会很别扭，考研翻译也会因此丢分。常用的处理办法有四种：\n- **译成主动句**：原主语仍作主语，直接去掉“被”。The problem has been solved. → 问题已经解决了\n- **换一个被动标记**：用“受、遭、由、为……所、得到、加以、予以”代替“被”\n- **译成无主句**：Measures must be taken… → 必须采取措施……\n- **补一个泛指的主语**：“人们”“有人”“大家”。He is regarded as… → 人们把他看作……",
+      "examples": [
+        {
+          "en": "More attention [[must be paid]] to the mental health of teenagers.",
+          "zh": "必须更加关注青少年的心理健康。",
+          "note": "译成无主句，不说“更多的关注必须被给予”。"
+        },
+        {
+          "en": "The theory [[was eventually accepted]] by most physicists.",
+          "zh": "这一理论最终为大多数物理学家所接受。",
+          "note": "用“为……所”代替“被”。"
+        },
+        {
+          "en": "The new policy [[was warmly welcomed]] by small businesses.",
+          "zh": "新政策受到了小企业的热烈欢迎。",
+          "note": "用“受到”代替“被”。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "happen、occur、take place、break out、belong to、consist of 没有被动语态——was happened、is consisted of 是改错题的固定考点。",
+    "make、see、hear 等后面的不定式在主动句里不带 to，变成被动要还原：be made to do、be seen to do。",
+    "need / want / require doing 相当于 need to be done；be worth doing 不用被动形式。",
+    "短语动词变被动不能丢介词或副词：be taken care of、be referred to as、be dealt with。",
+    "It is said / reported / believed that… 可以改写成 sb / sth is said to do；动作已经发生要用 to have done。",
+    "考研翻译里被动句几乎每年都有：优先译成主动句或无主句，少用“被”字。"
+  ],
+  "quiz": [
+    {
+      "q": "A new subway line ______ in the city now, and it is expected to open next year.",
+      "options": ["is building", "is being built", "has built", "builds"],
+      "answer": 1,
+      "explain": "地铁线路是“被修建”的，要用被动；now 表明正在进行，所以用现在进行时的被动 is being built。is building 和 builds 是主动形式，has built 既是主动又缺宾语。"
+    },
+    {
+      "q": "The accident ______ at the crossroads during the morning rush hour yesterday.",
+      "options": ["was happened", "was taken place", "occurred", "was occurred"],
+      "answer": 2,
+      "explain": "happen、take place、occur 都是不及物的，没有被动语态，所以 was happened、was taken place、was occurred 全错，只有主动形式的 occurred 正确。"
+    },
+    {
+      "q": "In those factories, children were made ______ twelve hours a day.",
+      "options": ["to work", "work", "working", "worked"],
+      "answer": 0,
+      "explain": "主动句是 make sb do，不定式不带 to；变成被动 be made to do 时，to 必须还原。work、working、worked 都不符合这个结构。"
+    },
+    {
+      "q": "The ancient temple is said ______ more than a thousand years ago.",
+      "options": ["to build", "to be built", "being built", "to have been built"],
+      "answer": 3,
+      "explain": "sth is said to do 句型中，寺庙是“被建造”的，要用被动；more than a thousand years ago 说明建造发生在 is said 之前，要用完成式。两者合起来就是 to have been built。to be built 没有体现“发生在前”，与过去的时间状语不搭。"
+    },
+    {
+      "q": "下面哪句话是正确的？",
+      "options": [
+        "The class is consisted of thirty students.",
+        "He was seen enter the building at midnight.",
+        "This kind of cloth washes easily.",
+        "The roof needs to repair before winter comes."
+      ],
+      "answer": 2,
+      "explain": "C 中 wash 加副词 easily 说明主语的特性，是主动形式表被动意义，正确。A 的 consist of 没有被动，应改为 consists of。B 的感官动词变被动要还原 to，应为 was seen to enter。D 应改为 needs repairing 或 needs to be repaired。"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "tenses-perfect",
+  "title": "时态（下）：完成时与完成进行时",
+  "group": "动词",
+  "level": "核心",
+  "summary": "现在完成时是中国学生最容易用错的时态，因为中文里没有对应的东西——弄懂它，过去完成时和将来完成时只是换了个参照点。",
+  "sections": [
+    {
+      "heading": "完成时的共同逻辑：站在一个时间点往回看",
+      "body": "上一课讲的一般时和进行时，都是“就事论事”：某个时间发生了什么、正在发生什么。完成时不一样，它总是**站在某个时间点上往回看**，说的是“到这个时间点为止，已经怎么样了”。\n- 站在**现在**往回看：现在完成时 have / has done\n- 站在**过去某一刻**往回看：过去完成时 had done\n- 站在**将来某一刻**往回看：将来完成时 will have done\n\n所以学完成时，每次都要问一句：**参照点在哪儿？** 找到参照点，时态就定了。",
+      "table": {
+        "head": ["时态", "构成", "参照点", "例句"],
+        "rows": [
+          ["现在完成时", "have / has done", "现在", "Prices have doubled since 2010."],
+          ["过去完成时", "had done", "过去某一时刻", "By 2010, prices had doubled."],
+          ["将来完成时", "will have done", "将来某一时刻", "By 2040, prices will have doubled."]
+        ]
+      }
+    },
+    {
+      "heading": "现在完成时的两个核心含义",
+      "body": "现在完成时的名字里有“现在”二字，它说的归根结底是**现在的情况**。有两个核心含义：\n\n**含义一：过去发生的动作，对现在有影响或留下了结果。** 动作本身已经结束，但说话人关心的是“所以现在怎么样”。常和 already、yet、just、ever、never、recently 连用。\n\n**含义二：从过去开始，一直持续到现在。** 动作或状态还没结束，可能还会继续。常和 for + 一段时间、since + 起点、so far、over the past few years 连用。\n\n另外有一对常考的说法：have been to 是“去过（已经回来）”，have gone to 是“去了（还没回来）”。",
+      "examples": [
+        {
+          "en": "Scientists [[have identified]] a gene linked to memory loss.",
+          "zh": "科学家已经发现了一种与记忆衰退有关的基因。",
+          "note": "含义一：发现是过去的事，重点是“现在我们知道这个基因了”。"
+        },
+        {
+          "en": "Online payment [[has changed]] the way people shop.",
+          "zh": "在线支付已经改变了人们的购物方式。",
+          "note": "含义一：强调对现在的影响。"
+        },
+        {
+          "en": "The city [[has suffered]] from water shortages for decades.",
+          "zh": "几十年来，这座城市一直饱受缺水之苦。",
+          "note": "含义二：从过去持续到现在，for decades 表示持续的时长。"
+        }
+      ]
+    },
+    {
+      "heading": "现在完成时 vs 一般过去时",
+      "body": "两种时态说的可能是同一件事，区别在于**说话人把注意力放在哪里**。一般过去时只管过去“那时候”发生了什么；现在完成时管的是“到现在为止”的结果。\n\n由此得出一条硬规则：**具体的过去时间状语不能和现在完成时连用**。句子里一旦出现 yesterday、last week、in 2015、two years ago、just now、when I was a child，就只能用一般过去时。同理，用 when 询问具体时间，也用一般过去时：When did you arrive?（不说 When have you arrived?）",
+      "table": {
+        "head": ["", "一般过去时", "现在完成时"],
+        "rows": [
+          ["关注点", "过去那个时间发生了什么", "到现在为止的结果或状态"],
+          ["与现在的关系", "已经断开", "仍然相连"],
+          ["常见时间状语", "yesterday, last year, in 2015, two days ago, just now", "already, yet, just, ever, never, so far, recently, since, for"],
+          ["例句", "He lost his job last year.", "He has lost his job.（现在还没有工作）"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company [[launched]] its first electric car in 2014.",
+          "zh": "这家公司于 2014 年推出了它的第一款电动汽车。",
+          "note": "in 2014 是具体的过去时间，只能用一般过去时。"
+        },
+        {
+          "en": "The company [[has launched]] five electric models so far.",
+          "zh": "到目前为止，这家公司已经推出了五款电动车型。",
+          "note": "so far 把时间范围延伸到现在，用现在完成时。"
+        }
+      ]
+    },
+    {
+      "heading": "for、since 与“瞬间动词”",
+      "body": "表示“持续到现在”时，for 和 since 最常用：\n- **for + 一段时间**：for three years、for a long time\n- **since + 起点**：since 2010、since last month\n- **since + 从句**：从句用一般过去时，主句用现在完成时\n- **It is / has been + 一段时间 + since + 过去时从句**：自从……已经有多久了\n\n这里有个极易犯的错：**瞬间动词（动作一下子就结束）不能和 for / since 引出的时间段连用**。“他去世三年了”不能说 He has died for three years，因为“死”是一瞬间的事，不可能持续三年。改法是换成表示状态的说法，见下表。",
+      "table": {
+        "head": ["瞬间动词", "换成持续的状态", "例句"],
+        "rows": [
+          ["die", "be dead", "He has been dead for three years."],
+          ["join", "be in / be a member of", "She has been a member of the club since 2020."],
+          ["buy", "have", "I have had this phone for two years."],
+          ["borrow", "keep", "You have kept the book for a month."],
+          ["leave", "be away (from)", "He has been away from home for a week."],
+          ["begin / start", "be on", "The film has been on for ten minutes."],
+          ["come / arrive", "be here / be in", "They have been here since Monday."]
+        ]
+      },
+      "examples": [
+        {
+          "en": "She [[has been]] a member of the research team [[since]] she graduated.",
+          "zh": "她毕业后就一直是这个研究团队的成员。",
+          "note": "不说 has joined … since；since 从句用一般过去时 graduated。"
+        },
+        {
+          "en": "[[It has been]] ten years [[since]] the two countries signed the trade agreement.",
+          "zh": "两国签署贸易协定已经十年了。",
+          "note": "It is / has been + 时间段 + since + 过去时。"
+        }
+      ]
+    },
+    {
+      "heading": "过去完成时：过去的过去",
+      "body": "过去完成时 **had done** 表示：在过去某个时间或某个动作**之前**，就已经发生了的事。它不能凭空使用，句子里或上下文里必须有一个“过去的参照点”。\n\n常见的场合：\n- **by the time / when / before + 一般过去时**，主句用过去完成时\n- **by the end of + 过去时间**：by the end of last year\n- **间接引语和宾语从句**：主句是 said、found、realized 等过去时，从句动作更早\n- **hardly … when … / no sooner … than …**（一……就……）：前半句用过去完成时，后半句用一般过去时\n- **had hoped / intended / planned / expected to do**：表示“本来希望（打算）……”，实际没有实现\n\n注意：如果只是按先后顺序叙述一连串过去的动作，都用一般过去时就行，不需要过去完成时。",
+      "examples": [
+        {
+          "en": "By the time the rescue team arrived, the flood [[had destroyed]] most of the village.",
+          "zh": "救援队赶到时，洪水已经冲毁了大半个村庄。",
+          "note": "“冲毁”发生在“赶到”之前，是“过去的过去”。"
+        },
+        {
+          "en": "The survey showed that nearly half of the respondents [[had never heard]] of the policy.",
+          "zh": "调查显示，近半数受访者从未听说过这项政策。",
+          "note": "showed 是过去，“没听说过”是在那之前的情况。"
+        },
+        {
+          "en": "The team [[had hoped]] to finish the trial by June, but funding ran out.",
+          "zh": "团队本来希望在六月前完成试验，但资金用完了。",
+          "note": "had hoped 表示未能实现的愿望。"
+        }
+      ]
+    },
+    {
+      "heading": "将来完成时与 by the time",
+      "body": "将来完成时 **will have done** 表示：到将来某个时间为止，某事**将已经**完成。标志是 **by + 将来时间**（by 2050、by the end of next month、by then）。\n\nby the time 引导的从句有两种配法，是选择题的常客，见下表。",
+      "table": {
+        "head": ["by the time 从句", "主句", "例句"],
+        "rows": [
+          ["一般过去时", "过去完成时 had done", "By the time he arrived, the lecture had ended."],
+          ["一般现在时（表将来）", "将来完成时 will have done", "By the time he arrives, the lecture will have ended."]
+        ]
+      },
+      "examples": [
+        {
+          "en": "By 2050, the world's population [[will have reached]] nearly ten billion.",
+          "zh": "到 2050 年，世界人口将达到近一百亿。",
+          "note": "by + 将来时间，用将来完成时。"
+        },
+        {
+          "en": "By the time today's children enter the job market, many existing jobs [[will have disappeared]].",
+          "zh": "等到今天的孩子进入就业市场时，许多现有的工作岗位将已经消失。",
+          "note": "从句 enter 是“主将从现”，主句用将来完成时。"
+        }
+      ]
+    },
+    {
+      "heading": "现在完成进行时：一直在做",
+      "body": "现在完成进行时 **have / has been doing** 表示：动作从过去开始，**一直持续到现在，而且很可能还要继续**。它比现在完成时更强调“过程”和“不间断”。\n\n和现在完成时比较：\n- I have read the report. 我读完这份报告了。（强调结果）\n- I have been reading the report. 我一直在读这份报告。（强调过程，未必读完）\n\n两点注意：\n- 状态动词（know、have、be、like、belong）不用进行时，也就不用完成进行时：说 I have known him for years，不说 have been knowing\n- 说明次数或数量时用现在完成时：She has written three papers this year.（不说 has been writing three papers）\n\n把参照点移到过去，就是**过去完成进行时** had been doing：到过去某一时刻为止一直在做。",
+      "examples": [
+        {
+          "en": "Economists [[have been debating]] the causes of the crisis for more than a decade.",
+          "zh": "十多年来，经济学家一直在争论这场危机的成因。",
+          "note": "争论还在继续，强调持续不断。"
+        },
+        {
+          "en": "The patient [[had been waiting]] for six hours before a doctor finally saw him.",
+          "zh": "病人等了六个小时，才终于有医生给他看病。",
+          "note": "过去完成进行时：到“医生看病”那一刻为止一直在等。"
+        }
+      ]
+    },
+    {
+      "heading": "看标志词定时态",
+      "body": "选择题和写作里，时间状语往往直接决定时态。把下面这张表记熟，能解决大部分完成时的题目。\n\n最后两行的句型要单独记：**It / This is the first (second, third…) time that** 后面的从句用现在完成时；主句若是 was，从句用过去完成时。",
+      "table": {
+        "head": ["标志词", "时态"],
+        "rows": [
+          ["so far, up to now, until now, to date", "现在完成时"],
+          ["over / in / during the past (last) + 一段时间，如 over the past decade", "现在完成时"],
+          ["in recent years, recently, lately", "现在完成时"],
+          ["since + 过去时间点 / 过去时从句", "现在完成时（或现在完成进行时）"],
+          ["by the end of last year, by the time + 一般过去时", "过去完成时"],
+          ["by the end of next year, by 2050, by the time + 一般现在时", "将来完成时"],
+          ["It / This is the first time that…", "现在完成时"],
+          ["It / That was the first time that…", "过去完成时"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Over the past decade, the cost of solar power [[has fallen]] dramatically.",
+          "zh": "过去十年间，太阳能发电的成本大幅下降。"
+        },
+        {
+          "en": "This is the first time that the committee [[has rejected]] a proposal from its own chairman.",
+          "zh": "这是该委员会第一次否决自己的主席提出的议案。",
+          "note": "This is the first time that… 后面用现在完成时，不用一般现在时或一般过去时。"
+        },
+        {
+          "en": "By the end of last year, the app [[had attracted]] over fifty million users.",
+          "zh": "截至去年年底，这款应用已吸引了五千多万用户。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "看到 so far、up to now、since、over the past few years、in recent years，谓语用现在完成时；看到 yesterday、in 2015、ago 等具体的过去时间，只能用一般过去时。",
+    "by the end of + 过去时间用过去完成时，by + 将来时间用将来完成时；by the time 后面是过去时配 had done，是现在时配 will have done。",
+    "die、join、buy、borrow、leave、arrive 等瞬间动词不能和 for / since 引出的时间段连用，要改成 be dead、be in、have、keep 等状态表达。",
+    "It is the first time that… 的从句用现在完成时；It was the first time that… 的从句用过去完成时。",
+    "since 引导的从句用一般过去时，主句用现在完成时；写作开头常用 In recent years, … has become … 这个句式。",
+    "had hoped / intended / planned to do 表示“本打算做而没做成”，完形填空常借它考查上下文的转折。"
+  ],
+  "quiz": [
+    {
+      "q": "Over the past two decades, the number of people living in cities ______ dramatically.",
+      "options": ["is increasing", "has increased", "had increased", "will increase"],
+      "answer": 1,
+      "explain": "Over the past two decades（在过去二十年间）把时间范围从过去一直延伸到现在，是现在完成时的标志。had increased 需要一个过去的参照点，句中没有；is increasing 和 will increase 与这个时间状语不搭。"
+    },
+    {
+      "q": "By the time the police arrived, the thieves ______ with the paintings.",
+      "options": ["have disappeared", "would disappear", "had disappeared", "will have disappeared"],
+      "answer": 2,
+      "explain": "by the time 后面是一般过去时 arrived，主句动作“消失”发生在它之前，是“过去的过去”，用过去完成时。have disappeared 和 will have disappeared 的参照点分别是现在和将来，与 arrived 不一致。"
+    },
+    {
+      "q": "By the end of next year, the company ______ more than fifty stores across the country.",
+      "options": ["will have opened", "has opened", "had opened", "opened"],
+      "answer": 0,
+      "explain": "by the end of next year 是“by + 将来时间”，表示到那时为止将已经完成，用将来完成时 will have opened。had opened 要与 by the end of last year 这类过去时间搭配。"
+    },
+    {
+      "q": "This is the first time that the two teams ______ on a joint project.",
+      "options": ["worked", "had worked", "work", "have worked"],
+      "answer": 3,
+      "explain": "This is the first time that… 后面的从句固定用现在完成时。如果主句是 It was the first time，从句才用过去完成时 had worked。"
+    },
+    {
+      "q": "下面哪句话是正确的？",
+      "options": [
+        "He has graduated from college in 2018.",
+        "His grandfather has died for ten years.",
+        "She has worked here since she left university.",
+        "I have known him since five years."
+      ],
+      "answer": 2,
+      "explain": "C 的 since 从句用一般过去时，主句用现在完成时，完全正确。A 中 in 2018 是具体的过去时间，应改为 graduated。B 中 die 是瞬间动词，不能持续十年，应改为 has been dead for ten years 或 died ten years ago。D 中 since 后面要接时间起点，“五年”是时间段，应改为 for five years。"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "tenses-simple-progressive",
+  "title": "时态（上）：一般时与进行时",
+  "group": "动词",
+  "level": "基础",
+  "summary": "每个英文句子都要选时态——先把“时”和“体”分清，一般时与进行时就不必死背。",
+  "sections": [
+    {
+      "heading": "“时”与“体”：时态是两样东西拼出来的",
+      "body": "中文说“我吃饭”“我吃了饭”“我正在吃饭”，动词“吃”本身不变，靠“了”“正在”这些词表示时间。英文不一样：**动词自己要变形**，这就是时态。\n\n所谓“时态”，其实是两样东西的组合：\n- **时**（tense）：动作发生在什么时间——现在、过去、将来、过去将来\n- **体**（aspect）：动作处于什么状态——一般（只陈述事实）、进行（正在做）、完成（已做完，或持续到某时）、完成进行（一直在做）\n\n4 种“时”乘以 4 种“体”，就是常说的 16 种时态。不用怕，考试和阅读里常见的就是下表中没有标“少见”的那十来种。本课讲“一般”和“进行”两列，下一课讲“完成”和“完成进行”两列。\n\n下表以动词 do 为例。",
+      "table": {
+        "head": ["", "一般", "进行", "完成", "完成进行"],
+        "rows": [
+          ["现在", "do / does", "am / is / are doing", "have / has done", "have / has been doing"],
+          ["过去", "did", "was / were doing", "had done", "had been doing"],
+          ["将来", "will do", "will be doing", "will have done", "will have been doing（少见）"],
+          ["过去将来", "would do", "would be doing（少见）", "would have done", "would have been doing（少见）"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company [[develops]] software for hospitals.",
+          "zh": "这家公司为医院开发软件。",
+          "note": "一般现在时：陈述一个长期的事实——这是它的主营业务。"
+        },
+        {
+          "en": "The company [[is developing]] a new app for elderly patients.",
+          "zh": "这家公司正在开发一款面向老年患者的新应用。",
+          "note": "现在进行时：同一个动词，换成“进行体”，说的就是眼下正在做的事。"
+        }
+      ]
+    },
+    {
+      "heading": "一般现在时：习惯、事实、真理",
+      "body": "一般现在时并不是“现在正在做”，而是说**不受时间限制的事**。主语是第三人称单数时，动词要加 -s / -es，这是写作里最常丢分的地方。\n\n它有四个用法：\n- **习惯和经常发生的事**：常和 always、usually、often、sometimes、every day 连用\n- **现在的状态和事实**：The report contains three parts.\n- **客观真理、科学事实**：不管主句是什么时态，讲真理的从句始终用一般现在时\n- **时刻表、日程上已经定好的将来**：The train leaves at 8:30 tomorrow morning.",
+      "examples": [
+        {
+          "en": "Most college students [[spend]] more than three hours a day on their phones.",
+          "zh": "大多数大学生每天花三个多小时看手机。",
+          "note": "经常性的行为。"
+        },
+        {
+          "en": "Our physics teacher told us that light [[travels]] faster than sound.",
+          "zh": "物理老师告诉我们，光比声音传播得快。",
+          "note": "主句 told 是过去时，但从句讲的是客观真理，时态不跟着往后退，仍用一般现在时。"
+        },
+        {
+          "en": "The conference [[opens]] next Monday and [[lasts]] three days.",
+          "zh": "会议下周一开幕，为期三天。",
+          "note": "日程已经排定，用一般现在时表示将来。"
+        }
+      ]
+    },
+    {
+      "heading": "一般过去时：和现在断开的过去",
+      "body": "一般过去时讲**过去某个时间发生的事或存在的状态**，这件事和现在已经“断开”了。只要句子里有明确的过去时间——yesterday、last year、in 2010、three days ago、at that time、when I was a child——就用它。\n\n两点提醒：\n- 讲历史事件、讲故事、叙述实验过程，通篇用一般过去时\n- 表示**过去的习惯**可以用 used to do（过去常常，现在不了）或 would do（过去总是，多用于回忆）\n\n不规则动词的过去式和过去分词要单独背，例如 rise – rose – risen、lie – lay – lain、lay – laid – laid。写作里写错这些词会直接扣分。",
+      "examples": [
+        {
+          "en": "The Industrial Revolution [[began]] in Britain in the late eighteenth century.",
+          "zh": "工业革命于 18 世纪晚期始于英国。",
+          "note": "in the late eighteenth century 是明确的过去时间。"
+        },
+        {
+          "en": "A decade ago, few people [[believed]] that electric cars would ever become affordable.",
+          "zh": "十年前，几乎没人相信电动汽车有朝一日会让普通人买得起。",
+          "note": "主句用过去时，从句里的“将来”要说成过去将来时 would do。"
+        },
+        {
+          "en": "My grandfather [[used to walk]] five kilometres to school every day.",
+          "zh": "我祖父过去每天步行五公里去上学。",
+          "note": "used to do 表示过去的习惯，暗示现在已不是这样。"
+        }
+      ]
+    },
+    {
+      "heading": "一般将来时：表示将来的几种说法",
+      "body": "英语动词没有专门的“将来式”变形，而是用几种不同的结构来表示将来，各有侧重。阅读时知道它们都指将来就够了；写作和选择题则要分清语气上的差别。\n\n从过去的角度看“将来”，把 will 换成 would、把 am / is / are 换成 was / were 即可：He said he would come. / She was about to leave.",
+      "table": {
+        "head": ["结构", "侧重", "例句"],
+        "rows": [
+          ["will do", "单纯预测将来；说话时临时做的决定；意愿", "Prices will rise next year."],
+          ["be going to do", "事先已有的打算；根据眼前迹象做的判断", "Look at the clouds. It is going to rain."],
+          ["be to do", "正式的安排、计划、规定，多见于新闻和公文", "The president is to visit Japan in May."],
+          ["be about to do", "马上就要、正要，不和具体的时间状语连用", "The meeting is about to begin."],
+          ["一般现在时", "时刻表、日程上固定的将来", "The flight departs at 9:15."],
+          ["现在进行时", "已经安排好的近期行动，多用 come、go、leave、arrive", "They are leaving for Paris tonight."]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The two universities [[are to launch]] a joint research program next spring.",
+          "zh": "两所大学定于明年春天启动一个联合研究项目。",
+          "note": "be to do 表示正式的安排，新闻报道里很常见。"
+        },
+        {
+          "en": "The experiment [[was about to begin]] when the power suddenly went off.",
+          "zh": "实验正要开始，突然停电了。",
+          "note": "be about to do … when … 是固定搭配：“正要做……，这时突然……”。"
+        },
+        {
+          "en": "According to the report, global demand for clean energy [[will continue]] to grow.",
+          "zh": "报告称，全球对清洁能源的需求将继续增长。",
+          "note": "will 表示对将来的预测。"
+        }
+      ]
+    },
+    {
+      "heading": "主将从现",
+      "body": "这是时态部分最常考的一条规则：**在时间状语从句和条件状语从句里，用一般现在时表示将来**，主句才用将来时。简称“主将从现”。\n\n常见的引导词：\n- 时间：when、as soon as、until、before、after、once、the moment、by the time\n- 条件：if、unless、as long as、in case、provided that\n\n主句不一定非是 will，也可以是情态动词（can、may、should）或祈使句。同理，主句是过去将来时，从句就用一般过去时：He said he would call me when he arrived.\n\n**一个陷阱**：when 和 if 也能引导宾语从句（这时 if 的意思是“是否”）。宾语从句不受这条规则限制，该用将来时就用将来时。",
+      "examples": [
+        {
+          "en": "If the government [[fails]] to act now, the housing problem [[will get]] worse.",
+          "zh": "如果政府现在不采取行动，住房问题会进一步恶化。",
+          "note": "if 条件句用一般现在时 fails，主句用 will get。"
+        },
+        {
+          "en": "As soon as the vaccine [[passes]] the final trial, production will begin.",
+          "zh": "疫苗一通过最后一轮试验，就会开始生产。",
+          "note": "as soon as 引导时间状语从句，不说 will pass。"
+        },
+        {
+          "en": "Nobody knows when the economy [[will recover]].",
+          "zh": "没人知道经济何时会复苏。",
+          "note": "这里 when 引导的是宾语从句（作 knows 的宾语），不是时间状语从句，所以照常用将来时。"
+        }
+      ]
+    },
+    {
+      "heading": "进行时：现在、过去、将来",
+      "body": "进行时的构成是 **be + doing**。be 负责体现时间（am / is / are、was / were、will be），doing 不变。它的核心意思是：**在某个时间点上，动作正在进行，还没结束**。\n- **现在进行时**：此刻正在做，或者现阶段正在做（说话这一刻不一定在做）\n- **过去进行时**：过去某一时刻正在做。它常给另一个动作当“背景”——持续的长动作用过去进行时，中途发生的短动作用一般过去时，由 when / while 连接\n- **将来进行时**（will be doing）：将来某一时刻正在做，常和 this time tomorrow、at 8 p.m. next Friday 之类的状语连用",
+      "examples": [
+        {
+          "en": "Researchers [[are developing]] a vaccine that can be stored at room temperature.",
+          "zh": "研究人员正在研发一种可在常温下保存的疫苗。",
+          "note": "指现阶段正在进行，不一定是说话的这一秒。"
+        },
+        {
+          "en": "While the delegates [[were debating]] the proposal, hundreds of protesters gathered outside.",
+          "zh": "代表们就提案进行辩论时，数百名抗议者聚集到了场外。",
+          "note": "长动作 were debating 是背景，短动作 gathered 用一般过去时。"
+        },
+        {
+          "en": "This time next year, millions of graduates [[will be looking]] for jobs.",
+          "zh": "明年这个时候，数百万毕业生将正在找工作。"
+        }
+      ]
+    },
+    {
+      "heading": "进行时的言外之意：暂时、渐变、情绪",
+      "body": "进行时除了“正在做”，还有三层常被忽略的含义，阅读理解里能帮你读出细节。\n- **暂时性**：一般现在时说的是长期、稳定的情况，进行时说的是“只是这段时间如此”。He lives in Shanghai. 是说他定居上海；He is living in Shanghai. 则暗示他只是暂住\n- **渐变**：表示变化的动词（become、get、grow、increase、rise、fall、change、improve、decline）用进行时，意思是“正在逐渐……、越来越……”。写作里描述社会趋势时很好用\n- **情绪**：和 always、constantly、forever 连用时，不是说“总是正在”，而是带上了说话人的感情色彩——多半是不耐烦或抱怨，有时是赞赏",
+      "examples": [
+        {
+          "en": "She usually works in the laboratory, but this month she [[is working]] from home.",
+          "zh": "她通常在实验室工作，不过这个月她在家办公。",
+          "note": "usually works 是常态，is working 是暂时的情况。"
+        },
+        {
+          "en": "The gap between urban and rural incomes [[is narrowing]].",
+          "zh": "城乡收入差距正在逐步缩小。",
+          "note": "表示变化的动词用进行时，强调渐变的过程。"
+        },
+        {
+          "en": "He [[is always complaining]] about his workload.",
+          "zh": "他老是抱怨自己工作量大。",
+          "note": "always + 进行时，带有说话人不耐烦的语气。"
+        }
+      ]
+    },
+    {
+      "heading": "不用进行时的状态动词",
+      "body": "进行时描述的是“动作”：有开始、有过程、有结束。有一类动词表示的是**状态**而不是动作，它们一般不用进行时：\n- **感觉**：see、hear、smell、taste（尝起来）、sound、look（看起来）、feel（摸起来）\n- **心理和情感**：know、understand、believe、think（认为）、suppose、remember、want、need、like、love、hate、prefer\n- **拥有和关系**：have（有）、own、possess、belong to、contain、include、consist of、depend on、involve\n- **存在和表象**：be、exist、seem、appear（似乎）、remain、cost、matter、deserve\n\n判断的窍门：中文能不能说“正在……着”？“正在知道”“正在属于”说不通，就不用进行时。\n\n有些词有两个意思，一个是状态、一个是动作，作动作讲时可以用进行时：think（认为 / 思考）、have（拥有 / 吃、举行、经历）、see（看见 / 会见）、taste（尝起来 / 品尝）。",
+      "examples": [
+        {
+          "en": "This idea [[belongs to]] a long tradition of economic thought.",
+          "zh": "这一观点属于一个悠久的经济思想传统。",
+          "note": "belong to 表示归属关系，不能说 is belonging to。"
+        },
+        {
+          "en": "I [[think]] the plan is feasible, but the board [[is still thinking]] about it.",
+          "zh": "我认为这个计划可行，但董事会还在考虑。",
+          "note": "前一个 think 是“认为”（状态），后一个是“考虑”（动作）。"
+        },
+        {
+          "en": "The committee [[is having]] a meeting, so nobody [[has]] time to answer the phone.",
+          "zh": "委员会正在开会，所以没人有空接电话。",
+          "note": "have a meeting 是动作，可以用进行时；have time 是“拥有”，不用进行时。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "时间状语从句和条件状语从句用一般现在时表示将来（主将从现），选项里的 will 往往是干扰项；但 when / if 引导宾语从句时照常用将来时。",
+    "客观真理、科学事实即使出现在过去时主句后面的宾语从句里，也用一般现在时。",
+    "belong to、consist of、contain、know、exist 等状态动词不用进行时，改错和写作里常见 is belonging to、is consisting of 这类错误。",
+    "be about to do 不与 tomorrow、next week 等具体的将来时间连用；be about to do … when … 意为“正要……这时突然……”。",
+    "写作里描述趋势，用“表示变化的动词 + 进行时”（is becoming、is growing、is declining）比一般现在时更准确。",
+    "句中有 yesterday、in 2015、three years ago 等明确的过去时间，谓语只能用一般过去时。"
+  ],
+  "quiz": [
+    {
+      "q": "The new regulation will not take effect until the committee ______ it next month.",
+      "options": ["will approve", "approves", "approved", "would approve"],
+      "answer": 1,
+      "explain": "until 引导时间状语从句，主句是将来时，从句要用一般现在时表示将来（主将从现）。will approve 是最典型的错误；approved 和 would approve 与 next month 及主句的 will 对不上。"
+    },
+    {
+      "q": "Our physics teacher told us that light ______ faster than sound.",
+      "options": ["was travelling", "had travelled", "travels", "would travel"],
+      "answer": 2,
+      "explain": "“光比声音传播得快”是客观真理，不管主句是什么时态，从句都用一般现在时。其余三项都是受主句 told 影响往过去“退”出来的形式，在这里用不上。"
+    },
+    {
+      "q": "This laptop ______ to the university, so you cannot take it home.",
+      "options": ["belongs", "is belonging", "is belonged", "was belonged"],
+      "answer": 0,
+      "explain": "belong to 表示归属，是状态动词，不用进行时，排除 is belonging。它又是不及物的短语，没有被动语态，排除 is belonged 和 was belonged。"
+    },
+    {
+      "q": "The plane ______ take off when the pilot noticed a warning light on the panel.",
+      "options": ["is going to", "is about to", "has been to", "was about to"],
+      "answer": 3,
+      "explain": "when 从句里的 noticed 是一般过去时，主句也要用过去的形式，排除 is going to 和 is about to。be about to do … when … 表示“正要……这时突然……”。has been to 后面接地点，表示“去过某地”，不接动词。"
+    },
+    {
+      "q": "下面哪句话的时态用得正确？",
+      "options": [
+        "I am knowing the answer to this question.",
+        "She is staying with her aunt until her dormitory is ready.",
+        "We will start the meeting as soon as the manager will arrive.",
+        "This box is containing twenty books."
+      ],
+      "answer": 1,
+      "explain": "B 用现在进行时表示暂时的情况，until 从句用一般现在时表将来，都正确。A 和 D 中 know、contain 是状态动词，不用进行时，应改为 know 和 contains。C 中 as soon as 引导时间状语从句，应把 will arrive 改为 arrives。"
+    }
+  ]
+}

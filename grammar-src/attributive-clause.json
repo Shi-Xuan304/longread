@@ -1,0 +1,164 @@
+{
+  "id": "attributive-clause",
+  "title": "定语从句",
+  "group": "从句与句法",
+  "level": "核心",
+  "summary": "用一个句子去修饰名词——四六级、考研长难句里出现频率最高的从句。",
+  "sections": [
+    {
+      "heading": "它是什么：一个“当形容词用”的句子",
+      "body": "中文把修饰语放在名词前面：“**昨天买的**那本书”。英文修饰语一长，就要挪到名词后面，用一个句子来说明：the book **that I bought yesterday**。\n\n这个句子就是**定语从句**，三个术语先记住：\n- **先行词**：被修饰的名词（the book）\n- **关系词**：引导从句的词（that / which / who / whose / when / where / why）\n- **从句**：关系词 + 一个缺了某个成分的句子（I bought ___ yesterday）\n\n关系词身兼两职：既把主句和从句“粘”起来，又在从句里充当一个成分（主语、宾语、定语或状语）。",
+      "examples": [
+        {
+          "en": "The scientist [[who discovered the virus]] won the Nobel Prize.",
+          "zh": "发现这种病毒的那位科学家获得了诺贝尔奖。",
+          "note": "who 指代 the scientist，在从句里作主语。"
+        },
+        {
+          "en": "This is the article [[that our teacher recommended]].",
+          "zh": "这就是我们老师推荐的那篇文章。",
+          "note": "that 指代 the article，在从句里作 recommended 的宾语。"
+        }
+      ]
+    },
+    {
+      "heading": "关系代词怎么选",
+      "body": "先看先行词是人还是物，再看关系词在从句里作什么成分。",
+      "table": {
+        "head": ["先行词", "作主语", "作宾语", "作定语（……的）"],
+        "rows": [
+          ["人", "who / that", "who / whom / that（可省略）", "whose"],
+          ["物", "which / that", "which / that（可省略）", "whose / of which"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Students [[whose native language is not English]] must take a language test.",
+          "zh": "母语不是英语的学生必须参加语言测试。",
+          "note": "whose = the students'，在从句里修饰 native language。"
+        },
+        {
+          "en": "The problem [[(that) we face]] is more complex than expected.",
+          "zh": "我们面临的问题比预想的更复杂。",
+          "note": "关系代词在从句中作宾语时常被省略——阅读时看到“名词 + 名词/代词 + 动词”，要想到这里藏着一个定语从句。"
+        }
+      ]
+    },
+    {
+      "heading": "关系副词：when / where / why",
+      "body": "当先行词表示时间、地点、原因，而且从句里**不缺主语和宾语**（缺的是状语）时，用关系副词。它们都可以换成“介词 + which”。\n- **when** = in / on / at which（时间）\n- **where** = in / at which（地点，也包括 situation、case、point、stage 这类“抽象地点”）\n- **why** = for which（只跟在 reason 后面）",
+      "examples": [
+        {
+          "en": "We have reached a stage [[where machines can learn from experience]].",
+          "zh": "我们已经到了机器能够从经验中学习的阶段。",
+          "note": "stage 是抽象地点，考研阅读里非常常见。"
+        },
+        {
+          "en": "I still remember the day [[that/which we spent together]].",
+          "zh": "我仍然记得我们一起度过的那一天。",
+          "note": "先行词虽然是时间，但从句里 spent 缺宾语，所以用 that / which，不用 when。"
+        }
+      ]
+    },
+    {
+      "heading": "限制性与非限制性",
+      "body": "**限制性定语从句**不加逗号，用来“限定是哪一个”，去掉后句意不完整。\n\n**非限制性定语从句**用逗号隔开，只是补充说明，去掉后主句照样成立。它有三条规矩：\n- 不能用 that\n- 关系词不能省略\n- which 可以指代**前面整个句子**，译成“这（一点）”",
+      "examples": [
+        {
+          "en": "The company has invested heavily in research, [[which explains its rapid growth]].",
+          "zh": "这家公司在研发上投入巨大，这解释了它为何增长迅速。",
+          "note": "which 指代前面整句话。"
+        },
+        {
+          "en": "[[As is often the case]], the simplest solution turned out to be the best.",
+          "zh": "正如常见的情形那样，最简单的办法结果是最好的。",
+          "note": "as 也能指代整句，而且可以放在句首，which 不行。"
+        }
+      ]
+    },
+    {
+      "heading": "“介词 + which / whom”",
+      "body": "正式文体里，从句中的介词常常提到关系词前面。这时指物只能用 **which**，指人只能用 **whom**，不能用 that 或 who。\n\n介词怎么定？看从句里的动词搭配，或者先行词的习惯搭配：depend **on** → on which；**in** the way → the way in which；the extent **to** which。",
+      "examples": [
+        {
+          "en": "Language is the medium [[through which culture is passed on]].",
+          "zh": "语言是文化得以传承的媒介。"
+        },
+        {
+          "en": "He interviewed thirty people, [[most of whom had lost their jobs]].",
+          "zh": "他采访了三十个人，其中大多数人都失业了。",
+          "note": "“数量词 + of + whom / which”是非限制性定语从句的高频形式。"
+        }
+      ]
+    },
+    {
+      "heading": "只用 that 和不用 that 的情况",
+      "body": "**只用 that**：\n- 先行词是 all、everything、nothing、anything、little、much 等不定代词\n- 先行词被最高级、序数词、the only、the very 修饰\n- 先行词既有人又有物\n\n**不用 that**：\n- 非限制性定语从句（逗号后面）\n- 介词后面",
+      "examples": [
+        {
+          "en": "All [[that glitters]] is not gold.",
+          "zh": "闪光的未必都是金子。"
+        },
+        {
+          "en": "This is the most convincing argument [[that has been put forward so far]].",
+          "zh": "这是迄今为止提出的最有说服力的论点。"
+        }
+      ]
+    },
+    {
+      "heading": "阅读中怎么拆",
+      "body": "遇到带定语从句的长句，按三步走：\n- **找关系词**，圈出从句的起点\n- **找从句的终点**：通常在第二个谓语动词之前，或者在逗号、句号处\n- **先读主干，再读从句**：把从句整个拿掉，主句应当仍然完整\n\n翻译时，短从句译成“……的”放在名词前；长从句不妨拆成另一个分句，重复一下先行词。",
+      "examples": [
+        {
+          "en": "The theory [[that he proposed in 1905]] changed the way [[in which we understand time]].",
+          "zh": "他在 1905 年提出的理论改变了我们理解时间的方式。",
+          "note": "主干是 The theory changed the way，两个定语从句分别修饰 theory 和 way。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "四六级改错与写作：非限制性定语从句不能用 that；“介词 + 关系词”只能用 which / whom。",
+    "判断用关系代词还是关系副词，唯一标准是从句里缺什么成分：缺主语或宾语用 which / that / who，不缺才用 when / where / why。",
+    "考研长难句：关系代词作宾语被省略、定语从句与先行词被隔开（分隔结构）是两大难点，读不顺时先找“多出来的谓语动词”。",
+    "考研翻译：定语从句是必考点。短的前置译成“……的”，长的后置单独成句。",
+    "the way 后面的定语从句可用 that、in which，或者什么都不加，但不能用 how。"
+  ],
+  "quiz": [
+    {
+      "q": "The reason ______ he gave for being late was not convincing.",
+      "options": ["why", "that", "for which", "what"],
+      "answer": 1,
+      "explain": "从句 he gave ___ 缺宾语，所以要用关系代词 that / which。先行词是 reason 并不等于一定用 why——why 只在从句不缺主宾语时使用。"
+    },
+    {
+      "q": "She has written three novels, ______ has been translated into Chinese.",
+      "options": ["none of them", "none of which", "none of that", "neither of which"],
+      "answer": 1,
+      "explain": "逗号后需要一个能连接两句的关系词，“数量词 + of which”构成非限制性定语从句。none of them 没有连接作用；三本书不能用 neither（只指两者）。"
+    },
+    {
+      "q": "This is the only book ______ deals with the subject in depth.",
+      "options": ["which", "what", "that", "it"],
+      "answer": 2,
+      "explain": "先行词被 the only 修饰时，关系代词只用 that。"
+    },
+    {
+      "q": "Technology has reached a point ______ a single device can replace a dozen tools.",
+      "options": ["which", "where", "that", "what"],
+      "answer": 1,
+      "explain": "point 是“抽象地点”，从句 a single device can replace a dozen tools 主谓宾完整，只缺状语，所以用关系副词 where（= at which）。"
+    },
+    {
+      "q": "下面哪句话里的 that 引导的是定语从句？",
+      "options": [
+        "I believe that he is honest.",
+        "The fact that he lied surprised us.",
+        "The fact that he mentioned surprised us.",
+        "It is true that he lied."
+      ],
+      "answer": 2,
+      "explain": "C 中 he mentioned ___ 缺宾语，that 在从句里充当宾语，是定语从句。B 中 he lied 句子完整，that 不作成分，是同位语从句，说明 fact 的具体内容。"
+    }
+  ]
+}

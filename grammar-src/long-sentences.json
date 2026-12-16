@@ -1,0 +1,220 @@
+{
+  "id": "long-sentences",
+  "title": "长难句分析方法",
+  "group": "阅读实战",
+  "level": "进阶",
+  "summary": "把前面学过的从句、非谓语、倒装、省略合起来用：一套五步法，拆开考研阅读和翻译里的任何一个长难句。",
+  "sections": [
+    {
+      "heading": "五步拆解法",
+      "body": "句子再长，主干也只有一个：**主语 + 谓语（+ 宾语或表语）**。其余的词都是挂在主干上的修饰成分。读不懂长句，多数时候不是因为生词，而是没分清谁是主干、谁在修饰谁。\n\n下面这五步，每遇到一个长难句都照着做，练熟了就不用再想步骤：\n- **第一步：找谓语动词。** 有时态变化的动词才是谓语（is、has shown、will change、argued）。to do、doing 和作定语的过去分词都不是谓语。有几个谓语动词，就有几个分句\n- **第二步：找连词和关系词，切分主句和从句。** that、which、who、what、when、because、although、if 等，每个词管一个从句；and、but、or 连接并列的成分。没有被任何从属连词或关系词“管着”的那个谓语，就是主句的谓语\n- **第三步：括出修饰成分。** 介词短语（of…、in…、with…）、非谓语短语（doing…、done…、to do…）、插入语和同位语（两个逗号或破折号之间的内容）\n- **第四步：读主干。** 把括起来的都拿走，剩下的“谁 + 做 + 什么”就是这句话的核心意思\n- **第五步：把修饰成分逐个挂回去。** 每挂一个，问一句：它修饰谁？\n\n第一步最容易出错的是 **-ed 形式**：它可能是过去式（谓语），也可能是过去分词（定语）。判断方法：前面没有助动词、后面跟着 by 短语或其他介词短语，而且句子里另有一个谓语动词——那它多半是过去分词。",
+      "examples": [
+        {
+          "en": "The researchers who conducted the study, published in a leading medical journal last month, [[found]] that people who sleep less than six hours a night are more likely to gain weight.",
+          "zh": "开展这项研究的人员发现，每晚睡眠不足六小时的人更容易发胖。该研究上个月发表在一家权威医学期刊上。",
+          "note": "第一步，谓语动词：conducted、found、sleep、are（published 是过去分词，不是谓语）。第二步，连接词：who、that、who，分别管住 conducted、are、sleep；没被管住的 found 是主句谓语。第三步，括掉 published in…last month，它修饰 the study。第四步，主干：The researchers found that people are more likely to gain weight。第五步，两个 who 从句分别修饰 researchers 和 people。"
+        },
+        {
+          "en": "The method developed by two engineers in the 1990s and later adopted by manufacturers around the world [[reduced]] the cost of producing solar panels by nearly half.",
+          "zh": "这种方法由两位工程师在 20 世纪 90 年代研发，后来被世界各地的制造商采用，它使太阳能电池板的生产成本降低了近一半。",
+          "note": "三个 -ed 形式：developed 和 adopted 后面都跟着 by 短语，是过去分词，用 and 并列，一起修饰 method；只有 reduced 后面带宾语 the cost，是谓语。主干：The method reduced the cost。"
+        }
+      ]
+    },
+    {
+      "heading": "难点一：从句嵌套",
+      "body": "从句里再套从句，一层包一层，是长难句最常见的样子。\n\n处理办法是“开括号、关括号”：每遇到一个连接词就开一个括号，读到这个从句结束的地方把括号关上。括号里面还可以再开括号。读的时候先读最外层，知道句子大意，再一层一层往里读。\n\n一条好用的规律：**n 个谓语动词，需要 n-1 个连接词。**数一数对不上，说明有连接词被省略了（多半是 that），或者你把非谓语动词错当成了谓语。",
+      "examples": [
+        {
+          "en": "Many economists believe [[that]] the gap between rich and poor will continue to widen [[unless]] governments invest in the kind of education that enables workers to adapt to jobs which do not yet exist.",
+          "zh": "许多经济学家认为，除非政府投资发展那种能让劳动者适应尚不存在的工作岗位的教育，否则贫富差距还会继续扩大。",
+          "note": "四层嵌套。第一层：Many economists believe + that 宾语从句。第二层：宾语从句的主干是 the gap will continue to widen，unless 引出条件状语从句。第三层：that enables workers to adapt to jobs 修饰 education。第四层：which do not yet exist 修饰 jobs。五个谓语（believe、will continue、invest、enables、do not exist），四个连接词，正好对上。"
+        },
+        {
+          "en": "[[What]] surprised the investigators [[was]] not that the system had failed but that nobody who was responsible for monitoring it had noticed the failure until customers began to complain.",
+          "zh": "令调查人员吃惊的不是系统出了故障，而是在顾客开始投诉之前，负责监控系统的人竟然没有一个发现故障。",
+          "note": "主语是 What 引导的主语从句，谓语是 was，表语是 not that…but that… 并列的两个表语从句。第二个表语从句的主干是 nobody had noticed the failure，里面又套着定语从句 who was responsible for monitoring it（修饰 nobody）和 until 引导的时间状语从句。"
+        }
+      ]
+    },
+    {
+      "heading": "难点二：分隔结构",
+      "body": "本来应该挨在一起的两个成分，被别的东西隔开了，这叫分隔。常见的有四种：\n- **主谓分隔**：主语和谓语之间插进定语从句、分词短语、同位语或插入语。办法：认准主语之后，直接跳到后面第一个“没有主人”的谓语动词\n- **名词与它的定语从句、同位语从句分隔**：主语带着一个很长的从句，谓语却很短，为了避免头重脚轻，从句被甩到谓语后面。办法：从句紧前面的名词在意思或单复数上讲不通时，往前找\n- **动宾分隔**：宾语太长，被挪到状语或补语的后面，比如 make possible + 长宾语、call into question + 长宾语\n- **插入语**：两个逗号或破折号之间的 I think、it seems、as we know、according to… 以及 however、therefore 等，第一遍读先跳过",
+      "examples": [
+        {
+          "en": "[[The assumption]], widely shared among educators until quite recently, that children learn best when they are grouped according to ability [[has been seriously challenged]] by a series of long-term studies.",
+          "zh": "直到不久以前，教育工作者还普遍认同这样一种假设：按能力分组时，孩子学得最好。如今，一系列长期研究对这一假设提出了严重质疑。",
+          "note": "主干：The assumption has been seriously challenged。主语和谓语之间隔了十八个词：分词短语 widely shared…recently 修饰 assumption；that children learn best… 是 assumption 的同位语从句，它自己又被分词短语和 assumption 隔开了。"
+        },
+        {
+          "en": "A number of [[findings]] have emerged in recent years from research on the human brain [[that call into question]] the traditional view of memory as a simple record of past events.",
+          "zh": "近年来，人脑研究得出了许多发现，这些发现使人们对“记忆只是对往事的简单记录”这一传统看法产生了怀疑。",
+          "note": "that 从句修饰谁？紧前面的 brain 和 research 都是单数，而从句谓语 call 是复数，所以先行词是更前面的 findings——定语从句被谓语和两个状语隔开了。另外，call into question 后面才是宾语 the traditional view…，属于动宾分隔（正常顺序是 call sth. into question）。"
+        }
+      ]
+    },
+    {
+      "heading": "难点三：并列结构",
+      "body": "and、or、but 是长句里的岔路口。读错并列关系，整句的意思就会跑偏。\n\n并列的铁律是**形式对等**：名词对名词，不定式对不定式，介词短语对介词短语，从句对从句。所以找并列成分的办法是——**先看 and 后面，再回前面找**：and 后面第一个词是什么形式，就到前面找形式相同的词，那里就是并列的起点。\n\n几点提醒：\n- 三项以上并列写成 A, B(,) and C，逗号也是并列的标志\n- 并列的可能是主语、谓语、宾语、定语、状语，也可能是整个从句\n- not only…but also…、both…and…、either…or…、not…but…、rather than、as well as 也都连接对等的成分\n- 并列成分前面或后面的修饰语，可能是几个并列项**共用**的",
+      "examples": [
+        {
+          "en": "Critics argue that the new policy ignores the needs of small businesses, [[places]] an unfair burden on low-income families, and [[fails]] to address the underlying causes of the housing shortage.",
+          "zh": "批评者认为，这项新政策忽视了小企业的需求，给低收入家庭增加了不公平的负担，而且没有解决住房短缺的根本原因。",
+          "note": "and 后面是 fails（第三人称单数的谓语），往前找同样形式的词：places、ignores。三个谓语并列，共用主语 the new policy，都在 that 宾语从句里。注意 places 在这里是动词“施加”，不是名词“地方”。"
+        },
+        {
+          "en": "The ability [[to concentrate]] for long periods and [[to resist]] the temptation of immediate rewards is shaped not only by the genes we inherit but also by the habits we form in early childhood.",
+          "zh": "长时间集中注意力并抵制即时回报诱惑的能力，不仅取决于我们遗传的基因，也取决于我们幼年养成的习惯。",
+          "note": "第一个 and 后面是 to resist，往前找到 to concentrate：两个不定式并列，共同修饰 ability。所以主语的中心词是 ability，谓语 is shaped 用单数。not only by…but also by… 并列两个 by 短语；genes (that) we inherit、habits (that) we form 都省略了关系代词。"
+        }
+      ]
+    },
+    {
+      "heading": "难点四：后置定语堆叠",
+      "body": "英语的定语只要不是单个的词，基本都放在名词后面。能作后置定语的有五种：\n- 介词短语：the effects **of pollution**\n- 现在分词短语：people **living alone**\n- 过去分词短语：the data **collected last year**\n- 不定式短语：the decision **to close the factory**\n- 定语从句：the theory **that he proposed**\n\n麻烦在于它们可以连着挂：一个名词后面跟好几个定语，定语里的名词又带着自己的定语。\n\n办法：先认准中心名词；后面每出现一段修饰语就问一句——它修饰紧前面的那个名词，还是修饰更远的中心名词？靠意思和单复数来判断。翻译时，中文的定语在名词前面，所以往往要从后往前译；太长就拆成几个短句。",
+      "examples": [
+        {
+          "en": "[[Studies]] of the long-term effects of screen time on children under the age of five [[conducted by researchers]] at several universities suggest a link between heavy use and delayed language development.",
+          "zh": "多所大学的研究人员就屏幕使用时间对五岁以下儿童的长期影响进行了研究，结果表明，过度使用屏幕与语言发育迟缓之间存在关联。",
+          "note": "主干：Studies suggest a link。Studies 后面挂着两个定语：of the long-term effects…（研究什么）和 conducted by researchers at several universities（谁做的）。effects 又带着 of screen time 和 on children，children 又带着 under the age of five。conducted 修饰的是远处的 Studies，不是紧前面的 five；谓语 suggest 用复数，也说明主语是 Studies。"
+        },
+        {
+          "en": "[[The decision]] to close the factory, announced without warning to workers who had spent their entire careers there, [[provoked]] a wave of anger that spread quickly through the town.",
+          "zh": "关闭工厂的决定是在毫无预警的情况下向那些在厂里干了一辈子的工人宣布的，它激起的愤怒迅速传遍了全镇。",
+          "note": "主干：The decision provoked a wave of anger。decision 后面有两个定语：不定式 to close the factory，过去分词短语 announced without warning to workers；workers 又带着定语从句 who had spent their entire careers there。句末的 that spread quickly through the town 修饰 a wave of anger。"
+        }
+      ]
+    },
+    {
+      "heading": "难点五：省略与倒装",
+      "body": "省略让句子“缺东西”，倒装让句子“顺序乱”。两者的处理思路相同：**先还原，再分析**。\n\n**省略的信号和补法**\n- and、but 后面不是完整的句子 → 回前半句找平行结构，补上相同的部分\n- than、as 后面只有一个短语 → 补上被比较的谓语\n- 名词后面直接跟“主语 + 谓语” → 补上关系代词 that\n\n**倒装的信号和还原**\n- 句首是否定词、only + 状语、so / such + 形容词 → 把助动词放回主语后面\n- 句首是介词短语、形容词或分词，后面紧跟 be 或不及物动词 → 真正的主语在动词后面\n- 句首（或逗号后）是 Had、Were、Should，句子却不是问句 → 补上 if，按虚拟条件句理解",
+      "examples": [
+        {
+          "en": "[[Only when]] the long-term costs of pollution are taken into account, as they rarely are in official statistics, [[does]] the true price of rapid industrial growth become clear.",
+          "zh": "只有把污染的长期代价考虑进去——官方统计很少这样做——工业快速增长的真实代价才会显现出来。",
+          "note": "Only + when 从句放在句首，主句部分倒装：does the true price…become clear，还原是 the true price…becomes clear。中间的 as they rarely are 是省略，补全为 as they are rarely taken into account。"
+        },
+        {
+          "en": "[[Had]] the warnings repeatedly issued by engineers [[been taken]] seriously, the bridge might have been repaired in time, and the lives of dozens of commuters saved.",
+          "zh": "要是工程师们一再发出的警告当初受到重视，那座桥本来可以及时修好，数十名通勤者的生命也本来可以保住。",
+          "note": "句首是 Had 而句子不是问句：省略 if 的虚拟倒装，还原为 If the warnings…had been taken seriously。issued by engineers 是过去分词短语，修饰 warnings。and 后面省略了 might have been：the lives…(might have been) saved。"
+        }
+      ]
+    },
+    {
+      "heading": "难点六：长主语与形式主语",
+      "body": "英语句子怕头重脚轻。主语一长，有两种处理方式，阅读时都要适应。\n\n**一、主语就是很长，照样放在句首。** 动名词短语、不定式短语、主语从句，或者带着一串后置定语的名词，都可能占去半句话。办法：从句首一直往后读，找到第一个不属于任何从句的谓语动词——它前面的全部内容都是主语。\n\n**二、用 it 顶替，把真正的主语甩到后面。** It is + 形容词 / 名词 / 过去分词 + (for sb.) to do… 或 + that 从句。读到句首的 It，不要急着回上文找它指什么，先往后看有没有 to do 或 that。\n\n形式宾语是同样的道理：make it possible for…to…、find it difficult to…、take it for granted that…，it 只是占位，真正的宾语在后面。",
+      "examples": [
+        {
+          "en": "[[Whether]] the benefits that artificial intelligence promises to bring will outweigh the risks it poses to employment and privacy [[remains]] one of the most hotly debated questions of our time.",
+          "zh": "人工智能有望带来的好处是否会超过它给就业和隐私带来的风险，仍然是我们这个时代争论最激烈的问题之一。",
+          "note": "谓语动词有四个：promises、will outweigh、poses、remains。Whether 管 will outweigh，that 管 promises，risks 后面省略的 that 管 poses，剩下的 remains 就是主句谓语。它前面十九个词全是主语。主干：Whether A will outweigh B remains a question。"
+        },
+        {
+          "en": "[[It]] has become increasingly difficult for ordinary readers, faced with a flood of conflicting reports online, [[to tell]] which sources deserve their trust and which are simply repeating rumours.",
+          "zh": "面对网上铺天盖地、相互矛盾的报道，普通读者越来越难以分辨哪些信息来源值得信任，哪些只是在重复传言。",
+          "note": "It 是形式主语，真正的主语是不定式 to tell…；for ordinary readers 是不定式的逻辑主语。faced with…online 是插在中间的分词短语，修饰 readers。tell 后面是 and 并列的两个宾语从句：which sources deserve… 和 which (sources) are…。"
+        }
+      ]
+    },
+    {
+      "heading": "难点七：否定、双重否定与比较结构",
+      "body": "这两类句子的难点不在结构，而在意思容易读反。\n\n**否定**要看清三件事：\n- **否定的范围**：all、both、every、always 与 not 连用是部分否定，“并非都”\n- **否定的对象**：not…because… 常常否定的是 because 从句，“并不是因为……才……”\n- **双重否定**：两个否定词抵消，意思是肯定的，而且语气更强。读的时候先把两个否定都划掉，读出肯定的意思，再体会强调的语气\n\n还有一些词没有 no、not，却含否定的意思：fail to、far from、anything but、free from、beyond、too…to、the last…to。\n\n**比较**要先找到比较的双方：先找 than 或 as，再找它两边形式对等的成分。几个固定结构的意思不能按字面猜，见下表。",
+      "table": {
+        "head": ["结构", "意思", "提示"],
+        "rows": [
+          ["not all / not every / all…not", "并非所有（部分否定）", "不要译成“所有都不”"],
+          ["not…because…", "并不是因为……才……", "not 否定的是 because 从句"],
+          ["cannot…too… / cannot…enough", "再……也不为过", "形式否定，意思肯定"],
+          ["no…without… / not…unless…", "没有……就不……；只有……才……", "双重否定，强调条件"],
+          ["A is no more X than B (is)", "A 和 B 一样，都不 X", "两边都否定"],
+          ["not so much A as B", "与其说 A，不如说 B", "重点在 B"],
+          ["more A than B（A、B 为形容词或名词）", "与其说 B，不如说 A", "重点在 A"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is [[hardly]] a single aspect of modern life, from the food we eat to the way we communicate, [[that has not been]] transformed by the scientific discoveries of the past century.",
+          "zh": "现代生活几乎没有哪一个方面——从我们吃的食物到我们交流的方式——没有被过去一百年的科学发现所改变。",
+          "note": "hardly…that has not… 是双重否定，意思是“几乎每一个方面都被改变了”。主干：There is hardly an aspect that has not been transformed。定语从句 that has not been… 修饰 aspect，被 from…to… 这段插入成分隔开了。"
+        },
+        {
+          "en": "The success of a reform depends [[not so much]] on how carefully it has been designed by experts [[as]] on whether the people it is meant to help are willing to accept it.",
+          "zh": "一项改革能否成功，与其说取决于专家把它设计得多么周密，不如说取决于它想要帮助的人是否愿意接受它。",
+          "note": "主干：The success depends on…。not so much on A as on B，重点在后一个 on 短语。前一个 on 后面是 how 引导的宾语从句；后一个 on 后面是 whether 引导的宾语从句，其中 the people 后面省略了关系代词，(that) it is meant to help 是定语从句。"
+        }
+      ]
+    },
+    {
+      "heading": "把长句译成中文",
+      "body": "英语靠连接词把大量信息装进一个长句，中文则习惯用几个短句，按时间和逻辑顺序依次说。所以翻译长句不是逐词对译，而是“拆开、重排、重组”。\n- **拆分**：用五步法把句子切成主干和若干意群，每个意群先单独译出来。考研翻译按意群给分，切对了就有分\n- **调整语序**：英语常把主句放前面，把时间、条件、原因、让步放后面；中文一般先说背景和条件，后说结论。时间、地点状语通常提前\n- **定语从句**：短的译成“……的”放在名词前面；长的拆出来另起一句，重复先行词，或者用“这”“它”“他们”来指代\n- **状语从句**：一般挪到主句前面\n- **被动转主动**：英语多用被动，中文少用“被”字。可以换成主动句（补上“人们”“有人”），可以用“受到、得到、遭到、由、为……所”，也可以译成无主句：It is believed that… → 人们认为……；It must be pointed out that… → 必须指出……\n- **名词转动词**：英语爱用抽象名词（the failure of…to…、the realization that…），译成动词更像中文\n- **代词还原**：it、they、this 所指不清楚时，直接译出它指的那个名词",
+      "examples": [
+        {
+          "en": "The idea that economic growth can continue indefinitely on a planet with limited resources [[was questioned]] as early as the 1970s by a small group of scientists whose warnings were largely ignored at the time.",
+          "zh": "早在 20 世纪 70 年代，就有一小批科学家质疑过这样一种观点：在一个资源有限的星球上，经济增长可以无限持续下去。然而在当时，他们的警告基本上无人理会。",
+          "note": "拆成三块。一、主干 The idea was questioned by scientists：被动转主动，译成“科学家质疑这种观点”，时间状语提到句首。二、同位语从句 that economic growth…resources 太长，用冒号拆出去。三、whose 定语从句另起一句，重复“他们的警告”；were ignored 译成“无人理会”。"
+        },
+        {
+          "en": "[[It is generally accepted that]] children who are read to regularly before they start school develop larger vocabularies than those who are not, although the reasons for this are still being debated.",
+          "zh": "人们普遍认为，上学前经常有人读书给他们听的孩子，词汇量比没有这种经历的孩子大，不过其中的原因目前仍有争论。",
+          "note": "It is generally accepted that 译成“人们普遍认为”。who are read to 是被动，转成主动“有人读书给他们听”。those who are not 后面省略了 read to regularly，译文补成“没有这种经历的孩子”。are still being debated 译成“仍有争论”，不用“被”字。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "考研阅读里，长难句往往就是出题句：正确选项对应主干信息，干扰项常取自修饰成分，或者把修饰对象张冠李戴。",
+    "考研翻译按意群给分。先切出主干和各个修饰成分，逐块译对；不要因为一个生词放弃整句。",
+    "见到 -ed 形式先判断它是谓语还是过去分词：后面跟 by 短语、前面没有助动词、句中另有谓语的，是后置定语。",
+    "and 前后必须形式对等：先看 and 后面第一个词的形式，再回前面找同样形式的词。",
+    "四六级阅读不必句句精析，但定位到的答案句读不懂时，用“找谓语、切从句、读主干”三步先抓住主干。",
+    "It 开头的句子先分清三种情况：形式主语（后面有 to do 或 that 从句）、强调句（去掉 It is…that 仍成句）、真有所指（上文有对应的名词）。"
+  ],
+  "quiz": [
+    {
+      "q": "“The proposal put forward by the committee last week to raise tuition fees for overseas students has met with strong opposition.” 这句话的主干是：",
+      "options": [
+        "The proposal put forward tuition fees",
+        "The committee raised tuition fees",
+        "The proposal has met with opposition",
+        "Overseas students have met with opposition"
+      ],
+      "answer": 2,
+      "explain": "put forward 后面跟着 by 短语，是过去分词短语作后置定语；to raise tuition fees… 是不定式作定语，两者都修饰 proposal。句中唯一的谓语是 has met with，主干是 The proposal has met with opposition。A 把过去分词误当成了谓语；B、D 把修饰成分里的名词当成了主语。"
+    },
+    {
+      "q": "“Reports have appeared in several newspapers over the past week that the company is planning to cut a third of its workforce.” 句中 that 从句说明的是：",
+      "options": ["newspapers", "Reports", "the past week", "have appeared"],
+      "answer": 1,
+      "explain": "the company is planning… 是完整的句子，说的是“报道的内容”，所以是 Reports 的同位语从句。主语带着长从句而谓语很短，从句被移到了句末，与 Reports 隔开。newspapers 和 week 都不可能有“公司计划裁员”这样的内容。"
+    },
+    {
+      "q": "“The government has promised to reduce taxes on small firms and invest more in public transport.” 与 invest 并列的是：",
+      "options": ["reduce", "has promised", "taxes", "small firms"],
+      "answer": 0,
+      "explain": "and 后面是动词原形 invest，往前找同样形式的词，只有 reduce。两者共用不定式符号 to，都是 promised 的内容：承诺减税，承诺增加投资。如果与 has promised 并列，就应当写成 invested。"
+    },
+    {
+      "q": "“Not until the results of the second trial were published did doctors begin to doubt the safety of the drug.” 对这句话理解正确的是：",
+      "options": [
+        "第二次试验结果发表之前，医生就已开始怀疑这种药的安全性。",
+        "第二次试验结果发表之后，医生不再怀疑这种药的安全性。",
+        "医生始终没有怀疑过这种药的安全性。",
+        "第二次试验结果发表之后，医生才开始怀疑这种药的安全性。"
+      ],
+      "answer": 3,
+      "explain": "Not until 放在句首引起主句倒装，还原为 Doctors did not begin to doubt the safety of the drug until the results of the second trial were published，即“直到……才开始怀疑”。句子实际表达的是肯定的意思：结果发表之后，医生开始怀疑了。"
+    },
+    {
+      "q": "“The decline of the town was due not so much to the closure of the mine as to the failure of local leaders to attract new industries.” 下面哪个译文最准确？",
+      "options": [
+        "小镇的衰落，与其说是因为当地领导人未能引进新产业，不如说是因为矿井关闭。",
+        "小镇的衰落，与其说是因为矿井关闭，不如说是因为当地领导人未能引进新产业。",
+        "小镇的衰落既不是因为矿井关闭，也不是因为当地领导人未能引进新产业。",
+        "小镇衰落是因为矿井关闭，与当地领导人未能引进新产业无关。"
+      ],
+      "answer": 1,
+      "explain": "not so much…as… 意为“与其说……不如说……”，重点在 as 后面的部分，也就是 the failure of local leaders to attract new industries。第一个选项把两者颠倒了；第三个误作两者都否定；第四个把 as 后面的原因完全排除了。另外，the failure of…to… 译成动词“未能……”比“……的失败”自然。"
+    }
+  ]
+}

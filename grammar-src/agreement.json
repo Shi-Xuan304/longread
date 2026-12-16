@@ -1,0 +1,229 @@
+{
+  "id": "agreement",
+  "title": "主谓一致",
+  "group": "从句与句法",
+  "level": "核心",
+  "summary": "谓语用单数还是复数——规则琐碎但考得很细，也是写作和改错里最容易丢分的地方。",
+  "sections": [
+    {
+      "heading": "三条原则",
+      "body": "主谓一致（subject-verb agreement）说的是：谓语动词的单复数要跟着主语走。听起来简单，但主语到底算单数还是复数，要靠三条原则来判断。\n- **语法一致**：看主语的形式。主语是单数形式，谓语用单数；主语是复数形式，谓语用复数。绝大多数情况适用这一条\n- **意义一致**：看主语的意思。形式是单数但指一群人（The police are…），谓语用复数；形式是复数但指一个整体（Ten years is…），谓语用单数\n- **就近原则**：谓语跟离它最近的那个主语一致。只用于 either…or…、there be 等少数几个结构\n\n遇到题目先想语法一致；主语是集合名词、数量、学科名称时想意义一致；看到特定的连接词再用就近原则。\n\nand 连接两个主语，谓语一般用复数。两种例外用单数：\n- 两个词指**同一个人或同一样东西**：the writer and director（只有一个冠词，一人身兼两职）、bread and butter\n- **each / every…and (each / every)…**：Every boy and every girl has…",
+      "examples": [
+        {
+          "en": "The rapid growth of online platforms [[has]] changed the way people shop.",
+          "zh": "网络平台的迅速发展改变了人们的购物方式。",
+          "note": "语法一致：主语是 growth，不是 platforms。"
+        },
+        {
+          "en": "Twenty kilometres [[is]] too far for most people to cycle to work.",
+          "zh": "对大多数人来说，骑车二十公里去上班太远了。",
+          "note": "意义一致：时间、距离、金额、重量看作一个整体，用单数。"
+        },
+        {
+          "en": "Every teacher and every student [[was]] invited to comment on the plan.",
+          "zh": "每一位老师和每一位学生都受邀对这个计划发表意见。"
+        }
+      ]
+    },
+    {
+      "heading": "集合名词和几类特殊名词",
+      "body": "有些名词的形式和意思对不上，要分组记，见下表。\n\nfamily、team 这类集合名词有两种用法：把它当成一个整体，谓语用单数；强调里面的一个个成员，谓语用复数。考试里上下文会给线索——后面出现 their、each other、all 这些词时，说的是成员。",
+      "table": {
+        "head": ["名词", "谓语", "说明"],
+        "rows": [
+          ["family, team, class, committee, audience, government, staff, crew", "单数或复数", "看作整体用单数；强调各个成员用复数"],
+          ["police, people, cattle", "复数", "没有 -s，但永远当复数用"],
+          ["furniture, equipment, luggage, information, machinery", "单数", "总称，不可数"],
+          ["news, physics, mathematics, economics, politics, the United States", "单数", "以 -s 结尾，意思是单数"],
+          ["clothes, goods, trousers, glasses, scissors, earnings, belongings", "复数", "只有复数形式；前面有 a pair of 时看 pair"],
+          ["表示时间、距离、金额、重量的复数名词", "单数", "看作一个整体"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The committee [[has]] approved the budget for next year.",
+          "zh": "委员会已经批准了明年的预算。",
+          "note": "委员会作为一个整体作出决定，用单数。"
+        },
+        {
+          "en": "The committee [[are]] divided in their views on the proposal.",
+          "zh": "委员们对这项提议意见不一。",
+          "note": "强调各个成员，用复数；their 也是线索。"
+        },
+        {
+          "en": "The police [[are]] still investigating the cause of the fire.",
+          "zh": "警方仍在调查火灾的原因。"
+        }
+      ]
+    },
+    {
+      "heading": "each、every、either、neither 和不定代词",
+      "body": "下面这些词作主语，或者修饰主语，谓语用**单数**：\n- **each / every + 单数名词**，each of + 复数名词\n- **either / neither**（+ of + 复数名词）\n- **复合不定代词**：everyone、everybody、someone、anyone、no one、nobody、everything、something、anything、nothing\n- **many a + 单数名词**（许多）、**more than one + 单数名词**（不止一个）——意思是复数，形式是单数，谓语跟形式走\n\n下面这些用**复数**：both、few、a few、many、several。\n\n下面这些**看指代的内容**：all、some、most、any、none、half、the rest——指不可数名词用单数，指复数名词用复数（none of + 复数名词时单复数都可以，正式文体多用单数）。\n\n注意 each 的位置：Each of the students has a laptop（each 是主语，单数）；The students each have a laptop（主语是 students，each 只是同位语，复数）。",
+      "examples": [
+        {
+          "en": "Each of the participants [[was]] given a questionnaire to complete.",
+          "zh": "每位参与者都拿到一份需要填写的问卷。"
+        },
+        {
+          "en": "Neither of the two explanations [[is]] entirely satisfactory.",
+          "zh": "这两种解释都不能完全令人满意。"
+        },
+        {
+          "en": "Many a promising project [[has]] failed for lack of funds.",
+          "zh": "许多有前途的项目都因为缺乏资金而失败了。",
+          "note": "many a + 单数名词，意思是“许多”，谓语却用单数。"
+        }
+      ]
+    },
+    {
+      "heading": "连接结构：看前面，还是看最近的",
+      "body": "两个名词用不同的词连起来，谓语的选法不一样。分成两组记：\n\n**第一组：只看前面的 A。** as well as、together with、along with、rather than 这些词引出的 B 只是附带的补充，不算主语。读的时候把“连接词 + B”用括号括掉，谓语跟 A 走。这部分常常有两个逗号隔开。\n\n**第二组：就近原则。** either…or…、neither…nor…、not only…but also… 连接两个主语时，谓语跟离它近的那个一致；there be 句型里，be 跟紧挨着它的第一个名词一致。",
+      "table": {
+        "head": ["结构", "谓语跟谁一致", "原则"],
+        "rows": [
+          ["A as well as B；A together with B；A along with B；A rather than B", "跟 A", "语法一致"],
+          ["A, including B；A like B；A except B；A in addition to B", "跟 A", "语法一致"],
+          ["either A or B；neither A nor B；A or B", "跟 B（离谓语近的）", "就近原则"],
+          ["not only A but also B；not A but B", "跟 B（离谓语近的）", "就近原则"],
+          ["There be + A and B", "跟 A（离 be 近的）", "就近原则"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The manager, together with his assistants, [[is]] responsible for the safety of the site.",
+          "zh": "经理和他的助手们一起负责工地的安全。",
+          "note": "括掉 together with his assistants，主语是 The manager。"
+        },
+        {
+          "en": "Neither the minister nor his advisers [[were]] aware of the risk.",
+          "zh": "部长和他的顾问们都没有意识到这个风险。",
+          "note": "就近：离谓语近的是 advisers。"
+        },
+        {
+          "en": "There [[is]] a main library and three reading rooms on the campus.",
+          "zh": "校园里有一座主图书馆和三间阅览室。",
+          "note": "就近：be 后面第一个名词是单数的 a main library。"
+        }
+      ]
+    },
+    {
+      "heading": "数量表达",
+      "body": "**一、“……of + 名词”：看 of 后面的名词**\n\n分数、百分比、the rest、most、half、part、some、all、plenty、a lot 加 of 作主语时，它们本身没有单复数，谓语看 of 后面的名词：不可数名词或单数名词用单数，复数名词用复数。\n\n**二、the number of 与 a number of**\n- **the number of + 复数名词**：“……的数量”，中心词是 number，谓语用**单数**\n- **a number of + 复数名词**：“许多”，相当于 many，谓语用**复数**\n\n**三、几个固定用法**\n- a great deal of / a large amount of + 不可数名词：单数\n- a variety of + 复数名词：复数；the variety of + 复数名词：单数（道理和 number 一样）\n- a series of / a kind of / a pair of + 名词：看 series、kind、pair，通常用单数",
+      "examples": [
+        {
+          "en": "About seventy percent of the earth's surface [[is]] covered by water.",
+          "zh": "地球表面大约百分之七十被水覆盖。",
+          "note": "of 后面的 surface 是单数。"
+        },
+        {
+          "en": "Two thirds of the respondents [[say]] they would rather work from home.",
+          "zh": "三分之二的受访者表示他们宁愿在家办公。",
+          "note": "of 后面的 respondents 是复数。"
+        },
+        {
+          "en": "The number of people living alone [[has]] doubled, and a number of studies [[have]] examined the reasons.",
+          "zh": "独居者的数量翻了一番，许多研究探讨了其中的原因。"
+        }
+      ]
+    },
+    {
+      "heading": "不是名词的主语",
+      "body": "主语不一定是名词。下面几种情况要单独记：\n- **动名词短语、不定式短语作主语**：看作一件事，用单数。别被短语里的复数名词带跑\n- **从句作主语**：用单数。what 从句有一个例外——表语是复数名词、what 明显指复数的东西时，可以用复数\n- 两个动名词或不定式用 and 连接、指两件不同的事：用复数\n- **the + 形容词**：表示一类人（the rich、the poor、the young、the elderly、the unemployed、the disabled）用**复数**；表示抽象概念（the unknown、the impossible）用单数",
+      "examples": [
+        {
+          "en": "Collecting data from thousands of users [[takes]] time and money.",
+          "zh": "从成千上万的用户那里收集数据既费时又费钱。",
+          "note": "主语是动名词短语 Collecting data…，不是 users。"
+        },
+        {
+          "en": "Whether the two companies will merge [[remains]] uncertain.",
+          "zh": "这两家公司是否会合并仍不确定。"
+        },
+        {
+          "en": "The elderly [[are]] more likely to be affected by extreme heat.",
+          "zh": "老年人更容易受到极端高温的影响。"
+        }
+      ]
+    },
+    {
+      "heading": "定语从句里的主谓一致",
+      "body": "关系代词 who、which、that 在定语从句里作主语时，从句谓语的单复数由**先行词**决定。关键是找对先行词。\n- **one of + 复数名词 + 定语从句**：先行词是那个复数名词，从句谓语用**复数**\n- **the only one of + 复数名词 + 定语从句**：先行词是 one，从句谓语用**单数**（前面是 the very one、the right one 也一样）\n- **非限制性定语从句里 which 指代前面整句话**：从句谓语用单数\n\n理解一下就不用死记：She is one of the scientists who have studied the disease——研究这种病的科学家有好几位，她是其中之一。She is the only one of the scientists who has studied the disease——研究过这种病的只有她一个。",
+      "examples": [
+        {
+          "en": "She is one of the few scientists who [[have]] studied the disease for decades.",
+          "zh": "她是为数不多的几位研究这种疾病长达数十年的科学家之一。"
+        },
+        {
+          "en": "He is the only one of the applicants who [[speaks]] three languages.",
+          "zh": "他是申请人当中唯一会说三种语言的。"
+        },
+        {
+          "en": "Many young people have moved to the cities, which [[has]] left villages short of labour.",
+          "zh": "许多年轻人搬到了城市，这使得乡村劳动力短缺。",
+          "note": "which 指代前面整件事，用单数。"
+        }
+      ]
+    },
+    {
+      "heading": "主语和谓语隔得很远时，怎样找到真正的主语",
+      "body": "长句里，主语后面常常先跟上一串修饰语——介词短语、分词短语、定语从句、同位语、插入语——然后才是谓语。紧挨着谓语的那个名词，往往不是主语。阅读时找错主语会读错意思，写作时则会写错单复数。\n\n找主语的办法：\n- 括掉 of、in、with、for 等引出的介词短语\n- 括掉两个逗号（或破折号）之间的插入成分\n- 括掉定语从句、同位语从句和分词短语\n- 剩下的那个名词（中心词）就是主语，谓语跟它一致\n\n写作时倒过来检查：写完一个长句，把主语的中心词和谓语动词单独拎出来念一遍。",
+      "examples": [
+        {
+          "en": "The effects of long-term exposure to low levels of radiation [[are]] still poorly understood.",
+          "zh": "长期暴露在低水平辐射下会有什么影响，人们至今仍知之甚少。",
+          "note": "括掉 of long-term exposure to low levels of radiation 这一串介词短语，中心词是 effects。"
+        },
+        {
+          "en": "The belief that all problems can be solved by technological means [[is]] deeply rooted in modern society.",
+          "zh": "“一切问题都可以靠技术手段解决”的信念在现代社会根深蒂固。",
+          "note": "主语是 belief，that 从句是它的同位语；紧挨着谓语的 means 不是主语。"
+        },
+        {
+          "en": "A list of the factors that influence consumers' decisions [[is]] given in the appendix.",
+          "zh": "影响消费者决策的各种因素列在附录里。",
+          "note": "中心词是 list；定语从句里的 influence 用复数，是因为它的先行词是 factors。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "主语后面带 as well as、together with、along with、rather than、including、except 时，谓语只看前面的主语。",
+    "either…or…、neither…nor…、not only…but also… 和 there be 用就近原则。",
+    "the number of 用单数，a number of 用复数；分数、百分比、most、the rest 加 of，看 of 后面的名词。",
+    "动名词、不定式、从句作主语用单数；the + 形容词指一类人用复数。",
+    "one of + 复数名词 + who / that 从句，从句谓语用复数；前面有 the only 时用单数。",
+    "改错和写作里最常见的错：主语和谓语隔得远，谓语跟着旁边的名词走。先括掉修饰语，找到中心词再定单复数。"
+  ],
+  "quiz": [
+    {
+      "q": "The professor, together with several of her graduate students, ______ invited to speak at the conference next month.",
+      "options": ["has been", "have been", "are", "were"],
+      "answer": 0,
+      "explain": "主语是 The professor，together with… 只是附带成分，不影响谓语，所以用单数 has been。其余三项都是复数形式。"
+    },
+    {
+      "q": "Not only the students but also the teacher ______ against the new timetable.",
+      "options": ["are", "were", "is", "have been"],
+      "answer": 2,
+      "explain": "not only…but also… 连接两个主语，用就近原则，谓语与 the teacher 一致，用单数 is。其余三项都是复数形式。"
+    },
+    {
+      "q": "The number of students who choose to study abroad ______ steadily over the past decade.",
+      "options": ["have increased", "has increased", "are increasing", "increase"],
+      "answer": 1,
+      "explain": "the number of… 意为“……的数量”，中心词是 number，谓语用单数；over the past decade 要求现在完成时，所以选 has increased。a number of（许多）才用复数。"
+    },
+    {
+      "q": "She is the only one of the candidates who ______ experience in international trade.",
+      "options": ["have", "are having", "having", "has"],
+      "answer": 3,
+      "explain": "the only one of + 复数名词 + 定语从句，先行词是 one，从句谓语用单数 has。如果没有 the only（one of the candidates who…），先行词是 candidates，才用 have。"
+    },
+    {
+      "q": "“The quality of the products made in these small factories ______ improved greatly.” 这句话主语的中心词和空格应填的词分别是：",
+      "options": ["products；have", "factories；have", "quality；has", "quality；have"],
+      "answer": 2,
+      "explain": "括掉介词短语 of the products 和分词短语 made in these small factories，中心词是不可数名词 quality，谓语用单数 has。products 和 factories 都在修饰语里，不是主语。"
+    }
+  ]
+}

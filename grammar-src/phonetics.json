@@ -1,0 +1,265 @@
+{
+  "id": "phonetics",
+  "title": "音标与读音规则",
+  "group": "英语基础",
+  "level": "基础",
+  "summary": "读不出来的词记不住。认得 48 个音标、知道常见拼读规律，背单词就从“背字母”变成“记声音”。",
+  "sections": [
+    {
+      "heading": "为什么先学音标",
+      "body": "词典里单词后面那串写在斜线里的符号就是**音标**，它告诉你这个词怎么读、重音在哪。\n\n不会读就只能一个字母一个字母地硬背：e-n-v-i-r-o-n-m-e-n-t，十一个字母。会读了，它就是 en·vi·ron·ment 四个音节，听过几遍自然拼得出来。四六级听力、口语和考研复试更是直接考声音。\n\n英语一共有 **48 个音素**：20 个元音、28 个辅音。本应用词典用的是英式音标，个别符号的写法可能和你的教材略有出入（例如 /e/ 有的书写成 /ɛ/，/ɒ/ 有的写成 /ɔ/），指的是同一个音。\n\n点例句右边的喇叭可以听发音。",
+      "examples": [
+        {
+          "en": "[[environment]]",
+          "zh": "/ɪnˈvaɪrənmənt/ 环境",
+          "note": "斜线之间是音标；ˈ 是重音符号，表示它后面的音节 vai 要重读。"
+        },
+        {
+          "en": "[[phenomenon]]",
+          "zh": "/fɪˈnɒmɪnən/ 现象",
+          "note": "ph 读 /f/，重音在第二个音节。按 phe·nom·e·non 四拍来记。"
+        }
+      ]
+    },
+    {
+      "heading": "元音：12 个单元音",
+      "body": "元音是气流不受阻碍发出的音，每个音节的核心都是一个元音。单元音分**长短**成对：带 ː 的是长音，嘴型更到位、时间更长；不带的是短音，短促、放松。\n\n长短音不只是长度不同，口型也不同。把 /ɪ/ 读成缩短的 /iː/ 是最常见的错误——/ɪ/ 的嘴要更松，接近“诶”和“衣”之间。",
+      "table": {
+        "head": ["长音", "例词", "短音", "例词"],
+        "rows": [
+          ["/iː/", "see、teach、piece", "/ɪ/", "sit、busy、system"],
+          ["/uː/", "food、blue、rule", "/ʊ/", "book、put、could"],
+          ["/ɔː/", "law、more、thought", "/ɒ/", "hot、want、quality"],
+          ["/ɑː/", "car、father、heart", "/ʌ/", "cup、love、enough"],
+          ["/ɜː/", "bird、learn、work", "/ə/", "about、teacher、support"],
+          ["—", "—", "/e/、/æ/", "bed、head；cat、bad"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[ship]] — [[sheep]]",
+          "zh": "/ʃɪp/ 船 — /ʃiːp/ 绵羊",
+          "note": "短音 /ɪ/ 和长音 /iː/。同类的还有 live / leave、fill / feel、sit / seat。"
+        },
+        {
+          "en": "[[bed]] — [[bad]]",
+          "zh": "/bed/ 床 — /bæd/ 坏的",
+          "note": "/æ/ 的嘴要张得比 /e/ 大得多，嘴角向两边咧开。"
+        },
+        {
+          "en": "[[full]] — [[fool]]",
+          "zh": "/fʊl/ 满的 — /fuːl/ 傻瓜",
+          "note": "短音 /ʊ/ 和长音 /uː/。"
+        }
+      ]
+    },
+    {
+      "heading": "元音：8 个双元音",
+      "body": "双元音是从一个元音**滑向**另一个元音，前重后轻，中间不能断开，也不能只读前一半。\n\n中国学生容易把双元音读“扁”：把 /eɪ/ 读成 /e/（late 读得像 let），把 /aʊ/ 读得不到位。记住嘴型一定要有滑动的过程。",
+      "table": {
+        "head": ["音标", "例词", "音标", "例词"],
+        "rows": [
+          ["/eɪ/", "name、day、great", "/aɪ/", "time、high、try"],
+          ["/ɔɪ/", "boy、voice、employ", "/aʊ/", "now、house、doubt"],
+          ["/əʊ/", "go、home、although", "/ɪə/", "here、idea、serious"],
+          ["/eə/", "care、there、various", "/ʊə/", "sure、tour、during"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[late]] — [[let]]",
+          "zh": "/leɪt/ 迟的 — /let/ 让",
+          "note": "/eɪ/ 要从 /e/ 滑到 /ɪ/。同类：pain / pen、taste / test。"
+        },
+        {
+          "en": "[[note]] — [[not]]",
+          "zh": "/nəʊt/ 笔记 — /nɒt/ 不",
+          "note": "/əʊ/ 是双元音，美音写作 /oʊ/。"
+        }
+      ]
+    },
+    {
+      "heading": "辅音：清浊成对",
+      "body": "辅音是气流受到阻碍发出的音。多数辅音**清浊成对**：口型完全一样，清辅音声带不振动（只送气），浊辅音声带振动。把手放在喉咙上就能感觉到区别。\n\n另外还有不成对的：三个鼻音 /m/ /n/ /ŋ/，以及 /h/ /l/ /r/ /w/ /j/。",
+      "table": {
+        "head": ["清辅音", "例词", "浊辅音", "例词"],
+        "rows": [
+          ["/p/", "pen、stop", "/b/", "big、job"],
+          ["/t/", "time、put", "/d/", "day、bad"],
+          ["/k/", "key、school", "/g/", "go、bag"],
+          ["/f/", "five、laugh、photo", "/v/", "very、love、of"],
+          ["/s/", "see、city、science", "/z/", "zoo、easy、is"],
+          ["/θ/", "think、method", "/ð/", "this、other"],
+          ["/ʃ/", "she、nation、sure", "/ʒ/", "vision、usual、measure"],
+          ["/tʃ/", "child、nature、watch", "/dʒ/", "job、age、bridge"],
+          ["/tr/", "tree、control", "/dr/", "dream、address"],
+          ["/ts/", "cats、its", "/dz/", "beds、needs"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[think]] — [[sink]]",
+          "zh": "/θɪŋk/ 想 — /sɪŋk/ 下沉",
+          "note": "/θ/ 要把舌尖轻轻放在上下齿之间送气。读成 /s/ 是中国学生最典型的口音。"
+        },
+        {
+          "en": "[[vest]] — [[west]]",
+          "zh": "/vest/ 背心 — /west/ 西方",
+          "note": "/v/ 是上齿轻咬下唇，/w/ 是双唇收圆。very、value、develop 都不能读成 w。"
+        },
+        {
+          "en": "[[light]] — [[night]] — [[right]]",
+          "zh": "/laɪt/ 光 — /naɪt/ 夜 — /raɪt/ 对的",
+          "note": "/l/ 舌尖抵上齿龈，气流从舌头两侧出来；/n/ 气流从鼻腔出来；/r/ 舌尖卷起、不碰任何地方。"
+        }
+      ]
+    },
+    {
+      "heading": "重音与弱读",
+      "body": "两个音节以上的词都有**重音**：重读音节更响、更长、更清楚。音标里 ˈ 标主重音，ˌ 标次重音，都写在重读音节的**前面**。\n\n重音读错，别人常常听不懂，哪怕每个音都对。几条实用规律：\n- **名前动后**：同一个词作名词时重音常在前，作动词时在后\n- **看后缀**：以 -tion、-sion、-ic、-ical、-ity、-ial、-ian 结尾的词，重音落在后缀的**前一个音节**\n- **不重读的音节常弱化成 /ə/**：这个音叫 schwa，是英语里出现最多的元音，读得又轻又短\n\n听力里听不出熟词，多半是因为你按“每个音节都重读”的方式记了它。",
+      "table": {
+        "head": ["规律", "例词", "读法"],
+        "rows": [
+          ["名前动后", "record", "名词 /ˈrekɔːd/，动词 /rɪˈkɔːd/"],
+          ["名前动后", "present", "名词 /ˈpreznt/，动词 /prɪˈzent/"],
+          ["名前动后", "increase", "名词 /ˈɪnkriːs/，动词 /ɪnˈkriːs/"],
+          ["-tion 前重读", "education", "/ˌedʒuˈkeɪʃn/"],
+          ["-ic 前重读", "economic", "/ˌiːkəˈnɒmɪk/"],
+          ["-ity 前重读", "ability", "/əˈbɪləti/"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[economy]] — [[economic]] — [[economist]]",
+          "zh": "/ɪˈkɒnəmi/ 经济 — /ˌiːkəˈnɒmɪk/ 经济的 — /ɪˈkɒnəmɪst/ 经济学家",
+          "note": "同一个词根，加了 -ic 重音就后移一位。"
+        },
+        {
+          "en": "[[photograph]] — [[photography]] — [[photographic]]",
+          "zh": "/ˈfəʊtəɡrɑːf/ 照片 — /fəˈtɒɡrəfi/ 摄影 — /ˌfəʊtəˈɡræfɪk/ 摄影的",
+          "note": "重音一移动，非重读音节里的元音就弱化成 /ə/，所以三个词听起来差别很大。"
+        }
+      ]
+    },
+    {
+      "heading": "看字母猜读音：元音字母",
+      "body": "英语拼写和读音不完全对应，但有规律可循。五个元音字母各有两种基本读法：\n- **开音节**里读字母本身的音（长音）：以元音字母结尾的音节，或者“元音 + 辅音 + 不发音的 e”\n- **闭音节**里读短音：以辅音字母结尾的音节\n\n掌握这一条，大部分没见过的短词都能读对。",
+      "table": {
+        "head": ["字母", "开音节（读字母音）", "闭音节（读短音）"],
+        "rows": [
+          ["a", "/eɪ/：name、late、state", "/æ/：cat、map、fact"],
+          ["e", "/iː/：he、these、complete", "/e/：bed、test、spend"],
+          ["i", "/aɪ/：time、life、decide", "/ɪ/：sit、with、limit"],
+          ["o", "/əʊ/：note、home、suppose", "/ɒ/：hot、job、cost"],
+          ["u", "/juː/：use、huge、reduce", "/ʌ/：cup、much、result"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[hop]] — [[hope]]",
+          "zh": "/hɒp/ 单脚跳 — /həʊp/ 希望",
+          "note": "词尾加一个不发音的 e，前面的元音就从短音变成字母音。同类：plan / plane、win / wine、cut / cute。"
+        },
+        {
+          "en": "[[hoping]] — [[hopping]]",
+          "zh": "/ˈhəʊpɪŋ/ 希望着 — /ˈhɒpɪŋ/ 跳着",
+          "note": "双写辅音字母是为了保住前面的短音——这也解释了为什么 stop 要变成 stopped。"
+        }
+      ]
+    },
+    {
+      "heading": "看字母猜读音：常见字母组合",
+      "body": "下面这些组合的读法相当稳定，值得背下来。遇到例外（比如 great 里的 ea 读 /eɪ/，blood 里的 oo 读 /ʌ/）单独记就行。\n\n还有几组**不发音的字母**：kn- 里的 k（know、knowledge）、wr- 里的 w（write、wrong）、-mb 里的 b（climb、bomb）、-gn 里的 g（sign、design、foreign）、psy- 里的 p（psychology）。",
+      "table": {
+        "head": ["组合", "读音", "例词"],
+        "rows": [
+          ["ee、ea", "/iː/", "need、agree；teach、reason"],
+          ["oo", "/uː/ 或 /ʊ/", "food、choose；book、look"],
+          ["ou、ow", "/aʊ/", "house、amount；now、allow"],
+          ["ai、ay", "/eɪ/", "rain、maintain；day、delay"],
+          ["oa", "/əʊ/", "road、approach"],
+          ["igh", "/aɪ/", "high、light、right"],
+          ["ar", "/ɑː/", "car、large、market"],
+          ["er、ir、ur", "/ɜː/（重读）", "term、first、turn"],
+          ["or", "/ɔː/", "form、order、support"],
+          ["sh、ch、ph", "/ʃ/、/tʃ/、/f/", "share；change；phrase"],
+          ["th", "/θ/ 或 /ð/", "theory、method；they、whether"],
+          ["-tion、-sion", "/ʃn/ 或 /ʒn/", "nation、tension；decision"],
+          ["-ture、-sure", "/tʃə/、/ʒə/", "nature、culture；measure"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[knowledge]]",
+          "zh": "/ˈnɒlɪdʒ/ 知识",
+          "note": "k 不发音，ow 在这里读短音 /ɒ/，-dge 读 /dʒ/。它不读“know + ledge”。"
+        },
+        {
+          "en": "[[psychology]]",
+          "zh": "/saɪˈkɒlədʒi/ 心理学",
+          "note": "p 不发音，ch 读 /k/（来自希腊语的词常这样：chemistry、technology、character）。"
+        }
+      ]
+    },
+    {
+      "heading": "用声音背单词",
+      "body": "把上面的规律用起来，背一个新词按四步走：\n- **先听**：点喇叭听两遍，注意重音在哪\n- **再读**：对着音标自己读出来，读错的地方多半是长短音或重音\n- **按音节拆**：en·vi·ron·ment、re·spon·si·bil·i·ty，一拍一个音节\n- **最后拼**：不看原词，凭声音把它写出来，写错的字母就是你要专门记的地方\n\n在这个应用里读文章时，遇到生词先别急着看释义，试着按拼读规律读一遍，再点开核对音标。读得出来的词，复习时回忆起来快得多。",
+      "examples": [
+        {
+          "en": "[[responsibility]]",
+          "zh": "/rɪˌspɒnsəˈbɪləti/ 责任",
+          "note": "六个音节：re·spon·si·bil·i·ty。-ity 前一个音节 bil 重读，spon 是次重音。"
+        },
+        {
+          "en": "[[necessary]]",
+          "zh": "/ˈnesəsəri/ 必要的",
+          "note": "拼写难点是“一个 c、两个 s”。按 ne·ces·sa·ry 四拍来记：第二拍 ces 里一个 c 加一个 s，第三拍 sa 再来一个 s。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "四六级听力常用发音相近的词设干扰项，长短元音（live / leave）和清浊辅音（price / prize）要能听出区别。",
+    "听力里熟词听不出来，多半是重音记错了或者不知道非重读音节会弱化成 /ə/，背词时一定要跟读。",
+    "同一个词作名词和动词时重音可能不同（record、present、increase、conduct、object），听力和口语都会考到。",
+    "拼写题和写作里的拼写错误，多数发生在不发音的字母和双写辅音上，按音节拆开记最有效。",
+    "考研复试口语和四六级口试中，/θ/ 读成 /s/、/v/ 读成 /w/、词尾辅音后面加元音是最扣分的三个习惯。"
+  ],
+  "quiz": [
+    {
+      "q": "下面哪个词里划线部分的读音与其他三个不同？（划线部分：ea）",
+      "options": ["teach", "reason", "great", "increase"],
+      "answer": 2,
+      "explain": "ea 通常读 /iː/（teach、reason、increase），great 是例外，读 /ɡreɪt/，ea 读双元音 /eɪ/。"
+    },
+    {
+      "q": "economic 的重音落在哪个音节上？",
+      "options": ["第一个音节 e", "第二个音节 co", "第三个音节 nom", "第四个音节 ic"],
+      "answer": 2,
+      "explain": "以 -ic 结尾的词，重音落在 -ic 的前一个音节：/ˌiːkəˈnɒmɪk/。注意它和 economy /ɪˈkɒnəmi/ 的重音位置不同。"
+    },
+    {
+      "q": "record 在下面哪句话里重音在第二个音节？",
+      "options": [
+        "The company set a new sales record.",
+        "They keep a record of every payment.",
+        "Please record your answers on the sheet.",
+        "Her academic record is excellent."
+      ],
+      "answer": 2,
+      "explain": "C 中 record 是动词（记录），按“名前动后”读 /rɪˈkɔːd/。其余三句里它是名词，读 /ˈrekɔːd/。"
+    },
+    {
+      "q": "按照开音节、闭音节的规律，下面哪一组词里的元音字母读音相同？",
+      "options": ["hop / hope", "plan / plane", "note / home", "cut / cute"],
+      "answer": 2,
+      "explain": "note 和 home 都是“元音 + 辅音 + 不发音的 e”，o 都读 /əʊ/。其余三组都是一个闭音节（短音）配一个开音节（字母音），读音不同。"
+    },
+    {
+      "q": "下面哪个词的第一个字母不发音？",
+      "options": ["kitchen", "knowledge", "kingdom", "keyboard"],
+      "answer": 1,
+      "explain": "kn- 开头时 k 不发音：knowledge /ˈnɒlɪdʒ/，同类还有 know、knee、knife。其余三个词的 k 都读 /k/。"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "basic-patterns",
+  "title": "五大基本句型",
+  "group": "英语基础",
+  "level": "基础",
+  "summary": "英语的句子剥掉修饰语后只剩五种骨架——认得这五种，拆长难句就有了终点。",
+  "sections": [
+    {
+      "heading": "五种骨架，由动词决定",
+      "body": "英语简单句的主干只有五种形式。用哪一种，取决于**谓语动词的类型**：\n- **不及物动词**（vi.）：动作不需要对象，后面不跟宾语 → 主谓\n- **系动词**（link v.）：本身意思很弱，需要表语来说明主语 → 主系表\n- **及物动词**（vt.）：后面必须跟宾语 → 主谓宾。其中有的要跟两个宾语 → 主谓双宾；有的宾语后面还要加补足语 → 主谓宾补\n\n背单词时留意词典标的 vi. 和 vt.：它直接决定这个词后面能不能跟宾语、能不能用被动语态。",
+      "table": {
+        "head": ["句型", "结构", "例句"],
+        "rows": [
+          ["主谓 SV", "主语 + 不及物动词", "Prices rose."],
+          ["主系表 SVP", "主语 + 系动词 + 表语", "The task seems simple."],
+          ["主谓宾 SVO", "主语 + 及物动词 + 宾语", "Technology changes society."],
+          ["主谓双宾 SVOO", "主语 + 及物动词 + 间接宾语 + 直接宾语", "The bank offered him a loan."],
+          ["主谓宾补 SVOC", "主语 + 及物动词 + 宾语 + 宾语补足语", "Noise makes people anxious."]
+        ]
+      }
+    },
+    {
+      "heading": "主谓（SV）：不及物动词",
+      "body": "不及物动词自己就能把意思说完整，后面不能直接跟宾语。但它后面常常带**状语**（副词或介词短语），所以句子并不一定短。\n\n常见的不及物动词：happen、occur、exist、appear、disappear、arise、emerge、rise、fall、arrive、die、work、matter、vary、differ。\n\n两个要点：\n- 不及物动词**没有被动语态**。不能说 was happened、was occurred、was disappeared。\n- 要带对象时必须加介词：arrive **at**、depend **on**、respond **to**、result **in**、deal **with**、refer **to**。",
+      "examples": [
+        {
+          "en": "Serious problems [[arise]] when cities grow too fast.",
+          "zh": "城市发展过快时，就会出现严重的问题。",
+          "note": "arise 是不及物动词，后面的 when 从句是状语，不是宾语。"
+        },
+        {
+          "en": "The power failure [[occurred]] in the middle of the night.",
+          "zh": "停电发生在半夜。",
+          "note": "occurred 后面是时间状语，没有宾语。不能写成 was occurred。"
+        },
+        {
+          "en": "In scientific research, accuracy [[matters]] more than speed.",
+          "zh": "在科学研究中，准确比速度更重要。",
+          "note": "matter 作不及物动词，意为“要紧、有关系”。"
+        }
+      ]
+    },
+    {
+      "heading": "主系表（SVP）：系动词有哪些",
+      "body": "系动词不表示动作，只起连接作用，后面的表语才是信息的重点。表语多是**形容词**或名词，不能用副词。\n\n许多系动词同时也是实义动词。判断办法：后面跟形容词、说明的是主语 → 系动词；后面跟宾语 → 实义动词。比如 The milk **turned** sour（变酸，系动词）和 He **turned** the page（翻页，实义动词）。",
+      "table": {
+        "head": ["类别", "系动词", "例句"],
+        "rows": [
+          ["状态", "be", "The evidence is clear."],
+          ["感官", "look, sound, smell, taste, feel", "The plan sounds reasonable."],
+          ["似乎", "seem, appear", "The gap appears wider than expected."],
+          ["变化", "become, get, grow, turn, go, come, fall", "The issue became urgent. / The dream came true."],
+          ["保持", "remain, stay, keep", "Prices remained stable."],
+          ["结果证明", "prove, turn out", "The method proved effective."]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The local economy [[remained weak]] throughout the year.",
+          "zh": "当地经济全年持续疲软。",
+          "note": "remained 后面跟形容词 weak，是系动词，意为“依然是”。"
+        },
+        {
+          "en": "The new treatment [[proved effective]] in most cases.",
+          "zh": "事实证明，这种新疗法在大多数病例中是有效的。",
+          "note": "prove 作系动词意为“结果是、被证明是”，后面用形容词 effective，不用 effectively。"
+        },
+        {
+          "en": "The argument [[sounds convincing]], but it lacks evidence.",
+          "zh": "这个论点听起来有说服力，但缺乏证据。"
+        }
+      ]
+    },
+    {
+      "heading": "主谓宾（SVO）：最常见的句型",
+      "body": "及物动词后面必须有宾语，否则意思不完整。宾语可以是名词、代词，也可以是不定式、动名词或整个从句——宾语越复杂句子越长，但骨架还是 SVO。\n\n很多动词既可及物也可不及物，意思也跟着变：\n- run：vi. 跑 / vt. 经营（run a company）\n- stand：vi. 站立 / vt. 忍受（can't stand the noise）\n- grow：vi. 生长 / vt. 种植 / 系动词“变得”\n\n最容易错的是一批**中文习惯加“关于、和、到”，英文却直接跟宾语**的及物动词：discuss、emphasize、enter、reach、approach、marry、contact、resemble，以及作动词用的 lack。不说 discuss about、emphasize on、marry with。",
+      "examples": [
+        {
+          "en": "The committee will [[discuss the proposal]] next week.",
+          "zh": "委员会将于下周讨论这项提案。",
+          "note": "discuss 是及物动词，直接跟宾语。"
+        },
+        {
+          "en": "Most experts believe [[that the trend will continue]].",
+          "zh": "大多数专家认为这一趋势会持续下去。",
+          "note": "宾语是一个 that 从句，骨架仍是 SVO。"
+        },
+        {
+          "en": "Many graduates [[lack]] practical experience.",
+          "zh": "许多毕业生缺乏实践经验。",
+          "note": "lack 作动词时直接跟宾语；作名词时才说 a lack of experience。"
+        }
+      ]
+    },
+    {
+      "heading": "主谓双宾（SVOO）",
+      "body": "有些动词带两个宾语：**间接宾语**（给谁，通常是人）在前，**直接宾语**（给什么，通常是物）在后。\n\n也可以把直接宾语提到前面，间接宾语用介词引出。用 to 还是 for，看动词：\n- 用 **to**（东西到达对方手里）：give、offer、send、show、tell、teach、lend、pay、hand、pass、owe、award、grant\n- 用 **for**（替对方做某事）：buy、make、find、get、choose、cook、order\n\n直接宾语是代词 it 或 them 时，要用介词结构：give it to me，一般不说 give me it。",
+      "examples": [
+        {
+          "en": "The university offers [[international students]] [[free language courses]].",
+          "zh": "这所大学为留学生提供免费的语言课程。",
+          "note": "间接宾语在前，直接宾语在后。也可以说 offers free language courses to international students。"
+        },
+        {
+          "en": "The experience taught [[me]] [[a valuable lesson]].",
+          "zh": "这次经历给我上了宝贵的一课。"
+        },
+        {
+          "en": "The government granted [[the company]] [[a tax reduction]].",
+          "zh": "政府给予了这家公司税收减免。"
+        }
+      ]
+    },
+    {
+      "heading": "主谓宾补（SVOC），以及它和双宾的区别",
+      "body": "有些动词只带一个宾语意思还不完整，需要宾语补足语来说明宾语“是什么、怎么样、做什么”。按宾补的形式，这些动词分成四组：\n- **+ 形容词 / 名词**：make、keep、leave、find、consider、think、call、name、elect、appoint、declare\n- **+ to do**：ask、tell、want、allow、enable、encourage、expect、require、force、cause、urge、persuade\n- **+ do（不带 to）**：make、let、have；see、hear、watch、notice、feel\n- **+ doing / done**：see、hear、find、keep、leave、have、get\n\n**双宾和宾补怎么区分？**在两个成分之间加 be 动词试一试：\n- 说得通的是宾补：They elected him chairman → He was chairman.\n- 说不通的是双宾：They gave him a book → He was a book.\n\n当宾语是不定式或从句、太长时，用 **it 作形式宾语**占位，把真正的宾语挪到宾补后面：find it difficult to do。",
+      "examples": [
+        {
+          "en": "The Internet has made information [[accessible to everyone]].",
+          "zh": "互联网使每个人都能获取信息。",
+          "note": "形容词短语作宾补：Information is accessible to everyone."
+        },
+        {
+          "en": "Flexible working hours enable employees [[to balance work and family]].",
+          "zh": "弹性工作时间让员工能够兼顾工作和家庭。",
+          "note": "enable sb to do：不定式作宾补，动作由宾语 employees 发出。"
+        },
+        {
+          "en": "Many people find [[it]] difficult [[to change their habits]].",
+          "zh": "许多人觉得改变习惯很难。",
+          "note": "it 是形式宾语，真正的宾语是后面的不定式，difficult 是宾补。"
+        }
+      ]
+    },
+    {
+      "heading": "there be 句型",
+      "body": "there be 表示“某处存在某物”。there 只是引导词，没有实际意思，**真正的主语在 be 后面**，所以 be 的单复数看后面的名词；有几个并列主语时，按离 be 最近的那个来定（就近原则）。\n\n要点：\n- be 可以有时态和情态的变化：there has been、there will be、there must be、there used to be、there seems to be\n- be 可以换成其他表示存在、出现的不及物动词：there **exist**、there **remain**、there **arise**、there **stand**、there **lie**\n- there be 不能和 have 叠用：不说 There have a lot of people\n- 句中只能有 be 这一个谓语，后面再出现动词要用非谓语或定语从句：There are many people **waiting** outside. / There are many people **who are waiting** outside.",
+      "examples": [
+        {
+          "en": "[[There is]] growing concern about the safety of genetically modified food.",
+          "zh": "人们对转基因食品的安全性越来越担忧。",
+          "note": "真正的主语是 concern（不可数），所以用 is。"
+        },
+        {
+          "en": "[[There remain]] several questions that the study fails to answer.",
+          "zh": "仍有几个问题是这项研究没能回答的。",
+          "note": "remain 代替了 be；主语 several questions 是复数，所以 remain 不加 s。"
+        },
+        {
+          "en": "[[There seems to be]] no simple solution to the housing problem.",
+          "zh": "住房问题似乎没有简单的解决办法。"
+        }
+      ]
+    },
+    {
+      "heading": "长句都是这五种句型的扩展",
+      "body": "句子变长，无非三种手段：\n- **加修饰语**：给名词加定语，给动词加状语\n- **把成分换成更大的单位**：主语、宾语、表语由一个词换成短语或从句\n- **并列**：用 and、but、or 把两个句型接在一起\n\n读长句就是反过来做：去掉修饰语，把从句当成一个整体，最后一定落在五种句型之一上。\n\n看同一个骨架 SVO 是怎么一步步变长的：\n- Students use phones.\n- **Many** students **in rural areas** use phones **to attend online classes**.\n- Many students in rural areas, **where qualified teachers are in short supply**, use phones to attend online classes **that are offered free of charge by leading universities**.",
+      "examples": [
+        {
+          "en": "The decision to close the factory, which had employed half the town for decades, [[left]] thousands of workers [[jobless]].",
+          "zh": "这家工厂几十年来雇用了全镇一半的人，关闭它的决定使数千名工人失业。",
+          "note": "骨架是 SVOC：The decision left workers jobless。to close the factory 和 which 从句都是定语。"
+        },
+        {
+          "en": "The main reason for the delay [[is]] that the two sides cannot agree on the price.",
+          "zh": "延误的主要原因是双方无法就价格达成一致。",
+          "note": "骨架是 SVP：The reason is + 表语从句。for the delay 是定语；把 that 从句看成一个整体，结构就很简单。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "不及物动词没有被动语态：happen、occur、take place、exist、appear、disappear、arise、rise、belong to 都不能写成 be + done，这是改错和写作的高频错误。",
+    "系动词后面用形容词，不用副词：feel bad、sound reasonable、remain stable、prove effective；选项里出现 -ly 副词要警惕。",
+    "discuss、emphasize、enter、reach、approach、marry、contact、resemble 是及物动词，后面直接跟宾语，不加介词。",
+    "make、let、have 和感官动词的宾补用不带 to 的不定式（make sb do）；变成被动语态时 to 要补回来：He was made to wait.",
+    "there be 的谓语单复数看后面的主语；句中不能再出现第二个谓语，后面的动词要用 doing / done 或定语从句。",
+    "考研翻译常见 find / make / think / consider + it + 形容词 + to do / that 从句，it 是形式宾语，要把后面真正的宾语找出来再译。"
+  ],
+  "quiz": [
+    {
+      "q": "Many traditional crafts ______ from daily life over the past few decades.",
+      "options": ["have been disappeared", "have disappeared", "were disappeared", "are disappeared"],
+      "answer": 1,
+      "explain": "disappear 是不及物动词，没有被动语态，带 be + disappeared 的三个选项全错。同类的 happen、occur、take place、exist、arise 也都不能用被动。over the past few decades 与现在完成时连用，所以是 have disappeared。"
+    },
+    {
+      "q": "The new teaching method proved ______ in improving students' reading skills.",
+      "options": ["effectively", "effect", "effective", "effecting"],
+      "answer": 2,
+      "explain": "prove 在这里是系动词，意为“结果是、被证明是”，后面要用形容词作表语。effectively 是副词，不能作表语；effect 是名词，意思讲不通。"
+    },
+    {
+      "q": "The new software enables users ______ large files in seconds.",
+      "options": ["transfer", "transferring", "transferred", "to transfer"],
+      "answer": 3,
+      "explain": "enable 的用法是 enable sb to do sth，宾补必须是带 to 的不定式。只有 make、let、have 和感官动词后面才用不带 to 的动词原形。"
+    },
+    {
+      "q": "There are still millions of people ______ in poverty around the world.",
+      "options": ["living", "live", "lived", "are living"],
+      "answer": 0,
+      "explain": "there be 句型已经有谓语 are，后面不能再出现第二个谓语，所以 live 和 are living 不行。people 和 live 是主动关系，用现在分词 living 作后置定语。lived 是过去分词，不及物动词的过去分词不能这样作定语。"
+    },
+    {
+      "q": "下面哪句话属于“主谓宾补”（SVOC）句型？",
+      "options": [
+        "The company offered him a higher salary.",
+        "The noise kept the residents awake all night.",
+        "The situation remained tense for weeks.",
+        "She showed the visitors her latest paintings."
+      ],
+      "answer": 1,
+      "explain": "B 中 the residents 是宾语，awake 是宾补，中间加 be 成立：The residents were awake。A 和 D 是双宾语（给某人某物），加 be 不成立：He was a higher salary 讲不通。C 是主系表，remained 是系动词。"
+    }
+  ]
+}

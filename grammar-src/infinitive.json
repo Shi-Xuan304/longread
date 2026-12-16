@@ -1,0 +1,244 @@
+{
+  "id": "infinitive",
+  "title": "非谓语动词（一）：不定式",
+  "group": "非谓语动词",
+  "level": "核心",
+  "summary": "一个句子只能有一个谓语，多出来的动词就得变成非谓语——不定式是其中用途最广的一种，核心意思是“要去做的事”。",
+  "sections": [
+    {
+      "heading": "先搞清什么是非谓语动词",
+      "body": "英语有一条铁律：**一个简单句只能有一个谓语动词**。如果一句话里还要用到别的动词，又没有连词把它们连成并列句或从句，这些“多出来的”动词就必须改头换面，变成**非谓语动词**。\n\n非谓语动词有三种：\n- **不定式** to do（本课）\n- **动名词** doing（下一课）\n- **分词**：现在分词 doing 和过去分词 done（再下一课）\n\n它们不能单独作谓语，没有人称和数的变化，但仍然保留动词的本性：后面可以带宾语、带状语，也有自己的时态和语态。\n\n**不定式的气质**：to 原本是表示方向的介词，所以不定式天生带有“朝向某事”的意味，多指**将要做的、具体某一次的、作为目的的**动作。记住这一点，后面很多用法都能推出来。\n\n不定式的否定是在 to 前面加 not：**not to do**。",
+      "examples": [
+        {
+          "en": "The government plans [[to raise]] the retirement age gradually.",
+          "zh": "政府计划逐步提高退休年龄。",
+          "note": "plans 是谓语，to raise 是非谓语，指“将要做的事”。"
+        },
+        {
+          "en": "The company decided [[not to renew]] the contract.",
+          "zh": "公司决定不续签合同。",
+          "note": "否定词 not 放在 to 的前面。"
+        }
+      ]
+    },
+    {
+      "heading": "作主语和表语：it 形式主语",
+      "body": "**作主语**：不定式可以直接放在句首作主语，谓语用单数。但主语太长会显得头重脚轻，所以更常见的写法是用 **it 作形式主语**，把真正的主语（不定式）甩到句末：\n- It is + 形容词 + to do：It is difficult to change a habit.\n- It is + 名词 + to do：It is a mistake to ignore the data.\n- It takes (sb) + 时间 + to do：做某事要花多长时间\n\n阅读时看到句首的 it，先往后找有没有 to do 或 that 从句——如果有，it 多半只是个“占位符”，翻译时要把后面的内容提上来。\n\n**作表语**：放在 be 动词后面，说明主语的具体内容。主语常是 aim、goal、purpose、task、plan、duty、dream、job 这类词。",
+      "examples": [
+        {
+          "en": "[[It is]] impossible [[to predict]] exactly when an earthquake will strike.",
+          "zh": "要准确预测地震何时发生是不可能的。",
+          "note": "it 是形式主语，真正的主语是 to predict…"
+        },
+        {
+          "en": "[[It takes]] years of practice [[to master]] a foreign language.",
+          "zh": "掌握一门外语需要多年的练习。",
+          "note": "It takes + 时间 + to do。"
+        },
+        {
+          "en": "The aim of the program is [[to help]] rural students enter university.",
+          "zh": "该项目的目标是帮助农村学生上大学。",
+          "note": "不定式作表语，说明 aim 的内容。"
+        }
+      ]
+    },
+    {
+      "heading": "作宾语：哪些动词后面只跟不定式",
+      "body": "有些动词后面只能接不定式作宾语，不能接动名词。它们大多含有“**打算、希望、决定去做一件还没做的事**”的意思，这和不定式“指向将来”的气质是一致的（见下表）。\n\n另外两个相关结构：\n- **形式宾语 it**：find / think / make / consider / feel + it + 形容词 + to do。不定式太长，不能直接放在宾语的位置，就用 it 占位\n- **疑问词 + to do**：what to do、how to do、when to start、where to go、whether to accept。它相当于一个名词性从句，常作 know、decide、learn、wonder、tell、show 的宾语。注意 why 不能这样用",
+      "table": {
+        "head": ["意思", "动词"],
+        "rows": [
+          ["希望、打算", "hope, wish, want, expect, plan, intend, aim, mean（打算）"],
+          ["决定、同意、拒绝", "decide, determine, choose, agree, refuse, promise, offer, threaten"],
+          ["努力、成败", "attempt, seek, strive, manage, fail, afford"],
+          ["其他", "pretend, tend, claim, hesitate, learn, happen, seem, appear"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Many small firms cannot afford [[to invest]] in new technology.",
+          "zh": "许多小企业没有财力投资新技术。",
+          "note": "afford 后面只接不定式。"
+        },
+        {
+          "en": "Mobile technology has made [[it]] possible [[to work]] from almost anywhere.",
+          "zh": "移动技术使人们几乎可以在任何地方办公。",
+          "note": "it 是形式宾语，真正的宾语是 to work…"
+        },
+        {
+          "en": "Many parents do not know [[how to talk]] with teenagers about failure.",
+          "zh": "许多父母不知道该如何与青少年谈论失败。",
+          "note": "疑问词 + to do 作 know 的宾语。"
+        }
+      ]
+    },
+    {
+      "heading": "作宾补，以及不带 to 的不定式",
+      "body": "**动词 + 宾语 + to do**：让、请、允许、促使某人做某事。常见的有 ask、tell、want、expect、allow、permit、enable、encourage、cause、force、require、persuade、advise、urge、remind、warn、order、invite、forbid。\n\n注意 hope、suggest、demand 后面**不能**这样用：不说 hope sb to do、suggest sb to do。\n\n**不带 to 的不定式**（即动词原形）出现在两类动词的宾补位置：\n- **使役动词**：make、let、have + 宾语 + do\n- **感官动词**：see、watch、hear、feel、notice、observe + 宾语 + do\n- help 后面的 to 可带可不带\n\n这两类动词变成**被动**时，原来省掉的 to 必须**还原**：He was made to apologize. / She was seen to enter the room.\n\n感官动词后面也可以接 doing，区别在于：see sb do 是看到了动作的**全过程**，see sb doing 是看到动作**正在进行**。",
+      "examples": [
+        {
+          "en": "Digital tools enable teachers [[to track]] each student's progress.",
+          "zh": "数字工具使教师能够跟踪每个学生的学习进展。",
+          "note": "enable sb to do：使某人能够做。"
+        },
+        {
+          "en": "Tight deadlines make employees [[feel]] anxious.",
+          "zh": "紧迫的截止期限让员工感到焦虑。",
+          "note": "make 后面的不定式不带 to。"
+        },
+        {
+          "en": "Employees [[were made to sign]] the agreement before starting work.",
+          "zh": "员工被要求在上岗前签署这份协议。",
+          "note": "变成被动后，to 要还原。"
+        }
+      ]
+    },
+    {
+      "heading": "作定语",
+      "body": "不定式作定语一律放在所修饰的名词**后面**，通常表示“要做的”“用来做的”或“能够做的”。常见于三种情况：\n- **名词是不定式的逻辑宾语**：a report to write（要写的报告）、a problem to solve（要解决的问题）\n- **名词前有序数词、最高级、the only、the last**：the first person to arrive\n- **某些抽象名词后**，说明其内容：ability、chance、opportunity、right、way、time、effort、attempt、decision、plan、tendency、failure + to do\n\n一个细节：如果不定式的动词是不及物的，后面的**介词不能丢**。a room to live in（住的房间）、someone to talk to（可以交谈的人）、a pen to write with（写字用的笔）。",
+      "examples": [
+        {
+          "en": "She was the first woman [[to lead]] the national space program.",
+          "zh": "她是第一位领导国家航天计划的女性。",
+          "note": "序数词 first 后面用不定式作定语。"
+        },
+        {
+          "en": "Every child should have the opportunity [[to receive]] a good education.",
+          "zh": "每个孩子都应该有机会接受良好的教育。",
+          "note": "不定式说明 opportunity 的具体内容。"
+        },
+        {
+          "en": "The elderly need not only money but also someone [[to talk to]].",
+          "zh": "老年人需要的不只是钱，还有可以说说话的人。",
+          "note": "talk 不及物，末尾的 to 是介词，不能省。"
+        }
+      ]
+    },
+    {
+      "heading": "作状语：目的、结果、原因",
+      "body": "不定式作状语，最常见的是表**目的**（为了……），其次是表**结果**和**原因**。\n- **目的**：to do 可放句首或句末；强调时用 in order to do 或 so as to do\n- **结果**：too … to、enough to、so … as to、only to do\n- **原因**：用在表示情感的形容词后面，说明产生这种情感的原因——glad / pleased / surprised / sorry / disappointed / shocked + to do\n\n其中 **only to do** 值得特别注意：它表示一个**出乎意料、往往令人失望的结果**，译成“结果却……”“没想到……”。",
+      "table": {
+        "head": ["结构", "意思", "注意"],
+        "rows": [
+          ["in order to do / so as to do", "为了……", "so as to 不放在句首；否定是 in order not to / so as not to"],
+          ["too + 形容词 / 副词 + to do", "太……以至于不能……", "本身已含否定意思"],
+          ["形容词 / 副词 + enough + to do", "足够……可以……", "enough 放在形容词、副词的后面"],
+          ["so + 形容词 / 副词 + as to do", "如此……以至于……", "较正式"],
+          ["only to do", "结果却……", "表示出乎意料的结果"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[To reduce]] traffic congestion, the city has introduced a bike-sharing scheme.",
+          "zh": "为了缓解交通拥堵，该市推出了共享单车计划。",
+          "note": "不定式放在句首表示目的。"
+        },
+        {
+          "en": "The evidence is [[too weak to support]] such a strong claim.",
+          "zh": "证据太薄弱，不足以支持这样一个强硬的论断。",
+          "note": "too … to … 本身就是否定意思：太弱，支持不了。"
+        },
+        {
+          "en": "He hurried to the station, [[only to find]] that the train had been cancelled.",
+          "zh": "他匆匆赶到车站，结果却发现列车已经取消了。",
+          "note": "only to do 表示出乎意料的结果。"
+        }
+      ]
+    },
+    {
+      "heading": "不定式的时态和语态",
+      "body": "不定式虽然不是谓语，也有自己的“时态”和语态。这里的时态不表示绝对的时间，而是表示它和**谓语动词的先后关系**。\n\n判断方法分两步：\n- **先看主动还是被动**：不定式的逻辑主语是动作的发出者用主动，是承受者用被动\n- **再看先后**：和谓语同时或在它之后，用一般式；正在进行，用进行式；发生在谓语之前，用完成式\n\n完成式常出现在 seem、appear、claim、pretend、be said、be reported、be believed 等后面。",
+      "table": {
+        "head": ["形式", "主动", "被动", "与谓语的时间关系"],
+        "rows": [
+          ["一般式", "to do", "to be done", "同时或之后"],
+          ["进行式", "to be doing", "（一般不用）", "同时，且正在进行"],
+          ["完成式", "to have done", "to have been done", "之前"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Nobody likes [[to be criticized]] in public.",
+          "zh": "没有人喜欢被当众批评。",
+          "note": "nobody 是 criticize 的承受者，用被动式。"
+        },
+        {
+          "en": "The company claims [[to have solved]] the battery problem.",
+          "zh": "这家公司声称已经解决了电池问题。",
+          "note": "“解决”发生在“声称”之前，用完成式。"
+        },
+        {
+          "en": "The two sides appear [[to be moving]] toward an agreement.",
+          "zh": "双方似乎正在朝达成协议的方向迈进。",
+          "note": "进行式表示正在进行。"
+        }
+      ]
+    },
+    {
+      "heading": "for sb to do 与 of sb to do",
+      "body": "不定式的动作是谁做的？这个“谁”叫**逻辑主语**。如果它不是句子的主语，就要用 **for + 人** 引出来，放在不定式前面：It is important for children to read.\n\n在 It is + 形容词 + to do 句型里，介词有两种选择：\n- **for sb to do**：形容词是说**事情**怎么样——important、necessary、difficult、easy、possible、common、natural\n- **of sb to do**：形容词是说**人**的品质怎么样——kind、nice、wise、clever、foolish、silly、rude、careless、generous、brave、considerate\n\n**检验方法**：把“人”和形容词连起来造一句 sb is + 形容词。说得通就用 of（You are kind. → It is kind of you），说不通就用 for（You are necessary. 说不通 → It is necessary for you）。",
+      "examples": [
+        {
+          "en": "It is essential [[for children to develop]] reading habits at an early age.",
+          "zh": "让孩子从小养成阅读习惯至关重要。",
+          "note": "essential 说的是这件事，用 for。"
+        },
+        {
+          "en": "It was wise [[of the company to diversify]] its products before the crisis.",
+          "zh": "这家公司在危机到来前就实现了产品多样化，这是明智的。",
+          "note": "wise 说的是公司（The company was wise.），用 of。"
+        },
+        {
+          "en": "The instructions are simple enough [[for a child to follow]].",
+          "zh": "这些说明简单到连孩子都能照着做。",
+          "note": "for a child 是 to follow 的逻辑主语。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "afford、manage、fail、refuse、tend、pretend、attempt、promise 等动词后面只接不定式，要和只接动名词的动词分开记。",
+    "make、let、have 和 see、hear、watch 后的宾补用不带 to 的不定式；变成被动时 to 要还原（be made to do、be seen to do）。",
+    "only to do 表示出乎意料的结果，完形和阅读中常见；so as to 不能放在句首。",
+    "谓语是 is said / reported / believed 或 seem / claim 时，动作已发生要用 to have done，被动且已发生用 to have been done。",
+    "It is + 形容词 + of sb to do 用于评价人的品质（kind、wise、careless），其余用 for sb to do。",
+    "读长句时，看到 it 作主语或宾语、后面又有 to do，先把 it 当形式主语或形式宾语处理；hope、suggest 后面不能接 sb to do。"
+  ],
+  "quiz": [
+    {
+      "q": "Many families in the region cannot afford ______ their children to university.",
+      "options": ["sending", "to send", "send", "sent"],
+      "answer": 1,
+      "explain": "afford 后面只接不定式作宾语：cannot afford to do sth（负担不起做某事）。"
+    },
+    {
+      "q": "He rushed to the airport, ______ that his flight had been delayed for six hours.",
+      "options": ["only find", "only found", "only to find", "only to be found"],
+      "answer": 2,
+      "explain": "only to do 表示出乎意料的结果：匆忙赶到机场，结果却发现航班延误了。only found 前面缺连词，一个句子不能有两个谓语；only to be found 是被动，意思成了“他被发现”，后面也接不了 that 从句。"
+    },
+    {
+      "q": "The company is reported ______ more than two thousand employees last year.",
+      "options": ["to have laid off", "to lay off", "to be laid off", "laying off"],
+      "answer": 0,
+      "explain": "sb is reported to do 句型。last year 说明裁员发生在 is reported 之前，用完成式 to have done；公司是裁员的发出者，后面还有宾语 employees，所以用主动。to be laid off 是被动，后面不能再带宾语。"
+    },
+    {
+      "q": "It was careless ______ the door unlocked when you went out.",
+      "options": ["for you to leave", "of you leaving", "for you leaving", "of you to leave"],
+      "answer": 3,
+      "explain": "careless 评价的是人（You were careless.），所以用 of sb；形容词后面接的是不定式 to leave，不是动名词。"
+    },
+    {
+      "q": "下面哪句话是正确的？",
+      "options": [
+        "The boss made us to work until midnight.",
+        "He is looking for a quiet room to live in.",
+        "She was heard sing in the next room.",
+        "I really don't know what to do it."
+      ],
+      "answer": 1,
+      "explain": "B 中 live 是不及物动词，作定语的不定式要带上介词 in（live in a room），正确。A 的 make sb do 不带 to。C 的感官动词变被动要还原 to，应为 was heard to sing。D 中 what 已经是 do 的宾语，不能再加 it，应改为 what to do 或 how to do it。"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "pronouns-it",
+  "title": "代词与 it 的用法",
+  "group": "词法",
+  "level": "核心",
+  "summary": "代词指的是谁、it 有没有实际意思——阅读里的指代题、长难句里的形式主语和强调句，都卡在这两件事上。",
+  "sections": [
+    {
+      "heading": "人称、物主与反身代词",
+      "body": "代词用来代替名词，避免重复。先把最基础的几种形式对齐，见下表。\n\n用法要点：\n- **主格**作主语，**宾格**作动词或介词的宾语：between you and me（不是 I）\n- **形容词性物主代词**后面必须跟名词（my book）；**名词性物主代词**相当于“形容词性物主代词 + 名词”，单独使用（This book is mine）\n- **its**（它的）没有撇号；**it's** 是 it is 或 it has 的缩写\n- **反身代词**有两种用法：主语和宾语是同一个人时作宾语（She taught herself French）；或者表示强调，意思是“本人、本身”（The president himself attended the meeting）\n\n常见的反身代词搭配：by oneself（独自）、for oneself（亲自；为自己）、in itself（就其本身而言）、enjoy oneself（玩得开心）、devote oneself to（致力于）、adapt oneself to（使自己适应）。",
+      "table": {
+        "head": ["人称", "主格", "宾格", "形容词性物主代词", "名词性物主代词", "反身代词"],
+        "rows": [
+          ["我", "I", "me", "my", "mine", "myself"],
+          ["你 / 你们", "you", "you", "your", "yours", "yourself / yourselves"],
+          ["他", "he", "him", "his", "his", "himself"],
+          ["她", "she", "her", "her", "hers", "herself"],
+          ["它", "it", "it", "its", "its", "itself"],
+          ["我们", "we", "us", "our", "ours", "ourselves"],
+          ["他们", "they", "them", "their", "theirs", "themselves"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The city has changed [[its]] policy on waste sorting.",
+          "zh": "该市已经改变了垃圾分类政策。",
+          "note": "its 是物主代词，没有撇号。"
+        },
+        {
+          "en": "The problem is not technology [[itself]] but the way we use it.",
+          "zh": "问题不在于技术本身，而在于我们使用技术的方式。",
+          "note": "反身代词紧跟在名词后面，表示强调。"
+        },
+        {
+          "en": "Our approach differs from [[theirs]] in several ways.",
+          "zh": "我们的方法在几个方面与他们的不同。",
+          "note": "theirs = their approach，避免重复名词。"
+        }
+      ]
+    },
+    {
+      "heading": "that / those 替代前文的名词",
+      "body": "指示代词的基本用法：this / these 指近处的，或者**下文要说的**；that / those 指远处的，或者**上文说过的**。\n\n阅读和写作里更重要的是 **that / those 的替代用法**：在比较句中，为了不重复前面的名词，用 that 代替单数名词或不可数名词，用 those 代替复数名词，后面通常跟着 of 短语或其他后置定语。\n\n为什么非替代不可？因为**比较的双方必须是同类**。“上海的人口比北京多”，比的是人口和人口，不是人口和北京：\n- 错：The population of Shanghai is larger than Beijing.\n- 对：The population of Shanghai is larger than **that of** Beijing.\n\n另外，**those who…** 表示“……的人”，是固定用法：Those who exercise regularly tend to live longer.",
+      "examples": [
+        {
+          "en": "The average income in the service sector is lower than [[that]] in manufacturing.",
+          "zh": "服务业的平均收入低于制造业。",
+          "note": "that = the average income，单数，用 that。"
+        },
+        {
+          "en": "Students who read widely perform better than [[those]] who rely only on textbooks.",
+          "zh": "广泛阅读的学生比只依赖课本的学生表现更好。",
+          "note": "those = students，复数，用 those。"
+        },
+        {
+          "en": "The results of this study are consistent with [[those]] of earlier research.",
+          "zh": "这项研究的结果与早先研究的结果一致。",
+          "note": "不只是 than 后面，凡是两个同类事物对照的地方（with、from、to 之后）都可以这样替代。"
+        }
+      ]
+    },
+    {
+      "heading": "it、one、that 三个替代词的区别",
+      "body": "三个词都能替代前面出现过的名词，区别在于**指的是不是同一个东西**：\n- **it**：指上文提到的那个东西本身（同一个）\n- **one / ones**：指同类中的另一个（不是同一个），只能替代可数名词；前面可以加形容词、冠词、this、that、which\n- **that / those**：指同类中特定的另一个，后面带限定语（of 短语、定语从句等）；that 可以替代不可数名词\n\nthe one 和 that 都是特指，区别是 the one 可以指人也可以指物，而替代用法的 that 只指物。",
+      "table": {
+        "head": ["替代词", "是不是同一个", "泛指还是特指", "能否替代不可数名词"],
+        "rows": [
+          ["it", "同一个", "特指", "能"],
+          ["one / ones", "同类的另一个", "泛指（加 the 后特指）", "不能"],
+          ["that / those", "同类的另一个", "特指，后面有限定语", "that 能"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "My phone is broken; I need to get [[it]] repaired.",
+          "zh": "我的手机坏了，得拿去修。",
+          "note": "it 指的就是我这部手机。"
+        },
+        {
+          "en": "My phone is broken; I need to buy a new [[one]].",
+          "zh": "我的手机坏了，得买部新的。",
+          "note": "one = a phone，是另一部手机。"
+        },
+        {
+          "en": "Short-term goals are easier to achieve than long-term [[ones]].",
+          "zh": "短期目标比长期目标更容易实现。",
+          "note": "ones = goals。形容词后面的复数名词用 ones 替代。"
+        }
+      ]
+    },
+    {
+      "heading": "不定代词要点",
+      "body": "不定代词不指明具体的人或物。考得最多的是下面几组。\n\n**other 系列**\n- another：（三者或以上中的）另一个，泛指；another + 数词 + 复数名词表示“再……个”：another two weeks\n- the other：（两者中的）另一个，特指\n- others：另一些人或物，泛指，相当于“other + 复数名词”\n- the others：其余的全部，特指，相当于“the other + 复数名词”\n- 固定搭配：one … the other（两者中一个……另一个）；some … others（一些……另一些）\n\n**复合不定代词**（someone、anything、nobody、everything 等）\n- 作主语时谓语用单数\n- 修饰它们的形容词要后置：something important、nothing new\n\n**none 与 no one**\n- none 可以指人也可以指物，后面可以接 of，用来回答 how many / how much\n- no one 只指人，后面不能接 of，用来回答 who\n\n**部分否定与全部否定**\n- all、both、every 和 not 连用是**部分否定**，意思是“并非都”，not 放在前面还是后面都一样：Not all the answers are correct. = All the answers are not correct.（并非所有答案都对）\n- 全部否定要用 none、neither、no one、nothing",
+      "examples": [
+        {
+          "en": "Some people welcome the change, while [[others]] remain doubtful.",
+          "zh": "一些人欢迎这一变化，另一些人则仍持怀疑态度。",
+          "note": "some … others：others 不是“其余所有人”，只是“另一些人”。"
+        },
+        {
+          "en": "One group received the new drug, and [[the other]] was given a placebo.",
+          "zh": "一组服用了新药，另一组服用的是安慰剂。",
+          "note": "一共只有两组，所以用 the other。"
+        },
+        {
+          "en": "[[Not every]] student benefits from online learning.",
+          "zh": "并非每个学生都能从在线学习中受益。",
+          "note": "部分否定。不要译成“每个学生都不能受益”。"
+        }
+      ]
+    },
+    {
+      "heading": "it 的用法（一）：指代，以及表示天气、时间、距离",
+      "body": "it 是英语里最忙的代词，一共有五种用法。判断的关键是：**这个 it 有没有实际指代的对象**。\n\n**用法一：指代**。指前面提到的单数事物、不可数名词、动物，也可以指前面的**整句话或整件事**。\n\n**用法二：表示天气、时间、距离、环境**。这个 it 没有具体所指，只是因为英语句子必须有主语：\n- It is getting dark. / It rained heavily last night.\n- It is five o'clock. / It is Monday today.\n- It is two kilometers from here to the station.\n\n这类 it 构成的几个常考句型：\n- It is (high) time (that) + 过去时：早该做……了\n- It is + 时间段 + since…：自从……以来已有多久\n- It was + 时间段 + before…：过了多久才……\n- It will be + 时间段 + before…：要过多久才……\n- when it comes to…：说到……",
+      "examples": [
+        {
+          "en": "The government raised the tax on tobacco, but [[it]] had little effect on smoking rates.",
+          "zh": "政府提高了烟草税，但这对吸烟率几乎没有影响。",
+          "note": "it 指代的不是某个名词，而是前面整件事：政府提高烟草税。"
+        },
+        {
+          "en": "[[It]] was three years before the project was finally approved.",
+          "zh": "过了三年，这个项目才最终获批。",
+          "note": "it 表示时间。It was + 时间段 + before… = 过了……才……。"
+        },
+        {
+          "en": "[[It]] is only a ten-minute walk from the campus to the city center.",
+          "zh": "从校园到市中心步行只要十分钟。",
+          "note": "it 表示距离。"
+        }
+      ]
+    },
+    {
+      "heading": "it 的用法（二）：形式主语与形式宾语",
+      "body": "**用法三：形式主语**。真正的主语是不定式、动名词或从句时，直接放在句首会头重脚轻。英语的办法是用 it 占住主语的位置，把真正的主语挪到后面。这个 it 没有意思，翻译时不要译成“它”。常见句型：\n- It is + 形容词 + (for sb) + to do：It is difficult for beginners to follow the lecture.\n- It is + 形容词或名词 + that 从句：It is clear that… / It is a pity that…\n- It is + 过去分词 + that 从句：It is said / reported / believed / estimated that…（据说 / 据报道 / 人们认为 / 据估计）\n- It + 不及物动词 + that 从句：It seems / appears / turns out / happens that…\n- It is no use / no good + doing：It is no use complaining.\n- It takes (sb) + 时间 + to do：It took them two years to build the bridge.\n\n**用法四：形式宾语**。动词的宾语是不定式或从句，后面又跟着宾补时，用 it 占住宾语的位置：\n- 主语 + find / make / think / consider / feel / believe + **it** + 形容词或名词 + to do / that 从句\n\n一些习惯搭配里也有形式宾语 it：\n- take it for granted that…（认为……理所当然）\n- make it clear that…（明确表示）\n- see to it that…（务必做到、确保）\n- like / hate / appreciate it when…（喜欢 / 讨厌 / 感激……）",
+      "examples": [
+        {
+          "en": "[[It]] is often assumed [[that wealth brings happiness]], but the evidence suggests otherwise.",
+          "zh": "人们常常以为财富会带来幸福，但证据表明并非如此。",
+          "note": "it 是形式主语，真正的主语是 that 从句。It is assumed that… 译成“人们以为……”。"
+        },
+        {
+          "en": "Online platforms have made [[it]] much easier [[for small businesses to reach customers]].",
+          "zh": "网络平台使小企业接触客户变得容易多了。",
+          "note": "it 是形式宾语，much easier 是宾补，真正的宾语是后面的不定式（for small businesses 是它的逻辑主语）。"
+        },
+        {
+          "en": "Many people take [[it]] for granted that clean water will always be available.",
+          "zh": "许多人想当然地认为，干净的水永远都会有。"
+        }
+      ]
+    },
+    {
+      "heading": "it 的用法（三）：强调句",
+      "body": "**用法五：强调句**。结构是：\n\n**It is / was + 被强调的部分 + that + 句子的其余部分**（强调人时 that 可以换成 who）\n\n它可以强调主语、宾语、状语（时间、地点、原因、方式），不能强调谓语动词。\n\n**怎么判断是不是强调句？**把 It is / was 和 that 去掉，剩下的部分如果还是一个完整通顺的句子，就是强调句；如果不通，就是别的结构，通常是形式主语。\n- It was in 2008 that the company was founded. → 去掉后是 In 2008 the company was founded，通顺，是强调句。\n- It is clear that he is right. → 去掉后是 Clear he is right，不通，是形式主语。\n\n要点：\n- 强调时间、地点状语，仍然用 **that**，不用 when、where\n- 原句是过去时用 It was，其余用 It is\n- **not…until 的强调形式**：It was not until + 时间 + that + 肯定形式的句子\n- 一般疑问句：Is / Was it … that…？特殊疑问句：疑问词 + is / was it that…？\n- 要强调谓语动词，用 do / does / did + 动词原形：He did finish the work on time.",
+      "examples": [
+        {
+          "en": "It was [[not until the 1990s]] that the Internet became widely available.",
+          "zh": "直到二十世纪九十年代，互联网才普及开来。",
+          "note": "原句是 The Internet did not become widely available until the 1990s。强调后 not 移到前面，that 后面用肯定形式。"
+        },
+        {
+          "en": "It is [[what we do]], not what we say, that defines who we are.",
+          "zh": "决定我们是什么样的人的，是我们的行动，而不是我们的言辞。",
+          "note": "被强调的是主语 what we do。去掉 It is … that 后：What we do defines who we are，句子完整。"
+        },
+        {
+          "en": "It was [[because of poor management]] that the company went bankrupt.",
+          "zh": "正是由于管理不善，这家公司才破产的。",
+          "note": "强调原因状语。"
+        }
+      ]
+    },
+    {
+      "heading": "阅读中的指代题怎么做",
+      "body": "四六级、考研阅读常问某个代词指的是什么；即使不直接出题，代词理解错了，整句话也跟着错。三步解决：\n- **向前找**：代词指代的对象通常在它前面，先看本句的前半部分，再看上一句。\n- **查一致**：单复数、指人还是指物必须一致。they、them、their、those 找复数名词；it、its、that 找单数名词、不可数名词或整件事。\n- **代回去读**：把找到的名词代入原句，意思通顺、逻辑合理才算对。\n\n几条经验：\n- 语法上符合条件的名词不止一个时，最终靠语义决定，不能只看谁离得近。\n- **this、that、it 可以指代前面一整句话**，这时答案是对那件事的概括，而不是某个名词。\n- **this / such + 名词**（this trend、such behavior）也是指代，指上文描述的内容。\n- **the former / the latter** 分别指前面提到的两者中的“前者”和“后者”。\n- 遇到 it，先排除形式主语、形式宾语、强调句和表示天气时间的 it，这几种 it 没有指代对象。",
+      "examples": [
+        {
+          "en": "When parents praise children for their effort rather than their intelligence, [[they]] become more willing to take on challenges.",
+          "zh": "当父母表扬的是孩子的努力而不是聪明时，孩子会更愿意接受挑战。",
+          "note": "parents 和 children 都是复数，语法上都能用 they 指代；但“更愿意接受挑战”的只能是 children。"
+        },
+        {
+          "en": "Many cities have banned plastic bags. [[This]] has significantly reduced litter in rivers.",
+          "zh": "许多城市已经禁用塑料袋。此举大大减少了河流中的垃圾。",
+          "note": "This 指的是前面整句话的内容：许多城市禁用塑料袋这件事。"
+        },
+        {
+          "en": "Both solar and wind power are growing fast, but [[the latter]] is less predictable.",
+          "zh": "太阳能和风能都在快速发展，但后者更难预测。",
+          "note": "the latter 指后提到的 wind power。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "比较句中用 that 替代单数或不可数名词、those 替代复数名词，保证比较双方是同类——改错、翻译和写作都考。",
+    "区分强调句和形式主语：去掉 It is / was … that 后句子仍然完整的是强调句；强调时间、地点状语也用 that，不用 when、where。",
+    "It was not until … that … 是高频句型，that 后面用肯定形式、陈述语序。",
+    "find / make / think / consider + it + 形容词 + to do / that 从句：形式宾语 it 不能漏，也不能换成 this 或 that。",
+    "one 替代泛指的可数名词，it 指同一个事物，that 替代特指的名词（后面有限定语，可以替代不可数名词）。",
+    "阅读指代题：先看单复数，再看指人指物，最后代入原句验证；this、that、it 指代整句内容的情况在考研阅读里很常见。"
+  ],
+  "quiz": [
+    {
+      "q": "Living standards in coastal cities are generally higher than ______ in inland areas.",
+      "options": ["that", "those", "it", "them"],
+      "answer": 1,
+      "explain": "比较的是“沿海城市的生活水平”和“内陆地区的生活水平”，空格处要替代复数名词 living standards，后面又有 in inland areas 限定，用 those。that 和 it 都是单数，与 living standards 不一致；them 指的是同一批事物（沿海城市的生活水平本身），成了自己和自己比，而且后面不能带限定语。"
+    },
+    {
+      "q": "Modern technology has made ______ possible for people to communicate instantly across the globe.",
+      "options": ["it", "this", "that", "what"],
+      "answer": 0,
+      "explain": "句型是 make + it + 形容词 + (for sb) + to do。it 是形式宾语，真正的宾语是后面的不定式 to communicate…。this 和 that 不能作形式宾语；what 引导从句，这里没有从句。"
+    },
+    {
+      "q": "Some critics praise the film for its originality, while ______ find it confusing.",
+      "options": ["another", "the other", "others", "other"],
+      "answer": 2,
+      "explain": "some … others 是固定搭配，表示“一些……另一些”。others 相当于 other critics，是复数，与谓语 find 一致。another 和 the other 都是单数，谓语应为 finds；other 是限定词，后面必须跟名词，不能单独作主语。"
+    },
+    {
+      "q": "I've lost my umbrella, so I think I'll have to buy ______.",
+      "options": ["it", "that", "ones", "one"],
+      "answer": 3,
+      "explain": "要买的不是丢掉的那一把，而是同类中的另一把，用 one（= an umbrella）。it 指的是丢失的那一把本身，逻辑不通；ones 是复数，而且不能前面什么都不加单独使用；that 作替代词时后面要有限定语。"
+    },
+    {
+      "q": "下面哪句话里的 it 是形式主语？",
+      "options": [
+        "It was in this small town that the writer spent his childhood.",
+        "It is estimated that the city will need 50,000 new homes by 2035.",
+        "It is three years since the factory was shut down.",
+        "The policy was popular at first, but it soon ran into problems."
+      ],
+      "answer": 1,
+      "explain": "B 是“It is + 过去分词 + that 从句”，真正的主语是后面的 that 从句，it 是形式主语。A 去掉 It was 和 that 后是 In this small town the writer spent his childhood，句子完整，所以是强调句；C 中 it 表示时间（It is + 时间段 + since…）；D 中 it 指代前面的 the policy，有实际的指代对象。"
+    }
+  ]
+}

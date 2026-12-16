@@ -1,0 +1,235 @@
+{
+  "id": "ellipsis-substitution",
+  "title": "省略与替代",
+  "group": "从句与句法",
+  "level": "进阶",
+  "summary": "英语怕重复，能省就省、能替就替——把省掉的内容补回来，是看懂长难句和做好翻译必须过的一关。",
+  "sections": [
+    {
+      "heading": "为什么要省略和替代",
+      "body": "英语很怕重复。上文说过的词，下文要么直接省掉（**省略**，ellipsis），要么换一个小词顶替（**替代**，substitution）。\n\n这给学习带来两方面的要求：\n- **写作**：会省、会替，句子才简洁地道。该省不省，读起来就啰嗦\n- **阅读**：能把省掉的补回来，知道替代词指的是什么。考研长难句和翻译里，很多“读不通”的地方其实是省略造成的\n\n省略和替代都遵守同一条原则：**被省掉或被替代的内容，一定能从上下文里原样找回来。**它通常就在前半句，而且和保留下来的部分结构平行。",
+      "examples": [
+        {
+          "en": "Some students prefer to study alone; others, [[in groups]].",
+          "zh": "有些学生喜欢独自学习，另一些则喜欢小组学习。",
+          "note": "others 后面省略了 prefer to study。逗号在这里提示“此处省掉了动词”。"
+        },
+        {
+          "en": "The first survey was carried out in cities and the second [[one]] in rural areas.",
+          "zh": "第一次调查在城市进行，第二次在农村进行。",
+          "note": "one 替代 survey；and 后面还省略了 was carried out。"
+        }
+      ]
+    },
+    {
+      "heading": "并列句中的省略",
+      "body": "and、but、or 连接的两个分句里，后一个分句中和前面相同的部分可以省掉。常见的有四种：\n- **省略相同的主语**（连同相同的助动词）：The company cut costs and (it) raised prices.\n- **省略相同的谓语动词**，只留下主语和不同的部分。有时用逗号标出省略的位置\n- **助动词或情态动词后面的省略**：保留 do、will、can、have 等，省掉后面的实义动词和宾语\n- **省略相同的宾语或表语**，或者两个动词共用一个宾语\n\n阅读时的信号：and / but 后面跟的不是一个完整的句子，只是“名词 + 介词短语”“名词 + 名词”之类的零件。这时回到前半句，按相同的结构把缺的补上。",
+      "examples": [
+        {
+          "en": "In the north the main crop is wheat, and in the south, [[rice]].",
+          "zh": "北方的主要作物是小麦，南方的主要作物是水稻。",
+          "note": "补全：and in the south the main crop is rice。"
+        },
+        {
+          "en": "Some of the money was spent on equipment and [[the rest on training]].",
+          "zh": "这笔钱一部分花在了设备上，其余的花在了培训上。",
+          "note": "the rest 后面省略了 was spent。"
+        },
+        {
+          "en": "Many people want to change their eating habits but [[cannot]].",
+          "zh": "许多人想改变自己的饮食习惯，却做不到。",
+          "note": "cannot 后面省略了 change their eating habits。"
+        }
+      ]
+    },
+    {
+      "heading": "状语从句的省略",
+      "body": "状语从句里的“主语 + be”可以一起省掉，但有两个前提：\n- 从句主语和主句主语**一致**，或者从句主语是 it\n- 从句谓语里**有 be 动词**\n\n省略后的样子：when / while / if / unless / once / although / as if + 分词、形容词、介词短语或名词。主动、进行用现在分词，被动、完成用过去分词。\n\n如果从句主语和主句主语不一致，就不能省，否则句意会乱——这是改错题的常见考点。\n\n以 if 开头的几个省略短语已经固定下来，见下表，完形填空里常见。",
+      "table": {
+        "head": ["短语", "完整形式", "含义和常见搭配"],
+        "rows": [
+          ["if so", "if it is so", "如果是这样"],
+          ["if not", "if it is not so", "如果不是这样；也用于 A, if not B（即使不是 B，也是 A）"],
+          ["if any", "if there is / are any", "即使有（也很少）：few, if any；little, if any"],
+          ["if ever", "if it ever happens", "即使有过（也极少）：seldom, if ever；rarely, if ever"],
+          ["if possible", "if it is possible", "如果可能的话"],
+          ["if necessary", "if it is necessary", "如有必要"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "[[Once published]], the paper will be freely available to readers around the world.",
+          "zh": "论文一经发表，世界各地的读者都可以免费阅读。",
+          "note": "= Once it is published…。论文是“被发表”，用过去分词。"
+        },
+        {
+          "en": "There are few, [[if any]], reliable studies on the long-term effects of the drug.",
+          "zh": "关于这种药物长期影响的可靠研究即使有，也寥寥无几。"
+        },
+        {
+          "en": "The task is difficult, [[if not]] impossible, to complete within a week.",
+          "zh": "这项任务要在一周内完成，即使不是不可能，也是很困难的。",
+          "note": "A, if not B：B 的程度比 A 更高。"
+        }
+      ]
+    },
+    {
+      "heading": "比较结构中的省略",
+      "body": "than 和 as 后面是一个比较状语从句，这个从句几乎总是残缺的——凡是和主句重复的部分都省掉，只留下用来对比的那一点。\n- **只留主语**：She earns more than her husband (earns).\n- **留主语 + 助动词**：She earns more than her husband does.\n- **省略“主语 + be”**：than expected、than necessary、than previously thought、as planned、as mentioned above\n- **只留状语**：People read less today than (they read) twenty years ago.\n\n读比较句，先问一句“谁和谁比”，再把 than / as 后面的话补全。\n\n比较的双方必须是同类。说“南方的气候比北方温和”，比的是气候和气候，所以要写 The climate of the south is milder than **that** of the north——用 that 替代 the climate，不能直接写 than the north。",
+      "examples": [
+        {
+          "en": "The economic recovery has been much slower [[than expected]].",
+          "zh": "经济复苏比预期的要慢得多。",
+          "note": "= than it was expected to be。"
+        },
+        {
+          "en": "Children generally pick up a foreign language more easily [[than adults]].",
+          "zh": "儿童学外语通常比成年人容易。",
+          "note": "adults 后面省略了 do（= pick up a foreign language）。"
+        },
+        {
+          "en": "People in cities spend far more time indoors today [[than a century ago]].",
+          "zh": "如今城市居民待在室内的时间远比一百年前多。",
+          "note": "= than they did a century ago。比的是“现在”和“一百年前”。"
+        }
+      ]
+    },
+    {
+      "heading": "三处“小词”的省略",
+      "body": "**一、不定式省略，只留 to**\n\n不定式的内容前面已经说过，就只保留 to。常见于 want to、hope to、would like to、intend to、be going to、used to、have to、ought to、be able to、be supposed to 之后。\n\n如果被省掉的部分是 be 或完成式的 have，be / have 要留下：He is not as active as he used to **be**.\n\n**二、宾语从句省略 that**\n\n动词后面紧跟一个“主语 + 谓语”，中间没有连接词，就是省了 that。并列的第二个宾语从句不能省 that。\n\n**三、定语从句省略关系词**\n- 关系代词作宾语时可以省：the book (that) I bought\n- “关系代词 + be”可以一起省，剩下分词或形容词短语作后置定语：the data (which were) collected last year\n- the way (that / in which)、the reason (why)、the time (when) 后面的关系词也常省\n\n后两种省略是长难句读不顺的主要原因之一。看到“名词 + 名词（或代词）+ 动词”连在一起，中间没有任何连接，就要想到这里省了关系代词。",
+      "examples": [
+        {
+          "en": "Few people save as much as they [[would like to]].",
+          "zh": "很少有人能存下自己想存的那么多钱。",
+          "note": "to 后面省略了 save。"
+        },
+        {
+          "en": "The city is no longer as quiet as it [[used to be]].",
+          "zh": "这座城市不再像过去那样安静了。",
+          "note": "省掉的是 be quiet 里的 quiet，be 必须保留。"
+        },
+        {
+          "en": "The evidence [[the team collected]] suggests [[the theory is wrong]].",
+          "zh": "研究小组收集到的证据表明这个理论是错的。",
+          "note": "两处省略：evidence (that) the team collected 是定语从句；suggests (that) the theory is wrong 是宾语从句。"
+        }
+      ]
+    },
+    {
+      "heading": "动词和句子的替代：do、do so、so / not",
+      "body": "**do / does / did** 替代前面出现过的实义动词（连同它的宾语、状语），避免重复。最常见于比较句和简略回答。\n\n**do so** 替代一个完整的“动词 + 宾语 / 状语”，指前面提到的那个行为，比单独的 do 更正式。do it、do that 也有类似用法。\n\n**so 和 not 替代整个宾语从句**，用在 think、believe、suppose、expect、hope、guess、be afraid 等之后：\n- 肯定：I think so. / I hope so. / I'm afraid so.\n- 否定：I don't think so.（think、believe、suppose、expect 常用这种形式）\n- 否定：I hope **not**. / I'm afraid **not**.（hope 和 be afraid 只能这样否定，不说 I don't hope so）\n\n**so / neither / nor 的简略回应**\n- **So + 助动词 + 主语**：……也一样（前面是肯定句）\n- **Neither / Nor + 助动词 + 主语**：……也不（前面是否定句）\n- **So + 主语 + 助动词**：确实如此（不倒装，主语和前一句是同一个）",
+      "examples": [
+        {
+          "en": "Women generally live longer than men [[do]].",
+          "zh": "女性通常比男性长寿。",
+          "note": "do 替代 live。"
+        },
+        {
+          "en": "Consumers were urged to cut their energy use, but few [[did so]].",
+          "zh": "消费者被敦促减少能源消耗，但很少有人这样做。",
+          "note": "did so = cut their energy use。"
+        },
+        {
+          "en": "Will the measures be enough to stop the decline? Most experts [[think not]].",
+          "zh": "这些措施足以阻止下滑吗？多数专家认为不能。",
+          "note": "not 替代整个否定的宾语从句：that the measures will not be enough。"
+        },
+        {
+          "en": "The first study found no such link, and [[neither did]] the second.",
+          "zh": "第一项研究没有发现这种联系，第二项也没有。"
+        }
+      ]
+    },
+    {
+      "heading": "名词的替代：one、that、those、the same",
+      "body": "替代名词的几个词各有分工，区别见下表。最常考的是比较句里 that / those 和 one / ones、it 的选择：\n- 后面有 **of 短语**等后置定语，替代“the + 名词”：单数或不可数用 **that**，复数用 **those**\n- 泛指同类中的另一个（或另一些），前面可以有形容词：**one / ones**\n- 指上文提到的**同一个**东西：**it**",
+      "table": {
+        "head": ["替代词", "替代什么", "要点"],
+        "rows": [
+          ["one / ones", "可数名词的单数 / 复数", "同类不同物；前面可加形容词、this、that、the；不能替代不可数名词"],
+          ["that", "the + 不可数名词或单数可数名词", "后面必须有后置定语，多为 of 短语"],
+          ["those", "the + 复数名词", "后面必须有后置定语；those who = the people who"],
+          ["it", "上文提到的同一个事物", "同名同物"],
+          ["the same", "上文提到的同样的事物或做法", "do the same：做同样的事"]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Small firms often adapt to change more quickly than large [[ones]].",
+          "zh": "小公司适应变化的速度往往比大公司快。",
+          "note": "ones = firms，前面有形容词 large。"
+        },
+        {
+          "en": "The cost of housing in the capital is twice [[that]] in neighbouring towns.",
+          "zh": "首都的住房成本是周边城镇的两倍。",
+          "note": "that = the cost of housing。"
+        },
+        {
+          "en": "Salaries in the public sector are generally lower than [[those]] in private companies.",
+          "zh": "公共部门的工资普遍低于私营企业的工资。",
+          "note": "those = the salaries。"
+        },
+        {
+          "en": "One country lowered its tariffs, and its neighbours soon did [[the same]].",
+          "zh": "一个国家降低了关税，它的邻国很快也这样做了。"
+        }
+      ]
+    },
+    {
+      "heading": "长难句里怎样把省略补全",
+      "body": "考研长难句里的省略，补全分三步：\n- **找信号**：and / but / or 后面结构不完整；than / as 后面只有一个短语；逗号后面“缺动词”；助动词或 to 后面突然结束；出现 so、one、that、those、do 这些替代词\n- **回前文找平行结构**：被省掉的部分一定和前面某一段形式相同。把保留下来的词和前面的对应成分一一对齐，对不上的那部分就是被省掉的\n- **原样补回，再翻译**：中文不像英语那样能省，翻译时通常要把省掉的动词、名词补出来\n\n补全之后如果意思通顺、结构对称，就说明补对了。",
+      "examples": [
+        {
+          "en": "Some researchers attribute the decline in reading to the spread of smartphones, others [[to changes in the school curriculum]], and still others [[to the pace of modern life itself]].",
+          "zh": "有些研究者把阅读量的下降归因于智能手机的普及，有些归因于学校课程的变化，还有些则归因于现代生活节奏本身。",
+          "note": "others 和 still others 后面都省略了 attribute the decline in reading。把三个 to 短语对齐，就能看出省了什么。"
+        },
+        {
+          "en": "Whether the new rules will reduce pollution, and [[if so]] by how much, will not be known for several years.",
+          "zh": "新规定能否减少污染，如果能，又能减少多少，几年之内都不会有答案。",
+          "note": "if so = if they will reduce pollution；by how much 后面省略了 they will reduce it。主干是 Whether…, and by how much, will not be known。"
+        }
+      ]
+    }
+  ],
+  "examTips": [
+    "状语从句省略“主语 + be”的前提是主从句主语一致；主动用 doing，被动用 done。主语不一致却省略，是改错题的典型错误。",
+    "比较句里替代“the + 名词”：单数和不可数用 that，复数用 those，后面通常有 of 短语。比较对象不对等是改错和翻译的常考点。",
+    "I think so 的否定是 I don't think so；I hope so 和 I'm afraid so 的否定只能是 I hope not、I'm afraid not。",
+    "不定式省略要留下 to；被省的部分含 be 时连 be 一起留（used to be）。",
+    "完形填空高频短语：few, if any；seldom, if ever；difficult, if not impossible；if so。",
+    "考研翻译遇到并列结构里的省略，先在英文里补全，中文译文要把省掉的谓语写出来。"
+  ],
+  "quiz": [
+    {
+      "q": "The cost of living in the capital is much higher than ______ in smaller cities.",
+      "options": ["it", "one", "that", "those"],
+      "answer": 2,
+      "explain": "比较的是“首都的生活成本”和“小城市的生活成本”，要用替代词代替 the cost of living。它是单数概念，后面又有介词短语作后置定语，用 that。it 指同一个东西，后面不能带后置定语；one 泛指、相当于 a cost，不能替代特指的 the cost；those 替代复数。"
+    },
+    {
+      "q": "Will it rain during the outdoor concert tomorrow? I ______; otherwise all our preparation will be wasted.",
+      "options": ["hope not", "don't hope so", "hope so", "hope it"],
+      "answer": 0,
+      "explain": "后半句说“否则准备就白费了”，可见说话人希望不要下雨。hope 的否定替代形式是 I hope not，not 替代整个否定的宾语从句。英语不说 I don't hope so；hope so 意思相反；hope it 不成立。"
+    },
+    {
+      "q": "The two parties seldom, ______, agree on matters of economic policy.",
+      "options": ["if any", "if ever", "if so", "if not"],
+      "answer": 1,
+      "explain": "seldom, if ever 是固定搭配：“即使有过，也极少”。if any 与 few、little 这类表数量的词搭配；seldom 表频率，要用 if ever。"
+    },
+    {
+      "q": "“Some of the funds were used to build new schools, and the rest to train teachers.” and 后面省略的是：",
+      "options": ["the funds", "to build new schools", "some of the funds", "were used"],
+      "answer": 3,
+      "explain": "把 and 前后对齐：Some of the funds / were used / to build new schools；the rest / ___ / to train teachers。缺的是谓语 were used。"
+    },
+    {
+      "q": "He no longer plays chess as often as he ______.",
+      "options": ["used", "used to be", "used to", "was used to"],
+      "answer": 2,
+      "explain": "省略不定式时保留 to：as he used to (play chess)。只写 used 丢了 to；used to be 用在省略部分含 be 的时候，而这里省掉的是 play chess；was used to 意为“习惯于”，后面接名词或动名词。"
+    }
+  ]
+}
