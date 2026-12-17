@@ -35,6 +35,7 @@
       if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); const b = session.root.querySelector('.rv-reveal'); if (b) b.click(); }
       else if (/^[1-4]$/.test(e.key)) { const b = session.root.querySelector('.rv-grade[data-g="' + (+e.key - 1) + '"]'); if (b) b.click(); }
       else if (e.key.toLowerCase() === 's' && session.current) ui.speak(session.current);
+      else if (e.key.toLowerCase() === 't' && session.tr) session.tr.toggle();
     };
     document.addEventListener('keydown', keyHandler);
   }
@@ -83,16 +84,22 @@
     card.appendChild(h('div.rv-word', h('span', { lang: 'en' }, lemma), ui.speakBtn(lemma, '朗读单词')));
     card.appendChild(h('div.rv-ph', ui.fmtPhon(e.ph), ' ', ui.tagPills(e)));
     const ctx = rec.ctx && rec.ctx[0];
+    let ctxBox = null, ctxFoot = null;
+    session.tr = null;
     if (ctx && ctx.t) {
       const src = RL.findText(ctx.src);
-      card.appendChild(h('blockquote.rv-ctx', h('p', { lang: 'en', html: ui.markWord(ctx.t, lemma) }),
-        h('footer', ui.speakBtn(ctx.t, '朗读句子'), src ? '《' + (src.titleZh || src.title) + '》' : '')));
+      ctxFoot = h('footer', ui.speakBtn(ctx.t, '朗读句子'), src ? '《' + (src.titleZh || src.title) + '》' : '');
+      ctxBox = h('blockquote.rv-ctx', h('p', { lang: 'en', html: ui.markWord(ctx.t, lemma) }), ctxFoot);
+      card.appendChild(ctxBox);
     } else {
       card.appendChild(h('p.muted.rv-noctx', '这个词是从词表直接加入的，没有阅读例句。'));
     }
     const back = h('div.rv-back');
     const reveal = h('button.btn.primary.rv-reveal', { onclick: () => {
       reveal.remove();
+      // 翻开之后才给“译”按钮，免得还没回想就先看了译文
+      const tr = ctxBox && RL.translate.widget(ctx.t);
+      if (tr) { ctxFoot.insertBefore(tr.btn, ctxFoot.firstChild); ctxBox.appendChild(tr.out); session.tr = tr; }
       back.appendChild(ui.defList(e));
       const forms = [];
       'pdi3srt'.split('').forEach((k) => { if (e.ex[k] && e.ex[k] !== e.w) forms.push(lex.FORM_LABEL[k] + ' ' + e.ex[k]); });

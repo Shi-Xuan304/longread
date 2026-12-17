@@ -43,6 +43,7 @@
     speak: '<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
     back: '<path d="M15 5l-7 7 7 7"/>',
     next: '<path d="M9 5l7 7-7 7"/>',
+    down: '<path d="M6 9l6 6 6-6"/>',
     close: '<path d="M6 6l12 12M18 6L6 18"/>',
     plus: '<path d="M12 5v14M5 12h14"/>',
     check: '<path d="M5 12.5l4.5 4.5L19 7"/>',
@@ -283,9 +284,11 @@
         const box = h('div.ctx-list', h('h4', '阅读中遇到的句子'));
         rec.ctx.forEach((c) => {
           const src = RL.findText ? RL.findText(c.src) : null;
+          const tr = RL.translate ? RL.translate.widget(c.t) : null;
           box.appendChild(h('div.ctx',
             h('p.ctx-en', { html: markWord(c.t, target) }),
-            h('div.ctx-src', speakBtn(c.t, '朗读句子'), src ? h('a', { href: '#/read/' + c.src + '/' + (c.ch || 0), onclick: closeModals }, '《' + (src.titleZh || src.title) + '》') : null)));
+            tr && tr.out,
+            h('div.ctx-src', tr && tr.btn, speakBtn(c.t, '朗读句子'), src ? h('a', { href: '#/read/' + c.src + '/' + (c.ch || 0), onclick: closeModals }, '《' + (src.titleZh || src.title) + '》') : null)));
         });
         body.appendChild(box);
       }
@@ -297,5 +300,46 @@
     return modal({ title: '单词', body, noFocus: true });
   }
 
-  RL.ui = { h, esc, icon, iconEl, toast, modal, closeModals, speak, speakBtn, fmtPhon, fmtNum, fmtDue, fmtIvl, TIER_NAME, tagPills, defList, wordCard, markWord, openWord };
+  /* 一组选择题（语法课的随堂测验、仿真阅读的读后练习共用）。
+     questions: [{q, options, answer, explain, type?}]
+     opts: {title, hint, lang, comment(right, total), ondone(right, total)} */
+  function quiz(questions, opts) {
+    opts = opts || {};
+    const box = h('section.quiz', h('h2', opts.title || '随堂测验'));
+    if (opts.hint) box.appendChild(h('p.muted.quiz-hint', opts.hint));
+    const state = { answered: 0, right: 0 };
+    const result = h('div.quiz-result');
+    const lang = opts.lang ? { lang: opts.lang } : null;
+    questions.forEach((q, qi) => {
+      const item = h('div.q', h('p.q-stem', h('b', (qi + 1) + '. '), h('span', lang, q.q), q.type ? h('i.q-type', q.type + '题') : null));
+      const optsEl = h('div.q-opts');
+      const explain = h('p.q-explain', { hidden: true }, q.explain);
+      q.options.forEach((o, oi) => {
+        const btn = h('button.q-opt', { type: 'button', onclick: () => {
+          if (item.dataset.done) return;
+          item.dataset.done = '1';
+          state.answered++;
+          const ok = oi === q.answer;
+          if (ok) state.right++;
+          btn.classList.add(ok ? 'right' : 'wrong');
+          optsEl.children[q.answer].classList.add('right');
+          explain.hidden = false;
+          if (state.answered < questions.length) return;
+          if (opts.ondone) opts.ondone(state.right, questions.length);
+          result.textContent = '';
+          result.appendChild(h('b', '答对 ' + state.right + ' / ' + questions.length));
+          if (opts.comment) result.appendChild(h('span.muted', opts.comment(state.right, questions.length)));
+          result.appendChild(h('button.btn.small', { type: 'button', onclick: () => { const fresh = quiz(questions, opts); box.replaceWith(fresh); fresh.scrollIntoView({ block: 'start', behavior: 'smooth' }); } }, '重做'));
+        } }, h('i', 'ABCD'[oi]), h('span', lang, o));
+        optsEl.appendChild(btn);
+      });
+      item.appendChild(optsEl);
+      item.appendChild(explain);
+      box.appendChild(item);
+    });
+    box.appendChild(result);
+    return box;
+  }
+
+  RL.ui = { h, esc, icon, iconEl, toast, modal, closeModals, speak, speakBtn, fmtPhon, fmtNum, fmtDue, fmtIvl, TIER_NAME, tagPills, defList, wordCard, markWord, openWord, quiz };
 })();

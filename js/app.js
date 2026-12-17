@@ -23,6 +23,9 @@
     root.dataset.theme = cfg.theme === 'auto' ? (dark ? 'dark' : 'light') : cfg.theme;
     root.style.setProperty('--read-size', cfg.fontSize + 'px');
     root.style.setProperty('--read-lh', cfg.lineHeight);
+    // 手机浏览器的地址栏、状态栏跟着主题变色
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = getComputedStyle(root).getPropertyValue('--bg').trim() || '#f5f5f7';
   };
   if (window.matchMedia) {
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
@@ -58,6 +61,9 @@
     document.body.classList.toggle('reading', name === 'read');
     document.querySelectorAll('#nav a[data-route]').forEach((a) => a.classList.toggle('on', a.dataset.route === (name === 'read' ? 'library' : name)));
     current = view;
+    const text = name === 'read' && RL.findText ? RL.findText(parts[1]) : null;
+    const label = text ? text.titleZh || text.title : (NAV.find((n) => n[0] === name) || [])[1];
+    document.title = (label ? label + ' · ' : '') + '长读 LongRead';
     try {
       view.mount(root, parts.slice(1));
     } catch (err) {

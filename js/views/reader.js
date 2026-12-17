@@ -70,14 +70,14 @@
     S.pages = paginate(text.chapters[ch].blocks, store.settings.pageWords);
     if (S.page >= S.pages.length) S.page = S.pages.length - 1;
 
-    const chapterSel = h('select.rd-chapter', { 'aria-label': '章节', onchange: (e) => { location.hash = '#/read/' + text.id + '/' + e.target.value; } });
-    text.chapters.forEach((c, i) => chapterSel.appendChild(h('option', { value: i, selected: i === ch }, c.title)));
+    const tocBtn = h('button.rd-chapter', { type: 'button', title: '目录（共 ' + text.chapters.length + ' 章）', 'aria-haspopup': 'dialog', onclick: openToc },
+      h('span', text.chapters[ch].title), h('i', { html: icon('down', 14) }));
     S.pageLabel = h('span.rd-page');
     S.bar = h('i');
     const settingsBtn = h('button.icon-btn', { 'aria-label': '阅读设置', title: '阅读设置', html: icon('gear'), onclick: (e) => { e.stopPropagation(); toggleSettings(settingsBtn); } });
     const header = h('header.rd-bar',
       h('a.icon-btn', { href: '#/library', 'aria-label': '返回书架', title: '返回书架', html: icon('back') }),
-      h('div.rd-title', h('b', text.titleZh || text.title), text.chapters.length > 1 ? chapterSel : h('span.muted', text.author || '')),
+      h('div.rd-title', h('b', text.titleZh || text.title), text.chapters.length > 1 ? tocBtn : h('span.muted', text.author || '')),
       h('div.rd-tools', S.pageLabel, settingsBtn),
       h('div.rd-progress', S.bar));
     S.article = h('article.rd-text', { lang: 'en', onclick: onTextClick });
@@ -90,6 +90,7 @@
       if (e.key === 'ArrowRight') { e.preventDefault(); nextPage(); }
       else if (e.key === 'ArrowLeft') { e.preventDefault(); prevPage(); }
       else if (e.key === 'Escape') closePanel();
+      else if (S.tr && /^t$/i.test(e.key)) S.tr.toggle();
       else if (S.card && /^[aks]$/i.test(e.key)) {
         const k = e.key.toLowerCase();
         if (k === 's') ui.speak(S.card.lemma);
@@ -119,7 +120,11 @@
     const chapter = S.text.chapters[S.ch];
     S.sentences = [];
     let html = '';
-    if (S.page === 0) html += '<h1>' + esc(chapter.title) + '</h1>';
+    if (S.page === 0) {
+      html += '<h1>' + esc(chapter.title) + '</h1>';
+      const sub = [chapter.topic, chapter.titleZh].filter(Boolean).join(' · ');
+      if (sub) html += '<p class="rd-sub">' + esc(sub) + '</p>';
+    }
     let words = 0;
     blocks.forEach((b) => {
       if (b.startsWith('## ')) { html += '<h3>' + esc(b.slice(3)) + '</h3>'; return; }
@@ -133,6 +138,8 @@
     });
     S.pageWords = words;
     S.article.innerHTML = html;
+    const extra = chapterExtras(chapter);
+    if (extra) S.article.appendChild(extra);
     S.pageEnd = h('section.page-end');
     S.article.appendChild(S.pageEnd);
     renderPageEnd();
@@ -145,6 +152,52 @@
     store.setPosition(S.text.id, S.ch, S.page);
     closePanel(true);
     window.scrollTo(0, 0);
+  }
+
+  // 仿真阅读在一章的最后一页附上读后练习和全文参考译文
+  function chapterExtras(chapter) {
+    const hasQuiz = chapter.quiz && chapter.quiz.length, hasTr = chapter.tr && chapter.tr.length;
+    if (S.page !== S.pages.length - 1 || !(hasQuiz || hasTr)) return null;
+    const box = h('section.rd-extra');
+    if (hasQuiz) {
+      const id = S.text.id, ch = S.ch;
+      const last = store.quizResult(id, ch);
+      box.appendChild(ui.quiz(chapter.quiz, {
+        title: '读后练习', lang: 'en',
+        hint: (last ? '上次答对 ' + last.score + ' / ' + last.total + '。' : '') + '读完再做，像考试一样先自己选；选了之后会显示答案和解析。',
+        comment: (right, total) => (right === total ? ' 全对。' : right >= total - 1 ? ' 不错，把错的那题的定位句再找一遍。' : ' 回到原文，把每道题的定位句找出来再做一遍。'),
+        ondone: (right, total) => store.setQuizResult(id, ch, right, total),
+      }));
+    }
+    if (hasTr) {
+      const det = h('details.fulltr', h('summary', '全文参考译文'));
+      chapter.blocks.forEach((b) => {
+        if (b.startsWith('## ')) return;
+        const zh = lex.splitSentences(b).map((x) => RL.translate.bundled(x) || '').join('');
+        if (zh) det.appendChild(h('p', { lang: 'zh-CN' }, zh));
+      });
+      det.appendChild(h('p.muted.tiny', '读的时候点任意一个词，再点“译”，可以只看那一句的译文。'));
+      box.appendChild(det);
+    }
+    return box;
+  }
+
+  // 目录：每章的标题、读了多少、练习成绩
+  function openToc() {
+    const t = S.text;
+    const list = h('div.toc-list');
+    t.chapters.forEach((c, i) => {
+      const pct = Math.min(100, Math.round((store.wordsReadInChapter(t.id, i) / Math.max(1, c.words || 1)) * 100));
+      const qr = c.quiz ? store.quizResult(t.id, i) : null;
+      const sub = [c.topic, c.titleZh].filter(Boolean).join(' · ');
+      list.appendChild(h('a.toc-row' + (i === S.ch ? '.on' : ''), { href: '#/read/' + t.id + '/' + i, onclick: ui.closeModals },
+        h('div.toc-main', h('b', { lang: 'en' }, c.title), sub ? h('span.muted', sub) : null),
+        h('div.toc-side', qr ? h('span.score', '练习 ' + qr.score + '/' + qr.total) : null,
+          h('span.muted', pct >= 100 ? '已读' : pct > 0 ? '已读 ' + pct + '%' : ui.fmtNum(c.words || 0) + ' 词'))));
+    });
+    ui.modal({ title: '目录 · ' + (t.titleZh || t.title), body: list, noFocus: true });
+    const on = list.querySelector('.on');
+    if (on) on.scrollIntoView({ block: 'center' });
   }
 
   function pageLemmas() {
@@ -192,7 +245,7 @@
       actions.appendChild(h('button.btn', { title: '把本页还没处理的高亮词全部记为已掌握', onclick: () => { fresh.forEach((l) => store.markKnown(l, true)); store.flushWords(); refreshAll(); ui.toast('已把 ' + fresh.length + ' 个词记为已掌握'); } }, '其余 ' + fresh.length + ' 个我都认识'));
     }
     actions.appendChild(h('button.btn.primary', { onclick: nextPage },
-      isLastPage ? (isLastChapter ? '读完了' : '读完本章，下一章') : '读完这页，继续', h('span', { html: icon('next', 16) })));
+      isLastPage ? (isLastChapter ? '读完了' : S.text.kind === 'exam' ? '读完这篇，下一篇' : '读完本章，下一章') : '读完这页，继续', h('span', { html: icon('next', 16) })));
     box.appendChild(actions);
   }
 
@@ -271,6 +324,7 @@
     const p = S.panel;
     p.textContent = '';
     p.classList.add('open');
+    S.tr = null;
     p.appendChild(h('button.icon-btn.panel-x', { 'aria-label': '关闭', html: icon('close'), onclick: () => closePanel() }));
     const card = ui.wordCard(lemma || surface, {
       surface, via: r && r.lemma === lemma ? r.via : '', alts: r ? [r.lemma].concat(r.alts).filter((a) => a !== lemma) : [],
@@ -282,7 +336,7 @@
     S.card = card;
     p.appendChild(card);
     if (sentence) p.appendChild(sentenceBox(sentence, lemma));
-    if (lemma) p.appendChild(h('p.kbd-hint', h('kbd', 'A'), ' 加入生词本 ', h('kbd', 'K'), ' 我认识 ', h('kbd', 'S'), ' 朗读 ', h('kbd', '←'), h('kbd', '→'), ' 翻页'));
+    if (lemma) p.appendChild(h('p.kbd-hint', h('kbd', 'A'), ' 加入生词本 ', h('kbd', 'K'), ' 我认识 ', h('kbd', 'S'), ' 朗读 ', S.tr ? [h('kbd', 'T'), ' 译句 '] : null, h('kbd', '←'), h('kbd', '→'), ' 翻页'));
     p.scrollTop = 0;
     // 窄屏时面板是底部抽屉，别让它盖住正在看的词
     if (S.active && getComputedStyle(p).position === 'fixed') {
@@ -301,8 +355,17 @@
       star.classList.toggle('on', on);
       ui.toast(on ? '已收藏，可在“生词本 → 句子”里查看' : '已取消收藏');
     };
-    box.appendChild(h('div.sb-head', h('h4', '所在句子'), ui.speakBtn(sentence, '朗读句子'), star));
+    // 整句翻译：译文出现在句子下面；面板是可滚动的，译文被挡住时往下带一点
+    const tr = RL.translate.widget(sentence, { onshow: (el) => {
+      const p = S && S.panel;
+      if (!p) return;
+      const over = el.getBoundingClientRect().bottom - p.getBoundingClientRect().bottom;
+      if (over > -12) p.scrollTop += over + 24;
+    } });
+    S.tr = tr;
+    box.appendChild(h('div.sb-head', h('h4', '所在句子'), tr && tr.btn, ui.speakBtn(sentence, '朗读句子'), star));
     box.appendChild(h('p.sb-text', { lang: 'en', html: ui.markWord(sentence, lemma) }));
+    if (tr) box.appendChild(tr.out);
 
     const chunks = RL.grammarDetect.chunk(sentence);
     if (chunks) {
@@ -355,6 +418,7 @@
     S.article.querySelectorAll('.s.active').forEach((x) => x.classList.remove('active'));
     S.active = null;
     S.card = null;
+    S.tr = null;
     const p = S.panel;
     p.classList.remove('open');
     p.textContent = '';
@@ -362,7 +426,7 @@
     const names = { cet4: '四级', cet6: '六级', ky: '考研' };
     p.appendChild(h('div.panel-hint',
       h('h4', '怎么读'),
-      h('p', '点任意单词看释义、所在句子和语法点。带下划线的是你的目标词：'),
+      h('p', '点任意单词看释义、所在句子和语法点' + (cfg.trMode === 'off' ? '' : '，句子旁的“译”可以看整句译文') + '。带下划线的是你的目标词：'),
       h('ul.legend',
         h('li', h('span.w.hl.t-cet4', 'word'), ' 四级词'),
         h('li', h('span.w.hl.t-cet6', 'word'), ' 六级新增词'),

@@ -8,6 +8,7 @@
   const EXAM_BITS = 4 | 8 | 16;
   const TAG_LABEL = { zk: '中考', gk: '高考', cet4: '四级', cet6: '六级', ky: '考研', toefl: '托福', ielts: '雅思', gre: 'GRE' };
   const FORM_LABEL = { p: '过去式', d: '过去分词', i: '现在分词', 3: '第三人称单数', r: '比较级', t: '最高级', s: '复数' };
+  const MODALS = new Set(['can', 'could', 'may', 'might', 'must', 'shall', 'should', 'will', 'would']);
 
   const lines = new Map();     // word -> 原始行
   const forms = new Map();     // 变形 -> [[lemma, types], ...]
@@ -46,8 +47,14 @@
     const ex = {};
     if (p[6]) p[6].split('/').forEach((kv) => { const k = kv.indexOf(':'); if (k > 0) ex[kv.slice(0, k)] = kv.slice(k + 1); });
     const bits = +p[3];
+    const defs = p[2] ? p[2].split('¦') : [];
+    // 词典把 can 的“装罐”、will 的“意志”排在最前面；情态动词最常用的是助动词义，挪到第一行
+    if (MODALS.has(p[0])) {
+      const k = defs.findIndex((d) => /^aux\./.test(d));
+      if (k > 0) defs.unshift(defs.splice(k, 1)[0]);
+    }
     e = {
-      w: p[0], ph: p[1], defs: p[2] ? p[2].split('¦') : [], bits, collins: +p[4], rank: +p[5] || 0, ex,
+      w: p[0], ph: p[1], defs, bits, collins: +p[4], rank: +p[5] || 0, ex,
       level: 6,
       tier: bits & 4 ? 'cet4' : bits & 8 ? 'cet6' : bits & 16 ? 'ky' : 'x',
     };

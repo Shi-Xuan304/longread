@@ -1,0 +1,100 @@
+{
+  "title": "Flexible for Whom?",
+  "titleZh": "灵活，是对谁而言",
+  "topic": "经济与劳动",
+  "paragraphs": [
+    [
+      {"en": "A growing share of the workforce in many countries no longer has a job in the traditional sense.", "zh": "在许多国家，越来越多的劳动者不再拥有传统意义上的工作。"},
+      {"en": "Drivers, cleaners and those who deliver meals or parcels find their work through digital platforms, accepting one task at a time and being paid for each.", "zh": "司机、清洁工以及送餐、送包裹的人通过数字平台找活干，一次接一单，做一单拿一单的钱。"},
+      {"en": "The firms that run these platforms insist that they are not employers at all, merely agents that arrange transactions between customers and independent contractors.", "zh": "经营这些平台的公司坚称，自己根本不是雇主，只不过是在顾客与独立承包人之间撮合交易的中介。"},
+      {"en": "Whether that description is accurate is a question that has provoked lawsuits in one country after another.", "zh": "这种说法是否属实，是一个已在一个又一个国家引发诉讼的问题。"}
+    ],
+    [
+      {"en": "The platforms’ case rests on flexibility.", "zh": "平台的理由建立在灵活性之上。"},
+      {"en": "Workers, they point out, may log on whenever they please, refuse any task they dislike and serve several competing companies at once.", "zh": "它们指出，劳动者想什么时候上线就什么时候上线，不喜欢的单子可以不接，还可以同时为几家相互竞争的公司服务。"},
+      {"en": "For students, parents of young children and those seeking to supplement a low income, such freedom is said to be precisely the attraction.", "zh": "对学生、有年幼子女的父母以及想贴补微薄收入的人来说，据说吸引他们的恰恰就是这种自由。"},
+      {"en": "To impose the obligations that ordinary employment entails, the firms warn, would raise costs, reduce the number of openings and destroy the very flexibility that workers value.", "zh": "这些公司警告说，把普通雇佣关系所包含的种种义务强加给平台，会抬高成本、减少岗位，并毁掉劳动者所看重的那份灵活性。"}
+    ],
+    [
+      {"en": "Labour advocates regard this account as a convenient fiction.", "zh": "劳工权益的倡导者认为，这套说法不过是一种于己有利的虚构。"},
+      {"en": "A driver may be free to decide when to work, they concede, but almost everything else is dictated by the platform: the price of each journey, the route to be taken, and the customer rating below which an account is suspended.", "zh": "他们承认，司机也许可以自由决定何时工作，但其余的一切几乎都由平台说了算：每一单的价格、要走的路线，以及低于多少分账号就会被封停的顾客评分。"},
+      {"en": "Someone who is supervised so closely, they argue, is an employee in everything but name.", "zh": "他们认为，一个被管得如此之严的人，除了名义之外，在各方面都是雇员。"},
+      {"en": "Yet because such workers are classified as contractors, they are typically not eligible for a minimum wage, sick pay or compensation when they are injured at work.", "zh": "然而，由于这类劳动者被归为承包人，他们通常没有资格享受最低工资、病假工资，工作中受了伤也得不到赔偿。"},
+      {"en": "The risks that an employer would normally bear, from a quiet afternoon to a broken leg, are thereby transferred to the individuals least able to absorb them.", "zh": "于是，从一个没有生意的下午到一条摔断的腿，这些通常由雇主承担的风险，就转嫁给了最无力承受的个人。"}
+    ],
+    [
+      {"en": "Economists who have examined the question tend to find both sides partly right.", "zh": "研究过这个问题的经济学家大多认为，双方各说对了一部分。"},
+      {"en": "Surveys consistently suggest that many platform workers do prize their independence and would not willingly exchange it for a fixed timetable.", "zh": "各项调查一致显示，许多平台劳动者确实珍视自己的独立，不会心甘情愿地拿它去换一张固定的时间表。"},
+      {"en": "The same surveys, however, reveal a substantial minority who depend on this work for most of their earnings and for whom its insecurity is a chronic source of anxiety.", "zh": "不过，同样的调查也显示，有一部分人虽属少数、人数却相当可观，他们靠这份工作获得大部分收入，对他们来说，工作的不稳定是一种长期挥之不去的焦虑的根源。"},
+      {"en": "It is to this group that the law’s old distinction between employee and contractor does the greatest injustice.", "zh": "法律上雇员与承包人这一古老的区分，亏待得最厉害的正是这一群人。"}
+    ],
+    [
+      {"en": "A rigid choice between the two categories may therefore be the real obstacle.", "zh": "因此，真正的障碍也许就在于只能在这两个类别之间二选一的僵硬做法。"},
+      {"en": "One remedy, already being tried in various forms, is an intermediate status, under which workers keep control of their hours while the platform contributes to their insurance and pensions in proportion to the work performed.", "zh": "一种已在以各种形式试行的补救办法，是设立一种中间身份：劳动者仍然自己掌握工作时间，而平台则按其完成的工作量为他们缴纳相应的保险和养老金。"},
+      {"en": "Such schemes are far from perfect, and firms will no doubt search for ways to evade them.", "zh": "这类方案远非完美，公司无疑也会想方设法加以规避。"},
+      {"en": "Nevertheless, the underlying principle is sound: protection should be attached to the worker, not to a particular kind of contract.", "zh": "尽管如此，其背后的原则是站得住脚的：保障应当跟着劳动者走，而不是跟着某一种合同走。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "How do the firms that run the platforms describe their own role?",
+      "options": [
+        "As employers offering unusually flexible jobs.",
+        "As contractors serving several competing companies.",
+        "As advisers helping workers find permanent posts.",
+        "As agents linking customers with independent workers."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第一段第三句：平台公司坚称自己根本不是雇主，只是在顾客与独立承包人之间撮合交易的中介，D 项是同义改写。A 项与“根本不是雇主”相反；B 项张冠李戴，为几家公司服务的是第二段里的劳动者；C 项文中未提。"
+    },
+    {
+      "type": "词义",
+      "q": "By calling the platforms’ account “a convenient fiction”, labour advocates mean that it is",
+      "options": [
+        "a story too complicated for most workers to follow",
+        "an untrue description that serves the firms’ interests",
+        "a helpful summary of how the platforms really operate",
+        "an innocent mistake made by those who wrote the law"
+      ],
+      "answer": 1,
+      "explain": "词义题，定位到第三段首句。fiction 指虚构、不实之词，convenient 指对说话者有利；下文接着说明司机实际上处处受平台支配，可见倡导者认为平台的说法并不属实，却正合公司心意，选 B。A 项“太复杂”无依据；C 项把贬义说成褒义；D 项与“convenient”所含的有意为之不符。"
+    },
+    {
+      "type": "细节",
+      "q": "According to labour advocates, why are platform drivers employees in all but name?",
+      "options": [
+        "They work longer hours than ordinary staff do.",
+        "They have signed formal contracts of employment.",
+        "The platform decides nearly every detail of their work.",
+        "They are given no say over when they work."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第三段第二、三句：价格、路线、评分等几乎一切都由平台决定，被管得如此之严的人实际上就是雇员，C 项与之一致。A 项文中未提；B 项与“被归为承包人”相反；D 项与倡导者承认的“司机可自由决定何时工作”矛盾。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from the surveys mentioned in Paragraph 4?",
+      "options": [
+        "Platform workers are not a single group with identical needs.",
+        "Most platform workers would gladly accept a fixed timetable.",
+        "Workers who prize their independence tend to earn the least.",
+        "Nearly all platform workers live in a state of constant anxiety."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第四段第二、三句：许多人珍视独立，不愿换成固定时间表；另有不少人靠这份工作获得大部分收入，为其不稳定而焦虑。可见平台劳动者的处境和需求并不一样，选 A。B 项与“不愿交换”相反；C 项文中未作此比较；D 项把“一部分人”夸大为几乎所有人。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the author’s main point in the passage?",
+      "options": [
+        "Every platform worker ought to be treated as a regular employee.",
+        "Flexibility matters far more to platform workers than security.",
+        "Protection should follow the worker whatever the type of contract.",
+        "Intermediate schemes are doomed because firms will evade them."
+      ],
+      "answer": 2,
+      "explain": "主旨题，定位到最后一段：障碍在于非此即彼的两分法，中间身份的方案虽不完美，却立足于一条站得住脚的原则——保障应跟着劳动者走，而不是跟着合同类型走，选 C。A 项仍是作者所否定的两分法；B 项只是平台一方的说法；D 项把“会设法规避”夸大为注定失败。"
+    }
+  ]
+}

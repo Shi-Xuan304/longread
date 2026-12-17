@@ -1,0 +1,99 @@
+{
+  "title": "A Gentle Push, and Its Limits",
+  "titleZh": "轻轻一推，能推多远",
+  "topic": "公共政策",
+  "paragraphs": [
+    [
+      {"en": "Move the fruit to eye level in a school canteen and leave the crisps on the highest shelf, and pupils will, so the theory goes, eat a little better without a single rule being issued.", "zh": "把学校食堂里的水果挪到与视线齐平的位置，把薯片留在最高一层架子上，按这套理论的说法，用不着颁布任何一条规定，学生们就会吃得稍微健康一些。"},
+      {"en": "Make membership of a pension scheme the default, from which employees must take the trouble to opt out, and far more of them will save for retirement.", "zh": "把加入养老金计划设为默认选项，员工想退出得自己费一番工夫，这样一来，为退休存钱的人就会多得多。"},
+      {"en": "Such is the premise of the “nudge”, a form of intervention that has charmed governments of every political colour because it appears to cost nothing and forbid nothing.", "zh": "这就是“助推”的前提；这种干预手段让各种政治色彩的政府都为之着迷，因为它看上去既不花一分钱，也不禁止任何事。"}
+    ],
+    [
+      {"en": "Its advocates rest their case on research in cognitive psychology which suggests that human beings are far less rational than economic theory used to assume.", "zh": "倡导者的立论依据是认知心理学的研究，这些研究表明，人远不像经济理论过去假定的那样理性。"},
+      {"en": "We postpone what is tedious, and we cling to whatever arrangement we are handed, however badly it suits us.", "zh": "乏味的事我们一拖再拖；别人交到我们手里的安排，不管多么不合适，我们也抓住不放。"},
+      {"en": "Since somebody must decide how options are laid out, and no layout is neutral, it would be absurd, the argument runs, not to choose the one most likely to leave people better off by their own standards.", "zh": "既然总得有人决定各个选项怎么摆，而没有哪种摆法是中立的，那么按照这种论证，不去选那种最有可能让人们按自己的标准过得更好的摆法，就未免荒唐了。"},
+      {"en": "Nobody is compelled; anyone who really wants the crisps need only reach a little higher.", "zh": "没有人受到强迫；谁要是真想吃薯片，手伸高一点就是了。"}
+    ],
+    [
+      {"en": "Critics detect in all this a subtle form of paternalism, and their concern is not easily dismissed.", "zh": "批评者从这一切当中看出了一种隐蔽的家长主义，他们的担忧不是轻易就能打发掉的。"},
+      {"en": "A tax or a ban is at least visible: it can be debated in parliament, resented by those it affects and, should it prove mistaken, repealed.", "zh": "一项税或一道禁令至少是看得见的：议会可以辩论它，受影响的人可以怨恨它，万一事实证明它错了，还可以废除它。"},
+      {"en": "A nudge, by contrast, works best when nobody notices it, and so tends to escape the scrutiny to which other exercises of public power are subject.", "zh": "相比之下，助推在没人察觉的时候效果最好，因此，公共权力的其他行使方式都要接受的那种审视，它往往躲了过去。"},
+      {"en": "There is something awkward, too, in the spectacle of officials who, having concluded that citizens are prone to error, exempt themselves from the diagnosis; those who design the choices are presumably no less vulnerable to bias and inertia than those who make them.", "zh": "还有一幅景象也让人觉得别扭：官员们断定公民容易犯错，却把自己排除在这一诊断之外；设计选项的人，想必同做选择的人一样容易受偏见和惰性的影响。"},
+      {"en": "Worse, a government used to steering quietly may come to prefer manipulating citizens to persuading them.", "zh": "更糟的是，一个习惯了悄悄引导的政府，可能渐渐变得宁愿操纵公民，而不愿说服他们。"}
+    ],
+    [
+      {"en": "Yet the objection, pressed to its conclusion, proves too much.", "zh": "然而，这一反对意见要是一路推到底，就论证过头了。"},
+      {"en": "If every arrangement of choices influences the person choosing, then to refuse to nudge is not to respect his autonomy but merely to leave the influencing to chance, or to businesses whose intentions are seldom so benign.", "zh": "如果选项的任何一种安排都会影响做选择的人，那么拒绝助推就不是尊重他的自主，而只是把影响他的事交给偶然，或者交给用心很少这么善良的商家。"},
+      {"en": "What matters is not whether people are steered but how, and by what criteria the steering may be judged legitimate.", "zh": "要紧的不是人们是否受到引导，而是怎样引导，以及凭什么标准可以判定这种引导是正当的。"},
+      {"en": "A reasonable test is whether the authorities would be content to disclose what they are doing: a default that survives publicity, as the pension scheme clearly does, can hardly be called a trick, whereas one that depends on secrecy deserves the suspicion it arouses.", "zh": "一个合理的检验办法是：当局是否愿意公开自己在做什么。一个经得起公开的默认选项——养老金计划显然就是——很难说是骗人的把戏；而一个靠保密才能起作用的默认选项，引起怀疑也是应该的。"}
+    ],
+    [
+      {"en": "The more serious charge is perhaps the opposite of the usual one: not that nudging does too much, but that it tempts governments to do too little.", "zh": "更严重的指责，也许恰恰与通常的那一条相反：不是助推管得太多，而是它诱使政府做得太少。"},
+      {"en": "Moving the fruit in a canteen is cheaper than regulating the food industry; a minister can thus claim to have tackled a problem while spending next to nothing.", "zh": "在食堂里挪一挪水果，比监管食品行业便宜；于是，一位部长几乎一分钱没花，就可以声称自己已经着手解决了某个问题。"},
+      {"en": "The evidence, such as it is, suggests that the effects of most nudges are real but marginal, and that some fade once the novelty has worn off.", "zh": "现有的证据——姑且算是证据——表明，大多数助推的效果是真实的，却也是微小的，其中有些等新鲜劲一过就消退了。"},
+      {"en": "As a complement to harder measures they are welcome; as a substitute, they merely flatter a political age that would like its dilemmas resolved without anybody being told no.", "zh": "作为更强硬措施的补充，助推是受欢迎的；作为替代品，它们不过是在讨好这样一个政治时代：这个时代希望自己的两难问题都能得到解决，却又不必对任何人说“不”。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, supporters of nudging argue that",
+      "options": [
+        "people ought to be made to choose what is good for them",
+        "as options must be arranged somehow, they should be arranged to people’s benefit",
+        "economic theory was right to treat human beings as rational",
+        "officials know better than citizens what a good life consists of"
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第二段第三句：既然总得有人决定选项怎么摆，而且没有哪种摆法是中立的，那就该选最可能让人们按自己的标准过得更好的那一种。B 项是同义改写。A 项与本段末句“没有人受到强迫”相反；C 项与首句“人不如经济理论假定的那样理性”相反；D 项是批评者眼中的家长主义，倡导者说的是“按他们自己的标准”。"
+    },
+    {
+      "type": "细节",
+      "q": "The author mentions “a tax or a ban” (Para. 3) in order to",
+      "options": [
+        "show that nudges cost less than traditional measures do",
+        "suggest that visible measures are what citizens resent most",
+        "argue that open measures of this kind rarely prove mistaken",
+        "stress that nudges are harder to subject to public challenge"
+      ],
+      "answer": 3,
+      "explain": "细节题（例证目的），定位到第三段第二、三句。税和禁令“至少看得见”，可以辩论、可以怨恨、错了可以废除；by contrast 引出助推在没人察觉时效果最好，因而躲过了审视。举税和禁令是为了反衬助推难以受到公开质疑，选 D。A 项说的成本问题在首段和末段；B 项把“可以被怨恨”曲解成“最招人怨恨”；C 项与“万一它错了”不符。"
+    },
+    {
+      "type": "词义",
+      "q": "By saying that officials “exempt themselves from the diagnosis” (Para. 3), the author means that they",
+      "options": [
+        "assume they are free of the failings they find in others",
+        "refuse to let independent experts examine their work",
+        "deny that ordinary citizens make any mistakes at all",
+        "admit that their own judgement is frequently at fault"
+      ],
+      "answer": 0,
+      "explain": "词义题，定位到第三段第四句。官员断定公民“容易犯错”，这就是 diagnosis（诊断）；exempt themselves 是把自己排除在外。分号后接着说，设计选项的人同样容易受偏见、惰性影响。可见是说官员以为自己没有这些毛病，选 A。B 项按字面误解成拒绝接受检查；C 项与“断定公民容易犯错”相反；D 项与 exempt 的意思相反。"
+    },
+    {
+      "type": "推断",
+      "q": "It can be inferred from Paragraph 4 that the author regards the default pension scheme as",
+      "options": [
+        "a trick that works only so long as it is kept secret",
+        "proof that every nudge respects the freedom to choose",
+        "an acceptable nudge, since it can bear being made public",
+        "a case of leaving the shaping of choices to chance"
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第四段末句：检验标准是当局是否愿意公开自己的做法，养老金默认选项“经得起公开”，很难说是骗人的把戏。可推出作者认为它是正当的助推，选 C。A 项说的是靠保密才起作用的那一类，张冠李戴；B 项把一个例子夸大成“所有助推”；D 项是作者对“拒绝助推”的评价，与养老金计划无关。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following would be the best title for the text?",
+      "options": [
+        "Why Governments Should Leave Citizens’ Choices Alone",
+        "The Nudge: A Cheap Cure for Irrational Behaviour",
+        "How Hidden Persuasion Threatens Democratic Debate",
+        "The Nudge: A Modest Tool Mistaken for a Policy"
+      ],
+      "answer": 3,
+      "explain": "主旨题。作者先摆出助推的道理，再给批评者应有的分量，又指出其反对意见“论证过头”，末段亮明态度：助推效果真实但微小，作补充可以，当替代品则只是讨好不愿说“不”的时代。D 项“被错当成政策的小工具”概括最全。A 项是第四段被作者反驳的立场；B 项夸大了倡导者的说法；C 项只涉及第三段，以偏概全。"
+    }
+  ]
+}

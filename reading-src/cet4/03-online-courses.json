@@ -1,0 +1,100 @@
+{
+  "title": "The Course You Never Finished",
+  "titleZh": "那门你没学完的网课",
+  "topic": "教育",
+  "paragraphs": [
+    [
+      {"en": "It takes less than a minute to register for an online course.", "zh": "报名一门网课用不了一分钟。"},
+      {"en": "Finishing one is a very different story.", "zh": "把它学完却完全是另一回事。"},
+      {"en": "Many people have a list of courses they began with great enthusiasm and then quietly dropped after the second or third week.", "zh": "许多人都有这样一串课程：开始时满腔热情，到了第二三周就悄悄放弃了。"},
+      {"en": "Since the lessons are often free and accessible at any hour, why is it so hard to complete them?", "zh": "既然这些课往往是免费的，而且随时都能上，为什么学完它们就这么难呢？"}
+    ],
+    [
+      {"en": "The answer lies in the very freedom that makes online learning attractive.", "zh": "答案恰恰就在让在线学习显得诱人的那份自由里。"},
+      {"en": "In a traditional classroom, the timetable is fixed, the teacher is watching, and classmates notice when a seat is empty.", "zh": "在传统课堂里，课表是固定的，老师在看着，哪个座位空了同学也会注意到。"},
+      {"en": "All of this pressure comes from external sources, and it keeps students moving even on days when they feel lazy.", "zh": "这些压力全都来自外部，即使在学生犯懒的日子里，也推着他们往前走。"},
+      {"en": "Online, nobody records your attendance or checks whether you have watched the video, so the only person who can push you is yourself.", "zh": "在网上，没有人记录你的出勤，也没有人检查你看没看视频，所以唯一能督促你的人就是你自己。"}
+    ],
+    [
+      {"en": "There is another, less obvious obstacle.", "zh": "还有一个不那么明显的障碍。"},
+      {"en": "A lesson that can be watched at any time is easily postponed to “later”, and later has a habit of never arriving.", "zh": "一节随时都能看的课，很容易被推迟到“以后”，而“以后”往往永远不会到来。"},
+      {"en": "Because a single delay brings no immediate consequence, we delay again, until we have fallen so far behind that catching up seems impossible.", "zh": "因为拖一次并不会马上带来什么后果，我们就再拖一次，直到落下太多，觉得再也追不上了。"},
+      {"en": "By then the initial excitement has disappeared, and abandoning the course appears to be the only reasonable option.", "zh": "到那时，最初的兴奋早已消失，放弃这门课似乎成了唯一合理的选择。"}
+    ],
+    [
+      {"en": "However, it would be wrong to conclude that online courses do not work.", "zh": "不过，要是就此断定网课没有用，那就错了。"},
+      {"en": "Students who do complete them often learn as much as those in a classroom, and they gain access to subjects that their own schools do not offer.", "zh": "真正学完网课的学生，学到的东西往往和课堂里的学生一样多，而且还能接触到自己学校没有开设的科目。"},
+      {"en": "What distinguishes them from the others is rarely intelligence.", "zh": "把他们和其他人区分开来的，很少是智力。"},
+      {"en": "It is usually a set of simple habits.", "zh": "通常是一套简单的习惯。"}
+    ],
+    [
+      {"en": "Successful online learners treat the course as seriously as a real class.", "zh": "成功的在线学习者像对待真正的课那样认真对待网课。"},
+      {"en": "They schedule fixed hours each week, study in the same quiet location and tell a friend about their plan so that someone will ask how it is going.", "zh": "他们每周安排固定的时间，在同一个安静的地方学习，还把自己的计划告诉一位朋友，这样就会有人来问进展如何。"},
+      {"en": "Some join a study group and discuss each lesson with other participants.", "zh": "有些人会加入学习小组，和其他参与者讨论每一节课。"},
+      {"en": "In other words, they deliberately rebuild the external pressure that the Internet has removed.", "zh": "换句话说，他们有意把被互联网拿掉的外部压力重新建立了起来。"},
+      {"en": "Self-discipline, it turns out, is less a gift some people are born with than a structure that anyone can build.", "zh": "原来，自律与其说是某些人与生俱来的天赋，不如说是一种人人都能搭建起来的结构。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "词义",
+      "q": "The word “dropped” in Paragraph 1 is closest in meaning to",
+      "options": [
+        "gave up",
+        "finished",
+        "paid for",
+        "talked about"
+      ],
+      "answer": 0,
+      "explain": "词义题，定位到第一段第三句：这些课开始时兴致勃勃，到第二三周却被 quietly dropped；上一句又说“学完是另一回事”，可知 dropped 指“放弃”，选 A。B 项“学完”与语境正好相反；C“付费”、D“谈论”在文中都没有依据。"
+    },
+    {
+      "type": "细节",
+      "q": "What keeps students going in a traditional classroom?",
+      "options": [
+        "Their own strong interest in every subject.",
+        "The high fees they have paid for the lessons.",
+        "Pressure from the timetable, the teacher and classmates.",
+        "The fear of failing the final examination."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段第二、三句：课表固定、老师看着、同学会注意到空座位，这些来自外部的压力推着学生往前走。C 项是同义概括。A 项与“犯懒的日子”不符；B、D 两项文中没有提到，属于无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 3, why do people keep putting off an online lesson?",
+      "options": [
+        "The lessons are too long to finish in one evening.",
+        "They find the videos boring and out of date.",
+        "Their friends advise them to wait a little longer.",
+        "Delaying a lesson once seems to do no harm."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第三段第三句：拖一次并不会马上带来什么后果，于是一拖再拖。D 项是同义改写。A、B 两项文中没有提到课程太长或视频过时；C 项张冠李戴，文中的朋友出现在末段，是用来督促学习的，而不是劝人拖延的。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred about students who complete online courses?",
+      "options": [
+        "They are more intelligent than those who give up.",
+        "Their success comes mainly from the way they organize their study.",
+        "They learn far more than classroom students do.",
+        "They choose online courses because the courses are free."
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第四段后两句：把学完的人和其他人区分开的很少是智力，通常是一套简单的习惯。由此可推出 B 项。A 项与“很少是智力”相反；C 项夸大，原文只说学到的“一样多”；D 项无中生有。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the main idea of the passage?",
+      "options": [
+        "Online learning works when learners build a structure for themselves.",
+        "Online courses are less effective than traditional classes.",
+        "Self-discipline is a gift that only a few people are born with.",
+        "Schools should check whether students watch online videos."
+      ],
+      "answer": 0,
+      "explain": "主旨题。全文先解释网课难学完是因为缺少外部压力，末段指出成功者靠固定时间、固定地点和同伴重建这种压力，自律是人人都能搭建的结构。A 项概括了全文。B 项与第四段相反；C 项与末句相反；D 项文中没有提到。"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "title": "Page or Screen?",
+  "titleZh": "纸页还是屏幕？",
+  "topic": "阅读习惯",
+  "paragraphs": [
+    [
+      {"en": "Today a single device can store more books than a whole library shelf.", "zh": "如今，一部电子设备能存下的书比图书馆的一整个书架还多。"},
+      {"en": "Electronic reading is cheap, portable and always at hand, and for the younger generation it has become the usual way to read.", "zh": "电子阅读便宜、便携、随手可得，对年轻一代来说，它已经成了平常的阅读方式。"},
+      {"en": "Yet printed books have not disappeared, and plenty of students still prefer to prepare for exams with paper in their hands.", "zh": "然而纸质书并没有消失，仍有不少学生更愿意手里拿着纸质材料备考。"},
+      {"en": "Are they merely old-fashioned, or have they grasped something that the rest of us have forgotten?", "zh": "他们仅仅是守旧呢，还是领悟到了一些我们其他人已经忘掉的东西？"}
+    ],
+    [
+      {"en": "A number of studies comparing the two ways of reading point consistently in the same direction.", "zh": "不少比较这两种阅读方式的研究，结论都一致指向同一个方向。"},
+      {"en": "When the text is brief and simple, such as a news report, readers comprehend it about equally well on paper and on a screen.", "zh": "当文章又短又简单时，比如一篇新闻报道，读者在纸上读和在屏幕上读，理解得差不多一样好。"},
+      {"en": "When the text is long or complex, however, those who read on paper tend to retain more and to understand the argument better.", "zh": "然而当文章很长或很复杂时，在纸上阅读的人往往记住的更多，对论证也理解得更好。"}
+    ],
+    [
+      {"en": "Several explanations have been proposed.", "zh": "人们提出了几种解释。"},
+      {"en": "On a screen we are used to scanning quickly, picking out key words rather than following every sentence, and we carry this habit into serious reading.", "zh": "在屏幕上，我们习惯了快速扫读，只挑出关键词而不是逐句去读，而且我们把这种习惯也带进了严肃的阅读中。"},
+      {"en": "A screen also delivers notifications and links that distract us from the text.", "zh": "屏幕还会送来各种通知和链接，让我们的注意力从文章上分散开。"},
+      {"en": "A printed book, by contrast, does only one thing.", "zh": "相比之下，一本纸质书只做一件事。"},
+      {"en": "Its pages even assist our memory, because we can physically feel how much we have read and often recall where on the page an idea appeared.", "zh": "书页甚至还能辅助记忆，因为我们能实实在在地感觉到自己已经读了多少，也常常能想起某个观点出现在那一页的什么位置。"}
+    ],
+    [
+      {"en": "What is more striking is that screen readers are often more confident.", "zh": "更引人注目的是，在屏幕上阅读的人往往更有自信。"},
+      {"en": "Because reading on a screen feels fast and easy, they assume they have understood the text well, while their test results indicate otherwise.", "zh": "因为在屏幕上读起来又快又轻松，他们以为自己已经把文章理解得很好了，而他们的测试成绩却表明并非如此。"}
+    ],
+    [
+      {"en": "None of this means that we should throw away our phones and tablets.", "zh": "这一切并不意味着我们应该把手机和平板电脑扔掉。"},
+      {"en": "Screens are ideal for searching, for confirming a fact and for browsing the news on a crowded bus.", "zh": "屏幕非常适合用来搜索、核实某个事实，以及在拥挤的公交车上浏览新闻。"},
+      {"en": "The sensible approach is to match the tool to the task.", "zh": "明智的做法是让工具与任务相匹配。"},
+      {"en": "For light reading, use whatever is convenient.", "zh": "轻松的阅读，什么方便就用什么。"},
+      {"en": "For a textbook chapter or anything that demands deep thought, choose paper if you can, or at least slow down, switch off the notifications and take notes by hand.", "zh": "要读教材的一章，或者任何需要深入思考的内容时，能选纸质的就选纸质的，至少也要放慢速度，关掉通知，并且动手做笔记。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to the studies mentioned, when does paper have an advantage over screens?",
+      "options": [
+        "When the reading material is long or demanding.",
+        "When readers want to finish a news report quickly.",
+        "When the text is short and easy to follow.",
+        "When readers are under no pressure of time."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段末句：文章很长或很难时，在纸上读的人记得更多、理解得更好。A 项是同义改写。B、C 两项说的是短而简单的文章，原文说此时两种方式差不多；D 项的时间压力文中没有提到。"
+    },
+    {
+      "type": "细节",
+      "q": "How do people usually read on a screen, according to Paragraph 3?",
+      "options": [
+        "They read every sentence with great care.",
+        "They stop from time to time to take notes.",
+        "They move fast and look for key words.",
+        "They recall where each idea appeared."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第三段第二句：在屏幕上我们习惯快速浏览，只挑关键词而不逐句读。C 项是同义改写。A 项与原文相反；B 项是末段作者的建议，不是通常的做法；D 项说的是纸质书的特点，张冠李戴。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred about screen readers from Paragraph 4?",
+      "options": [
+        "They do better in tests than paper readers.",
+        "They often think they understand more than they do.",
+        "They feel nervous when reading long texts.",
+        "They read more slowly than they believe."
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第四段：屏幕读者因为读得又快又轻松，相信自己理解得很好，而测试成绩却并非如此。由此可推出 B 项。A 项与此相反；C 项与“更有自信”相反；D 项无中生有，文中没有比较他们以为的速度和实际速度。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “sensible” in the last paragraph is closest in meaning to",
+      "options": [
+        "popular",
+        "sensitive",
+        "difficult",
+        "reasonable"
+      ],
+      "answer": 3,
+      "explain": "词义题，定位到最后一段第三句：sensible 的做法是让工具与任务相匹配，后文给出的都是合乎情理的具体建议，所以意为“合理的、明智的”，选 D。B 项 sensitive（敏感的）是形近词陷阱；A、C 两项与语境不符。"
+    },
+    {
+      "type": "主旨",
+      "q": "What does the author advise readers to do?",
+      "options": [
+        "Give up electronic reading as soon as possible.",
+        "Choose paper or screen according to what they read.",
+        "Read only printed books when preparing for exams.",
+        "Trust their own feeling of having understood a text."
+      ],
+      "answer": 1,
+      "explain": "主旨题，定位到最后一段：轻松的阅读怎么方便怎么来，需要深入思考的内容尽量选纸质。B 项概括了“工具与任务相匹配”的建议。A 项与“不必扔掉手机和平板”相反；C 项过于绝对；D 项与第四段相反，这种感觉并不可靠。"
+    }
+  ]
+}

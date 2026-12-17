@@ -1,0 +1,97 @@
+{
+  "title": "What Is a Degree For?",
+  "titleZh": "学位是用来做什么的？",
+  "topic": "高等教育",
+  "paragraphs": [
+    [
+      {"en": "Ask a first-year student why he has come to university, and the answer is increasingly likely to be a single word: employment.", "zh": "问一个大一新生为什么来上大学，得到的回答越来越可能只是一个词：就业。"},
+      {"en": "Parents who have paid heavily, and governments that have subsidized heavily, tend to agree, and it has become customary to assess a course by the earnings its graduates command a few years after leaving.", "zh": "花了大钱的父母和投了大笔补贴的政府往往也这么想，于是，拿毕业生离校几年后挣到的收入来评判一门专业，已经成了惯例。"},
+      {"en": "By that criterion, a degree in philosophy or history looks like an indulgence, and politicians have not been slow to say so.", "zh": "按这个标准衡量，哲学或历史学位看上去就像一种奢侈的享受，而政客们也没少这么说。"}
+    ],
+    [
+      {"en": "It would be unfair to dismiss this vocational view of education as narrow-minded.", "zh": "把这种着眼于职业的教育观斥为眼界狭隘，是不公平的。"},
+      {"en": "For a student from a poor family, a qualification that leads directly to a secure occupation is not a betrayal of higher ideals but a way out, and those who preach the dignity of learning for its own sake have usually been spared the need to worry about rent.", "zh": "对一个出身贫寒的学生来说，一纸能直接通向稳定职业的文凭并不是对崇高理想的背叛，而是一条出路；至于那些宣扬“为学问而学问”何等高贵的人，通常都不必为房租发愁。"},
+      {"en": "Nor can universities complain if, having advertised themselves for decades as the surest route to a good income, they are now held to their pledge.", "zh": "大学几十年来一直把自己宣传成通往高收入最可靠的途径，如今人们要它兑现自己的诺言，它也没什么可抱怨的。"}
+    ],
+    [
+      {"en": "The difficulty lies elsewhere, in the underlying assumption that we know which skills the labour market will reward.", "zh": "难处在别的地方，在于背后的这样一个假定：我们知道劳动力市场将来会青睐哪些技能。"},
+      {"en": "We do not.", "zh": "我们并不知道。"},
+      {"en": "Specific techniques, however loudly employers demand them today, have a way of becoming obsolete; the software a student masters in his second year may well have been abandoned by the time he is promoted.", "zh": "具体的技术，不管今天的雇主喊得多响、要得多急，总是说过时就过时；一个学生大二时学精的软件，很可能等不到他升职就已经被淘汰了。"},
+      {"en": "What does not date so quickly is the capacity to read a difficult text closely, to weigh conflicting evidence, to construct a coherent argument and to detect the flaws in someone else’s.", "zh": "不那么容易过时的，是细读艰深文本的能力，是权衡相互矛盾的证据的能力，是构建条理清晰的论证并看出别人论证中漏洞的能力。"},
+      {"en": "These habits happen to be what a rigorous training in the humanities, or for that matter in pure science, is designed to foster, and employers, when asked what they find lacking in new recruits, are apt to mention precisely these.", "zh": "这些习惯恰恰是严格的人文学科训练——其实纯科学训练也一样——所要培养的；而雇主被问到新员工身上缺什么的时候，往往提到的也正是这些。"}
+    ],
+    [
+      {"en": "It would be equally mistaken, however, to suppose that liberal education needs no justification beyond this.", "zh": "不过，要是以为博雅教育有了这一条就不需要别的理由，那也同样错了。"},
+      {"en": "To argue that philosophy deserves its place because it produces better managers is to accept the very premise of its critics, and to invite the obvious reply that a course in management might do the job at a fraction of the cost.", "zh": "说哲学之所以该有一席之地是因为它能培养出更好的管理者，就等于接受了批评者的那个前提，并且会招来一句显而易见的反驳：开一门管理课，也许只花一个零头就能办成这件事。"},
+      {"en": "A university is also one of the few places where a society pays people to pursue questions that have no foreseeable use, and some of those questions, of which the history of science offers ample examples, turn out to be of profound importance.", "zh": "大学还是少数几个由社会出钱请人去探究看不出有什么用处的问题的地方之一，而其中有些问题最后竟然意义深远，科学史上这样的例子比比皆是。"}
+    ],
+    [
+      {"en": "The supposed clash between education for work and education for life is therefore less sharp than both sides pretend.", "zh": "因此，“为工作而教育”与“为人生而教育”之间所谓的冲突，并不像双方装出来的那样尖锐。"},
+      {"en": "The engineer who has never been asked what his bridges are for is only half educated; so is the literary scholar who cannot read a table of figures.", "zh": "一个从没被人问过“你造的桥是为了什么”的工程师，只能算受了一半的教育；一个看不懂数据表格的文学研究者，也是如此。"},
+      {"en": "Rather than rank subjects by graduate earnings, governments would do better to ask whether each course, whatever its title, obliges students to think hard about something difficult.", "zh": "政府与其按毕业生收入给各学科排座次，倒不如问一问：每一门专业，不管叫什么名字，是否逼着学生对某种有难度的东西下过苦功去思考。"},
+      {"en": "That, it must be conceded, is harder to measure than a salary, which is no doubt why it is so seldom measured.", "zh": "必须承认，这比薪水难测量得多，想必这也正是很少有人去测量它的原因。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, why should the demand for practical courses be taken seriously?",
+      "options": [
+        "Such courses cost governments less to subsidize.",
+        "Universities have never promised students a good income.",
+        "Learning for its own sake has gone out of fashion.",
+        "For poorer students a secure job is a real way forward."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第二段第二句：对出身贫寒的学生来说，能直接通向稳定职业的文凭不是背叛理想，而是一条出路。D 项“稳定的工作是贫困学生实实在在的出路”是同义改写。A 项文中没有比较补贴多少；B 项与第三句“大学一直宣传自己是高收入之路”相反；C 项无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "What does the author say about specific job skills in Paragraph 3?",
+      "options": [
+        "They are rarely what employers actually ask for.",
+        "They may lose their value sooner than expected.",
+        "They can be acquired only after graduation.",
+        "They are best taught in science departments."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第三段第三句：具体技术“总是说过时就过时”，学生大二时学精的软件，可能等不到他升职就被淘汰了。B 项“可能比预想的更早失去价值”与之一致。A 项与“今天的雇主大声索要这些技术”相反；C 项与学生在校期间就学会软件的例子不符；D 项文中未提，属无中生有。"
+    },
+    {
+      "type": "推断",
+      "q": "The author would most probably agree that defending philosophy because it “produces better managers” (Para. 4)",
+      "options": [
+        "is the strongest argument available to its supporters",
+        "has been disproved by courses in management",
+        "concedes too much to those who judge courses by usefulness",
+        "shows how little employers understand the humanities"
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第四段第二句：以“能培养更好的管理者”为哲学辩护，等于接受了批评者的前提，还会招来“管理课更省钱”的反驳。可见作者认为这种辩护向“以有用论高下”的人让步太多，选 C。A 项与作者态度相反；B 项把一句假设中的反驳当成了既成事实；D 项文中没有依据。"
+    },
+    {
+      "type": "态度",
+      "q": "The author’s attitude towards ranking subjects by graduate earnings is",
+      "options": [
+        "critical",
+        "tolerant",
+        "appreciative",
+        "uncertain"
+      ],
+      "answer": 0,
+      "explain": "态度题，定位到末段后两句：作者说政府“与其按毕业生收入给学科排座次，倒不如”去问课程是否逼着学生思考，末句还挖苦说难测量的东西很少有人去测，可见持批评态度，选 A。B“宽容”、C“赞赏”都与 Rather than 表达的取舍相反；D“不确定”不符，作者的立场十分明确。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following would be the best title for the text?",
+      "options": [
+        "Why Practical Degrees Fail the Poor",
+        "Beyond the False Choice Between Work and Learning",
+        "The Declining Value of a University Degree",
+        "How Employers Are Reshaping the Humanities"
+      ],
+      "answer": 1,
+      "explain": "主旨题。全文先承认实用教育有其道理，再指出具体技能容易过时、博雅教育也不能只靠“有用”来辩护，末段点明两种教育之间所谓的冲突“并不像双方装出来的那样尖锐”，B 项“走出工作与学问的虚假对立”最能概括。A 项与第二段相反；C 项文中没有谈学位贬值；D 项无中生有。"
+    }
+  ]
+}

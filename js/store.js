@@ -19,6 +19,8 @@
     ttsRate: 0.95,
     ttsMode: 'system',        // system 系统语音 / online 在线发音（需用户开启）
     ttsVoice: '',
+    trMode: 'ask',            // 整句翻译：ask 第一次用时询问 / on 已开启 / off 关闭（不显示“译”按钮）
+    trEmail: '',              // 可选：随翻译请求发给 MyMemory 的邮箱，用来提高每日额度
   };
 
   function load(key, fallback) {
@@ -54,7 +56,9 @@
     grammar: load('grammar', {}),      // lessonId -> {read, score, total, at}
     sentences: load('sentences', []),  // [{t, src, ch, tags, at}]
     imports: load('imports', []),      // 导入文章的 id 列表（正文另存）
+    quiz: load('quiz', {}),            // 读后练习成绩：'textId:章号' -> {score, total, at}
   };
+  let importCache = null;              // 导入的文章解析一次后留在内存里，整本书反复 JSON.parse 太慢
 
   let wordsTimer = null;
   function saveWordsSoon() {
@@ -249,22 +253,51 @@
       return i < 0;
     },
 
+    // ---- 其他模块自己管理的小块数据（如译文缓存） -------------------------
+    loadKey(key, fallback) { return load(key, fallback); },
+    saveKey(key, value) { return save(key, value); },
+
     // ---- 导入的文章 -------------------------------------------------------
     importedTexts() {
-      return state.imports.map((id) => load('text.' + id, null)).filter(Boolean);
+      if (!importCache) importCache = state.imports.map((id) => load('text.' + id, null)).filter(Boolean);
+      return importCache;
     },
+    // 存不下（浏览器给每个网站的空间有限）时返回 false，并且不留下半截数据
     addImport(item) {
-      if (!save('text.' + item.id, item)) return false;
+      try {
+        localStorage.setItem(PREFIX + 'text.' + item.id, JSON.stringify(item));
+      } catch (e) {
+        return false;
+      }
       state.imports.unshift(item.id);
       save('imports', state.imports);
+      importCache = null;
       return true;
     },
     removeImport(id) {
       localStorage.removeItem(PREFIX + 'text.' + id);
       state.imports = state.imports.filter((x) => x !== id);
       save('imports', state.imports);
+      importCache = null;
       delete state.progress[id];
       save('progress', state.progress);
+      Object.keys(state.quiz).filter((k) => k.startsWith(id + ':')).forEach((k) => delete state.quiz[k]);
+      save('quiz', state.quiz);
+    },
+
+    // ---- 读后练习 ---------------------------------------------------------
+    quizResult(id, ch) { return state.quiz[id + ':' + ch] || null; },
+    setQuizResult(id, ch, score, total) {
+      state.quiz[id + ':' + ch] = { score, total, at: Date.now() };
+      save('quiz', state.quiz);
+    },
+    // 一章里已经读完的词数
+    wordsReadInChapter(id, ch) {
+      const p = state.progress[id];
+      if (!p) return 0;
+      let n = 0;
+      for (const k in p.done) if (k.startsWith(ch + ':') && p.done[k] !== true) n += p.done[k];
+      return n;
     },
 
     // ---- 统计 -------------------------------------------------------------

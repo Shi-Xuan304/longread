@@ -1,0 +1,99 @@
+{
+  "title": "Seats on the Bus",
+  "titleZh": "公交车上的座位",
+  "topic": "经济与社会",
+  "paragraphs": [
+    [
+      {"en": "In any town where unemployment is high, one argument about immigration is sure of applause: there are only so many jobs, and every one taken by a foreigner is one lost to a local.", "zh": "在任何一个失业率居高不下的城镇，有一种关于移民的论调准能博得掌声：工作岗位就那么多，外国人每占去一个，本地人就少一个。"},
+      {"en": "The proposition is as plausible as it is simple, for it asks the listener to do nothing harder than subtract.", "zh": "这个命题既简单又显得可信，因为它只要求听的人做一道减法，别无难处。"},
+      {"en": "Unfortunately for those who rely on it, the arithmetic is wrong, though not quite in the way that its opponents contend.", "zh": "对于仰仗这一论调的人来说，不幸的是，这道算术题算错了，只不过错的方式同反对者所主张的并不完全一样。"}
+    ],
+    [
+      {"en": "Its underlying premise, that the stock of jobs in an economy is a fixed quantity to be shared out like seats on a bus, is false.", "zh": "它背后的前提是，一个经济体中的工作岗位是个固定的数目，可以像公共汽车上的座位那样分配——这个前提是错的。"},
+      {"en": "Migrants do not merely take up employment; they rent flats, buy groceries and, in some cases, found enterprises of their own, thereby creating demand for the labour of others.", "zh": "移民并不只是占去就业岗位；他们租房子，买食品杂货，有些人还创办自己的企业，从而对别人的劳动产生了需求。"},
+      {"en": "Nor do they invariably compete with the existing workforce.", "zh": "他们也并非总是同现有的劳动者竞争。"},
+      {"en": "More often they complement it, as when those who harvest crops or nurse the elderly release native workers for better-paid tasks.", "zh": "更常见的情形是与之互补，比如，有人去收割庄稼、照料老人，本国劳动者就能腾出手来从事报酬更高的工作。"},
+      {"en": "On such grounds, and on a good deal of empirical work, rests something close to a consensus among economists: the effect of immigration on average earnings is modest, and possibly negligible.", "zh": "正是基于这类理由，再加上大量的实证研究，经济学家之间形成了一种近乎共识的看法：移民对平均收入的影响不大，甚至可能微不足道。"}
+    ],
+    [
+      {"en": "An average, however, offers little comfort to anyone who is not average.", "zh": "然而，对任何一个不处在平均水平上的人来说，平均数算不上什么安慰。"},
+      {"en": "Even studies that find no overall harm commonly concede that the gains and the costs fall on different people.", "zh": "即便是那些没有发现总体损害的研究，通常也承认，收益和代价落在了不同的人身上。"},
+      {"en": "Employers, consumers and the highly skilled collect most of the former, whereas the latter are paid, at least for a time, by those whose skills most closely resemble the migrants’ own: earlier immigrants and the least educated, and most vulnerable, of the natives.", "zh": "前者大部分归雇主、消费者和高技能者所有，而后者——至少在一段时间内——则由技能与移民最为相近的人来承担，也就是更早到来的移民，以及本国人当中受教育最少、也最脆弱的那部分人。"},
+      {"en": "The adjustment by which, in the textbook account, new investment restores the balance may take years, and a worker whose wages have meanwhile stalled will hardly be reassured to learn that all will be well in the long run.", "zh": "按照教科书的说法，新的投资会使局面恢复平衡，但这种调整可能要花上好几年；一个在此期间工资停滞不前的工人，听说长远来看一切都会好起来，是很难感到宽慰的。"}
+    ],
+    [
+      {"en": "Advocates of open borders are apt to dismiss such complaints as mere prejudice, which is both unjust, since the complaint is often legitimate, and foolish, since the resentment behind it will inevitably find an outlet somewhere.", "zh": "主张开放边境的人往往把这类抱怨斥为纯粹的偏见，这既不公道，因为这种抱怨常常是正当的，也不明智，因为抱怨背后的怨恨必然会在别处找到出口。"},
+      {"en": "Those who would shut the door, or narrow it with ever tighter quotas, deserve no greater respect.", "zh": "那些想把门关上，或者用越来越紧的配额把门缝收窄的人，也并不更值得尊重。"},
+      {"en": "Were migrants turned away, it does not follow that the crops would be harvested by locals at higher wages; they might simply be grown elsewhere, or not at all.", "zh": "即使把移民拒之门外，也不能由此推出庄稼就会由本地人拿着更高的工资来收割；这些庄稼很可能干脆改到别处去种，或者根本不种了。"},
+      {"en": "An ageing country has, moreover, a compelling interest in admitting people of working age, whose taxes help to pay pensions that a shrinking workforce could not otherwise support.", "zh": "此外，一个正在老龄化的国家有充分的理由接纳处于工作年龄的人：他们缴的税有助于支付养老金，而单靠不断萎缩的劳动力队伍，这些养老金本来是负担不起的。"}
+    ],
+    [
+      {"en": "The honest verdict is therefore awkward for both camps.", "zh": "因此，诚实的结论对两个阵营来说都很尴尬。"},
+      {"en": "Immigration, on the evidence available, makes the receiving country as a whole somewhat richer, and it is hypocrisy to pretend that it does as much for every citizen.", "zh": "就现有证据来看，移民使接收国整体上富裕了一些，而假装它让每个公民都同样受益，则是虚伪。"},
+      {"en": "A government that welcomes the gains ought to devote part of them to compensating those who lose: by training those whose skills have become obsolete, by building houses where migrants settle, and by enforcing the minimum wage so that no employer can use foreign labour to evade it.", "zh": "一个乐于接受这些收益的政府，应当拿出其中一部分来补偿受损的人：培训那些技能已经过时的人，在移民聚居的地方建造住房，并且严格执行最低工资标准，使任何雇主都不能利用外籍劳工来规避它。"},
+      {"en": "Such measures are a good deal less stirring than slogans about walls or about welcome, which may be why so much less is heard of them.", "zh": "这些措施远不如关于“筑墙”或“欢迎”的口号那样激动人心，也许正因为如此，人们才很少听到有人提起它们。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, the claim that immigrants take locals’ jobs is mistaken mainly because it",
+      "options": [
+        "ignores the fact that migrants accept lower wages",
+        "exaggerates the number of migrants seeking work",
+        "overlooks the taxes that working migrants pay",
+        "treats the amount of work available as unchangeable"
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第二段首句：这一论调背后的前提是工作岗位数目固定、可像公交车座位那样分配，而“这个前提是错的”，D 项是同义改写。A 项文中没有这样说，末段只提到雇主可能借外籍劳工规避最低工资；B 项无依据；C 项是第四段谈养老金时的内容，张冠李戴。"
+    },
+    {
+      "type": "推断",
+      "q": "The sentence “An average, however, offers little comfort to anyone who is not average” (Para. 3) implies that",
+      "options": [
+        "the figures for average earnings have been wrongly calculated",
+        "a small overall effect may conceal real losses for some",
+        "most native workers earn less than the national average",
+        "workers on average pay are those most harmed by immigration"
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第三段首句。上文说移民对平均收入影响不大，however 一转，下文说明收益与代价落在不同的人身上，技能与移民相近者要承担代价。可见总体影响小，可能掩盖了一部分人的实际损失，选 B。A 项无依据，作者并未质疑计算；C 项文中未提；D 项偷换概念，受损的是技能相近、受教育最少的人。"
+    },
+    {
+      "type": "态度",
+      "q": "The author’s attitude towards advocates of open borders who dismiss workers’ complaints is",
+      "options": [
+        "approving",
+        "indifferent",
+        "critical",
+        "puzzled"
+      ],
+      "answer": 2,
+      "explain": "态度题，定位到第四段首句：作者说把工人的抱怨斥为偏见“既不公道……也不明智”，批评之意明确，选 C。A 项相反；B 项不符，作者专门给出了两条批评理由；D 项无依据。注意作者对主张关门的人同样不客气，但这并不等于他赞同开放派对这些抱怨的轻视。"
+    },
+    {
+      "type": "细节",
+      "q": "In the last paragraph, enforcing the minimum wage is recommended as a way to",
+      "options": [
+        "prevent employers from using migrants to pay below the legal rate",
+        "raise the earnings of workers who are already highly skilled",
+        "discourage migrants from settling in crowded districts",
+        "reduce the number of foreign workers that firms recruit"
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到末段第三句：政府应严格执行最低工资标准，“使任何雇主都不能利用外籍劳工来规避它”，A 项是同义改写。B 项张冠李戴，高技能者在第三段属于受益一方；C 项曲解了“在移民聚居的地方建造住房”；D 项与作者立场不符，他并不主张减少移民。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarises the author’s main argument?",
+      "options": [
+        "Immigration lowers wages and should therefore be restricted.",
+        "Immigration benefits a country overall, but its losers deserve help.",
+        "Immigration harms no one, since migrants create demand for labour.",
+        "Immigration is chiefly a way of paying for an ageing population."
+      ],
+      "answer": 1,
+      "explain": "主旨题。作者先指出“岗位固定”的前提是错的，又承认代价落在少数人身上，末段给出结论：移民使国家整体更富，但并非人人受益，政府应拿出部分收益补偿受损者，B 项概括最全。A 项是首段那种论调的推论，作者已否定；C 项过于绝对，与第三段矛盾；D 项以偏概全，只是第四段的一个论据。"
+    }
+  ]
+}

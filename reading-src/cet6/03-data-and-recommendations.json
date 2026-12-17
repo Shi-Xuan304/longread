@@ -1,0 +1,100 @@
+{
+  "title": "The Price of a Perfect Recommendation",
+  "titleZh": "精准推荐的代价",
+  "topic": "数据隐私",
+  "paragraphs": [
+    [
+      {"en": "Open almost any application on your phone and it seems to know what you want.", "zh": "打开手机上几乎任何一个应用，它都好像知道你想要什么。"},
+      {"en": "The shopping site displays the shoes you were considering yesterday, and the video platform lines up one clip after another that you find hard to resist.", "zh": "购物网站展示着你昨天还在考虑的那双鞋，视频平台则排好了一段又一段让你难以抗拒的短片。"},
+      {"en": "Such convenience is not magic; it is the product of a quiet transaction in which users hand over details of their behaviour and receive tailored suggestions in return.", "zh": "这样的便利并非魔法；它是一场悄无声息的交易的产物：用户交出自己行为的种种细节，换来量身定制的推荐。"}
+    ],
+    [
+      {"en": "Defenders of the system regard this as a fair bargain.", "zh": "这套做法的辩护者认为这是一笔公平的交易。"},
+      {"en": "Without personalised recommendations, they argue, people would waste hours searching through millions of products, songs and articles, most of them irrelevant.", "zh": "他们主张，要是没有个性化推荐，人们就得浪费好几个小时在数以百万计的商品、歌曲和文章里翻找，而其中大多数都与自己无关。"},
+      {"en": "A music service that learns a listener’s taste can introduce songs he or she would never have found alone.", "zh": "一个摸清了听众口味的音乐服务，能把他或她自己永远发现不了的歌曲介绍过来。"},
+      {"en": "Advertising aimed at prospective buyers also pays for services that would otherwise require a paid subscription.", "zh": "针对潜在买家投放的广告，还为一些服务买了单，否则这些服务就得要求用户付费订阅。"},
+      {"en": "Nobody, they add, is forced to take part, since every user has given explicit consent to the terms.", "zh": "他们还说，没有人是被迫参与的，因为每个用户都对条款表示了明确的同意。"}
+    ],
+    [
+      {"en": "It is precisely this claim of consent that critics find least convincing.", "zh": "批评者觉得最没有说服力的，恰恰就是这种“用户已经同意”的说法。"},
+      {"en": "The privacy policies that users accept are typically long, technical and subject to change, and hardly anyone reads them before clicking “agree”.", "zh": "用户接受的那些隐私政策通常冗长、专业，还随时可能变更，几乎没有人会在点击“同意”之前读一读。"},
+      {"en": "Even a careful reader cannot foresee how separate pieces of information will later be combined.", "zh": "即使是细心的读者，也无从预见零散的信息日后会被怎样拼合在一起。"},
+      {"en": "A record of late-night purchases, a list of places visited and a pattern of searches may each look harmless, yet together they form a profile that can reveal a person’s health, financial difficulties or political opinions, none of which the person ever chose to disclose.", "zh": "一份深夜购物的记录、一串去过的地点、一种搜索的规律，单看也许都无伤大雅，可合在一起就构成一幅画像，能透露出一个人的健康状况、经济困难或政治观点，而这些没有一样是当事人自己选择公开的。"},
+      {"en": "Consent given in ignorance of such consequences, critics contend, is consent in name only.", "zh": "批评者主张，在不了解这些后果的情况下给出的同意，只是名义上的同意。"}
+    ],
+    [
+      {"en": "A second, more subtle concern is that recommendation systems do not merely predict our preferences but shape them.", "zh": "第二个担忧更为隐蔽：推荐系统不只是预测我们的偏好，还在塑造我们的偏好。"},
+      {"en": "Because they are generally designed to maximise the time or money we spend, they tend to offer more of whatever held our attention last time.", "zh": "由于它们的设计目标通常是让我们花的时间或金钱达到最多，它们往往会把上次吸引住我们的那类东西更多地推给我们。"},
+      {"en": "The outcome can be a narrowing of experience: the reader who once clicked on an alarming headline is shown ever more alarming ones, and the shopper is pushed towards purchases he or she had not planned.", "zh": "结果可能是眼界变窄：曾经点开过一条耸人听闻的标题的读者，看到的标题会越来越耸人听闻；购物者则被推着去买原本没打算买的东西。"},
+      {"en": "Seldom do users realise how much of what they see has been selected for them.", "zh": "用户很少意识到，自己看到的内容里有多少是别人替他们挑好的。"}
+    ],
+    [
+      {"en": "Regulators in a number of countries have responded by requiring companies to explain what they collect and to let users refuse.", "zh": "一些国家的监管机构已作出回应，要求企业说明自己收集了什么，并允许用户拒绝。"},
+      {"en": "These rules are welcome but inadequate, for they place the burden on individuals, who have neither the time nor the expertise to manage dozens of settings.", "zh": "这些规定值得欢迎，却并不够，因为它们把负担压在了个人身上，而个人既没有时间也没有专业知识去管理几十项设置。"},
+      {"en": "A more promising approach, in my view, would limit what firms may gather in the first place, so that protection does not depend on everyone becoming an expert.", "zh": "在我看来，更有希望的办法是从一开始就限制企业可以收集的内容，这样保护就不必指望人人都成为专家。"},
+      {"en": "Convenience is worth having, but it should not require us to give up more than we understand.", "zh": "便利是值得拥有的，但它不该要我们交出连自己都不明白的那么多东西。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "How do defenders justify the collection of users’ personal data?",
+      "options": [
+        "It saves users time and keeps many services free.",
+        "It prevents companies from changing their policies.",
+        "It helps regulators to monitor online advertising.",
+        "It protects users from irrelevant political opinions."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段：辩护者认为，没有个性化推荐人们会浪费大量时间翻找，而定向广告又为原本要收费的服务买了单。A 项概括了这两点。B、C 两项文中没有提到；D 项拼凑了“无关”“政治观点”等字眼，与原意无关。"
+    },
+    {
+      "type": "细节",
+      "q": "Why do critics doubt that users have truly consented?",
+      "options": [
+        "Users are forced to accept the terms against their will.",
+        "Companies usually hide their privacy policies from the public.",
+        "Users cannot predict what their combined data may reveal.",
+        "Most users deliberately provide false information online."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第三段第三、四句：再细心的读者也无从预见零散信息日后如何被拼合，而合起来能透露健康、财务等情况。C 项与此一致。A 项批评者并未说用户被强迫，他们质疑的是同意的质量；B、D 两项文中没有依据。"
+    },
+    {
+      "type": "推断",
+      "q": "What does the author imply about recommendation systems in Paragraph 4?",
+      "options": [
+        "They are designed mainly to broaden users’ interests.",
+        "They chiefly serve the commercial aims of their operators.",
+        "They predict what users want with perfect accuracy.",
+        "They are fully understood by most people who use them."
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第四段第二句：推荐系统的设计目标通常是让用户花的时间或金钱达到最多，可见它首先服务于运营方的商业目的，选 B。A 项与“眼界变窄”相反；C 项“完全准确”过于绝对；D 项与末句“用户很少意识到”相反。"
+    },
+    {
+      "type": "词义",
+      "q": "The phrase “in name only” in Paragraph 3 most probably means",
+      "options": [
+        "given under a false name",
+        "recorded in written form",
+        "limited to famous people",
+        "not real in practice"
+      ],
+      "answer": 3,
+      "explain": "词义题，定位到第三段末句。批评者认为，在不了解后果的情况下给出的同意不算数，所以 in name only 指徒有其名、实际上并不成立，选 D。A、B、C 三项都是望文生义，分别抓住“假名”“书面”“名人”等字面联想，与上下文无关。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best expresses the author’s view on protecting privacy?",
+      "options": [
+        "Every user should be taught to manage privacy settings.",
+        "Personalised recommendations should be banned altogether.",
+        "The amount of data that firms may collect should be restricted.",
+        "Services that are currently free should begin to charge a fee."
+      ],
+      "answer": 2,
+      "explain": "主旨题，定位到最后一段第三句：作者认为更有希望的办法是从源头限制企业可以收集的内容。C 项正确。A 项正是作者批评的思路，即把负担压在个人身上；B 项与末句“便利值得拥有”相反；D 项文中没有提出。"
+    }
+  ]
+}

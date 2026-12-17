@@ -1,0 +1,100 @@
+{
+  "title": "Let Them Tie Their Own Shoes",
+  "titleZh": "让孩子自己系鞋带",
+  "topic": "家庭教育",
+  "paragraphs": [
+    [
+      {"en": "Imagine a mother who carries her son's schoolbag to the gate every morning, supervises his homework every night and contacts his teacher whenever he gets a low mark.", "zh": "设想有这样一位母亲：每天早上替儿子把书包背到校门口，每天晚上监督他做作业，只要他考了低分就联系老师。"},
+      {"en": "She is not a bad parent.", "zh": "她并不是一个不称职的家长。"},
+      {"en": "On the contrary, she loves her child deeply and is determined to protect him from every difficulty.", "zh": "恰恰相反，她深爱自己的孩子，一心要保护他不遇到任何困难。"},
+      {"en": "The question is whether so much protection actually benefits the child.", "zh": "问题在于，这么多的保护是否真的对孩子有好处。"}
+    ],
+    [
+      {"en": "It is easy to see why parents behave in this way.", "zh": "家长为什么会这样做，其实不难理解。"},
+      {"en": "Many families today have only one or two children, so all their hopes rest on very few shoulders.", "zh": "如今许多家庭只有一两个孩子，于是全家的希望都落在了很少的几副肩膀上。"},
+      {"en": "Competition at school is intense, and parents fear that one mistake may cost their child a promising future.", "zh": "学校里竞争激烈，家长害怕一次失误就可能让孩子失去大有希望的前途。"},
+      {"en": "Doing things for the child also saves time: it is quicker to tie a small child's shoes than to wait while he struggles with them.", "zh": "替孩子把事情做了还能节省时间：给小孩子系鞋带，比等着他自己费劲地系要快。"}
+    ],
+    [
+      {"en": "The trouble is that children learn by doing, and especially by failing.", "zh": "麻烦在于，孩子是在动手做的过程中学习的，尤其是在失败中学习。"},
+      {"en": "A child who is never permitted to make minor mistakes is deprived of the chance to practice correcting them.", "zh": "一个从来不被允许犯小错误的孩子，也就被剥夺了练习改正错误的机会。"},
+      {"en": "Children whose parents solve every problem for them often grow up convinced that they are incapable of coping alone.", "zh": "父母替他们解决了所有问题的孩子，长大后往往认定自己一个人应付不了。"},
+      {"en": "When they eventually leave home for university, even ordinary tasks such as washing clothes, planning a budget or settling an argument with a roommate can feel frightening.", "zh": "当他们最终离家去上大学时，就连洗衣服、安排开支、化解和室友的争执这样平常的事，都可能让他们感到害怕。"}
+    ],
+    [
+      {"en": "Too much protection sends a hidden message as well.", "zh": "过度保护还传递着一个隐藏的信息。"},
+      {"en": "Every time a parent intervenes, the child hears, “I do not think you can do this.”", "zh": "家长每干预一次，孩子听到的都是：“我觉得你做不了这件事。”"},
+      {"en": "Few parents intend to say so, yet confidence is slowly worn away.", "zh": "很少有家长是有意这么说的，可孩子的自信却这样被一点点磨掉了。"}
+    ],
+    [
+      {"en": "None of this means that parents should stand back and watch their children get hurt.", "zh": "这一切并不是说，家长应该袖手旁观，眼看着孩子受伤。"},
+      {"en": "Young children need discipline, and genuine dangers must be prevented.", "zh": "年幼的孩子需要管教，真正的危险也必须加以防范。"},
+      {"en": "The art lies in granting a little more freedom each year as the child gains maturity.", "zh": "其中的艺术在于，随着孩子日渐成熟，每年多给一点自由。"},
+      {"en": "Let a six-year-old pack his own bag, let a twelve-year-old cook a simple meal, and let a teenager decide how to spend his allowance, even if he spends it badly.", "zh": "让六岁的孩子自己整理书包，让十二岁的孩子做一顿简单的饭，让十几岁的孩子自己决定零花钱怎么花，哪怕他花得很不明智。"},
+      {"en": "Mistakes made at this age are relatively cheap, and the lessons last.", "zh": "在这个年纪犯的错代价相对较小，得到的教训却能长久留存。"},
+      {"en": "The ultimate goal of raising a child, after all, is not to keep him safe forever but to make him capable of living well without us.", "zh": "毕竟，养育孩子的最终目标不是让他永远安全，而是让他有能力在离开我们之后也好好生活。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "Which of the following is a reason for over-protection given in Paragraph 2?",
+      "options": [
+        "Parents worry that a single failure could harm the child's future.",
+        "Parents today have too much free time at home.",
+        "Teachers ask parents to check homework every night.",
+        "Children today are weaker than children in the past."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段第三句：学校竞争激烈，家长害怕一次失误就让孩子失去好前途。A 项是同义改写。B 项与“替孩子做事能节省时间”所暗示的情况相反；C、D 两项文中没有提到，属于无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "What often happens to children whose parents solve every problem for them?",
+      "options": [
+        "They make more mistakes than other children.",
+        "They become better at settling arguments.",
+        "They refuse to leave home for university.",
+        "They doubt their own ability to manage."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第三段第三句：父母替他们解决所有问题的孩子，长大后往往认为自己一个人应付不了。D 项是同义改写。A 项文中没有这样的比较；B 项与末句“化解争执都感到害怕”相反；C 项无中生有。"
+    },
+    {
+      "type": "推断",
+      "q": "What is the “hidden message” that too much protection sends?",
+      "options": [
+        "The parent is too busy to help.",
+        "The parent has little faith in the child's ability.",
+        "The child should work harder at school.",
+        "The child is loved more than other children."
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第四段第二句：家长每插手一次，孩子听到的都是“我觉得你做不了这件事”。可知隐藏的信息是家长不相信孩子的能力，选 B。A 项与家长事事插手的做法相反；C、D 两项文中没有提到。"
+    },
+    {
+      "type": "词义",
+      "q": "The phrase “worn away” in Paragraph 4 is closest in meaning to",
+      "options": [
+        "built up",
+        "passed on",
+        "gradually destroyed",
+        "suddenly discovered"
+      ],
+      "answer": 2,
+      "explain": "词义题，定位到第四段末句：很少有家长有意这么说，yet 表转折，说明自信还是受到了损害，slowly 又表明过程是渐进的，所以 worn away 意为“逐渐被毁掉”，选 C。A 项意思相反；B 项不合语境；D 项与 slowly 矛盾。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the author's main idea?",
+      "options": [
+        "Parents should leave children to face every danger alone.",
+        "Parents should let children grow by giving them freedom step by step.",
+        "Children with strict parents are more likely to succeed.",
+        "Over-protective parents do not truly love their children."
+      ],
+      "answer": 1,
+      "explain": "主旨题，定位到最后一段：作者主张每年多给孩子一点自由，养育的目标是让孩子离开父母也能好好生活。B 项概括了这一观点。A 项与“真正的危险必须防范”相反；C 项文中没有提到；D 项与首段“她深爱自己的孩子”相反。"
+    }
+  ]
+}

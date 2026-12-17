@@ -1,0 +1,99 @@
+{
+  "title": "Alone Among Millions",
+  "titleZh": "百万人中的孤单",
+  "topic": "城市生活",
+  "paragraphs": [
+    [
+      {"en": "A great city ought to be the last place on earth where anyone feels alone.", "zh": "大城市本该是世界上最不可能让人感到孤单的地方。"},
+      {"en": "Its residents travel shoulder to shoulder, live a wall away from their neighbours and pass more strangers in a morning than a villager once met in a year.", "zh": "城里的居民出行时肩挨着肩，与邻居只隔一堵墙，一个上午擦肩而过的陌生人，比从前一个村民一年里见到的还多。"},
+      {"en": "Yet survey after survey finds that a striking proportion of them describe themselves as lonely, and by no means only the elderly.", "zh": "然而，一项又一项调查发现，他们当中自称孤独的人比例高得惊人，而且绝不只是老年人。"}
+    ],
+    [
+      {"en": "The usual explanation is that metropolitan life has undermined the community on which earlier generations relied.", "zh": "通常的解释是，大都市的生活已经瓦解了前几代人所依赖的社区。"},
+      {"en": "High residential mobility means that few tenants stay long enough to learn who lives next door.", "zh": "居住上的高流动性意味着，没有几个租客会住得足够久，久到弄清隔壁住的是谁。"},
+      {"en": "The corner shop, where a customer could count on a few minutes of gossip, has given way to deliveries ordered on a screen and left at the door.", "zh": "街角的小店，顾客在那里总能闲聊上几分钟，如今已让位于在屏幕上下单、放在门口的送货服务。"},
+      {"en": "Even the rituals that once drew a street together, from festivals to funerals, are now arranged privately or not at all.", "zh": "就连那些曾把整条街的人聚到一起的仪式，从节庆到葬礼，现在也都是各家私下操办，或者干脆不办了。"},
+      {"en": "On this view, the modern city offers every convenience except the one that matters most, namely somebody who would notice if you disappeared.", "zh": "按照这种看法，现代城市提供了一切便利，唯独缺了最要紧的那一样，也就是一个在你消失时会有所察觉的人。"}
+    ],
+    [
+      {"en": "Defenders of the city dismiss this picture as sentimental.", "zh": "为城市辩护的人对这幅图景不以为然，认为它过于感情用事。"},
+      {"en": "The old neighbourhood, they point out, was also a place of constant scrutiny, in which anyone who differed from the majority paid a heavy price.", "zh": "他们指出，旧日的街坊邻里同时也是一个时时处处被人盯着的地方，凡是与多数人不一样的人，都要付出沉重的代价。"},
+      {"en": "To be anonymous is, for many of those who move to a big city, a liberation rather than a loss.", "zh": "对许多搬到大城市的人来说，没人认识自己是一种解放，而不是一种损失。"},
+      {"en": "They add that solitude, when freely chosen, should not be mistaken for loneliness, and that city residents have simply exchanged neighbours they did not choose for friends they did.", "zh": "他们还说，自愿选择的独处不应被误认为孤独，城市居民只不过是用自己选择的朋友，换掉了并非自己选择的邻居。"}
+    ],
+    [
+      {"en": "Researchers who study social ties accept part of this defence while doubting that it settles the matter.", "zh": "研究社会关系的学者接受这番辩护中的一部分，但怀疑它并不能给问题下定论。"},
+      {"en": "Chosen friendships are valuable, but they demand time, energy and often a long journey across town, and they tend to fade when a job is lost or illness strikes.", "zh": "自己选择的友谊固然可贵，但它需要时间、精力，往往还要穿过大半个城市去见面，而且一旦丢了工作或生了病，这种友谊往往就淡了。"},
+      {"en": "What the old neighbourhood supplied, for all its faults, was contact that required no effort at all: a nod on the stairs, a brief chat over a fence.", "zh": "旧日的街坊邻里尽管有种种不是，它提供的却是一种完全不费力气的接触：楼梯上点个头，隔着篱笆聊上两句。"},
+      {"en": "Such trivial encounters may seem a poor substitute for friendship, yet it is their absence, these researchers suspect, that leaves people feeling they belong nowhere.", "zh": "这类琐碎的相遇看起来也许远远比不上友谊，然而这些研究者猜想，正是因为少了它们，人们才觉得自己哪里都不属于。"}
+    ],
+    [
+      {"en": "If that is right, the remedy lies neither in nostalgia for the village nor in telling the lonely to try harder.", "zh": "如果此说成立，那么对策既不在于怀念乡村，也不在于叫孤独的人自己再努力一点。"},
+      {"en": "Casual contact cannot be ordered into existence, but it can be made more likely by the way a city is built.", "zh": "随意的接触无法靠命令凭空产生，但城市的建造方式可以让它更容易发生。"},
+      {"en": "A shared courtyard, a local market or a street in which pedestrians are tempted to linger will not guarantee anyone a friend.", "zh": "一个共用的院子、一处本地集市，或是一条让行人忍不住想多待一会儿的街道，并不能保证谁一定交到朋友。"},
+      {"en": "Such places nonetheless restore the conditions in which strangers gradually become familiar faces, and that may be as much as any municipal authority can reasonably hope to achieve.", "zh": "尽管如此，这样的地方却能恢复让陌生人渐渐变成熟面孔的条件，而这也许就是任何一个市政当局可以合理指望做到的全部了。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to the usual explanation, why are so many city residents lonely?",
+      "options": [
+        "The local ties people once relied on have been weakened.",
+        "Cities contain too many strangers for anyone to feel safe.",
+        "Urban residents work far longer hours than villagers did.",
+        "City councils have closed down the traditional corner shops."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段首句：通常的解释是都市生活瓦解了前几代人所依赖的社区，后面几句以搬家频繁、街角小店消失、仪式私下操办为例。A 项是同义改写。B 项“不安全”、C 项“工时更长”文中未提；D 项把小店让位于送货说成被市政当局关停，无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "Why do defenders of the city regard the usual picture as “sentimental”?",
+      "options": [
+        "It exaggerates how many urban residents are lonely.",
+        "It was painted by people who have never liked cities.",
+        "It treats friends as worth far more than neighbours.",
+        "It overlooks how closely the old community watched people."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第三段第一、二句：辩护者说这幅图景感情用事，紧接着指出旧日街坊邻里也是时时被人盯着的地方，与众不同者要付出沉重代价，可见他们认为这种说法只念旧社区的好、忽略了它的代价，选 D。A、B 两项文中未提；C 项恰好相反，看重朋友的正是辩护者自己。"
+    },
+    {
+      "type": "态度",
+      "q": "What is the researchers’ attitude towards the defence of the city?",
+      "options": [
+        "Wholly supportive",
+        "Openly contemptuous",
+        "Partly convinced",
+        "Entirely indifferent"
+      ],
+      "answer": 2,
+      "explain": "态度题，定位到第四段首句：研究者“接受这番辩护中的一部分，但怀疑它不能给问题下定论”；下一句也是先承认自己选择的友谊可贵，再指出它的局限，可见是部分认同，选 C。A 项“完全支持”忽略了 while 之后的保留；B、D 两项“公开蔑视”“漠不关心”在文中毫无依据。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from Paragraph 4 about brief everyday encounters?",
+      "options": [
+        "They are a full replacement for close friendship.",
+        "They matter more to belonging than they appear to.",
+        "They demand more effort than chosen friendships do.",
+        "They have grown more common as cities have expanded."
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第四段最后两句：点头、闲聊这类接触完全不费力气，看似远比不上友谊，但正是少了它们，人们才觉得无所归属，可见它们对归属感的作用比表面上大，选 B。A 项与“poor substitute”相反；C 项把费力的一方弄反了；D 项与全文所说这类接触正在减少相悖。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the author’s main conclusion?",
+      "options": [
+        "City residents ought to go back to village-style communities.",
+        "Lonely people must make a greater effort to find companions.",
+        "Sensible urban design can make everyday contact more likely.",
+        "Municipal authorities are in a position to supply friendship."
+      ],
+      "answer": 2,
+      "explain": "主旨题，定位到最后一段：对策既不是怀念乡村，也不是叫孤独者更努力；随意的接触无法靠命令产生，但城市的建造方式能让它更容易发生。C 项概括了这一结论。A、B 两项正是该段首句明确否定的两种做法；D 项夸大，原文说这类场所并不能保证谁交到朋友。"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Move Your Body, Lift Your Mood",
+  "titleZh": "动一动，心情好",
+  "topic": "健康",
+  "paragraphs": [
+    [
+      {"en": "Everyone has bad days.", "zh": "谁都有不顺心的日子。"},
+      {"en": "An exam goes badly, a friend says something unkind, or the weather is grey for a week, and we feel low without knowing what to do about it.", "zh": "考试考砸了，朋友说了句不中听的话，或者天气一连阴了一个星期，我们心情低落，却不知道该拿它怎么办。"},
+      {"en": "Many of us grab a snack or lie on the bed with a phone.", "zh": "我们很多人会抓起零食，或者躺在床上玩手机。"},
+      {"en": "Few of us think of putting on a pair of running shoes, yet that may be the most effective remedy of all.", "zh": "很少有人会想到穿上一双跑鞋，然而这也许才是最有效的良方。"}
+    ],
+    [
+      {"en": "Doctors have long recognized that regular exercise protects the heart and keeps body weight under control.", "zh": "医生早就认识到，经常锻炼能保护心脏，还能控制体重。"},
+      {"en": "What has become more evident in recent years is that it also alters how we feel.", "zh": "近些年来越来越明显的一点是，锻炼还会改变我们的心情。"},
+      {"en": "During physical activity, the brain releases chemicals that relieve pain and generate a sense of calm.", "zh": "在身体活动的时候，大脑会释放一些能缓解疼痛、带来平静感的化学物质。"},
+      {"en": "Exercise also distracts us from our worries, giving the mind a rest that it badly needs.", "zh": "锻炼还能把我们的注意力从烦心事上转移开，让头脑得到它急需的休息。"},
+      {"en": "In addition, people who are physically active during the day tend to sleep better at night, and a good night's sleep makes almost every problem look smaller.", "zh": "此外，白天身体多活动的人晚上往往睡得更好，而睡上一个好觉，几乎所有的问题看起来都会小一些。"}
+    ],
+    [
+      {"en": "The surprising part is how little exercise is needed.", "zh": "令人意外的是，需要的运动量非常少。"},
+      {"en": "You do not have to run a marathon or pay for an expensive gym membership.", "zh": "你不必去跑马拉松，也不必花钱办昂贵的健身房会员。"},
+      {"en": "Researchers have found that a brisk walk of twenty or thirty minutes is often sufficient to lift a person's mood, and the good feeling can last well after the walk is over.", "zh": "研究人员发现，快走二三十分钟往往就足以让人心情好转，而且这种好心情在走完之后还能持续很久。"},
+      {"en": "The effect is strongest when the activity is repeated several times a week, because the benefits accumulate over time.", "zh": "如果每周重复这样活动几次，效果最为明显，因为好处会随着时间一点点累积起来。"}
+    ],
+    [
+      {"en": "Of course, the hardest step is the first one.", "zh": "当然，最难的是第一步。"},
+      {"en": "When we feel sad or exhausted, moving is the last thing we want to do, so we postpone exercise until our mood improves.", "zh": "当我们难过或筋疲力尽的时候，最不想做的事就是动起来，于是我们总把锻炼推迟到心情好转以后。"},
+      {"en": "This is exactly the wrong way round.", "zh": "这恰恰是把顺序弄反了。"},
+      {"en": "Energy does not come before the walk; it comes from it.", "zh": "精力并不是在散步之前就有的，而是从散步中来的。"}
+    ],
+    [
+      {"en": "A practical way to begin is to make the task so small that refusing seems absurd.", "zh": "一个切实可行的开始办法，是把任务定得很小，小到拒绝它都显得荒唐。"},
+      {"en": "Promise yourself only ten minutes, choose an activity you actually enjoy, and invite a friend to accompany you so that it becomes a social event.", "zh": "只答应自己动十分钟，选一项你真正喜欢的活动，再约一位朋友陪你，让它变成一次社交活动。"},
+      {"en": "Exercise will not solve every problem, and severe sadness that persists for weeks requires a doctor's help.", "zh": "锻炼解决不了所有问题，持续数周的严重低落情绪需要医生的帮助。"},
+      {"en": "For ordinary bad days, however, the cheapest prescription may be waiting just outside your door.", "zh": "不过，对于平常那些不顺心的日子，最便宜的药方也许就在你的门外等着。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to the passage, what do many people do when they feel low?",
+      "options": [
+        "They talk to a friend about the problem.",
+        "They go out for a run at once.",
+        "They ask a doctor for advice.",
+        "They turn to food or their phones."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第一段第三句：心情低落时，很多人会伸手拿零食，或躺在床上玩手机。D 项是同义改写。B 项与第四句“很少有人想到穿上跑鞋”相反；A、C 两项文中没有提到，属于无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "How does exercise help the mind, according to Paragraph 2?",
+      "options": [
+        "It takes our thoughts off the things that trouble us.",
+        "It makes us forget our problems for good.",
+        "It keeps us awake and active late at night.",
+        "It trains us to bear more physical pain."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段第四句：锻炼把注意力从烦心事上引开，让头脑得到休息。A 项是同义改写。B 项夸大，原文没说能永远忘掉烦恼；C 项与“晚上睡得更好”相反；D 项曲解了“化学物质减轻疼痛”一句。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “lift” in Paragraph 3 is closest in meaning to",
+      "options": [
+        "test",
+        "improve",
+        "hide",
+        "control"
+      ],
+      "answer": 1,
+      "explain": "词义题，定位到第三段第三句：快走二三十分钟就足以 lift 人的心情，后半句又说这种“好心情”能持续很久，可见 lift 指“使变好”，选 B。A“测试”、C“隐藏”、D“控制”代入后，都与后文的 good feeling 对不上。"
+    },
+    {
+      "type": "推断",
+      "q": "What does the author imply by saying “This is exactly the wrong way round”?",
+      "options": [
+        "People should rest fully before they exercise.",
+        "People who feel sad should avoid physical activity.",
+        "People should move first instead of waiting to feel better.",
+        "People use up their last energy when they walk."
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第四段：我们总想等心情好了再锻炼，作者说这把顺序弄反了，因为精力是从散步中来的。由此可推出 C 项。A 项正是作者否定的做法；B 项与全文主张相反；D 项与“精力从散步中来”相反。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the passage mainly about?",
+      "options": [
+        "Why exercise is the best cure for every illness.",
+        "How a little regular exercise can improve our mood.",
+        "How doctors treat people with serious sadness.",
+        "Why young people today exercise less than before."
+      ],
+      "answer": 1,
+      "explain": "主旨题。全文围绕“锻炼改善心情”展开：先讲原理，再讲少量运动就够，最后讲怎样开始。B 项概括全面。A 项夸大，末段明说锻炼解决不了所有问题；C 项只是末段一笔带过的内容；D 项文中没有提到。"
+    }
+  ]
+}

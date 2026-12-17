@@ -1,0 +1,100 @@
+{
+  "title": "The Hidden Cost of a Delivered Lunch",
+  "titleZh": "一份外卖午餐的隐形代价",
+  "topic": "环境保护",
+  "paragraphs": [
+    [
+      {"en": "It is noon, you are hungry, and the canteen is crowded.", "zh": "中午了，你饿了，食堂里挤满了人。"},
+      {"en": "A few taps on your phone, and half an hour later a hot lunch is delivered to the door of your dormitory.", "zh": "在手机上点几下，半小时后，一份热腾腾的午饭就送到了宿舍门口。"},
+      {"en": "Food delivery has made life far more convenient, particularly for busy students and office workers.", "zh": "外卖让生活方便了许多，对忙碌的学生和上班族来说尤其如此。"},
+      {"en": "But when the meal is finished, look at what remains on the desk.", "zh": "但是吃完饭以后，看看桌上剩下了什么。"}
+    ],
+    [
+      {"en": "There is usually a plastic bag, two or three plastic containers, a plastic spoon and perhaps a small packet of sauce.", "zh": "通常有一个塑料袋、两三个塑料餐盒、一把塑料勺，也许还有一小包酱料。"},
+      {"en": "Each of these items is used for about twenty minutes and then discarded.", "zh": "这些物品每一样都只用了二十分钟左右，然后就被丢弃了。"},
+      {"en": "Plastic, however, does not disappear so quickly.", "zh": "然而，塑料可不会这么快就消失。"},
+      {"en": "It can persist in the soil or the sea for hundreds of years, slowly breaking into tiny fragments that are swallowed by fish and birds.", "zh": "它能在土壤或海洋里存留几百年，慢慢碎成细小的碎片，被鱼和鸟吞进肚子里。"},
+      {"en": "The environmental cost of a single lunch, in other words, lasts far longer than the lunch itself.", "zh": "换句话说，一顿午饭的环境代价，持续的时间远比这顿饭本身长得多。"}
+    ],
+    [
+      {"en": "Many consumers assume that recycling will solve the problem.", "zh": "许多消费者以为回收利用能解决这个问题。"},
+      {"en": "Unfortunately, most delivery boxes are covered with grease and bits of food, which makes them difficult and expensive to recycle.", "zh": "可惜的是，大多数外卖餐盒上都沾满了油污和食物残渣，这使得回收它们既困难又昂贵。"},
+      {"en": "Since cleaning them thoroughly often costs more than the recycled material is worth, a considerable proportion of them is simply buried or burned.", "zh": "由于把它们彻底洗干净的成本往往超过回收所得材料的价值，其中相当大的一部分就直接被填埋或焚烧了。"}
+    ],
+    [
+      {"en": "Who, then, is responsible?", "zh": "那么，该由谁来负责呢？"},
+      {"en": "It is tempting to blame the delivery companies, and they certainly could do more, for instance by switching to boxes made of paper or other materials that decay naturally.", "zh": "人们很容易把责任推给外卖公司，它们当然可以多做一些，比如改用纸或其他可自然腐烂分解的材料做成的餐盒。"},
+      {"en": "Yet customers also have power, because companies pay close attention to what their users choose.", "zh": "不过顾客同样有影响力，因为公司非常关注用户的选择。"}
+    ],
+    [
+      {"en": "Small decisions matter more than we think.", "zh": "小小的决定比我们想象的更重要。"},
+      {"en": "Many ordering platforms now allow us to refuse the spoon and chopsticks, which takes one second.", "zh": "现在许多点餐平台都允许我们选择不要勺子和筷子，这只需要一秒钟。"},
+      {"en": "We can order from restaurants that use less packaging, or combine two meals in one order with a roommate.", "zh": "我们可以从包装用得少的餐馆点餐，或者和室友把两份饭合并在一个订单里。"},
+      {"en": "Now and then, we can even walk to the canteen and eat from a real plate.", "zh": "偶尔，我们甚至可以走到食堂去，用真正的盘子吃饭。"},
+      {"en": "None of these steps requires abandoning delivery completely.", "zh": "这些做法没有一样要求我们彻底放弃外卖。"},
+      {"en": "They merely remind us that convenience is never free: if we do not pay the price ourselves, the environment pays it for us.", "zh": "它们只是提醒我们，方便从来不是免费的：如果我们自己不付出代价，环境就会替我们付。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "What does the passage say about the plastic that comes with a delivered meal?",
+      "options": [
+        "It is cleaned and used again by restaurants.",
+        "It breaks down within about twenty minutes.",
+        "It serves us briefly but lasts for centuries.",
+        "It is safe for the fish and birds that eat it."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段：这些塑料制品只用二十分钟左右就被扔掉，却能在土壤或海洋里存留几百年。C 项是同义概括。A 项文中没有提到；B 项把“使用二十分钟”偷换成“二十分钟内分解”；D 项无中生有，原文只说碎片会被鱼和鸟吃掉。"
+    },
+    {
+      "type": "细节",
+      "q": "Why are most delivery boxes not recycled?",
+      "options": [
+        "Customers refuse to sort their rubbish.",
+        "They are too dirty to be recycled cheaply.",
+        "There are too few factories to handle them.",
+        "They are made of materials that burn easily."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第三段第二、三句：餐盒沾满油和食物残渣，回收又难又贵，清洗成本往往超过回收材料的价值。B 项是同义概括。A、C 两项文中没有提到；D 项颠倒因果，被焚烧是无法回收的结果，而不是原因。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from Paragraph 4?",
+      "options": [
+        "The choices customers make can push companies to change.",
+        "Delivery companies have already done everything they can.",
+        "Paper boxes cost companies less than plastic ones.",
+        "Customers are the only ones to blame for the waste."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第四段末句：顾客同样有影响力，因为公司非常关注用户的选择。由此可推出 A 项。B 项与“它们当然可以多做一些”相反；C 项的价格比较文中没有依据；D 项过于绝对，作者认为公司和顾客都有责任。"
+    },
+    {
+      "type": "态度",
+      "q": "What is the author's attitude towards food delivery?",
+      "options": [
+        "It should be given up for the sake of nature.",
+        "It is harmless as long as the boxes are recycled.",
+        "It is a problem that only companies can solve.",
+        "It can be kept if we use it more carefully."
+      ],
+      "answer": 3,
+      "explain": "态度题，定位到最后一段：作者说这些做法都不要求彻底放弃外卖，只是提醒方便是有代价的。可见作者并不反对外卖，而是主张更用心地使用，选 D。A 项与此相反；B 项与第三段“难以回收”相反；C 项与“顾客同样有影响力”相反。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarizes the passage?",
+      "options": [
+        "Food delivery saves time for students and office workers.",
+        "Recycling is the best answer to plastic pollution.",
+        "Delivered meals create plastic waste that our small choices can reduce.",
+        "Delivery companies should replace plastic boxes with paper ones."
+      ],
+      "answer": 2,
+      "explain": "主旨题。全文先指出外卖带来大量难以回收的塑料垃圾，再说明顾客的小选择可以减少它。C 项同时概括了问题和出路。A 项只是首段的引子；B 项与第三段相反；D 项只是第四段举的一个例子，以偏概全。"
+    }
+  ]
+}

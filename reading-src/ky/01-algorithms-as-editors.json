@@ -1,0 +1,99 @@
+{
+  "title": "The Editor Who Never Sleeps",
+  "titleZh": "从不睡觉的编辑",
+  "topic": "科技与社会",
+  "paragraphs": [
+    [
+      {"en": "Open almost any application on a phone and, before a single word has been typed, a decision has already been made on your behalf.", "zh": "随便打开手机上的哪个应用，你一个字还没输入，就已经有一个决定替你做好了。"},
+      {"en": "Out of the millions of videos, articles and advertisements that might have appeared, a handful have been selected, ranked and placed where the eye will fall first.", "zh": "在原本可能出现的数以百万计的视频、文章和广告当中，有那么几条被挑了出来，排好次序，放在你第一眼就会看到的地方。"},
+      {"en": "No editor chose them; a recommendation system did, guided by a record of what you, and the many others who resemble you, lingered over in the past.", "zh": "挑选它们的不是哪位编辑，而是一套推荐系统，它依据的是一份记录：你以及许许多多与你相似的人，过去曾在哪些内容上流连。"}
+    ],
+    [
+      {"en": "The companies that build such systems have long preferred to portray themselves as mere channels, through which material produced by other people happens to flow.", "zh": "打造这类系统的公司向来喜欢把自己描绘成不过是通道，别人制作的内容只是恰好从中流过而已。"},
+      {"en": "On this account, to hold a platform liable for what its users see would be as absurd as blaming a telephone company for a quarrel conducted over its wires.", "zh": "照这种说法，要平台为用户看到的东西负责，就像有人在电话里吵了一架却去怪电话公司一样荒唐。"},
+      {"en": "The analogy is convenient, but it will not survive much scrutiny.", "zh": "这个类比用起来很方便，却经不起细究。"},
+      {"en": "A telephone line does not decide which calls deserve to be heard by millions and which should be quietly suppressed; a recommendation system does little else.", "zh": "电话线不会去决定哪通电话该让千百万人听到、哪通该被悄悄压下去；而推荐系统干的几乎全是这件事。"}
+    ],
+    [
+      {"en": "Nor is the choice made at random.", "zh": "这种选择也不是随机做出的。"},
+      {"en": "Most systems are instructed to maximise what the industry calls engagement, that is, the amount of time and attention users surrender, because attention is the commodity ultimately sold to advertisers.", "zh": "大多数系统得到的指令，是把业内所谓的“参与度”——也就是用户交出的时间和注意力——提到最高，因为注意力正是最终卖给广告商的那件商品。"},
+      {"en": "It so happens that material which provokes anger or alarm tends to hold attention more firmly than material which merely informs, and a system rewarded for holding attention will discover this without ever being told.", "zh": "碰巧的是，激起愤怒或恐慌的内容往往比单纯提供信息的内容更能牢牢抓住注意力，而一套因抓住注意力而受到奖励的系统，用不着谁来告诉它，自己就会发现这一点。"},
+      {"en": "Nobody in the company need intend to promote outrage; it is enough that nobody is paid to prevent it.", "zh": "公司里不必有谁存心助长愤怒情绪；只要没有人拿着薪水去阻止它，就足够了。"}
+    ],
+    [
+      {"en": "Defenders of the platforms contend, with some justice, that the systems only give people what they have shown they want, and that the alternative, in which officials or executives decide what the public ought to see, is hardly more attractive.", "zh": "为平台辩护的人主张——这话不无道理——这些系统不过是把人们已经表明想要的东西给了他们，而另一种做法，即由官员或公司高管来决定公众该看什么，也好不到哪里去。"},
+      {"en": "Their caution is legitimate.", "zh": "他们的谨慎是有道理的。"},
+      {"en": "Rules that oblige companies to remove anything that might be deemed harmful invite them to remove far too much, and it is the controversial and the unorthodox whose voices tend to vanish first.", "zh": "如果规则要求公司把一切可能被认定为有害的内容统统删掉，那就等于怂恿它们删得太多，而最先消失的往往是那些有争议的、不合正统的声音。"},
+      {"en": "Yet to say that censorship is dangerous is not to say that design is innocent.", "zh": "然而，说审查危险，并不等于说设计就是无辜的。"},
+      {"en": "What a person clicks on impulse at midnight and what the same person, on reflection, would wish to have spent the evening doing are seldom identical, and a business that caters only to the former can scarcely claim to be respecting his autonomy.", "zh": "一个人半夜里一时冲动点开的东西，和他事后细想时希望自己那一晚做了的事，很少是同一回事；一家只迎合前者的企业，很难说自己是在尊重他的自主。"}
+    ],
+    [
+      {"en": "A more promising approach, and the one towards which regulators in a number of countries appear to be edging, is to worry less about individual items of content than about the machinery that distributes them.", "zh": "更有希望的一条路——也是不少国家的监管者似乎正在慢慢靠拢的一条路——是少操心一条条具体内容，多操心分发这些内容的那套机制。"},
+      {"en": "Platforms might be required to disclose, at least to independent inspectors, what their systems are designed to maximise, and to offer users a feed that is not shaped by their past behaviour at all.", "zh": "可以要求平台披露——至少向独立的检查人员披露——它们的系统在设计上要把什么提到最高，并向用户提供一种完全不受其过往行为左右的信息流。"},
+      {"en": "Such measures would not make the internet polite, and they would be denounced as costly by firms whose own costs to society are rarely mentioned.", "zh": "这些措施不会让互联网变得彬彬有礼，而且会被企业斥为成本太高——而这些企业自己给社会造成的代价却很少有人提起。"},
+      {"en": "But they would affirm a principle that ought never to have been in doubt: whoever chooses what millions of people see is an editor, whatever he prefers to be called.", "zh": "但它们会申明一条本来就不该有疑问的原则：谁在决定千百万人看到什么，谁就是编辑，不管他自己更愿意被叫作什么。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, the telephone comparison fails because a recommendation system",
+      "options": [
+        "earns far more from advertising than a telephone company does",
+        "reaches a much larger audience than any telephone line can",
+        "itself determines how widely each item of material is seen",
+        "carries material that the platform has produced on its own"
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段末句：电话线不会决定哪通电话该让千百万人听到、哪通该被悄悄压下去，而推荐系统干的几乎全是这件事。C 项“自行决定每条内容被多少人看到”是同义改写。A、B 两项文中没有作这样的比较，属无中生有；D 项与本段首句“内容由别人制作”相反。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 3, material that provokes anger comes to be promoted because",
+      "options": [
+        "the system is rewarded for whatever holds users’ attention",
+        "engineers deliberately instruct the system to spread outrage",
+        "advertisers prefer their products to appear beside such material",
+        "users regard such material as more informative than the rest"
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段第二、三句：系统的目标是把参与度提到最高，而激起愤怒的内容更能抓住注意力，系统无须别人告知就会自己发现这一点。A 项概括了这层因果。B 项正是末句否定的（没有人存心助长愤怒）；C 项文中只说注意力卖给广告商，没说广告商偏爱这类内容；D 项与“单纯提供信息的内容”的对比不符。"
+    },
+    {
+      "type": "推断",
+      "q": "It can be inferred from Paragraph 4 that the author",
+      "options": [
+        "regards the defenders’ fear of censorship as exaggerated",
+        "would rather have officials than executives select content",
+        "believes most users have no idea what they really want",
+        "doubts that what people click on shows what they value"
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第四段末句：半夜一时冲动点开的东西与事后细想时希望做的事很少一致，只迎合前者谈不上尊重他的自主。可见作者不认为点击能代表人们真正看重的东西，选 D。A 项与“他们的谨慎是有道理的”相反；B 项文中官员与高管并列，都是“好不到哪里去”的做法；C 项把“很少一致”夸大成了“根本不知道自己要什么”。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “edging” (Para. 5) is closest in meaning to",
+      "options": [
+        "being pushed",
+        "moving slowly",
+        "looking back",
+        "giving up"
+      ],
+      "answer": 1,
+      "explain": "词义题，定位到第五段首句：监管者“似乎正在 edging towards”一种更有希望的做法。appear to be 说明动作尚不明显，towards 表示朝某个方向去，合起来是“慢慢靠近”，故选 B。A 项“被推着走”，原文没有被动之意；C 项“回头看”、D 项“放弃”都与 towards 表示的前进方向相矛盾。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following would be the best title for the text?",
+      "options": [
+        "Why Online Censorship Does More Harm Than Good",
+        "How Advertisers Came to Rule the Internet",
+        "Recommendation Systems: Editors That Deny Being Editors",
+        "The Telephone and the Platform: Much Alike After All"
+      ],
+      "answer": 2,
+      "explain": "主旨题。全文先驳“平台只是通道”的说法，再指出系统按参与度挑选内容，末句点明“谁决定千百万人看到什么，谁就是编辑，不管他愿意被叫作什么”，C 项与之吻合。A 项只是第四段让步时提到的风险，以偏概全；B 项夸大了广告商的作用；D 项与作者“这个类比经不起细究”的判断相反。"
+    }
+  ]
+}

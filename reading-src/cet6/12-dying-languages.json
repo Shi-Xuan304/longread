@@ -1,0 +1,101 @@
+{
+  "title": "When a Language Falls Silent",
+  "titleZh": "当一种语言归于沉寂",
+  "topic": "语言与文化",
+  "paragraphs": [
+    [
+      {"en": "Of the several thousand languages spoken in the world today, a large proportion, linguists fear, will have fallen silent by the end of the century.", "zh": "在当今世界上使用的数千种语言中，语言学家担心，有很大一部分到本世纪末将不再有人说。"},
+      {"en": "Most of the languages at risk are spoken by small communities whose children are growing up using a dominant national tongue instead.", "zh": "处境危险的语言，大多由一些小群体使用，而这些群体的孩子在成长过程中改说的是一种占主导地位的全国通用语。"},
+      {"en": "When the last fluent speaker dies, something is lost that no dictionary can fully restore.", "zh": "当最后一位能流利使用它的人去世时，失去的东西是任何词典都无法完全恢复的。"},
+      {"en": "What exactly is lost, however, and whether outsiders ought to care, is a matter of real controversy.", "zh": "然而，失去的究竟是什么，外人又是否应当在意，却是一个确有争议的问题。"}
+    ],
+    [
+      {"en": "Those who campaign for preservation offer two arguments.", "zh": "为保护语言而奔走的人提出了两条理由。"},
+      {"en": "One is scientific: each language is a distinctive solution to the problem of describing the world, and its grammar may contain evidence about how the human mind works.", "zh": "一条是科学上的：每种语言都是对“如何描述世界”这一问题的一种独特解答，其语法中可能含有关于人类心智如何运作的证据。"},
+      {"en": "The other concerns heritage.", "zh": "另一条则关乎文化遗产。"},
+      {"en": "A community’s songs, rituals, jokes and knowledge of local plants and weather are stored in its words, and much of this cannot survive translation intact.", "zh": "一个群体的歌谣、仪式、笑话，以及关于当地植物和天气的知识，都储存在它的词语里，其中有许多一经翻译便无法完好保存。"},
+      {"en": "To let a language vanish, on this view, is like burning a library whose books have never been copied.", "zh": "按照这种看法，任由一种语言消失，就像烧掉一座藏书从未被抄录过的图书馆。"}
+    ],
+    [
+      {"en": "Sceptics find such comparisons sentimental.", "zh": "怀疑者觉得这类比喻过于感情用事。"},
+      {"en": "Languages, they point out, have always been born and have always died, and nobody mourns the many tongues that vanished before records began.", "zh": "他们指出，语言历来有生有灭，而对那些在有文字记载之前就已消失的众多语言，并没有人哀悼。"},
+      {"en": "More practically, a parent who encourages a child to master the language of schools, courts and employers is not betraying an ancestral culture but making a rational choice.", "zh": "更实际的是，父母鼓励孩子掌握学校、法庭和雇主所用的语言，并不是背叛祖先的文化，而是做出理性的选择。"},
+      {"en": "It is easy, they add, for a visiting scholar to praise linguistic diversity when it is someone else’s children who must pay for it with narrower prospects.", "zh": "他们还说，一位来访的学者赞美语言多样性是很容易的，因为要为此付出前途变窄这一代价的，是别人家的孩子。"}
+    ],
+    [
+      {"en": "This objection deserves to be taken seriously, yet it rests on a questionable premise, namely that a family must choose one language and abandon the other.", "zh": "这一反对意见值得认真对待，但它建立在一个值得怀疑的前提之上，即一个家庭必须选择一种语言而放弃另一种。"},
+      {"en": "In much of the world, speaking two or three languages is the norm rather than the exception, and children acquire them with little apparent effort.", "zh": "在世界上许多地方，会说两三种语言是常态而非例外，而且孩子们学会这些语言看上去毫不费力。"},
+      {"en": "Nor is the decline of minority languages always the product of free choice.", "zh": "少数群体语言的衰落，也并不总是自由选择的结果。"},
+      {"en": "In many places it followed decades in which pupils were punished for using their mother tongue at school and were taught to regard it as a mark of ignorance.", "zh": "在许多地方，这种衰落之前有过几十年这样的时期：学生在学校里因为说母语而受罚，并被教导把母语看作无知的标志。"},
+      {"en": "A decision made under such pressure can hardly be called voluntary.", "zh": "在这样的压力下做出的决定，很难称得上是自愿的。"}
+    ],
+    [
+      {"en": "None of this means that every language can or should be kept alive by official effort.", "zh": "这一切并不意味着，每一种语言都能够或者都应该靠官方的努力维持下去。"},
+      {"en": "Where the speakers themselves have lost interest, no amount of funding will revive daily use, and recordings in an archive are a poor substitute for conversation.", "zh": "如果说这种语言的人自己已经失去兴趣，再多的资金也无法让它重新成为日常用语，而档案馆里的录音也难以替代交谈。"},
+      {"en": "But where a community wishes to pass its language on, the obstacles placed in its way, whether by schools or by simple contempt, ought to be removed.", "zh": "但是，如果一个群体希望把自己的语言传下去，那么挡在它面前的障碍，无论来自学校还是来自单纯的轻蔑，都应当清除。"},
+      {"en": "The aim is not to preserve languages as museum pieces, but to ensure that those who abandon them do so by choice rather than out of shame.", "zh": "目的不是把语言当作博物馆里的展品保存起来，而是确保那些放弃自己语言的人是出于选择，而不是出于羞耻。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 1, what typically puts a small language at risk?",
+      "options": [
+        "The community’s children grow up using a dominant language.",
+        "No dictionary of the language has ever been produced.",
+        "Outsiders show little interest in learning the language.",
+        "Its last fluent speakers refuse to pass it on."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第一段第二句：濒危语言大多由小群体使用，这些群体的孩子成长时改说占主导地位的全国通用语，A 项是同义改写。B 项曲解了第三句，原文只说词典无法完全恢复所失去的东西；C 项文中未提；D 项“拒绝传授”无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "What point do campaigners make by comparing a vanishing language to a burning library?",
+      "options": [
+        "Written records last longer than spoken traditions do.",
+        "Translation can rescue most of what a language holds.",
+        "What a language stores cannot be recovered once it is gone.",
+        "Small communities seldom keep written copies of their books."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段末两句：群体的歌谣、仪式和知识储存在词语里，许多内容经翻译无法完好保存；语言消失就像烧掉一座藏书从未被抄录的图书馆，意思是其中的东西一去不返，选 C。B 项与“无法完好保存”相反；A、D 两项把比喻当成了字面意思，文中未提。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “sentimental” in Paragraph 3 is closest in meaning to",
+      "options": [
+        "too difficult for ordinary people to follow",
+        "guided by feeling rather than by reason",
+        "supported by a large body of evidence",
+        "designed to mislead the general public"
+      ],
+      "answer": 1,
+      "explain": "词义题，定位到第三段首句。怀疑者说这类比喻 sentimental，随后摆出的是冷静的事实（语言历来有生有灭）和“更实际”的考虑（父母的理性选择），与之形成对照，可见此词指感情用事、不够理性，选 B。C 项意思相反；A、D 两项在上下文中找不到依据。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from Paragraph 4 about families that gave up a minority language?",
+      "options": [
+        "They found that children cannot cope with two languages.",
+        "They were following the advice of visiting scholars.",
+        "They had freely weighed the costs and the benefits.",
+        "Many of them acted under pressure rather than freely."
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第四段后三句：少数群体语言的衰落并不总是自由选择的结果，学生曾因说母语受罚，这种压力下的决定很难说是自愿的，可推出 D。A 项与“孩子学几种语言毫不费力”相反；C 项正是作者所质疑的说法；B 项张冠李戴，来访学者是第三段里赞美多样性的人。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best expresses the author’s view?",
+      "options": [
+        "Communities should be free to keep their language without pressure or shame.",
+        "Governments have a duty to keep every endangered language alive.",
+        "Languages have always died, so their loss is no cause for concern.",
+        "Storing recordings in an archive is enough to save a language."
+      ],
+      "answer": 0,
+      "explain": "主旨题，定位到最后一段后两句：群体若想把语言传下去，就应清除障碍；目的不是把语言当展品，而是让放弃语言的人出于选择而非羞耻。A 项概括了这一立场。B 项与“并非每种语言都应靠官方维持”相反；C 项是怀疑者的看法；D 项与“录音难以替代交谈”相反。"
+    }
+  ]
+}

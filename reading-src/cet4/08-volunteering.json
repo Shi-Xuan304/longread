@@ -1,0 +1,102 @@
+{
+  "title": "What Volunteers Take Home",
+  "titleZh": "志愿者带回了什么",
+  "topic": "社会实践",
+  "paragraphs": [
+    [
+      {"en": "Every weekend, groups of students donate their free time to teach children in poor areas, visit elderly people who live alone or clean up local parks.", "zh": "每到周末，都有一群群学生献出自己的空闲时间，去给贫困地区的孩子上课，去看望独居的老人，或者去清理当地的公园。"},
+      {"en": "They receive no payment for this work.", "zh": "他们做这些事没有任何报酬。"},
+      {"en": "To other people it may look like a pure sacrifice, but most volunteers will tell you that they gain more than they give.", "zh": "在旁人看来，这也许纯粹是一种牺牲，但大多数志愿者会告诉你，他们得到的比付出的更多。"}
+    ],
+    [
+      {"en": "The first reward is experience of the real world.", "zh": "第一个收获是对真实世界的体验。"},
+      {"en": "On campus, students mostly interact with peers of the same age and background.", "zh": "在校园里，学生来往的大多是年龄和背景相仿的同伴。"},
+      {"en": "Volunteering takes them into communities they would never otherwise see, where they must explain things clearly, listen with patience and tackle unexpected problems.", "zh": "志愿服务把他们带进了原本永远不会见到的社区，在那里他们必须把事情讲清楚，耐心倾听，并应对意想不到的问题。"},
+      {"en": "A student who has taught a class of noisy young children, for instance, is rarely afraid of giving a presentation again.", "zh": "比如，一个给一班吵闹的小孩子上过课的学生，就很少再害怕做课堂展示了。"}
+    ],
+    [
+      {"en": "The second reward is a clearer sense of direction.", "zh": "第二个收获是更清晰的方向感。"},
+      {"en": "Many young people are uncertain what kind of occupation would suit them.", "zh": "许多年轻人不确定什么样的职业适合自己。"},
+      {"en": "By trying various roles as volunteers, they discover what they enjoy and what they are good at, without the risk of committing themselves to the wrong career.", "zh": "通过以志愿者的身份尝试各种不同的角色，他们发现了自己喜欢什么、擅长什么，又不必冒投身错误职业的风险。"},
+      {"en": "Some find a future profession in this way.", "zh": "有些人就这样找到了未来的职业。"}
+    ],
+    [
+      {"en": "There is also a more subtle benefit.", "zh": "还有一种更微妙的好处。"},
+      {"en": "Helping others makes people feel useful, and feeling useful is one of the most reliable sources of happiness.", "zh": "帮助别人让人觉得自己有用，而觉得自己有用正是幸福最可靠的来源之一。"},
+      {"en": "Volunteers frequently report that their own worries seem smaller after they have spent a day with people who confront far greater difficulties.", "zh": "志愿者常常说，和那些面对着大得多的困难的人相处一天之后，自己的烦恼似乎就变小了。"}
+    ],
+    [
+      {"en": "Not all volunteering is equally valuable, though.", "zh": "不过，并不是所有的志愿服务都同样有价值。"},
+      {"en": "Some students participate in an activity merely to add a line to their job applications, take a few photos and leave after an hour.", "zh": "有些学生参加活动仅仅是为了在求职材料上添一行字，拍几张照片，一个小时后就走了。"},
+      {"en": "This kind of “volunteering” helps neither the community nor the student.", "zh": "这种“志愿服务”既帮不了社区，也帮不了学生自己。"},
+      {"en": "Real benefit comes from regular commitment, because trust and skills both take time to grow.", "zh": "真正的收获来自长期稳定的投入，因为信任和技能都需要时间来培养。"}
+    ],
+    [
+      {"en": "If you are considering volunteering, choose one cause you truly care about and devote yourself to it for at least a term.", "zh": "如果你正在考虑做志愿者，就选一项你真正在乎的事业，至少全心投入一个学期。"},
+      {"en": "You may set out to transform someone else's life, and you probably will, at least slightly.", "zh": "你出发时也许是想改变别人的生活，而你很可能真的会做到，至少能改变一点点。"},
+      {"en": "But do not be surprised if the life that changes most is your own.", "zh": "但是，如果改变最大的是你自己的生活，也不要感到惊讶。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, what do students gain from volunteering?",
+      "options": [
+        "A chance to meet people of their own age.",
+        "Extra pay for their weekend work.",
+        "Higher marks for class presentations.",
+        "Practice in dealing with real people and problems."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第二段：志愿服务把学生带进陌生的社区，他们必须把事情讲清楚、耐心倾听、解决意外问题。D 项是同义概括。A 项说的是校园里的情况，张冠李戴；B 项与首段“没有报酬”矛盾；C 项文中没有提到分数。"
+    },
+    {
+      "type": "细节",
+      "q": "How does volunteering help students who are not sure about their future?",
+      "options": [
+        "It guarantees them a job after graduation.",
+        "It lets them test their interests and abilities safely.",
+        "It shows them that most careers are wrong for them.",
+        "It gives them an excuse to put off the decision."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第三段第三句：通过尝试不同角色，他们发现自己喜欢什么、擅长什么，又不必冒选错职业的风险。B 项是同义改写。A 项夸大，原文只说“有些人”由此找到了职业；C、D 两项文中没有提到。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from Paragraph 4?",
+      "options": [
+        "Seeing the troubles of others can change how volunteers see their own.",
+        "Volunteers usually have more worries than other students.",
+        "Only people who are already happy choose to become volunteers.",
+        "Volunteers feel sad after meeting people in difficulty."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第四段末句：和困难大得多的人相处一天后，志愿者觉得自己的烦恼变小了。由此可推出 A 项。B 项无中生有；C 项颠倒因果，原文说的是帮助别人带来幸福；D 项与“烦恼变小”的意思相反。"
+    },
+    {
+      "type": "态度",
+      "q": "What is the author's attitude towards students who volunteer only for their job applications?",
+      "options": [
+        "Supportive.",
+        "Surprised.",
+        "Critical.",
+        "Uninterested."
+      ],
+      "answer": 2,
+      "explain": "态度题，定位到第五段：作者说这种只为求职材料、拍完照就走的“志愿服务”既帮不了社区也帮不了学生，还特意给 volunteering 加了引号，可见持批评态度，选 C。A 项与此相反；B、D 两项与作者明确的否定评价不符。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the main idea of the passage?",
+      "options": [
+        "Students who volunteer seriously benefit greatly themselves.",
+        "Volunteering is a sacrifice that deserves better pay.",
+        "Students should volunteer mainly in order to find a job.",
+        "Short volunteer activities are better than long ones."
+      ],
+      "answer": 0,
+      "explain": "主旨题。首段提出志愿者“得到的比付出的多”，中间列举三种收获，后两段强调要长期投入才有真正的收获。A 项概括全面。B 项文中没有主张给报酬；C 项正是第五段批评的做法；D 项与“长期稳定的投入”相反。"
+    }
+  ]
+}

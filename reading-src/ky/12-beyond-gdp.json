@@ -1,0 +1,98 @@
+{
+  "title": "The Needle and the Journey",
+  "titleZh": "指针与旅程",
+  "topic": "经济学",
+  "paragraphs": [
+    [
+      {"en": "A country in which a motorway accident fills the hospitals, a flood obliges thousands to rebuild their homes and anxious citizens fit extra locks to their doors may well report a larger economy than a neighbour spared all three.", "zh": "设想有这样一个国家：高速公路上的一场事故让医院人满为患，一场洪水迫使成千上万的人重建家园，忧心忡忡的市民给自家的门多装了几把锁——它报出来的经济规模，很可能比一个躲过了这三件事的邻国还要大。"},
+      {"en": "Gross domestic product, the figure responsible for this absurd result, records every monetary transaction with an accountant’s indifference to its purpose.", "zh": "造成这一荒谬结果的数字叫国内生产总值，它记录每一笔货币交易，却像会计那样，对交易的目的漠不关心。"},
+      {"en": "That it should nevertheless have become the orthodox measure of a nation’s success would have dismayed those who devised it, who cautioned from the outset that it was nothing of the kind.", "zh": "尽管如此，它居然成了衡量一国成败的正统尺度；设计它的人要是知道了，想必会大为沮丧，因为他们从一开始就告诫说，它根本不是这样的东西。"}
+    ],
+    [
+      {"en": "Its deficiencies are familiar enough.", "zh": "它的缺陷大家已经相当熟悉了。"},
+      {"en": "GDP counts the nurse hired to look after an elderly parent but not the daughter who does the same work for nothing, and it adds the timber sold when a forest is cut down without subtracting the forest.", "zh": "受雇照料年迈父母的护工，GDP 会算进去，分文不取、干着同样的活的女儿，它却不算；森林被砍倒后卖出的木材，它会加上去，却不把森林本身减掉。"},
+      {"en": "It is silent, moreover, on how the total is shared, so that an economy may boom for a decade while the earnings of most households scarcely rise.", "zh": "此外，对于总量是怎样分配的，它只字不提，因此一个经济体可能繁荣了十年，而大多数家庭的收入却几乎没有增加。"},
+      {"en": "Small wonder that a number of governments have pledged to steer by something broader: an index of well-being built from surveys of how satisfied citizens are with their lives, supplemented by data on health, leisure and environmental quality.", "zh": "难怪有不少国家的政府已经承诺，要依据某种更宽泛的东西来掌舵：一个幸福指数，它以调查公民对自己生活的满意程度为基础，再辅以健康、闲暇和环境质量方面的数据。"}
+    ],
+    [
+      {"en": "It is here that the sceptical, who have hitherto nodded in agreement, part company with the reformers.", "zh": "正是在这里，一直点头称是的怀疑者同改革者分道扬镳了。"},
+      {"en": "Satisfaction, they contend, is a subjective matter: answers to a questionnaire fluctuate with the weather, the wording and the mood of the person asked, and national averages scarcely move from one year to the next whatever ministers do.", "zh": "他们主张，满意度是一件主观的事：问卷的答案会随天气、措辞和答卷人的心情而波动，而无论部长们做了什么，全国的平均值年复一年几乎纹丝不动。"},
+      {"en": "A government judged by so ambiguous a criterion could claim credit for anything and be held responsible for nothing.", "zh": "一个政府如果用如此含糊的标准来评判，就可以把任何功劳都揽到自己头上，却不必为任何事情负责。"},
+      {"en": "Worse, a state that undertakes to make its citizens happy, rather than leaving them free to pursue happiness as they themselves conceive it, has assumed a role that many would find intrusive.", "zh": "更糟的是，一个国家如果不是让公民自由地按他们自己的理解去追求幸福，而是自己承担起让公民幸福的任务，那它就揽下了一个许多人会觉得管得太宽的角色。"}
+    ],
+    [
+      {"en": "These objections are legitimate, but they prove less than they appear to.", "zh": "这些反对意见是正当的，但它们所能证明的，比看上去的要少。"},
+      {"en": "That well-being is hard to measure does not make output the right thing to aim at; it shows only that the right thing is hard to measure.", "zh": "幸福难以衡量，并不能使产出成为应当追求的正确目标；它只说明，正确的目标很难衡量。"},
+      {"en": "Nor is GDP as robust as its defenders presume: it rests on countless estimates and conventions, among them the imaginary rent that home-owners are deemed to pay themselves, and it is subject to revision, sometimes substantial, years after the event.", "zh": "GDP 也不像它的辩护者以为的那样坚实：它建立在无数的估算和约定之上，其中就包括认定房主付给自己的那笔虚拟房租，而且在事过多年之后，它还会被修订，有时修订的幅度相当大。"},
+      {"en": "The choice, in other words, is not between a precise figure and a vague one but between two flawed ones, of which the more precise happens to answer the less important question.", "zh": "换句话说，我们并不是在一个精确的数字和一个模糊的数字之间作选择，而是在两个都有缺陷的数字之间作选择，只不过其中更精确的那个，回答的碰巧是不那么重要的问题。"}
+    ],
+    [
+      {"en": "None of this is a reason to abandon the old measure, which remains indispensable for the tasks it was designed to perform: tracking recessions and inflation, planning budgets, predicting the revenue from taxes.", "zh": "这些都不构成抛弃旧尺度的理由；对于当初设计它来完成的那些任务——追踪衰退和通货膨胀、编制预算、预测税收——它仍然不可或缺。"},
+      {"en": "It is a reason to put it in its place.", "zh": "这只是让它回到自己该在的位置上的理由。"},
+      {"en": "A driver needs to know his speed, yet nobody imagines that the purpose of a journey is to make the needle climb.", "zh": "司机需要知道自己的车速，但谁也不会以为，旅行的目的就是让指针往上爬。"},
+      {"en": "Governments would do well to keep GDP in view alongside a handful of plainer facts, such as how long people live, how widespread unemployment is and how clean the rivers are, and to stop mistaking any one of them for the destination.", "zh": "各国政府不妨让 GDP 留在视野之内，同时也看着另外几项更朴素的事实，比如人们能活多久、失业有多普遍、河水有多干净，并且不要再把其中任何一项错当成目的地。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "推断",
+      "q": "The author opens with the accident, the flood and the locks in order to show that GDP",
+      "options": [
+        "is worked out differently from one country to another",
+        "usually falls sharply in the wake of a disaster",
+        "may rise because of events that leave people worse off",
+        "is of little use for comparing neighbouring countries"
+      ],
+      "answer": 2,
+      "explain": "推断题（例证目的），定位到第一段前两句。车祸、洪水、加锁都是让人境况变糟的事，却因为带来了医疗、重建和购买支出，使这个国家报出的经济规模反而更大；第二句点明 GDP 只记录交易、不问目的。可见作者意在说明 GDP 可能因坏事而增长，选 C。B 项与原文相反；A、D 两项文中未提，“邻国”只是用来作对比。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, one shortcoming of GDP is that it",
+      "options": [
+        "leaves out work that is done without payment",
+        "values timber at less than its market price",
+        "exaggerates the gap between rich and poor households",
+        "ignores what governments spend on health"
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段第二句：受雇的护工被计入 GDP，而无偿干同样的活的女儿不被计入，即没有报酬的劳动被漏掉了，A 项是同义改写。B 项曲解原文，文中说的是卖木材计入产出、却不扣除森林的损失；C 项不对，GDP 对分配“只字不提”，谈不上夸大差距；D 项文中没有依据。"
+    },
+    {
+      "type": "细节",
+      "q": "Which of the following objections do the sceptical raise in Paragraph 3?",
+      "options": [
+        "People generally claim to be happier than they really are.",
+        "Ministers would rewrite questionnaires to suit themselves.",
+        "Surveys of satisfaction cost more than they are worth.",
+        "Reported satisfaction is too unreliable a guide for judging governments."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第三段第二、三句：怀疑者认为满意度是主观的，答案随天气、措辞和心情波动，全国平均值又几乎不随政策变化，用这样含糊的标准无法评判政府，D 项是概括性改写。A、C 两项文中未提；B 项过度推断，原文只说答案受措辞影响、政府可以随意揽功，并没有说部长会去改写问卷。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “robust” (Para. 4) is closest in meaning to",
+      "options": [
+        "popular",
+        "solid",
+        "flexible",
+        "recent"
+      ],
+      "answer": 1,
+      "explain": "词义题，定位到第四段第三句。冒号后解释 GDP 为何不那么 robust：它建立在无数估算和约定之上，还会在多年后被修订，有时幅度很大，可见说的是它并不“坚实可靠”，选 B。A“受欢迎”与冒号后的解释接不上；C“灵活”与语境相反，会被修订在这里是缺点；D“新近的”与上下文无关。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarises the author’s view?",
+      "options": [
+        "GDP ought to give way to an index of citizens’ satisfaction.",
+        "Well-being is too vague a notion to play any part in policy.",
+        "The happiness of citizens is no concern of governments.",
+        "GDP should remain one guide among several, not the goal itself."
+      ],
+      "answer": 3,
+      "explain": "主旨题。末段说以上种种都不是抛弃 GDP 的理由，而是让它“回到该在的位置”的理由，并用车速作比：速度要看，但不是旅行的目的；政府应把 GDP 与其他几项朴素的事实放在一起看，D 项概括准确。A 项与“不应抛弃”矛盾；B、C 两项是第三段怀疑者的看法及其夸大，作者在第四段已指出它们证明不了那么多。"
+    }
+  ]
+}

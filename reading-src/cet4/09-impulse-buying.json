@@ -1,0 +1,99 @@
+{
+  "title": "The Box You Did Not Need",
+  "titleZh": "那个你并不需要的包裹",
+  "topic": "消费",
+  "paragraphs": [
+    [
+      {"en": "A package is delivered, and for a moment you have no idea what it contains.", "zh": "一个包裹送到了，有那么一会儿你完全不知道里面装的是什么。"},
+      {"en": "When you open it, you find a kitchen tool you ordered at midnight two weeks ago and have never needed since.", "zh": "打开一看，是你两周前半夜下单的一件厨房用具，而从那以后你从来没有需要过它。"},
+      {"en": "If this sounds familiar, you are not alone.", "zh": "如果这听起来很耳熟，那么有这种经历的不止你一个。"},
+      {"en": "Online shopping has made buying easier than ever, and it has made impulse buying, the habit of buying things suddenly without planning, easier too.", "zh": "网上购物让买东西比以往任何时候都容易，也让冲动消费，也就是没有计划、突然就买的习惯，变得更容易了。"}
+    ],
+    [
+      {"en": "In a traditional shop, several small barriers stand between a customer and a purchase.", "zh": "在传统的商店里，顾客和一次购买之间隔着好几道小小的障碍。"},
+      {"en": "You have to travel there, carry the goods, wait in a queue and physically hand over cash, and each step gives you time to change your mind.", "zh": "你得走到店里，拎着商品，排队，再亲手把现金递出去，每一步都给了你改变主意的时间。"},
+      {"en": "Online, all of these barriers have been deliberately eliminated.", "zh": "在网上，这些障碍全都被有意消除了。"},
+      {"en": "Your address and payment details are stored in advance, so a single tap completes the transaction before any doubt can arise.", "zh": "你的地址和支付信息都已事先存好，所以轻轻一点，交易就完成了，任何疑虑都还来不及产生。"}
+    ],
+    [
+      {"en": "Shopping websites also know how to create an artificial sense of hurry.", "zh": "购物网站还很懂得如何人为地制造紧迫感。"},
+      {"en": "A clock counts down the final minutes of a promotion, a red label warns that only three pieces remain in stock, and a message announces that other customers are browsing the same item.", "zh": "一个时钟在为促销的最后几分钟倒计时，一个红色标签警告说库存只剩三件了，还有一条消息提示其他顾客也正在浏览同一件商品。"},
+      {"en": "The fear of missing an opportunity is unpleasant, and many of us buy simply to escape it.", "zh": "害怕错失机会的感觉令人不舒服，于是我们很多人下单只是为了摆脱这种感觉。"},
+      {"en": "Afterwards, we often discover that the same “special price” is offered again a few weeks later.", "zh": "事后，我们常常发现，同样的“特价”过几周又出现了。"}
+    ],
+    [
+      {"en": "The pleasure of impulse buying is genuine, but it is brief.", "zh": "冲动消费带来的快乐是真实的，但很短暂。"},
+      {"en": "The excitement is strongest at the moment of ordering and has usually faded by the time the box arrives.", "zh": "兴奋感在下单的那一刻最强烈，等到包裹送到的时候，通常已经消退了。"},
+      {"en": "What remains is a smaller bank balance, a room full of possessions that are rarely used and, quite often, a feeling of guilt.", "zh": "留下来的，是变少了的银行存款，满屋子很少用到的东西，往往还有一份内疚感。"}
+    ],
+    [
+      {"en": "Fortunately, the cure is simple: put the barriers back.", "zh": "幸运的是，解决办法很简单：把那些障碍重新放回去。"},
+      {"en": "Leave the item in your shopping cart for a day or two before paying, and you will often find that the desire has vanished.", "zh": "付款之前先把商品在购物车里放上一两天，你常常会发现那股购买的欲望已经消失了。"},
+      {"en": "Delete your saved payment details so that paying takes a little more effort.", "zh": "删掉已保存的支付信息，让付款多费一点功夫。"},
+      {"en": "Before each purchase, ask yourself where you will store the item and how frequently you will actually use it.", "zh": "每次购买之前，问问自己打算把这件东西放在哪里，实际上又会多久用一次。"},
+      {"en": "Shopping online is not a bad habit in itself, but the wisest consumers are those who make the final decision slowly.", "zh": "网上购物本身并不是坏习惯，但最明智的消费者，是那些慢慢做最后决定的人。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "Why is it easier to change one's mind in a traditional shop?",
+      "options": [
+        "The goods there are more expensive.",
+        "Shop assistants advise customers to wait.",
+        "Buying there involves several steps that take time.",
+        "Customers can return goods more easily."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段第二句：在实体店要走过去、拎着东西、排队、付现金，每一步都给人改变主意的时间。C 项是同义概括。A 项的价格、B 项的店员劝说、D 项的退货，文中都没有提到，属于无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "Why do shopping websites show a clock counting down?",
+      "options": [
+        "To make customers feel they must act quickly.",
+        "To remind customers how long they have been shopping.",
+        "To tell customers when the goods will arrive.",
+        "To help customers compare prices over time."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段第一、二句：购物网站懂得制造紧迫感，倒计时的时钟就是手段之一。A 项是同义改写。B、C、D 三项都只是从“时钟”一词出发的联想，文中没有提到提醒购物时长、到货时间或比较价格。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred about the “special price” mentioned in Paragraph 3?",
+      "options": [
+        "It is offered only once a year.",
+        "It is lower than the price in real shops.",
+        "It is given only to new customers.",
+        "It is not as rare as the website suggests."
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第三段末句：事后我们常常发现，同样的“特价”过几周又出现了，引号也暗示它并不特别。由此可推出 D 项。A 项与“过几周又出现”相反；B、C 两项文中没有提到，属于无中生有。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “faded” in Paragraph 4 is closest in meaning to",
+      "options": [
+        "increased",
+        "become weaker",
+        "come back",
+        "been shared"
+      ],
+      "answer": 1,
+      "explain": "词义题，定位到第四段第二句：兴奋感在下单时“最强烈”，到包裹送达时已经 faded，前后形成对比，上一句又说这种快乐“很短暂”，可知意为“减弱、消退”，选 B。A、C 两项与这一对比相反；D 项文中没有依据。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the author's main suggestion?",
+      "options": [
+        "People should stop shopping online and return to real shops.",
+        "Websites should be forbidden to hold sales.",
+        "Shoppers should buy quickly before prices rise.",
+        "Shoppers should slow the process down before they pay."
+      ],
+      "answer": 3,
+      "explain": "主旨题，定位到最后一段：解决办法是把障碍放回去，先在购物车里放一两天、删掉支付信息、买前问问自己，末句强调慢慢做决定。D 项概括了这一建议。A 项与“网购本身不是坏习惯”相反；B、C 两项文中没有提到。"
+    }
+  ]
+}

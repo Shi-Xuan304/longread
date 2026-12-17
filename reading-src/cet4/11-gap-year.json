@@ -1,0 +1,100 @@
+{
+  "title": "A Job Now or a Gap Year?",
+  "titleZh": "马上工作，还是间隔一年？",
+  "topic": "就业",
+  "paragraphs": [
+    [
+      {"en": "For many students, the final year of university is the most demanding one.", "zh": "对许多学生来说，大学最后一年是最吃力的一年。"},
+      {"en": "While they are still writing their last papers, they must also prepare applications, attend interviews and wait for responses that sometimes never come.", "zh": "他们一边还在写最后几篇论文，一边又得准备求职材料、参加面试，还要等待有时永远不会来的回复。"},
+      {"en": "Watching classmates receive offers one after another only intensifies the pressure.", "zh": "看着同学一个接一个地拿到录用通知，只会让压力变得更大。"},
+      {"en": "It is no wonder that some graduates begin to consider an alternative path: taking a year off before starting work.", "zh": "难怪有些毕业生开始考虑另一条路：先休息一年再开始工作。"}
+    ],
+    [
+      {"en": "A gap year, as this break is called, can be spent in various ways.", "zh": "这段休整期被称为“间隔年”，可以有各种各样的过法。"},
+      {"en": "Some people travel, some do voluntary work, and others take temporary jobs in fields they are curious about.", "zh": "有人去旅行，有人去做志愿服务，还有人在自己好奇的领域里做临时工作。"},
+      {"en": "Supporters argue that such a year gives young people time to rest, to explore the world and to identify what they really want.", "zh": "支持者认为，这样的一年让年轻人有时间休息、探索世界，并弄清楚自己真正想要什么。"},
+      {"en": "A graduate who has tried several occupations is less likely to rush into a career that does not suit him or her.", "zh": "尝试过几种职业的毕业生，不太会匆忙进入一个并不适合自己的行业。"}
+    ],
+    [
+      {"en": "However, a gap year is not a magic solution.", "zh": "然而，间隔年并不是万能的灵药。"},
+      {"en": "If it is used merely to escape from anxiety, the anxiety will inevitably be waiting when the year ends, and it may be even more intense.", "zh": "如果仅仅是用它来逃避焦虑，那么这一年结束时焦虑必然还在那里等着，甚至可能更强烈。"},
+      {"en": "Any prospective employer will certainly ask what the applicant did during that time, and “I was resting” is not a convincing answer.", "zh": "任何一位未来的雇主肯定都会问求职者那段时间做了什么，而“我在休息”可不是一个有说服力的回答。"},
+      {"en": "There is also the financial question, since a year without a regular income is a luxury that not every family can afford.", "zh": "还有经济上的问题，因为一年没有固定收入是一种奢侈，并不是每个家庭都负担得起。"}
+    ],
+    [
+      {"en": "The distinction between a worthwhile gap year and a wasted one lies in planning.", "zh": "一个有价值的间隔年和一个被浪费的间隔年，区别就在于规划。"},
+      {"en": "Those who benefit most usually set specific and realistic goals before they begin, such as acquiring a skill, completing a project or saving a certain amount of money.", "zh": "收获最大的人通常在开始之前就定下了具体而切合实际的目标，比如掌握一项技能、完成一个项目，或者存下一定数额的钱。"},
+      {"en": "They also decide in advance when the break will end.", "zh": "他们还会事先决定这段休整什么时候结束。"}
+    ],
+    [
+      {"en": "So, should you take one?", "zh": "那么，你该不该过一个间隔年呢？"},
+      {"en": "There is no single right answer to this dilemma.", "zh": "对于这个两难的问题，没有唯一正确的答案。"},
+      {"en": "If you have a plan and the means to carry it out, a year away may be a wise investment.", "zh": "如果你有计划，也有实现计划的条件，那么离开一年也许是一项明智的投资。"},
+      {"en": "If you simply fear the job market, it is probably better to confront it now, perhaps with guidance from teachers and friends.", "zh": "如果你只是害怕就业市场，那么现在就去直面它或许更好，也可以请老师和朋友给些指导。"},
+      {"en": "Remember that a first job does not determine the rest of your life.", "zh": "要记住，第一份工作并不会决定你的后半生。"},
+      {"en": "Most careers are long, and there will be numerous opportunities to change direction along the way.", "zh": "大多数人的职业生涯都很长，一路上还会有许许多多改变方向的机会。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "What makes the final year especially hard, according to Paragraph 1?",
+      "options": [
+        "Students have to repeat several courses.",
+        "Teachers set more papers than before.",
+        "Classmates refuse to share job information.",
+        "Students must look for jobs while finishing their studies."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第一段第二句：学生一边写最后几篇论文，一边还要准备求职材料、参加面试、等待回复。D 项是同义概括。A、B 两项文中没有提到重修或论文增多；C 项曲解原文，同学只是陆续拿到了录用通知。"
+    },
+    {
+      "type": "细节",
+      "q": "What do supporters say about a gap year?",
+      "options": [
+        "It helps graduates understand themselves and the world.",
+        "It guarantees a better job afterwards.",
+        "It is mainly a chance to earn money.",
+        "It suits only graduates who enjoy traveling."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段第三句：支持者认为间隔年让年轻人有时间休息、探索世界、弄清自己真正想要什么。A 项是同义概括。B 项夸大，原文没有保证找到更好的工作；C 项以偏概全；D 项过于绝对，旅行只是多种过法之一。"
+    },
+    {
+      "type": "推断",
+      "q": "What does the author imply by mentioning the answer “I was resting”?",
+      "options": [
+        "Employers prefer graduates who never take a rest.",
+        "Graduates should hide their gap year from employers.",
+        "A gap year with nothing to show may hurt a job application.",
+        "Resting is the main purpose of a gap year."
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第三段第三句：雇主一定会问那段时间做了什么，而“我在休息”没有说服力。由此可推出 C 项：拿不出成果的间隔年对求职不利。A 项夸大；B 项文中没有提到隐瞒；D 项与下文强调要定目标相反。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “means” in the last paragraph most probably refers to",
+      "options": [
+        "the meaning of work",
+        "the money and conditions needed",
+        "the average result",
+        "the wish to travel"
+      ],
+      "answer": 1,
+      "explain": "词义题，定位到最后一段第三句：有计划，也有 the means 去实现它。第三段提到不是每个家庭都负担得起一年没有收入，可见这里指实现计划所需的钱和条件，选 B。A、C 两项利用了 mean 的其他词义作干扰；D 项与语境不符。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the author's main point about a gap year?",
+      "options": [
+        "It can be valuable, but only with a clear plan.",
+        "It is a magic solution to job-hunting anxiety.",
+        "It is a waste of time that students should avoid.",
+        "It matters less than getting a first job quickly."
+      ],
+      "answer": 0,
+      "explain": "主旨题。全文先讲间隔年的好处，再讲风险，第四段指出有用与否的区别在于规划，末段说有计划、有条件才是明智的投资。A 项概括全面。B 项与“不是万能灵药”相反；C、D 两项文中都没有这样的说法。"
+    }
+  ]
+}

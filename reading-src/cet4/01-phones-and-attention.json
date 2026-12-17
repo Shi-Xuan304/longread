@@ -1,0 +1,98 @@
+{
+  "title": "Why Your Phone Wins Every Time",
+  "titleZh": "为什么手机总是赢",
+  "topic": "科技与生活",
+  "paragraphs": [
+    [
+      {"en": "Most students know the feeling.", "zh": "大多数学生都有过这种感觉。"},
+      {"en": "You sit down to read a chapter, and ten minutes later you are looking at your phone without remembering why you picked it up.", "zh": "你坐下来准备读一章书，十分钟后却发现自己在看手机，连为什么拿起它都不记得了。"},
+      {"en": "It is easy to blame yourself for being lazy, but the real cause is more interesting than a lack of willpower.", "zh": "人们很容易责怪自己懒惰，但真正的原因比缺乏意志力有意思得多。"}
+    ],
+    [
+      {"en": "A modern phone is deliberately designed to be checked.", "zh": "现代手机是被有意设计成让人去查看的。"},
+      {"en": "Every notification, whether it is a sound, a light or a small red number, is a signal that something new may be waiting, and the human brain finds new information extremely hard to ignore.", "zh": "每一条通知，无论是一声提示音、一次亮屏还是一个小红点，都是在示意可能有新东西在等着你，而人脑极难对新信息置之不理。"},
+      {"en": "Each time we respond to the signal, we receive a small reward, such as a message from a friend or a funny picture.", "zh": "每回应一次这样的信号，我们就得到一点小小的奖励，比如朋友发来的一条消息，或是一张好笑的图片。"},
+      {"en": "The reward is not guaranteed, and that is exactly why we keep checking.", "zh": "奖励并不是每次都有，而这恰恰是我们不停查看的原因。"}
+    ],
+    [
+      {"en": "The real cost of this habit is far greater than the few seconds each glance takes.", "zh": "这个习惯真正的代价，远远不止每看一眼所花的那几秒钟。"},
+      {"en": "After an interruption, the mind does not return to the book at once.", "zh": "被打断之后，心思并不会立刻回到书本上。"},
+      {"en": "Part of our attention remains with the message we have just read, so we read the next page more slowly and recall less of it.", "zh": "我们有一部分注意力还留在刚读过的那条消息上，于是下一页读得更慢，记住的也更少。"},
+      {"en": "Students who study with a phone on the desk often assume they are working for two hours, when the time they actually spend concentrating is much shorter.", "zh": "把手机放在桌上学习的学生，常常以为自己学了两个小时，其实真正专心学习的时间要短得多。"},
+      {"en": "Over a whole term, these lost minutes add up to a considerable amount of time, and academic performance inevitably suffers.", "zh": "一个学期下来，这些流失的分分秒秒会累积成相当可观的时间，学业成绩也难免受到影响。"}
+    ],
+    [
+      {"en": "Surprisingly, even a silent and seemingly harmless phone can distract us.", "zh": "出人意料的是，即使是一部调成静音、看似无害的手机，也会让我们分心。"},
+      {"en": "When the device lies within reach, a little mental energy is consumed by the effort of resisting it, and that energy is no longer available for the task in front of us.", "zh": "当这个设备就在伸手可及的地方，克制自己不去碰它要消耗一点心力，这份心力也就没法用在眼前的任务上了。"}
+    ],
+    [
+      {"en": "Fortunately, the solution does not require us to abandon technology.", "zh": "好在解决办法并不需要我们放弃科技。"},
+      {"en": "The most effective strategy is also the simplest: put the phone in another room, or at least in a bag, before starting to work.", "zh": "最有效的策略也是最简单的：开始学习之前，把手机放到另一个房间，至少放进包里。"},
+      {"en": "Some people also schedule fixed times for checking messages, for instance once an hour.", "zh": "有些人还会给查看消息安排固定的时间，比如一小时一次。"},
+      {"en": "These simple changes work because they do not rely on willpower.", "zh": "这些简单的改变之所以管用，是因为它们并不依赖意志力。"},
+      {"en": "Instead of fighting the same battle fifty times a day, we arrange things so that the battle never begins.", "zh": "与其一天打五十次同样的仗，不如把事情安排好，让这场仗根本打不起来。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to the passage, why do people keep checking their phones?",
+      "options": [
+        "They are lazy and lack willpower.",
+        "They are afraid of missing urgent calls.",
+        "They may or may not get a reward each time.",
+        "They have been told to reply at once."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段末句：奖励并不是每次都有，而这恰恰是我们不停查看的原因。C 项是对这句话的同义改写。A 项是第一段作者否定的说法；B、D 两项文中没有提到，属于无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "What happens after a student is interrupted by a message?",
+      "options": [
+        "Reading becomes slower and less is remembered.",
+        "The student forgets the message quickly.",
+        "The student has to read the whole chapter again.",
+        "Reading speed rises to make up for lost time."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段第三句：一部分注意力留在刚读过的消息上，所以下一页读得更慢、记得更少。A 项与原文一致。B 项与原文相反（注意力恰恰留在消息上）；C 项夸大，原文没说要整章重读；D 项与“读得更慢”矛盾。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred about a silent phone lying on the desk?",
+      "options": [
+        "It causes no harm as long as it makes no sound.",
+        "It still uses up some of the owner's attention.",
+        "It is more harmful than a phone that rings.",
+        "It helps students feel relaxed while studying."
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第四段：手机在手边时，克制自己不去碰它要消耗心力，这份心力就不能用于眼前的任务。由此可推出 B 项。A 项与“即使静音、看似无害的手机也会让人分心”相反；C 项的比较文中没有依据；D 项无中生有。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “glance” in Paragraph 3 is closest in meaning to",
+      "options": [
+        "a long message",
+        "a loud sound",
+        "a short rest",
+        "a quick look"
+      ],
+      "answer": 3,
+      "explain": "词义题。原句说“每一次 glance 所花的那几秒钟”，花几秒钟、对象是手机，只能是“看一眼”，所以选 D。A、B 说的是手机发出的东西，不是人的动作；C 项“短暂休息”与只花几秒钟的语境不符。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the author's main advice?",
+      "options": [
+        "Students should train themselves to have stronger willpower.",
+        "Students should stop using phones during the school term.",
+        "Keeping the phone out of reach works better than resisting it.",
+        "Checking messages once an hour is the only useful method."
+      ],
+      "answer": 2,
+      "explain": "主旨题，定位到最后一段：最有效的办法是学习前把手机放到别处，这些改变管用是因为不依赖意志力。C 项概括了这一建议。A 项与“不依赖意志力”相反；B 项与“不需要放弃科技”相反；D 项以偏概全，定时查看只是“有些人”的补充做法。"
+    }
+  ]
+}

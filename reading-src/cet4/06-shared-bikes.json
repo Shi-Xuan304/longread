@@ -1,0 +1,99 @@
+{
+  "title": "Two Wheels for the Last Kilometer",
+  "titleZh": "最后一公里的两个轮子",
+  "topic": "城市生活",
+  "paragraphs": [
+    [
+      {"en": "In many cities, the daily commute does not end when you step off the subway.", "zh": "在许多城市，下了地铁，每天的通勤并没有结束。"},
+      {"en": "The office may still be a kilometer or two away, which is too far to walk in comfort and too near to justify a taxi.", "zh": "办公室可能还在一两公里之外，这段路走过去嫌远，打车又不值得。"},
+      {"en": "For years this “last kilometer” was a daily headache for millions of urban residents.", "zh": "多年来，这“最后一公里”是千百万城市居民每天都头疼的事。"},
+      {"en": "Then rows of bikes in bright colors appeared on the sidewalks, and the problem was seemingly solved overnight.", "zh": "后来，一排排颜色鲜艳的自行车出现在人行道上，这个问题似乎一夜之间就解决了。"}
+    ],
+    [
+      {"en": "The concept behind shared bikes is straightforward.", "zh": "共享单车背后的理念简单明了。"},
+      {"en": "You unlock a bike with your phone, ride for a small fee, and leave it near your destination for the next user.", "zh": "你用手机给一辆车开锁，付一点费用骑上一段，然后把它留在目的地附近，给下一个人用。"},
+      {"en": "Nobody has to purchase a bike, maintain it or worry that it will be stolen.", "zh": "谁也不用买车、保养车，也不用担心车被偷。"},
+      {"en": "Because the bikes can be picked up and dropped almost anywhere, they link homes, stations and offices in a way that no bus route can.", "zh": "因为这些车几乎在任何地方都能取、都能还，它们把家、车站和办公室连接了起来，这是任何一条公交线路都做不到的。"}
+    ],
+    [
+      {"en": "The benefits extend beyond convenience.", "zh": "好处还不止于方便。"},
+      {"en": "A short ride produces no emissions and occupies far less road space than a car, so it helps reduce both air pollution and traffic jams.", "zh": "骑一小段车不产生任何排放，占用的道路空间也比汽车小得多，所以有助于减少空气污染和交通堵塞。"},
+      {"en": "It also adds a little exercise to days that are otherwise spent sitting at a desk.", "zh": "它还给原本整天坐在办公桌前的日子增添了一点运动。"}
+    ],
+    [
+      {"en": "However, the picture is not perfect.", "zh": "然而，情况并不完美。"},
+      {"en": "In the early days, rival companies fought for customers by putting far more bikes on the streets than people actually needed.", "zh": "在早期，相互竞争的各家公司为了争夺顾客，往街上投放的自行车远远超过了人们的实际需要。"},
+      {"en": "Bikes blocked sidewalks and shop entrances, some were even dumped in rivers, and damaged ones lay in enormous piles outside some cities.", "zh": "自行车堵住了人行道和店铺门口，有的甚至被扔进了河里，损坏的车在一些城市的郊外堆成了山。"},
+      {"en": "A service that was intended to make the city cleaner began to make it messier.", "zh": "一项本意是要让城市更干净的服务，反倒开始让城市变得更乱了。"}
+    ],
+    [
+      {"en": "Since then, both local authorities and companies have learned some lessons.", "zh": "从那以后，地方政府和企业都吸取了一些教训。"},
+      {"en": "Many cities now restrict the number of bikes and mark designated parking zones near stations, and riders who leave a bike in the wrong place may have to pay a penalty.", "zh": "现在许多城市限制了单车的数量，并在车站附近划出指定的停车区，把车停错地方的骑车人可能要交罚款。"},
+      {"en": "These regulations are useful, but they will not work unless ordinary users cooperate.", "zh": "这些规定很有用，但是除非普通用户配合，否则它们起不了作用。"},
+      {"en": "A shared bike belongs to no one, and that is exactly why everyone has to look after it.", "zh": "共享单车不属于任何一个人，正因为如此，每个人都得爱护它。"},
+      {"en": "If riders treat it as they would treat their own property, two wheels can remain one of the smartest ways to get around the city.", "zh": "如果骑车的人像对待自己的财物一样对待它，两个轮子就仍然会是在城市里出行最聪明的方式之一。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "词义",
+      "q": "The phrase “a daily headache” in Paragraph 1 most probably means",
+      "options": [
+        "a pain caused by crowded subways",
+        "a problem people met every day",
+        "a rule that everyone disliked",
+        "a cost too high for most workers"
+      ],
+      "answer": 1,
+      "explain": "词义题，定位到第一段第三句。上一句说下了地铁还有一两公里，走路嫌远、打车又不值，所以 a daily headache 指人们每天都碰到的麻烦事，选 B。A 项是对 headache 字面意思的误解；C、D 两项文中没有提到。"
+    },
+    {
+      "type": "细节",
+      "q": "What advantage do shared bikes have over buses?",
+      "options": [
+        "They are free for people going to work.",
+        "They carry more passengers at a time.",
+        "They are faster on long journeys.",
+        "They can start and end a trip almost anywhere."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第二段末句：单车几乎在任何地方都能取能还，以公交车做不到的方式连接家、车站和办公室。D 项是同义改写。A 项与“付一点费用”矛盾；B、C 两项文中没有提到，属于无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "What went wrong in the early days of shared bikes?",
+      "options": [
+        "Too few people were willing to ride them.",
+        "Riders had to pay too much for each trip.",
+        "Too many bikes were supplied and badly parked.",
+        "City governments banned them from the streets."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第四段：早期各公司投放的单车远超需要，车堵住了人行道和店门口，有的甚至进了河里。C 项是同义概括。A 项没有依据，问题出在车太多而不是人太少；B 项与“付一点费用”不符；D 项文中没有提到，政府只是限制数量。"
+    },
+    {
+      "type": "推断",
+      "q": "What does the author suggest by saying that a shared bike “belongs to no one”?",
+      "options": [
+        "Its condition depends on the care of every user.",
+        "Riders are free to leave it wherever they like.",
+        "Companies do not need to repair broken bikes.",
+        "It ought to be owned by the city government."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到最后一段第四句：共享单车不属于任何人，正因如此每个人都得爱护它。由此可推出 A 项。B 项与“停错地方可能要交罚款”相反；C 项文中没有提到；D 项曲解原意，作者强调的是用户的责任，而不是车归谁所有。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the main idea of the passage?",
+      "options": [
+        "Shared bikes have caused more problems than they have solved.",
+        "Cities should replace buses and cars with shared bikes.",
+        "Bike companies alone are to blame for messy streets.",
+        "Shared bikes serve a city well when everyone uses them responsibly."
+      ],
+      "answer": 3,
+      "explain": "主旨题。全文先讲共享单车的便利和好处，再讲乱停乱放的问题，最后指出规则加上用户的配合才能让它继续发挥作用。D 项概括全面。A 项与结尾的肯定态度相反；B 项夸大，文中没有这样的主张；C 项片面，只涉及第四段。"
+    }
+  ]
+}

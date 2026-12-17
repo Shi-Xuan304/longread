@@ -1,0 +1,101 @@
+{
+  "title": "Where Should the Editing Stop?",
+  "titleZh": "基因编辑该在哪里止步",
+  "topic": "科技伦理",
+  "paragraphs": [
+    [
+      {"en": "For most of history, the genes a child inherited were a matter of chance.", "zh": "在人类历史的大部分时间里，孩子遗传到什么样的基因，全凭运气。"},
+      {"en": "That is beginning to change, for scientists now possess tools precise enough to alter a single faulty gene in a living cell, much as an editor corrects one wrong letter in a long manuscript.", "zh": "这种情况正在开始改变，因为科学家如今掌握的工具已足够精确，可以改动活细胞里某一个有缺陷的基因，就像编辑在一部长篇手稿里改正一个错字母一样。"},
+      {"en": "Few people object when the technique is used to treat a sick adult, since the altered cells are not passed on to the patient’s children.", "zh": "用这项技术治疗患病的成年人，很少有人反对，因为被改动的细胞不会传给患者的子女。"},
+      {"en": "Far more controversial is the prospect of editing human embryos, for changes made at that stage would be inherited by every later generation.", "zh": "争议大得多的，是编辑人类胚胎的前景，因为在那个阶段做出的改动会被此后的每一代人继承下去。"}
+    ],
+    [
+      {"en": "Supporters regard the case for such an intervention as straightforward.", "zh": "支持者认为，进行这种干预的理由简单明了。"},
+      {"en": "Certain inherited diseases, caused by a single faulty gene, condemn families to suffering that medicine can at present only ease, not cure.", "zh": "某些由单个缺陷基因引起的遗传病，使一个个家庭注定要承受痛苦，而对这种痛苦，目前的医学只能缓解，无法根治。"},
+      {"en": "If such a disease could be removed from a family line for good, they argue, refusing to act would itself be an ethical failure.", "zh": "他们主张，假如能把这样一种疾病从一个家族的血脉中永远清除，那么拒绝行动本身就是一种伦理上的失职。"},
+      {"en": "To leave a child’s health to chance when the means of protecting it exist, they contend, is hardly easier to defend than withholding a vaccine.", "zh": "他们认为，明明有办法保护孩子的健康，却仍把它交给运气，这并不比不给孩子接种疫苗更站得住脚。"}
+    ],
+    [
+      {"en": "Critics do not dispute the suffering, but they raise three objections.", "zh": "批评者并不否认这种痛苦，但他们提出了三点异议。"},
+      {"en": "The first concerns safety: the tools sometimes cut in the wrong place, and an error introduced into an embryo could not be recalled once the child was born.", "zh": "第一点关乎安全：这些工具有时会切错位置，而一旦孩子出生，引入胚胎的差错就再也无法收回。"},
+      {"en": "The second concerns consent, because the people most affected, the future child and that child’s descendants, have no say in the decision.", "zh": "第二点关乎同意，因为受影响最大的人，即未来的孩子及其后代，在这项决定中没有任何发言权。"},
+      {"en": "The third, and the most troubling, is that no clear boundary separates curing a disease from improving a healthy person.", "zh": "第三点也是最令人不安的一点：治疗疾病与改良健康人之间，并没有清晰的界线。"},
+      {"en": "Once it is legitimate to remove a gene that causes illness, it becomes hard to explain why parents should not also select genes associated with height or intelligence.", "zh": "一旦去除致病基因是正当的，就很难解释父母为什么不能同样去挑选与身高或智力有关的基因。"}
+    ],
+    [
+      {"en": "It is here that the debate turns from medicine to justice.", "zh": "正是在这里，争论从医学转向了公正。"},
+      {"en": "Were such enhancement ever to become possible, it would almost certainly be expensive, and only a wealthy elite could afford it.", "zh": "这样的“增强”假如有朝一日成为可能，几乎肯定价格不菲，只有少数富裕的精英才负担得起。"},
+      {"en": "Advantages that are now inherited through money and education would then be written into the body itself, and inequality might harden into something close to a hierarchy fixed at birth.", "zh": "如今靠金钱和教育来传承的优势，到那时就会被写进身体本身，不平等也可能固化成一种近乎与生俱来的等级制度。"},
+      {"en": "Some scientists reply that this fear is premature, since traits such as intelligence depend on a great many genes as well as on the way a child is raised, and cannot simply be switched on.", "zh": "一些科学家回应说，这种担心为时过早，因为智力这样的特征既取决于大量基因，也取决于后天的养育，不是按一下开关就能获得的。"},
+      {"en": "They may well be right, but a danger that is distant is not therefore imaginary.", "zh": "他们很可能是对的，但一种危险尚远，并不等于它是凭空想象出来的。"}
+    ],
+    [
+      {"en": "There is no easy way out of this dilemma, but the most sensible position probably lies between a permanent ban and an open market.", "zh": "这个两难困境没有轻松的出路，但最明智的立场大概介于永久禁止与放开市场之间。"},
+      {"en": "Research aimed at preventing grave inherited diseases deserves cautious support, provided that it is conducted openly and under strict supervision.", "zh": "旨在预防严重遗传病的研究值得谨慎的支持，前提是它公开进行，并受到严格的监督。"},
+      {"en": "Enhancement is a different matter, and where the line falls should not be decided by scientists alone, still less by whoever is able to pay.", "zh": "增强则是另一回事；界线划在哪里，不应只由科学家来决定，更不应由出得起钱的人来决定。"},
+      {"en": "Decisions that will shape every generation to come ought to rest on a broad public consensus, which can be built only if the public understands what is at stake.", "zh": "那些将塑造此后每一代人的决定，应当建立在广泛的公众共识之上，而只有公众明白其中的利害，这种共识才可能形成。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 1, why is editing embryos more controversial than treating a sick adult?",
+      "options": [
+        "It depends on tools that are far less precise.",
+        "It is carried out without the approval of doctors.",
+        "Its effects would be handed down to later generations.",
+        "Its cost is beyond the reach of ordinary families."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第一段第三、四句：治疗成年人时被改动的细胞不会传给子女，而对胚胎的改动会被此后每一代人继承，所以争议更大。C 项是同义改写。A、B 两项文中未提；D 项张冠李戴，价格昂贵是第四段谈“增强”时说的。"
+    },
+    {
+      "type": "细节",
+      "q": "Which of the critics’ objections is presented as the most troubling?",
+      "options": [
+        "Treating disease cannot be clearly separated from improving the healthy.",
+        "The tools may cut a gene in a place that was not intended.",
+        "Future children are unable to agree to what is done to them.",
+        "Parents may later come to regret the choices they have made."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段第四句：第三点异议“也是最令人不安的一点”，即治疗疾病与改良健康人之间没有清晰的界线，选 A。B、C 两项分别是第一点（安全）和第二点（同意），确是批评者的异议，但并非“最令人不安”的；D 项文中未提。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from the discussion of enhancement in Paragraph 4?",
+      "options": [
+        "Wealthy parents are already paying for improved children.",
+        "Scientists agree that enhancement will soon be available.",
+        "Intelligence is largely controlled by one particular gene.",
+        "Gene editing could turn social advantages into inborn ones."
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第四段第二、三句：增强若成为可能，只有富人负担得起，如今靠金钱和教育传承的优势将被写进身体，不平等可能固化为与生俱来的等级，可推出 D。A 项与虚拟语气“假如有朝一日成为可能”矛盾；B 项与科学家说“为时过早”相反；C 项与“取决于大量基因”相反。"
+    },
+    {
+      "type": "态度",
+      "q": "What does the author think of the scientists’ claim that the fear is premature?",
+      "options": [
+        "It is entirely convincing and puts the worry to rest.",
+        "It is probably correct but does not remove the risk.",
+        "It is mistaken because it lacks a scientific basis.",
+        "It is irrelevant to the wider question of justice."
+      ],
+      "answer": 1,
+      "explain": "态度题，定位到第四段末句：作者说科学家“很可能是对的”，但危险尚远并不等于它是想象出来的，即基本认可其判断，同时坚持风险不容忽视，选 B。A 项漏掉了 but 之后的保留；C 项与“很可能是对的”相反；D 项文中没有依据。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best states the author’s conclusion?",
+      "options": [
+        "All editing of human embryos should be banned for good.",
+        "Scientists are best placed to decide how far editing may go.",
+        "Parents who can pay should be free to choose their children’s genes.",
+        "Disease prevention merits careful support, while enhancement requires public agreement."
+      ],
+      "answer": 3,
+      "explain": "主旨题，定位到最后一段：明智的立场介于永久禁止与放开市场之间，预防严重遗传病的研究值得谨慎支持，增强的界线则应建立在公众共识之上。D 项概括完整。A 项与“介于两者之间”不符；B、C 两项与“不应只由科学家、更不应由出得起钱的人决定”相反。"
+    }
+  ]
+}

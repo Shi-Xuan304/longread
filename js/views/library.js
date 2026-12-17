@@ -9,7 +9,15 @@
 
   const LEVELS = { cet4: '四级起步', cet6: '六级', ky: '考研', hard: '挑战' };
   const LEVEL_ORDER = ['cet4', 'cet6', 'ky', 'hard'];
-  const KINDS = { science: '科普说明文', story: '短篇小说', book: '整本书', essay: '思想论著', mine: '我的导入' };
+  const KINDS = { exam: '考试仿真', science: '科普说明文', story: '短篇小说', book: '整本书', essay: '思想论著', mine: '我的导入' };
+  // 不筛选时书架分成这几栏
+  const SHELVES = [
+    { kinds: ['mine'], name: '我的导入', note: '你自己导入的文章和书，只保存在这台设备上。' },
+    { kinds: ['exam'], name: '考试仿真阅读', note: '仿真题写的原创文章，每篇配五道选择题、逐句参考译文和中文解析。' },
+    { kinds: ['science'], name: '科普说明文', note: '说明文和科普文章，文体最接近考试阅读。' },
+    { kinds: ['story', 'book'], name: '小说与整本书', note: '情节推着你往下读，用来练“一口气读几千词”。' },
+    { kinds: ['essay'], name: '思想论著', note: '论证严密、长句多，考研长难句的原产地。' },
+  ];
   const filter = { level: 'all', kind: 'all' };
 
   RL.allTexts = () => store.importedTexts().concat((window.RL_DATA && window.RL_DATA.texts) || []);
@@ -46,58 +54,81 @@
     return item;
   }
 
-  function buildImported(title, raw) {
-    const text = raw.replace(/\r\n?/g, '\n').replace(/ /g, ' ');
-    let paras = text.split(/\n\s*\n/).map((p) => p.replace(/\s*\n\s*/g, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean);
-    if (paras.length < 3 && /\n/.test(text)) paras = text.split('\n').map((s) => s.replace(/\s+/g, ' ').trim()).filter(Boolean);
-    const total = paras.reduce((a, p) => a + lex.words(p).length, 0);
-    const chapters = [];
-    if (total > 6000) {
-      let cur = [], n = 0;
-      paras.forEach((p) => {
-        cur.push(p);
-        n += lex.words(p).length;
-        if (n >= 3000) { chapters.push({ title: '第 ' + (chapters.length + 1) + ' 部分', blocks: cur }); cur = []; n = 0; }
-      });
-      if (cur.length) chapters.push({ title: '第 ' + (chapters.length + 1) + ' 部分', blocks: cur });
-    } else {
-      chapters.push({ title: title, blocks: paras });
-    }
+  // chapters: [{title, blocks}]
+  function buildImported(title, chapters, author) {
+    const first = (chapters[0].blocks.find((b) => !b.startsWith('## ')) || '');
     return computeStats({
-      id: 'my-' + Date.now().toString(36), kind: 'mine', title, titleZh: '', author: '', year: '', license: '自行导入',
-      url: '', intro: paras[0] ? paras[0].slice(0, 110) + (paras[0].length > 110 ? '…' : '') : '', chapters,
+      id: 'my-' + Date.now().toString(36), kind: 'mine', title, titleZh: '', author: author || '', year: '', license: '自行导入',
+      url: '', intro: first.slice(0, 110) + (first.length > 110 ? '…' : ''), chapters,
     });
   }
 
   function openImport(done) {
-    const title = h('input', { type: 'text', placeholder: '标题，例如：2023 年考研英语一 Text 1', maxlength: 80 });
-    const area = h('textarea', { rows: 12, placeholder: '把英文文章粘贴到这里。段落之间空一行。\n\n真题阅读、外刊文章、电子书章节都可以——导入后同样会按四六级 / 考研词表高亮。' });
-    const file = h('input', { type: 'file', accept: '.txt,text/plain', style: { display: 'none' }, onchange: () => {
-      const f = file.files[0];
-      if (!f) return;
-      const reader = new FileReader();
-      reader.onload = () => { area.value = reader.result; if (!title.value) title.value = f.name.replace(/\.[^.]+$/, ''); count(); };
-      reader.readAsText(f);
-    } });
+    const imp = RL.importer;
+    const title = h('input', { type: 'text', placeholder: '标题，例如：2023 年考研英语一 Text 1', maxlength: 120 });
+    const area = h('textarea', { rows: 11, placeholder: '把英文文章粘贴到这里，段落之间空一行。\n\n真题阅读、外刊文章都可以——导入后同样按四六级 / 考研词表高亮。\n整本书请用下面的按钮选择 .txt 或 .epub 文件。' });
     const counter = h('span.muted', '0 词');
+    const summary = h('div.import-book', { hidden: true });
+    const areaLabel = h('label', '正文', area);
+    let book = null;                       // 选了文件之后：{author, chapters}
     const count = () => { counter.textContent = ui.fmtNum(lex.words(area.value).length) + ' 词'; };
     area.addEventListener('input', count);
+
+    const showBook = (b, fileName) => {
+      book = b;
+      const words = b.chapters.reduce((n, c) => n + imp.countWords(c.blocks), 0);
+      areaLabel.hidden = true;
+      counter.textContent = ui.fmtNum(words) + ' 词';
+      summary.hidden = false;
+      summary.textContent = '';
+      summary.appendChild(h('p', h('b', fileName), h('span.muted', ' · ' + (b.author ? b.author + ' · ' : '') + b.chapters.length + ' 章 · ' + ui.fmtNum(words) + ' 词')));
+      const ol = h('ol', { lang: 'en' });
+      b.chapters.slice(0, 8).forEach((c) => ol.appendChild(h('li', c.title, h('span.muted', '  ' + ui.fmtNum(imp.countWords(c.blocks)) + ' 词'))));
+      summary.appendChild(ol);
+      if (b.chapters.length > 8) summary.appendChild(h('p.muted.tiny', '…… 共 ' + b.chapters.length + ' 章'));
+      summary.appendChild(h('button.linkish', { type: 'button', onclick: () => { book = null; summary.hidden = true; areaLabel.hidden = false; count(); } }, '改为粘贴文字'));
+    };
+
+    const file = h('input', { type: 'file', accept: '.txt,.epub,text/plain,application/epub+zip', style: { display: 'none' }, onchange: async () => {
+      const f = file.files[0];
+      file.value = '';
+      if (!f) return;
+      const name = f.name.replace(/\.[^.]+$/, '');
+      try {
+        const buf = await f.arrayBuffer();
+        if (/\.epub$/i.test(f.name)) {
+          const b = await imp.readEpub(buf);
+          if (!title.value) title.value = b.title || name;
+          showBook(b, f.name);
+        } else {
+          const text = imp.decodeText(buf);
+          if (!title.value) title.value = name;
+          if (text.length > 60000) showBook({ author: '', chapters: imp.chaptersFromText(name, text) }, f.name);   // 整本书不往输入框里塞
+          else { book = null; summary.hidden = true; areaLabel.hidden = false; area.value = text; count(); }
+        }
+      } catch (err) {
+        ui.toast((err && err.message) || '这个文件读不了', 5000);
+      }
+    } });
+
     const body = h('div.import-form',
       h('label', '标题', title),
-      h('label', '正文', area),
-      h('div.import-foot', h('button.btn.small', { onclick: () => file.click() }, h('span', { html: icon('upload', 15) }), '选择 .txt 文件'), file, counter),
-      h('p.muted.tiny', '文章只保存在这台设备的浏览器里，不会上传到任何地方。'));
+      areaLabel, summary,
+      h('div.import-foot', h('button.btn.small', { type: 'button', onclick: () => file.click() }, h('span', { html: icon('upload', 15) }), '选择 .txt 或 .epub 文件'), file, counter),
+      h('p.muted.tiny', '可以导入：粘贴的文章、.txt 文件、没有加密（无 DRM）的 .epub 电子书，整本书会自动分章。内容只保存在这台设备的浏览器里，不会上传。浏览器给每个网站的空间有限，大约能放两三本书。'));
     let close;
     const submit = h('button.btn.primary', { onclick: () => {
-      const raw = area.value.trim();
-      if (lex.words(raw).length < 30) { ui.toast('正文太短了，至少需要 30 个英文单词'); return; }
-      const item = buildImported(title.value.trim() || '未命名文章', raw);
-      if (!store.addImport(item)) return;
+      const name = title.value.trim() || '未命名文章';
+      const chapters = book ? book.chapters : imp.chaptersFromText(name, area.value);
+      const words = chapters.reduce((n, c) => n + imp.countWords(c.blocks), 0);
+      if (words < 30) { ui.toast('正文太短了，至少需要 30 个英文单词'); return; }
+      const item = buildImported(name, chapters, book ? book.author : '');
+      if (!store.addImport(item)) { ui.toast('浏览器的存储空间不够，放不下这些内容。可以先删掉以前导入的书，或只导入其中一部分。', 6000); return; }
       close();
-      ui.toast('已导入，共 ' + ui.fmtNum(item.stats.words) + ' 词');
+      ui.toast('已导入，共 ' + (item.chapters.length > 1 ? item.chapters.length + ' 章、' : '') + ui.fmtNum(item.stats.words) + ' 词');
       done(item);
     } }, '导入并开始阅读');
-    close = ui.modal({ title: '导入文章', body, actions: [submit], wide: true });
+    close = ui.modal({ title: '导入文章或书', body, actions: [submit], wide: true });
   }
 
   function tierBar(st) {
@@ -114,6 +145,15 @@
     const read = store.wordsReadIn(t.id);
     const pct = Math.min(100, Math.round((read / Math.max(1, st.words)) * 100));
     const prog = store.progressOf(t.id);
+    const isExam = t.kind === 'exam';
+    let practice = null;
+    if (isExam) {
+      const done = t.chapters.map((c, i) => store.quizResult(t.id, i)).filter(Boolean);
+      if (done.length) {
+        const right = done.reduce((n, r) => n + r.score, 0), all = done.reduce((n, r) => n + r.total, 0);
+        practice = h('span.tc-practice', '已练 ' + done.length + '/' + t.chapters.length + ' 篇 · 正确率 ' + Math.round((right / all) * 100) + '%');
+      }
+    }
     const el = h('a.tcard.lv-' + t.level, { href: '#/read/' + t.id + (prog ? '/' + prog.ch : '') },
       h('div.tc-top', h('span.lv', LEVELS[t.level]), h('span.kind', KINDS[t.kind] || ''),
         t.kind === 'mine' ? h('button.icon-btn.sm.tc-del', { title: '删除这篇导入的文章', 'aria-label': '删除', html: icon('trash', 15), onclick: (e) => {
@@ -127,9 +167,10 @@
       tierBar(st),
       h('div.tc-meta',
         h('span', ui.fmtNum(st.words) + ' 词'),
-        t.chapters.length > 1 ? h('span', t.chapters.length + ' 章') : null,
-        h('span', '约 ' + Math.max(1, Math.round(st.words / 150)) + ' 分钟'),
-        h('span', '句均 ' + Math.round(st.asl) + ' 词')),
+        t.chapters.length > 1 ? h('span', t.chapters.length + (isExam ? ' 篇' : ' 章')) : null,
+        isExam ? h('span', '每篇约 ' + Math.round(st.words / t.chapters.length / 10) * 10 + ' 词 · 5 题') : h('span', '约 ' + Math.max(1, Math.round(st.words / 150)) + ' 分钟'),
+        h('span', '句均 ' + Math.round(st.asl) + ' 词'),
+        practice),
       pct > 0 ? h('div.tc-prog', h('i', { style: { width: pct + '%' } }), h('span', pct >= 100 ? '已读完' : '已读 ' + pct + '%')) : null);
     return el;
   }
@@ -176,15 +217,26 @@
     const hasMine = texts.some((t) => t.kind === 'mine');
     root.appendChild(h('section.filters',
       h('div.filter-line', h('span.muted', '难度'), chipRow('level', [['all', '全部']].concat(LEVEL_ORDER.map((k) => [k, LEVELS[k]])))),
-      h('div.filter-line', h('span.muted', '类型'), chipRow('kind', [['all', '全部'], ['science', '科普说明文'], ['story', '短篇小说'], ['book', '整本书'], ['essay', '思想论著']].concat(hasMine ? [['mine', '我的导入']] : [])),
-        h('button.btn.small.import-btn', { onclick: () => openImport((item) => { location.hash = '#/read/' + item.id; }) }, h('span', { html: icon('plus', 15) }), '导入文章'))));
+      h('div.filter-line', h('span.muted', '类型'), chipRow('kind', [['all', '全部'], ['exam', '考试仿真'], ['science', '科普说明文'], ['story', '短篇小说'], ['book', '整本书'], ['essay', '思想论著']].concat(hasMine ? [['mine', '我的导入']] : [])),
+        h('button.btn.small.import-btn', { onclick: () => openImport((item) => { location.hash = '#/read/' + item.id; }) }, h('span', { html: icon('plus', 15) }), '导入文章或书'))));
 
-    const shown = texts.filter((t) => (filter.level === 'all' || t.level === filter.level) && (filter.kind === 'all' || t.kind === filter.kind))
-      .sort((a, b) => (a.kind === 'mine' ? -1 : 0) - (b.kind === 'mine' ? -1 : 0) || a.stats.score - b.stats.score);
-    const grid = h('section.grid');
-    shown.forEach((t) => grid.appendChild(card(t, rerender)));
-    if (!shown.length) grid.appendChild(h('div.empty', h('p.muted', '这个筛选条件下没有读物。')));
-    root.appendChild(grid);
+    const LV = { cet4: 0, cet6: 1, ky: 2, hard: 3 };
+    // 成套的读物排前面，其余由易到难；仿真阅读按四级、六级、考研的顺序
+    const order = (a, b) => (a.kind === 'exam' && b.kind === 'exam' ? LV[a.level] - LV[b.level] : 0) ||
+      (b.chapters.length > 1 && b.kind === 'science' ? 1 : 0) - (a.chapters.length > 1 && a.kind === 'science' ? 1 : 0) || a.stats.score - b.stats.score;
+    const shown = texts.filter((t) => (filter.level === 'all' || t.level === filter.level) && (filter.kind === 'all' || t.kind === filter.kind));
+    const gridOf = (items) => { const g = h('section.grid'); items.sort(order).forEach((t) => g.appendChild(card(t, rerender))); return g; };
+    if (!shown.length) {
+      root.appendChild(h('div.empty', h('p.muted', '这个筛选条件下没有读物。')));
+    } else if (filter.kind === 'all') {
+      SHELVES.forEach((shelf) => {
+        const items = shown.filter((t) => shelf.kinds.includes(t.kind));
+        if (!items.length) return;
+        root.appendChild(h('section.shelf', h('div.shelf-head', h('h2', shelf.name), h('span.muted', items.length + ' 部 · ' + shelf.note)), gridOf(items)));
+      });
+    } else {
+      root.appendChild(gridOf(shown));
+    }
     root.appendChild(h('p.muted.tiny.legend-line',
       '色条表示文中不重复词汇的构成：', h('i.dot.bg-cet4'), '四级 ', h('i.dot.bg-cet6'), '六级新增 ', h('i.dot.bg-ky'), '考研新增 ', h('i.dot.bg-x'), '超纲。',
       '难度按超纲词比例和平均句长估算。'));

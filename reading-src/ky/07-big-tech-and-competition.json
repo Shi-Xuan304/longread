@@ -1,0 +1,99 @@
+{
+  "title": "Too Cheap to Be a Monopoly?",
+  "titleZh": "便宜到不算垄断？",
+  "topic": "商业与监管",
+  "paragraphs": [
+    [
+      {"en": "For a generation or more, the prevailing doctrine in competition law has rested on a simple criterion: a firm, however large, has done nothing wrong unless consumers can be shown to have suffered, usually by paying more.", "zh": "一代人甚至更长的时间里，竞争法领域盛行的学说一直建立在一条简单的标准之上：一家企业不管多大，只要无法证明消费者受了损害——通常指多付了钱——它就没做错什么。"},
+      {"en": "By that standard, the giants of the digital economy looked less like monopolies than like charities: their search engines and social networks cost the user nothing, and their online shops charged less than anyone else.", "zh": "按这个标准衡量，数字经济的巨头们看上去与其说像垄断者，不如说像慈善机构：它们的搜索引擎和社交网络不收用户一分钱，它们的网上商店卖得比谁都便宜。"},
+      {"en": "A monopoly that lowers prices was, to the orthodox mind, almost a contradiction in terms.", "zh": "在正统观念看来，一个压低价格的垄断者几乎是自相矛盾的说法。"}
+    ],
+    [
+      {"en": "It is this premise that a new generation of scholars and regulators has set out to challenge.", "zh": "新一代学者和监管者着手挑战的，正是这个前提。"},
+      {"en": "Price, they contend, is only one of the ways in which market power can be abused.", "zh": "他们主张，价格只是市场支配力可能遭到滥用的途径之一。"},
+      {"en": "A service that costs the user nothing is paid for with his attention and his personal data, of which he can be made to surrender more once he has nowhere else to go.", "zh": "一项不收用户分文的服务，是用他的注意力和个人数据来付费的；一旦他别无去处，就可以让他交出更多。"},
+      {"en": "The merchants who depend on a dominant marketplace to reach their customers may find that its owner, at once referee and player, has begun to sell a strikingly similar product of its own.", "zh": "依靠一个占支配地位的交易平台才能接触到顾客的商家可能会发现，平台的主人既当裁判又当球员，已经开始卖一种与他们的产品惊人相似的自家产品。"},
+      {"en": "Hardest of all to measure is the innovation that never occurs because a promising competitor was bought, and quietly absorbed, before it had grown large enough to attract notice.", "zh": "最难衡量的，是那些根本没有发生的创新：一个有前途的竞争者，还没长到足以引人注意，就被买下并悄悄消化掉了。"}
+    ],
+    [
+      {"en": "Regulators on both sides of the Atlantic have accordingly grown bolder, bringing ambitious lawsuits and, in some places, drawing up rules that forbid the largest platforms in advance to favour their own services.", "zh": "于是，大西洋两岸的监管者胆子大了起来，提起了雄心勃勃的诉讼，有些地方还制定了规则，事先就禁止最大的平台偏袒自家服务。"},
+      {"en": "Their reasoning is that the traditional approach, which waits for harm to be proved in court, delivers its verdict only after the market has been lost and the remedy has become futile.", "zh": "他们的理由是：传统的做法要等损害在法庭上得到证明，可等到裁决下来，市场早已丢失，补救也已无济于事。"}
+    ],
+    [
+      {"en": "Critics of the new mood reply that this is to punish success.", "zh": "对这股新风气持批评态度的人回应说，这是在惩罚成功。"},
+      {"en": "The firms in question grew large, they point out, by offering what people freely chose, and the scale that alarms regulators is also what makes a service cheap, fast and reliable.", "zh": "他们指出，这些企业之所以做大，靠的是提供人们自由选择的东西；而让监管者不安的规模，也正是一项服务得以便宜、快捷、可靠的原因。"},
+      {"en": "Formidable companies have been made obsolete before, not by the courts but by rivals with a better idea, and officials who claim to foresee which merger will suppress a future competitor are, on this view, merely guessing.", "zh": "令人生畏的公司以前也曾被淘汰，靠的不是法院，而是有更好点子的对手；而那些自称能预见哪一桩并购会扼杀未来竞争者的官员，在这种观点看来，不过是在猜。"},
+      {"en": "There is a danger, too, that rules written to protect competition will end up protecting competitors, including those who would rather sue than improve.", "zh": "还有一种危险：为保护竞争而写下的规则，到头来保护的却是竞争者，其中包括那些宁愿打官司也不愿改进的人。"},
+      {"en": "These warnings are not to be brushed aside.", "zh": "这些警告不容置之不理。"}
+    ],
+    [
+      {"en": "But they assume that a dominant position is as fragile in digital markets as it was in older industries, which is doubtful.", "zh": "但它们假定，支配地位在数字市场上同在较老的行业里一样脆弱，而这是值得怀疑的。"},
+      {"en": "Where a network becomes more valuable to each user the more users it has, and where the data gathered from today’s customers improve tomorrow’s product, an early lead tends to harden rather than fade.", "zh": "当一个网络的用户越多、它对每个用户就越有价值，当从今天的顾客那里收集到的数据能改进明天的产品，早期的领先往往会越来越牢固，而不是逐渐消退。"},
+      {"en": "A rival with a better idea may never win the customers needed to prove it.", "zh": "一个有更好点子的对手，也许永远得不到证明这个点子所需要的顾客。"},
+      {"en": "The prudent course is therefore neither to treat size as an offence nor to wait for the market to correct itself, but to scrutinize conduct, asking case by case whether a firm is winning customers or merely preventing them from leaving.", "zh": "因此，稳妥的做法既不是把规模大当成罪过，也不是坐等市场自我纠正，而是仔细审查行为，逐案追问：一家企业是在赢得顾客，还是仅仅在阻止顾客离开。"},
+      {"en": "Markets may well be self-correcting in the long run; the trouble is that the long run is precisely what a dominant firm can afford to buy.", "zh": "从长期看，市场很可能确实会自我纠正；麻烦在于，“长期”恰恰是一家占支配地位的企业买得起的东西。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 1, the traditional test in competition law asked whether a firm",
+      "options": [
+        "had grown larger than any of its rivals",
+        "offered its services to users free of charge",
+        "had made consumers worse off, chiefly through prices",
+        "had bought up companies that might challenge it"
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第一段第一句：企业不管多大，只要无法证明消费者受了损害（通常指多付了钱），就没做错什么。C 项“是否让消费者的处境变差，主要看价格”是同义改写。A 项与“不管多大”相反，规模本身不算过错；B 项是第二句描述巨头们的情况，不是检验标准；D 项是第二段新一代学者关心的问题，张冠李戴。"
+    },
+    {
+      "type": "词义",
+      "q": "The phrase “at once referee and player” (Para. 2) describes a firm that",
+      "options": [
+        "runs a marketplace while also competing in it",
+        "is both regulated and consulted by the authorities",
+        "sells to consumers and to merchants at the same time",
+        "sets prices for itself as well as for its rivals"
+      ],
+      "answer": 0,
+      "explain": "词义题，定位到第二段第四句。商家要靠这个占支配地位的交易平台才能接触顾客，而平台的主人自己也开始卖相似的产品：管着场子的是“裁判”，下场卖货的是“球员”。A 项“一边经营市场，一边在其中参与竞争”正是此意。B 项扯到监管当局，文中无据；C 项只说卖给谁，没有体现双重身份的冲突；D 项文中没有提到替对手定价。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 3, regulators now favour rules laid down in advance because",
+      "options": [
+        "courts have refused to hear cases against large firms",
+        "proof of harm in court tends to come too late to help",
+        "lawsuits cost far more than regulators can afford",
+        "the largest platforms have asked for clearer guidance"
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第三段第二句：监管者的理由是，传统做法要等损害在法庭上得到证明，等裁决下来，市场已经丢失，补救也无济于事。B 项“法庭上的证明往往来得太迟”是同义改写。A 项不符，文中说监管者提起了诉讼，没说法院拒绝受理；C 项的诉讼成本和 D 项的平台请求，文中都没有提到，属无中生有。"
+    },
+    {
+      "type": "推断",
+      "q": "By saying that the long run is “what a dominant firm can afford to buy” (Para. 5), the author implies that such a firm",
+      "options": [
+        "will sooner or later be replaced by a better rival",
+        "plans much further ahead than regulators are able to",
+        "pays too high a price for the companies it acquires",
+        "can use its strength to put off the day it is displaced"
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到末段末句，并联系第二段末句“有前途的竞争者被买下”和本段“早期的领先越来越牢固”。市场长期会自我纠正，但“长期”正是支配企业买得起的，言外之意是它能凭自身实力把被取代的那一天往后推，选 D。A 项是第四段批评者的看法，作者正对此存疑；B 项文中未作比较；C 项按字面误解了 buy。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarises the author’s position?",
+      "options": [
+        "Regulators should judge how dominant firms behave, not how big they are.",
+        "Large technology firms ought to be broken up before they grow further.",
+        "Competition law should return to its exclusive concern with prices.",
+        "Markets can be trusted to remove dominant firms without official help."
+      ],
+      "answer": 0,
+      "explain": "主旨题。作者先介绍“只看价格”的旧标准及其受到的挑战，再给批评者应有的分量，末段表明立场：既不把规模大当成罪过，也不坐等市场自我纠正，而是逐案审查企业的行为。A 项与之吻合。B 项与“不把规模当罪过”相反；C 项是作者认为已经不够用的旧学说；D 项是第四段批评者的观点，末句已对它作了讽刺性的回应。"
+    }
+  ]
+}

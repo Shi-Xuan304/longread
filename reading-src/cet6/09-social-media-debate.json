@@ -1,0 +1,99 @@
+{
+  "title": "Louder, Not Wiser",
+  "titleZh": "声音更大，却未必更明智",
+  "topic": "媒体与社会",
+  "paragraphs": [
+    [
+      {"en": "When social media first spread across the world, it was widely expected to revive public debate.", "zh": "社交媒体刚在全世界普及的时候，人们普遍期待它能让公共讨论重现活力。"},
+      {"en": "Anyone with a phone, supporters argued, could now take part in arguments once reserved for politicians, editors and a small elite of experts.", "zh": "支持者认为，任何有手机的人，如今都可以参与那些过去只属于政治家、编辑和一小群精英专家的争论。"},
+      {"en": "In one sense the prediction has come true: never have so many people expressed so many opinions on so many subjects.", "zh": "从某种意义上说，这个预言已经成真：从来没有这么多人就这么多话题发表过这么多意见。"},
+      {"en": "Yet few would claim that the quality of the discussion has kept pace with its sheer quantity.", "zh": "然而，很少有人会说，讨论的质量跟上了它那庞大的数量。"}
+    ],
+    [
+      {"en": "Critics trace the problem to the way the platforms make their money.", "zh": "批评者把问题的根源归结到平台的赚钱方式上。"},
+      {"en": "Because their income depends on attention, the systems that decide what each user sees are designed to favour whatever keeps people looking, and nothing holds the eye like outrage.", "zh": "由于平台的收入取决于注意力，那些决定每个用户看到什么的系统，在设计上就偏向一切能让人看下去的内容，而最能抓住眼球的莫过于愤怒。"},
+      {"en": "A subtle, carefully qualified argument travels slowly, whereas a furious attack on an opponent is shared within minutes.", "zh": "一个细致入微、措辞严谨的论点传播得很慢，而对对手的一通怒骂却在几分钟内就被转发开来。"},
+      {"en": "The result, they contend, is a forum in which those who shout are heard most often and moderate voices are tempted either to join them or to fall silent.", "zh": "他们认为，其结果是形成了这样一个论坛：叫嚷的人最常被听到，而温和的声音要么忍不住跟着叫嚷，要么干脆沉默。"}
+    ],
+    [
+      {"en": "Researchers who study how people behave on these platforms add a second worry.", "zh": "研究人们在这些平台上如何表现的学者，又添了一重担忧。"},
+      {"en": "People who gather with the like-minded tend to grow more extreme, not because they have met new evidence but because each seeks the approval of the group.", "zh": "与想法相近的人聚在一起，往往会变得更加极端，这不是因为他们见到了新的证据，而是因为每个人都想得到群体的认可。"},
+      {"en": "Complicated questions are thus reduced to a confrontation between two hostile camps, so that knowing someone’s view on one controversial issue is enough to predict that person’s views on all the others.", "zh": "复杂的问题就这样被简化为两个敌对阵营之间的对抗，以至于只要知道一个人对某个有争议的问题怎么看，就足以推测出此人对其他所有问题的看法。"},
+      {"en": "Under such conditions, to concede a point to the other side is seen less as honesty than as betrayal.", "zh": "在这种情况下，向对方承认某一点有道理，与其说被看作诚实，不如说被看作背叛。"}
+    ],
+    [
+      {"en": "Defenders of the platforms reply that this picture is distorted.", "zh": "为平台辩护的人回应说，这幅图景是失真的。"},
+      {"en": "Bitter disagreement, they point out, is far older than the internet, and newspapers loyal to one party once did much the same work.", "zh": "他们指出，激烈的分歧远比互联网古老，过去那些效忠于某一党派的报纸，干的也差不多是同样的事。"},
+      {"en": "Moreover, the noisy minority who post about politics all day should not be mistaken for the public as a whole, most of whom read quietly, say little and hold views that are more moderate than the commentary suggests.", "zh": "此外，那一小撮整天发帖谈政治的吵闹的人，不应被误当成全体公众；公众中的大多数只是默默地看，很少发言，所持的观点也比网上的评论所显示的要温和。"},
+      {"en": "Nor can it be denied that the same tools have given a voice to groups whom the traditional media had long ignored.", "zh": "同样不可否认的是，这些工具让长期被传统媒体忽视的群体有了发声的机会。"}
+    ],
+    [
+      {"en": "Both accounts are plausible, and it would be naive to blame a technology for flaws that are deeply human.", "zh": "两种说法都讲得通；把深植于人性的缺陷归咎于一项技术，未免太天真。"},
+      {"en": "What the platforms have done is not to create our appetite for conflict but to reward it on an unprecedented scale.", "zh": "平台所做的，并不是制造了我们对冲突的嗜好，而是以前所未有的规模奖励了这种嗜好。"},
+      {"en": "Whether their systems can be altered to reward patience instead remains an open question, since the firms have little commercial incentive to try.", "zh": "平台的系统能否加以改造、转而奖励耐心，仍是一个悬而未决的问题，因为这些公司在商业上没有多少动力去尝试。"},
+      {"en": "Until that happens, the responsibility falls on users themselves, who might begin by asking, before they share a post, whether it informs anyone or merely inflames them.", "zh": "在那之前，责任就落在用户自己身上；他们不妨从这样做起：在转发一条帖子之前先问一问，它是让人增长了见识，还是仅仅煽起了人们的怒火。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to critics, why do angry posts travel so far on social media?",
+      "options": [
+        "Most users would rather attack opponents than read calm arguments.",
+        "Platforms live on attention and so favour whatever holds it.",
+        "Moderate users have left the platforms and no longer respond.",
+        "Politicians and editors pay to have such posts promoted."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第二段第一、二句：批评者把问题归结为平台的赚钱方式——收入靠注意力，系统便偏向最能留住人的内容，而愤怒最抓眼球。B 项是同义改写。A 项文中并未说多数用户偏爱攻击；C 项把“沉默”夸大成离开平台；D 项无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "What do researchers say happens when people gather with those who think alike?",
+      "options": [
+        "They come across new evidence that strengthens their beliefs.",
+        "They gradually lose interest in complicated public questions.",
+        "They become more willing to listen to the opposite camp.",
+        "They adopt more extreme positions to win the group’s approval."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第三段第二句：与想法相近的人聚在一起会更极端，原因不是见到了新证据，而是人人都想得到群体的认可，D 项与之一致。A 项与“并非因为新证据”相反；B 项文中未提；C 项与该段末句“让步被视为背叛”相反。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from Paragraph 4 about the majority of social media users?",
+      "options": [
+        "Their opinions are poorly represented by the loudest voices online.",
+        "They hold more extreme views than they are prepared to post.",
+        "They have lost their trust in traditional newspapers.",
+        "They were ignored by the media until the platforms appeared."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第四段第三句：整天发帖谈政治的少数人不能代表全体公众，多数人默默地看、很少发言，观点也更温和，可推知最响亮的声音并不能反映多数用户的想法，选 A。B 项把“更温和”说反了；C 项文中未提；D 项张冠李戴，被忽视的是该段末句所说的某些群体。"
+    },
+    {
+      "type": "词义",
+      "q": "The expression “inflames them” in the last paragraph most probably means",
+      "options": [
+        "calms them down",
+        "wins their trust",
+        "makes them angry",
+        "teaches them facts"
+      ],
+      "answer": 2,
+      "explain": "词义题，定位到最后一段末句。该句用 or 把 informs 与 merely inflames 对举：一条帖子要么让人增长见识，要么只是 inflames 他们；结合全文反复谈的愤怒与冲突，可知它指激起怒火，选 C。D 项等于 informs，与 or merely 的转折矛盾；A、B 两项含义正面，与语境相反。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarises the author’s position?",
+      "options": [
+        "Social media has ruined a public debate that used to be calm and fair.",
+        "The platforms reward a human taste for conflict rather than create it.",
+        "The harm blamed on the platforms has been invented by their critics.",
+        "Firms will soon redesign their systems to favour patient discussion."
+      ],
+      "answer": 1,
+      "explain": "主旨题，定位到最后一段第一、二句：两种说法都讲得通，平台并没有制造人们对冲突的嗜好，而是以空前的规模奖励了它。B 项概括了这一立场。A 项与“激烈分歧早于互联网”“不能归咎于技术”不符；C 项夸大了辩护者的观点；D 项与“公司缺乏商业动力”相反。"
+    }
+  ]
+}

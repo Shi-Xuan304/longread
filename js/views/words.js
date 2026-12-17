@@ -157,10 +157,12 @@
       const src = RL.findText(s.src);
       const tags = h('div.s-tags');
       (s.tags || []).forEach((id) => { const lesson = RL.findLesson(id); if (lesson) tags.appendChild(h('button.chip.small', { onclick: () => RL.views.grammar.openLesson(id) }, lesson.title)); });
+      const tr = RL.translate.widget(s.t);
       list.appendChild(h('div.sitem',
         h('p', { lang: 'en' }, s.t),
+        tr && tr.out,
         tags,
-        h('div.s-foot', ui.speakBtn(s.t, '朗读句子'),
+        h('div.s-foot', tr && tr.btn, ui.speakBtn(s.t, '朗读句子'),
           src ? h('a.muted', { href: '#/read/' + s.src + '/' + (s.ch || 0) }, '《' + (src.titleZh || src.title) + '》') : null,
           h('button.icon-btn.sm', { title: '取消收藏', 'aria-label': '取消收藏', html: icon('trash', 15), onclick: () => { store.toggleSentence(s); rerender(); } }))));
     });

@@ -1,0 +1,98 @@
+{
+  "title": "The Price of a Longer Life",
+  "titleZh": "长寿的代价",
+  "topic": "人口与社会",
+  "paragraphs": [
+    [
+      {"en": "In most rich countries, and in a growing number of poorer ones, people are living longer and having fewer children than any earlier generation did.", "zh": "在大多数富裕国家，以及越来越多不那么富裕的国家，人们比以往任何一代人都活得更长，生的孩子也更少。"},
+      {"en": "Taken separately, each change is something to celebrate; taken together, they present governments with a dilemma that few politicians are eager to confront.", "zh": "分开来看，每一种变化都值得庆贺；合在一起，它们却给各国政府出了一道难题，而没有几个政治人物愿意正视它。"},
+      {"en": "State pension systems were built on the premise that a large working population would support a small retired one, and that premise no longer holds.", "zh": "国家养老金制度建立在这样一个前提之上：庞大的在职人口供养少量的退休人口，而这个前提如今已不再成立。"}
+    ],
+    [
+      {"en": "The remedy most often proposed is to raise the age at which citizens become eligible for a pension.", "zh": "最常被提出的对策，是提高公民有资格领取养老金的年龄。"},
+      {"en": "Supporters reckon that it is a matter of simple arithmetic.", "zh": "支持者认为，这不过是一道简单的算术题。"},
+      {"en": "If a pension that was meant to last ten years must now last twenty-five, they argue, then either contributions must rise, or benefits must fall, or working lives must lengthen.", "zh": "他们说，如果原本打算发十年的养老金现在得发二十五年，那么要么提高缴费，要么削减待遇，要么延长工作年限。"},
+      {"en": "Of the three, they contend, the last is the least painful, and it has the further merit of keeping experienced staff in a workforce that is beginning to shrink.", "zh": "他们主张，三者之中最后一种痛苦最小，而且还有一个好处：能把有经验的员工留在一支已开始萎缩的劳动力队伍里。"}
+    ],
+    [
+      {"en": "Critics do not dispute the arithmetic, but they insist that an average conceals as much as it reveals.", "zh": "批评者并不质疑这笔账，但他们坚持认为，平均数掩盖的东西和它揭示的一样多。"},
+      {"en": "The gains in longevity have not been evenly shared: those in comfortable office jobs tend to outlive, often by many years, those who have spent their lives in physically strenuous work.", "zh": "寿命的增长并没有平均地落到每个人头上：坐在舒适办公室里工作的人，往往比一辈子从事繁重体力劳动的人活得久，而且常常要多活许多年。"},
+      {"en": "A uniform increase therefore asks the most of the people least able to give it, since a builder whose body is worn out at sixty cannot simply carry on as a lawyer might.", "zh": "因此，一刀切地提高年龄，恰恰是向最无力付出的人要求得最多，因为一个六十岁时身体已经累垮的建筑工人，不可能像律师那样接着干下去。"},
+      {"en": "Nor is it certain that jobs will be waiting, for employers who praise experience in public are often reluctant to hire it in private.", "zh": "也不能肯定会有工作等着他们，因为那些在公开场合称赞经验的雇主，私下里往往并不愿意雇用有经验的人。"}
+    ],
+    [
+      {"en": "Researchers who study the labour market add a further complication.", "zh": "研究劳动力市场的学者又指出了一层更复杂的情况。"},
+      {"en": "Whether older people actually work longer, they argue, depends less on the law than on the kind of work available to them.", "zh": "他们认为，年长者实际上是否工作得更久，与其说取决于法律，不如说取决于他们能找到什么样的工作。"},
+      {"en": "Where firms offer shorter hours, less demanding duties or fresh training, many employees stay on without being compelled to; where firms do not, a higher pension age merely moves the jobless from one category of benefit to another.", "zh": "在企业提供较短的工时、不那么吃力的职责或新的培训的地方，许多员工不用强迫也会留下来继续工作；在企业不这样做的地方，提高养老金年龄只不过是把失业者从一类救济金挪到另一类救济金里。"},
+      {"en": "The saving to the public purse, in other words, may prove substantially smaller than supporters assume.", "zh": "换句话说，为国库省下的钱，可能比支持者设想的要少得多。"}
+    ],
+    [
+      {"en": "None of this weakens the case for reform, for the pressure on public finances is real and will inevitably intensify.", "zh": "这一切并没有削弱改革的理由，因为公共财政承受的压力是实实在在的，而且必然会加剧。"},
+      {"en": "It does suggest, however, that a later retirement age is not a solution in itself but one part of a larger bargain.", "zh": "不过，这确实说明，推迟退休年龄本身并不是解决办法，而只是一笔更大的交易中的一部分。"},
+      {"en": "Only if it is accompanied by measures that make longer working lives feasible, such as flexible jobs, protection against age prejudice and an earlier exit for those whose work has damaged their health, will it be accepted as fair.", "zh": "只有同时配上让延长工作年限切实可行的措施，例如灵活的岗位、防止年龄歧视的保护，以及让那些因工作损害了健康的人提前退出，推迟退休才会被人们看作是公平的。"},
+      {"en": "Imposed alone, it is likely to breed resentment among the very citizens on whose consent the whole system depends.", "zh": "如果单独强行推出，它很可能恰恰在整个制度有赖其同意的那些公民中间滋生怨恨。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "Which option do supporters of a later pension age regard as the least painful?",
+      "options": [
+        "Asking workers to pay higher contributions.",
+        "Reducing the benefits paid to the retired.",
+        "Having people remain in work for longer.",
+        "Encouraging families to have more children."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段第三、四句：支持者列出提高缴费、削减待遇、延长工作年限三条路，并主张“最后一种痛苦最小”。C 项是“working lives must lengthen”的同义改写。A、B 两项是被他们排在后面的另外两条路；D 项文中没有提到。"
+    },
+    {
+      "type": "推断",
+      "q": "What does the comparison between a builder and a lawyer imply?",
+      "options": [
+        "Manual workers are usually paid less than professionals.",
+        "A single pension age is harder on some workers than others.",
+        "Lawyers are more willing than builders to retire late.",
+        "Employers value experienced builders above lawyers."
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第三段第三句：一刀切地提高年龄，对最无力付出的人要求最多，六十岁身体累垮的建筑工人无法像律师那样接着干。可见同一个年龄线对不同职业的人并不一样重，选 B。A 项谈收入，文中未提；C 项把“能不能”偷换成“愿不愿”；D 项无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "According to the researchers, what mainly decides whether older people work longer?",
+      "options": [
+        "The sort of jobs that are open to them.",
+        "The age laid down in the pension law.",
+        "The size of the benefits they receive.",
+        "The amount they have managed to save."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第四段第二句：年长者是否工作得更久，“与其说取决于法律，不如说取决于他们能找到什么样的工作”。A 项是同义改写。B 项正是被比下去的那个因素，与原文相反；C、D 两项说的救济金数额和个人储蓄，文中都没有作为决定因素提出。"
+    },
+    {
+      "type": "词义",
+      "q": "The phrase “the public purse” in Paragraph 4 most probably refers to",
+      "options": [
+        "savings held by workers",
+        "profits earned by firms",
+        "donations to the poor",
+        "money spent by the state"
+      ],
+      "answer": 3,
+      "explain": "词义题，定位到第四段最后一句。上一句说提高年龄只是把失业者从一类救济金挪到另一类，救济金由政府支付，所以“省下的钱”省的是国家的开支；下一段的“public finances”也可印证，选 D。A、B 两项分别指个人和企业的钱，C 项指慈善捐款，都与语境不符。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarises the author’s position?",
+      "options": [
+        "Raising the pension age is unfair and ought to be abandoned.",
+        "A later pension age is justified only within a wider package.",
+        "Simple arithmetic shows later retirement to be a full answer.",
+        "Employers alone are to blame when older staff lose their jobs."
+      ],
+      "answer": 1,
+      "explain": "主旨题，定位到最后一段：改革的理由并未削弱，但推迟退休“本身不是解决办法，而是更大交易的一部分”，必须配上灵活岗位、反年龄歧视等措施才算公平。B 项概括了这一立场。A 项与“改革理由并未削弱”相反；C 项是支持者的看法；D 项以偏概全、过于绝对。"
+    }
+  ]
+}

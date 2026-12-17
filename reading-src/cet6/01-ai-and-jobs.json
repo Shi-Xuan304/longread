@@ -1,0 +1,99 @@
+{
+  "title": "Thinking Machines and the Future of Work",
+  "titleZh": "会思考的机器与工作的未来",
+  "topic": "科技与就业",
+  "paragraphs": [
+    [
+      {"en": "Every wave of new technology has provoked the fear that machines will make human labour redundant.", "zh": "每一波新技术到来时，都会引发这样的担忧：机器将使人的劳动变得多余。"},
+      {"en": "So far that fear has proved exaggerated: old occupations disappeared, yet new ones invariably emerged to replace them, and employment kept growing.", "zh": "迄今为止，这种担心都被证明是言过其实：旧的职业消失了，却总有新的职业出现来取而代之，就业人数也一直在增长。"},
+      {"en": "What makes the present wave feel different is that artificial intelligence can now perform tasks once thought to require a trained human mind, such as drafting contracts, writing computer code and reading medical images.", "zh": "这一波之所以让人感觉不同，是因为人工智能如今能够完成一些过去被认为需要训练有素的人脑才能胜任的任务，比如起草合同、编写计算机代码和解读医学影像。"}
+    ],
+    [
+      {"en": "Optimists, many of them economists, remain calm.", "zh": "乐观派依然镇定，他们当中有许多是经济学家。"},
+      {"en": "A job, they point out, is not a single activity but a bundle of tasks, and software rarely takes over the whole bundle.", "zh": "他们指出，一份工作并不是单一的活动，而是一组任务，软件很少能把这一整组任务全部接管。"},
+      {"en": "When a machine handles the routine part of the work, the person doing the job is free to concentrate on what remains, which is often the part that calls for judgement, persuasion or care.", "zh": "当机器处理了工作中例行公事的那部分，做这份工作的人就可以腾出手来专注于剩下的部分，而那往往正是需要判断力、说服力或关怀的部分。"},
+      {"en": "A translator who leaves first drafts to a program, for instance, can spend more time polishing the passages that matter most.", "zh": "比如，一位把初稿交给程序去做的译者，就能把更多时间花在打磨最要紧的段落上。"},
+      {"en": "Moreover, gains in productivity push prices down, and lower prices tend to raise demand, so that a cheaper service may end up employing more people rather than fewer.", "zh": "此外，生产率的提高会把价格压低，而价格降低往往会拉高需求，因此一项变便宜了的服务，最终雇用的人可能更多而不是更少。"}
+    ],
+    [
+      {"en": "Critics are sceptical of the assumption that history will repeat itself.", "zh": "批评者却对“历史会重演”这一假定持怀疑态度。"},
+      {"en": "Earlier machines replaced muscle, and workers responded by moving into jobs that relied on thinking; if thinking itself can be automated, it is not obvious where they should move next.", "zh": "早先的机器取代的是体力，工人的应对办法是转向依靠脑力的工作；假如连思考本身都能自动化，他们接下来该往哪里转，就不那么清楚了。"},
+      {"en": "Nor is speed a trivial matter.", "zh": "速度也不是无关紧要的小事。"},
+      {"en": "A change that unfolds over two generations allows children to choose different careers from their parents, whereas one that arrives within a decade leaves experienced workers stranded in the middle of their working lives.", "zh": "一场历经两代人才展开的变革，能让子女选择与父母不同的职业；而一场十年之内就到来的变革，却会让有经验的劳动者在职业生涯中途陷入进退两难的境地。"}
+    ],
+    [
+      {"en": "Even if total employment holds up, the gains are unlikely to be shared evenly.", "zh": "即使就业总量保持稳定，收益也不大可能平均分享。"},
+      {"en": "Those who own the technology, or whose skills it happens to complement, stand to benefit enormously, while those whose skills it substitutes may see their earnings fall.", "zh": "拥有这项技术的人，或是技能恰好与之互补的人，有望大大获益；而技能被它替代的人，收入则可能下降。"},
+      {"en": "Most vulnerable of all, some researchers suspect, are the entry-level positions in which young graduates have traditionally learned their trade, since these consist largely of the routine tasks that software performs best.", "zh": "一些研究者猜测，最容易受到冲击的是入门级岗位——年轻毕业生历来是在这些岗位上学会本行的，因为这类岗位的内容大多正是软件最擅长的例行任务。"},
+      {"en": "If that happens, firms may one day find themselves short of the experienced staff whom they never trained.", "zh": "果真如此，企业有朝一日可能会发现自己缺少有经验的员工，而这些人正是它们当初没有培养的。"}
+    ],
+    [
+      {"en": "It would be foolish to predict the outcome with any certainty.", "zh": "要十拿九稳地预言结局，那是不明智的。"},
+      {"en": "What can be said is that the result will depend less on the technology than on the choices made about how to deploy it.", "zh": "可以说的是，结果与其说取决于技术本身，不如说取决于人们在如何运用这项技术上所做的选择。"},
+      {"en": "Companies can design systems that assist their employees or systems that replace them, and governments can make retraining widely accessible or leave individuals to cope with the transition alone.", "zh": "企业可以设计辅助员工的系统，也可以设计取代员工的系统；政府可以让人人都能方便地获得再培训，也可以任由个人独自应对这场转变。"},
+      {"en": "Only if such choices are made deliberately will the benefits of intelligent machines reach the many rather than the few.", "zh": "只有审慎地作出这些选择，智能机器带来的好处才会惠及多数人，而不是少数人。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to the passage, what distinguishes the present wave of technology from earlier ones?",
+      "options": [
+        "It has been welcomed without any public anxiety.",
+        "It can do work that used to depend on educated minds.",
+        "It has already reduced the total number of jobs.",
+        "It is spreading more slowly than earlier inventions."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第一段末句：这一波之所以不同，是因为人工智能能完成过去认为需要训练有素的人脑才能做的任务。B 项是同义改写。A 项与首句“每一波技术都伴随担忧”相反；C 项文中没有提到；D 项与第三段“十年之内到来”的说法相悖。"
+    },
+    {
+      "type": "细节",
+      "q": "Why do optimists believe that artificial intelligence will not destroy most jobs?",
+      "options": [
+        "Machines are still too costly for most firms to adopt.",
+        "Governments will forbid firms to replace their workers.",
+        "Workers can easily move into jobs that rely on thinking.",
+        "Software usually takes over only some of the tasks in a job."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第二段第二句：工作是一组任务，软件很少能接管整组任务。D 项与之一致。A、B 两项文中没有提到；C 项张冠李戴，“转向脑力工作”是第三段批评者对过去的描述，而且他们恰恰怀疑这条路今后还走不走得通。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from the critics’ remarks about speed in Paragraph 3?",
+      "options": [
+        "Rapid change gives mid-career workers little time to adapt.",
+        "Slow change does more harm to society than rapid change.",
+        "Children are certain to lose more jobs than their parents did.",
+        "Experienced workers are better at learning new technology."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第三段末句：历经两代人的变革让子女可以另选职业，十年内到来的变革却让有经验的劳动者在职业中途陷入困境，可见变化越快，中年劳动者越来不及适应，选 A。B 项与原文相反；C 项过于绝对；D 项文中没有依据。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “complement” in Paragraph 4 is closest in meaning to",
+      "options": [
+        "make unnecessary",
+        "compete against",
+        "work well together with",
+        "take the place of"
+      ],
+      "answer": 2,
+      "explain": "词义题，定位到第四段第二句。该句把技能被 complement 的人与技能被 substitutes（替代）的人作对比：前者大大获益，后者收入可能下降，可见 complement 与“替代”相对，意为“相辅相成”，选 C。A、D 都是“替代”之意，正好相反；B 项“与之竞争”也不会带来获益。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the author’s main point?",
+      "options": [
+        "Artificial intelligence will soon make most human workers unnecessary.",
+        "The effect of intelligent machines on workers depends largely on human decisions.",
+        "History proves that fears about new machines are always groundless.",
+        "Young graduates should avoid any job that involves routine tasks."
+      ],
+      "answer": 1,
+      "explain": "主旨题，定位到最后一段：结果与其说取决于技术，不如说取决于人们如何使用技术的选择。B 项概括了这一立场。A 项是作者认为无法断言的悲观预测；C 项是乐观派的看法，且说得过于绝对；D 项文中没有这样的建议，属于无中生有。"
+    }
+  ]
+}

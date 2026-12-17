@@ -1,0 +1,99 @@
+{
+  "title": "A Bargain Worth Reading Again",
+  "titleZh": "一桩值得重读的交易",
+  "topic": "知识产权",
+  "paragraphs": [
+    [
+      {"en": "Few propositions in economic policy sound as self-evident as the claim that patents promote innovation.", "zh": "在经济政策领域，很少有哪个命题听上去像“专利促进创新”这一说法那样不言自明。"},
+      {"en": "An inventor who has spent years and a fortune on a new device will, it is said, be ruined if a rival can copy it the following week; grant him a temporary monopoly, and he will have every reason to invent again.", "zh": "据说，一个发明者在一件新装置上花了多年时间和一大笔钱，要是对手下个星期就能照抄，他就会倾家荡产；给他一段时间的垄断权，他才有十足的理由继续发明。"},
+      {"en": "So persuasive is this reasoning that it is seldom noticed how much it takes for granted.", "zh": "这套推理太有说服力了，以至于很少有人注意到它把多少东西当成了理所当然。"}
+    ],
+    [
+      {"en": "A patent was never meant to be a reward for cleverness alone.", "zh": "专利从来就不只是为了奖赏聪明才智。"},
+      {"en": "It is better understood as a bargain between the inventor and the public: in exchange for exclusive rights lasting a limited number of years, the inventor must disclose how the invention works, so that others may learn from it and, once the term has expired, use it freely.", "zh": "更恰当的理解是，它是发明者与公众之间的一桩交易：发明者换得为期若干年的独占权，同时必须公开这项发明的原理，好让别人从中学习，并在期限届满之后自由使用。"},
+      {"en": "The monopoly is the price society pays; the knowledge is what it buys.", "zh": "垄断权是社会付出的价钱，知识则是它买到的东西。"},
+      {"en": "Whether the price is worth paying depends, as with any purchase, on what is actually delivered.", "zh": "这个价钱付得值不值，同任何一笔买卖一样，要看实际到手的是什么。"}
+    ],
+    [
+      {"en": "In some industries the bargain appears to be honoured.", "zh": "在有些行业，这桩交易看来是得到了履行的。"},
+      {"en": "Where developing a product is enormously expensive and copying it is cheap, as is commonly said of new medicines, it is hard to see who would bear the initial cost without some assurance of protection.", "zh": "如果一种产品开发起来极其昂贵、仿制起来却很便宜——人们常说新药就是如此——那么没有某种保护作保证，很难想象谁会愿意承担最初的成本。"},
+      {"en": "Elsewhere the picture is less flattering.", "zh": "在别的领域，情形就没有这么好看了。"},
+      {"en": "In fields where a single product may incorporate thousands of patented components, firms have learned to accumulate patents not in order to make anything but in order to bargain with, or threaten, those who do.", "zh": "在一件产品可能包含成千上万个专利部件的领域，企业已经学会了囤积专利，目的不是要造出什么，而是用来同真正造东西的人讨价还价，或者威胁他们。"},
+      {"en": "Some businesses manufacture nothing at all, existing solely to buy up vaguely worded patents and to demand payment from companies that may never have heard of them.", "zh": "有些企业根本什么都不生产，它们存在的唯一目的，就是收购措辞含糊的专利，再向那些可能从未听说过这些专利的公司索要费用。"},
+      {"en": "For a young firm with a good idea and little money, the result can resemble a minefield: far from being encouraged to enter, it is warned to stay out.", "zh": "对一家有好点子却没什么钱的年轻公司来说，这种局面无异于一片雷区：它非但没有受到鼓励进场，反而被警告别进来。"}
+    ],
+    [
+      {"en": "Critics who conclude from all this that patents should simply be abolished go further than the evidence allows.", "zh": "有批评者由此断定专利应当干脆废除，这就超出了证据所能支持的范围。"},
+      {"en": "It may well be true, as they point out, that invention has flourished in times and places where patent protection was weak, and that inventors are driven by curiosity, reputation and the advantage of being first as well as by legal privilege.", "zh": "正如他们所指出的，在专利保护薄弱的时代和地方，发明照样兴旺，而且驱动发明者的除了法律特权，还有好奇心、名声和抢先一步的优势——这些很可能都是事实。"},
+      {"en": "But it does not follow that nothing would be lost; the industries in which protection matters most are precisely those in which failure is most costly, and nobody can be sure which discoveries would quietly never have been attempted.", "zh": "但不能由此推出废除专利就毫无损失；最需要保护的行业，恰恰是失败代价最高的行业，而谁也无法确定，会有哪些发现就此无声无息地根本没人去尝试。"}
+    ],
+    [
+      {"en": "The sensible question, then, is not whether to have patents but what kind.", "zh": "因此，明智的问法不是要不要专利，而是要什么样的专利。"},
+      {"en": "Were patent offices to examine applications more strictly, refusing protection to what is obvious or loosely described, and were the length of protection matched more closely to the real cost of invention in each field, most of the abuses described above would lose their appeal.", "zh": "假如专利局审查申请时更严格一些，对显而易见或描述含糊的东西不予保护，假如保护期限能更贴近各个领域发明的实际成本，上面说到的种种滥用大多就无利可图了。"},
+      {"en": "None of this is beyond the wit of legislators, though it is plainly beyond the wishes of those who profit from the present confusion.", "zh": "这些事没有一件超出立法者的智力所及，不过显然超出了那些从眼下的混乱中获利者的意愿。"},
+      {"en": "A bargain that has drifted so far in favour of one party is not sacred; it is merely overdue for revision.", "zh": "一桩已经如此偏向一方的交易并不神圣，它只不过是早该修订了。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, what does the public receive in return for granting a patent?",
+      "options": [
+        "A share of the profits earned from the invention",
+        "Open knowledge of how the invention functions",
+        "A promise that the inventor will go on inventing",
+        "Lower prices while the patent remains in force"
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第二段第二句：发明者换得若干年独占权，同时必须公开发明的原理，供他人学习并在期满后自由使用；下一句又说“知识是社会买到的东西”。B 项是同义改写。A、D 两项文中未提；C 项来自第一段转述的流行看法，说的是发明者的动机，并不是公众换来的东西。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “flattering” (Para. 3) is closest in meaning to",
+      "options": [
+        "complicated",
+        "accurate",
+        "familiar",
+        "favourable"
+      ],
+      "answer": 3,
+      "explain": "词义题，定位到第三段第三句。上文说在新药这类行业，这桩交易“得到了履行”；Elsewhere 引出对比，下文列举囤积专利、索要费用等弊端，可见是说别处的情形“没那么好看”，flattering 意为“讨人喜欢的、有利的”，选 D。A“复杂”、B“准确”、C“熟悉”代入后都体现不出前后一褒一贬的对比。"
+    },
+    {
+      "type": "细节",
+      "q": "The author mentions businesses that “manufacture nothing at all” (Para. 3) in order to show that",
+      "options": [
+        "patents can serve to extract payment rather than to create",
+        "small firms can prosper without making any products",
+        "patented components have become too numerous to count",
+        "new medicines are costly to develop but cheap to copy"
+      ],
+      "answer": 0,
+      "explain": "细节题（例证目的），定位到第三段第五句。它紧接上句“囤积专利不是为了造东西，而是为了讨价还价或威胁”，举出什么都不生产、专靠索要费用为生的企业，是为了说明专利可以被用来榨取钱财而不是创造，选 A。B 项把年轻公司说成了受益者，与末句相反；C 项夸大了上句的细节；D 项是本段前半的内容，张冠李戴。"
+    },
+    {
+      "type": "推断",
+      "q": "It can be inferred from Paragraph 4 that the author thinks abolishing patents would",
+      "options": [
+        "bring invention to a halt in most industries",
+        "make little difference, since curiosity drives inventors",
+        "risk losing costly research that nobody would undertake",
+        "chiefly harm the firms that merely collect patents"
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第四段末句：不能说废除专利就毫无损失，最需要保护的恰恰是失败代价最高的行业，谁也不知道哪些发现会因此无人尝试。由此可推出 C。A 项夸大，作者承认发明者还有别的动力；B 项是批评者的看法，作者只部分认可，并明说“不能由此推出毫无损失”；D 项文中没有依据。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarises the author’s main argument?",
+      "options": [
+        "The patent system needs reform rather than abolition.",
+        "Patents have always done more harm than good.",
+        "Inventors deserve longer protection than they now enjoy.",
+        "Patent law matters only to the makers of medicines."
+      ],
+      "answer": 0,
+      "explain": "主旨题。末段首句说“问题不是要不要专利，而是要什么样的专利”，并提出严格审查、按领域调整保护期等办法，末句说这桩交易“早该修订”，可见作者主张改革而不是废除，选 A。B 项接近第四段作者认为“走得太远”的观点；C 项文中没有依据，作者只主张保护期与成本相称；D 项以偏概全。"
+    }
+  ]
+}

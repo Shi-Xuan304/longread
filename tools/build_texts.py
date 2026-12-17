@@ -7,6 +7,7 @@
   * Project Gutenberg 公版书            —— 公有领域
   * NIH News in Health                  —— 美国国立卫生研究院，官方声明 “Our material is not copyrighted”
   * English Wikipedia                   —— CC BY-SA 4.0，节选，保留出处链接
+  * reading-src/ 里的考试仿真阅读       —— 本项目原创（不是真题），一篇一个 json，格式见 tools/check_reading.py
 下载的原始文件缓存在 tools/cache/，删掉后重新运行会再次下载。
 """
 import html
@@ -22,6 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "tools", "cache")
 OUT_JS = os.path.join(ROOT, "data", "texts.js")
 DICT_TSV = os.path.join(ROOT, "data", "dict.tsv")
+READING_DIR = os.path.join(ROOT, "reading-src")
 UA = "LongReadVocab/1.0 (offline study app builder)"
 
 
@@ -312,48 +314,242 @@ WIKI_TARGET_WORDS = 2600
 WIKI_MAX_WORDS = 3400
 
 
+# 公式转成纯文本后只剩一串数学字母（𝐫、ℋ 之类），读不了，整行丢掉
+MATH_RE = re.compile("[\U0001D400-\U0001D7FF\u210B\u2202\u2211\u222B]")
+
+
+def wiki_page(title, target=WIKI_TARGET_WORDS, limit=WIKI_MAX_WORDS, skip=()):
+    """取一个维基百科条目的纯文本，从头截到约 target 词（在二级标题处收尾，最多 limit 词）。
+    skip 里列出的章节连同子章节整节跳过（比如全是公式推导的）；写成 "~标题" 则只跳过该标题下直属的正文、
+    保留它的子章节。返回 (条目标题, blocks, 条目网址)。"""
+    url = ("https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1"
+           "&exsectionformat=wiki&redirects=1&titles=" + urllib.parse.quote(title))
+    data = json.loads(fetch(url, "wikipedia/" + re.sub(r"[^A-Za-z0-9]+", "_", title).strip("_") + ".json"))
+    page = next(iter(data["query"]["pages"].values()))
+    if "extract" not in page:
+        raise SystemExit(f"维基百科没有这个条目: {title!r}")
+    blocks, words = [], 0
+    skip_level, skip_intro = None, False          # 正在整节跳过的章节层级；是否正在跳过某个标题的直属正文
+    for raw in page["extract"].split("\n"):
+        line = raw.strip()
+        if not line:
+            continue
+        m = re.fullmatch(r"(={2,})\s*(.+?)\s*\1", line)
+        if m:
+            level, name = len(m.group(1)), m.group(2)
+            if name.lower() in WIKI_STOP:
+                break
+            if level == 2 and words >= target:
+                break
+            if skip_level is not None and level <= skip_level:
+                skip_level = None
+            if skip_level is None and name in skip:
+                skip_level = level
+            skip_intro = "~" + name in skip
+            if skip_level is None:
+                blocks.append("## " + name)
+            continue
+        if skip_level is not None or skip_intro or "displaystyle" in line or len(line) < 60 or MATH_RE.search(line):
+            continue
+        n = len(line.split())
+        if words + n > limit:
+            break
+        blocks.append(tidy(line))
+        words += n
+    # 去掉没有正文的标题
+    cleaned = [b for i, b in enumerate(blocks)
+               if not (b.startswith("## ") and (i + 1 == len(blocks) or blocks[i + 1].startswith("## ")))]
+    page_url = "https://en.wikipedia.org/wiki/" + urllib.parse.quote(page["title"].replace(" ", "_"))
+    return page["title"], cleaned, page_url
+
+
 def wiki_items():
     items = []
     for title, zh, intro in WIKI_ARTICLES:
-        url = ("https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1"
-               "&exsectionformat=wiki&redirects=1&titles=" + urllib.parse.quote(title))
-        data = json.loads(fetch(url, "wikipedia/" + title.replace(" ", "_") + ".json"))
-        page = next(iter(data["query"]["pages"].values()))
-        blocks, words, section_start, stop = [], 0, 0, False
-        for raw in page["extract"].split("\n"):
-            line = raw.strip()
-            if not line:
-                continue
-            m = re.fullmatch(r"(={2,})\s*(.+?)\s*\1", line)
-            if m:
-                if m.group(2).lower() in WIKI_STOP:
-                    break
-                if len(m.group(1)) == 2:
-                    if words >= WIKI_TARGET_WORDS:
-                        break
-                    section_start = len(blocks)
-                blocks.append("## " + m.group(2))
-                continue
-            if "displaystyle" in line or len(line) < 60:
-                continue
-            n = len(line.split())
-            if words + n > WIKI_MAX_WORDS:
-                stop = True
-                break
-            blocks.append(tidy(line))
-            words += n
-        # 去掉没有正文的标题
-        cleaned = []
-        for idx, b in enumerate(blocks):
-            if b.startswith("## ") and (idx + 1 == len(blocks) or blocks[idx + 1].startswith("## ")):
-                continue
-            cleaned.append(b)
-        page_url = "https://en.wikipedia.org/wiki/" + urllib.parse.quote(page["title"].replace(" ", "_"))
+        name, blocks, page_url = wiki_page(title)
         items.append(dict(
             id="wiki-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-"), kind="science",
-            title=page["title"], titleZh=zh, author="Wikipedia contributors", year="",
+            title=name, titleZh=zh, author="Wikipedia contributors", year="",
             license="CC BY-SA 4.0 · 节选自英文维基百科", url=page_url, intro=intro,
-            chapters=[dict(title=page["title"], blocks=cleaned)],
+            chapters=[dict(title=name, blocks=blocks)],
+        ))
+    return items
+
+
+# 《三体》专题：小说英译本有版权，不能收录；这里用维基百科上关于它的条目
+THREE_BODY = [
+    ("The Three-Body Problem (novel)", "《三体》：小说介绍", ()),
+    ("The Dark Forest", "《黑暗森林》：小说介绍", ()),
+    ("Death's End", "《死神永生》：小说介绍", ()),
+    ("Dark forest hypothesis", "黑暗森林假说", ()),
+    ("Fermi paradox", "费米悖论", ()),
+    ("Three-body problem", "三体问题（物理学）", ("~Mathematical description", "Solutions")),   # 公式推导和解法综述跳过，留下概念和历史
+    ("Liu Cixin", "刘慈欣", ()),
+]
+
+
+def three_body_item():
+    chapters = []
+    for title, zh, skip in THREE_BODY:
+        name, blocks, page_url = wiki_page(title, target=1800, limit=2400, skip=skip)
+        chapters.append(dict(title=name, titleZh=zh, blocks=blocks, url=page_url))
+    return dict(
+        id="three-body", kind="science", title="The Three-Body Problem: A Reader's Companion", titleZh="《三体》专题",
+        author="Wikipedia contributors", year="", license="CC BY-SA 4.0 · 节选自英文维基百科",
+        url="https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)",
+        intro="用英文读《三体》的世界：三部曲各自的情节与评价、黑暗森林假说、费米悖论、物理学里真正的“三体问题”，还有刘慈欣本人。前三章含剧透。小说英译本受版权保护，没有收录；自己买的电子书可以用“导入”读。",
+        chapters=chapters,
+    )
+
+
+# ----------------------------------------------------------------------------
+# 考试仿真阅读：本项目原创的文章，带逐句参考译文和选择题
+# ----------------------------------------------------------------------------
+READING_SETS = [
+    dict(dir="cet4", id="exam-cet4", level="cet4", words=(300, 400), asl=(13, 21), hard=(1.5, 6), rich=("cet4", 30),
+         title="CET-4 Style Reading: High-Frequency Topics", titleZh="四级仿真阅读 · 高频话题",
+         intro="仿四级“仔细阅读”写的原创文章：每篇三四百词、五道选择题，话题取自四级最常考的校园、消费、健康、科技与生活。每句都有参考译文，每题都有中文解析。不是真题。"),
+    dict(dir="cet6", id="exam-cet6", level="cet6", words=(400, 500), asl=(17, 25), hard=(4, 10), rich=("cet6+ky", 9),
+         title="CET-6 Style Reading: High-Frequency Topics", titleZh="六级仿真阅读 · 高频话题",
+         intro="仿六级“仔细阅读”写的原创文章：每篇四五百词、五道选择题，话题集中在科技伦理、经济、教育政策与社会议题，句子更长、观点更绕。每句都有参考译文，每题都有中文解析。不是真题。"),
+    dict(dir="ky", id="exam-ky", level="ky", words=(420, 540), asl=(20, 29), hard=(5, 12), rich=("cet6+ky", 12),
+         title="Postgraduate Exam Style Reading: High-Frequency Topics", titleZh="考研仿真阅读 · 高频话题",
+         intro="仿考研英语阅读 Part A 写的原创文章：外刊评论的写法，先摆现象、再辨观点、最后亮态度，长难句密集。每篇五道题，覆盖细节、推断、词义、态度、主旨。每句都有参考译文，每题都有中文解析。不是真题。"),
+]
+# words 词数范围；asl 平均句长；hard 六级以上词（六级、考研、超纲）占全部词的百分比；
+# rich 每篇至少要有多少个不重复的目标词——文章是给人学词用的，词太浅就白读了。后三项只提醒，不拦构建
+QUIZ_TYPES = ("细节", "推断", "主旨", "词义", "态度")
+
+# 与 js/lex.js 的 splitSentences 保持一致：译文按句对应，所以两边的断句必须相同
+SENT_ABBR = {"mr", "mrs", "ms", "dr", "st", "prof", "vs", "etc", "e.g", "i.e", "no", "jr", "sr", "mt", "col",
+             "gen", "rev", "hon", "messrs", "vol", "fig", "co", "inc", "ltd", "u.s", "u.k", "ph.d", "a.m", "p.m", "cf", "ca", "viz"}
+SENT_RE = re.compile(r"[.!?]+[\"”’')\]]*\s+")
+
+
+def split_sentences(text):
+    out, start = [], 0
+    for m in SENT_RE.finditer(text):
+        end = m.end()
+        tail = re.search(r"(\S+)$", text[start : m.start()])
+        last = re.sub(r"^[(\"“‘'\[]+", "", tail.group(1) if tail else "")
+        if m.group(0)[0] == "." and (last.lower() in SENT_ABBR or re.fullmatch(r"[A-Z]", last)):
+            continue
+        if re.match(r"[a-z]", text[end : end + 1]):
+            continue
+        out.append(text[start:end])
+        start = end
+    if start < len(text):
+        out.append(text[start:])
+    return out
+
+
+def clean_en(s):
+    s = re.sub(r"\s+", " ", str(s)).strip()
+    return re.sub(r"(?<=[A-Za-z])'(?=[A-Za-z])", "’", s)          # 撇号统一成弯的
+
+
+def check_passage(data, spec):
+    """检查一篇仿真阅读的结构，返回问题列表（空列表表示合格）。"""
+    bad = []
+    for key in ("title", "titleZh", "topic"):
+        if not isinstance(data.get(key), str) or not data[key].strip():
+            bad.append(f"缺少 {key}")
+    paras = data.get("paragraphs")
+    if not isinstance(paras, list) or not 3 <= len(paras) <= 8:
+        return bad + ["paragraphs 应为 3–8 段"]
+    words = 0
+    for pi, para in enumerate(paras, 1):
+        if not isinstance(para, list) or not para:
+            bad.append(f"第 {pi} 段应是由 {{en, zh}} 组成的非空数组")
+            continue
+        sents = []
+        for si, s in enumerate(para, 1):
+            where = f"第 {pi} 段第 {si} 句"
+            if not isinstance(s, dict) or not str(s.get("en", "")).strip() or not str(s.get("zh", "")).strip():
+                bad.append(f"{where}：en 和 zh 都要有")
+                continue
+            en = clean_en(s["en"])
+            if '"' in en:
+                bad.append(f"{where}：英文里请用弯引号 “ ”，不要用直引号")
+            if not re.search(r"[.!?][”’)]*$", en):
+                bad.append(f"{where}：要以句号、问号或感叹号结尾：{en[-30:]!r}")
+            if not re.search(r"[一-鿿]", s["zh"]):
+                bad.append(f"{where}：zh 不是中文")
+            sents.append(en)
+            words += len(TOKEN_RE.findall(en))
+        got = [x.strip() for x in split_sentences(" ".join(sents))]
+        if got != sents:
+            for a, b in zip(got, sents):
+                if a != b:
+                    bad.append(f"第 {pi} 段断句对不上——程序会断成 {a[:70]!r}，而你写的是 {b[:70]!r}。一个 en 里只能有一句话，句中不要有带句点的缩写")
+                    break
+            else:
+                bad.append(f"第 {pi} 段断句数目对不上：程序断出 {len(got)} 句，你写了 {len(sents)} 句")
+    lo, hi = spec["words"]
+    if not lo <= words <= hi:
+        bad.append(f"全文 {words} 词，应在 {lo}–{hi} 之间")
+    quiz = data.get("quiz")
+    if not isinstance(quiz, list) or len(quiz) != 5:
+        return bad + ["quiz 应该正好 5 题"]
+    for qi, q in enumerate(quiz, 1):
+        if not isinstance(q, dict):
+            bad.append(f"第 {qi} 题格式不对")
+            continue
+        opts = q.get("options")
+        if not str(q.get("q", "")).strip():
+            bad.append(f"第 {qi} 题缺少题干 q")
+        if not isinstance(opts, list) or len(opts) != 4 or len({str(o).strip().lower() for o in opts}) != 4:
+            bad.append(f"第 {qi} 题应有 4 个互不相同的选项")
+        elif any(re.match(r"^[A-D][.)、]\s", str(o)) for o in opts):
+            bad.append(f"第 {qi} 题的选项不要自带 A. B. 这样的编号")
+        if q.get("answer") not in (0, 1, 2, 3):
+            bad.append(f"第 {qi} 题的 answer 应是 0–3 的整数")
+        if q.get("type") not in QUIZ_TYPES:
+            bad.append(f"第 {qi} 题的 type 应是 {' / '.join(QUIZ_TYPES)} 之一")
+        if len(str(q.get("explain", ""))) < 30 or not re.search(r"[一-鿿]", str(q.get("explain", ""))):
+            bad.append(f"第 {qi} 题的 explain 要用中文写清楚定位和理由（至少 30 字）")
+    if len({q.get("answer") for q in quiz if isinstance(q, dict)}) < 3:
+        bad.append("5 道题的正确答案至少要分布在 3 个不同的选项位置上")
+    return bad
+
+
+def passage_chapter(data, n):
+    """把一篇仿真阅读的源文件变成读物里的一章。"""
+    blocks, pairs = [], []
+    for para in data["paragraphs"]:
+        ens = [clean_en(s["en"]) for s in para]
+        blocks.append(" ".join(ens))
+        pairs += [[en, re.sub(r"\s+", " ", s["zh"]).strip()] for en, s in zip(ens, para)]
+    quiz = [dict(type=q["type"], q=clean_en(q["q"]), options=[clean_en(o) for o in q["options"]], answer=q["answer"], explain=q["explain"].strip())
+            for q in data["quiz"]]
+    return dict(title=f"{n}. {clean_en(data['title'])}", titleZh=data["titleZh"].strip(), topic=data["topic"].strip(),
+                blocks=blocks, tr=pairs, quiz=quiz)
+
+
+def reading_files(spec):
+    folder = os.path.join(READING_DIR, spec["dir"])
+    if not os.path.isdir(folder):
+        return []
+    return [os.path.join(folder, f) for f in sorted(os.listdir(folder)) if f.endswith(".json")]
+
+
+def reading_items():
+    items = []
+    for spec in READING_SETS:
+        chapters = []
+        for path in reading_files(spec):
+            with open(path, encoding="utf-8") as f:
+                data = json.load(f)
+            bad = check_passage(data, spec)
+            if bad:
+                raise SystemExit(f"{os.path.relpath(path, ROOT)} 有问题：\n  " + "\n  ".join(bad))
+            chapters.append(passage_chapter(data, len(chapters) + 1))
+        if not chapters:
+            continue
+        items.append(dict(
+            id=spec["id"], kind="exam", level=spec["level"], title=spec["title"], titleZh=spec["titleZh"],
+            author="长读 LongRead 原创", year="2026", license="本项目原创 · 仿真题，非真题", url="",
+            intro=spec["intro"], chapters=chapters,
         ))
     return items
 
@@ -462,10 +658,13 @@ def main():
     if not os.path.exists(DICT_TSV):
         sys.exit("请先运行 tools/build_dict.py 生成 data/dict.tsv")
     lex = Lex(DICT_TSV)
+    print("整理考试仿真阅读 …")
+    items = reading_items()
     print("整理 NIH …")
-    items = [nih_item()]
+    items.append(nih_item())
     print("整理 Wikipedia …")
     items += wiki_items()
+    items.append(three_body_item())
     print("整理 Project Gutenberg …")
     items += gutenberg_items()
     for it in items:
@@ -473,7 +672,8 @@ def main():
     scores = sorted(it["stats"]["score"] for it in items)
     for it in items:
         s = it["stats"]["score"]
-        it["level"] = "cet4" if s < 20 else "cet6" if s < 28 else "ky" if s < 36 else "hard"
+        if "level" not in it:                 # 仿真阅读的难度是指定的，其余按分数估算
+            it["level"] = "cet4" if s < 20 else "cet6" if s < 28 else "ky" if s < 36 else "hard"
         st = it["stats"]
         print(f"  {it['level']:5} score={st['score']:5} words={st['words']:6} asl={st['asl']:5} hard%={st['hard']:5} "
               f"4/6/k/x={st['cet4']}/{st['cet6']}/{st['ky']}/{st['beyond']}  {it['id']}")

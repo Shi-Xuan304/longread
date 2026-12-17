@@ -1,0 +1,98 @@
+{
+  "title": "Working While Studying: Is It Worth It?",
+  "titleZh": "边读书边打工，值得吗？",
+  "topic": "校园生活",
+  "paragraphs": [
+    [
+      {"en": "Walk into any coffee shop near a university in the evening, and the person who takes your order may well be a student.", "zh": "傍晚走进大学附近的任何一家咖啡店，给你点单的人很可能就是一名学生。"},
+      {"en": "Part-time employment has become an ordinary feature of campus life, and the reasons are not hard to understand.", "zh": "兼职已经成了校园生活中一个很平常的现象，其中的原因也不难理解。"},
+      {"en": "Some students need the income to cover their daily expenses, while others simply want to spend their own earnings instead of relying on an allowance from their parents.", "zh": "有些学生需要这笔收入来应付日常开销，另一些学生只是想花自己挣来的钱，而不是依赖父母给的生活费。"}
+    ],
+    [
+      {"en": "Money, however, is not the only benefit a job provides.", "zh": "不过，一份工作带来的好处并不只是钱。"},
+      {"en": "A student who serves customers for a few months learns to be on time, to stay polite with difficult people and to finish a task even when it is boring.", "zh": "一个学生接待顾客几个月下来，就学会了守时，学会了对难缠的人保持礼貌，也学会了即使任务枯燥也要把它做完。"},
+      {"en": "These are qualities that no textbook teaches, and employers value them highly when they choose among graduates with similar qualifications.", "zh": "这些都是课本上学不到的品质，而雇主在学历相近的毕业生中挑选时，非常看重它们。"}
+    ],
+    [
+      {"en": "But there is a price to pay, and it is usually paid in time.", "zh": "但这是有代价的，而付出的代价通常是时间。"},
+      {"en": "A week contains a fixed number of hours, so every hour devoted to work must be taken from some other activity.", "zh": "一周所含的小时数是固定的，所以投入到打工上的每一个小时，都得从别的活动上挪过来。"},
+      {"en": "Students initially sacrifice television or games, which does little harm.", "zh": "学生起初牺牲的是看电视或打游戏的时间，这没什么坏处。"},
+      {"en": "As the working hours expand, though, they begin to cut into sleep and study, and that is where the trouble starts.", "zh": "可是随着打工时间越来越长，它们开始挤占睡眠和学习的时间，麻烦也就从这里开始了。"},
+      {"en": "Teachers frequently observe that students who work late at night arrive at morning lectures exhausted and struggle to concentrate on the lesson.", "zh": "老师们经常发现，夜里打工到很晚的学生，早上来上课时已经筋疲力尽，很难集中精力听讲。"},
+      {"en": "If nothing changes, the fatigue eventually shows in their academic performance.", "zh": "如果情况不改变，这种疲劳最终会在他们的学业成绩上显现出来。"}
+    ],
+    [
+      {"en": "Surprisingly, students with a small job often manage their time better than peers with no job at all.", "zh": "出人意料的是，做一份小兼职的学生，往往比完全不打工的同龄人更会安排时间。"},
+      {"en": "Because their free hours are limited, they tend to plan the week carefully and waste less of it.", "zh": "因为空闲时间有限，他们往往会仔细规划一周的安排，浪费掉的时间也更少。"},
+      {"en": "The real issue, therefore, is not working itself but working excessive hours.", "zh": "因此，真正的问题不在于打工本身，而在于打工时间过长。"}
+    ],
+    [
+      {"en": "For the majority of students, the sensible approach is to set a realistic limit before accepting a job.", "zh": "对大多数学生来说，明智的做法是在接下一份工作之前，先定一个切合实际的上限。"},
+      {"en": "Decide how many hours you can spare each week, write your classes and study periods into a timetable first, and only then fit the work around them.", "zh": "先想好每周能抽出多少个小时，把上课和自习的时间先写进时间表，然后再把打工安排在这些时间的空当里。"},
+      {"en": "If your grades begin to decline, treat it as a warning and reduce your hours.", "zh": "如果成绩开始下滑，就把它当作一个警告，减少打工的时间。"},
+      {"en": "A part-time job should support your education, not replace it.", "zh": "兼职应该为你的学业服务，而不是取代它。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to the passage, what do students gain from a part-time job besides money?",
+      "options": [
+        "Knowledge that is also taught in textbooks.",
+        "Practical habits and skills that employers appreciate.",
+        "A promise of a full-time job after graduation.",
+        "Better results in their morning classes."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第二段：打工的学生学会守时、对难缠的人保持礼貌、把枯燥的任务做完，这些品质课本不教，雇主却很看重。B 项是同义概括。A 项与“课本不教”相反；C 项的工作保证和 D 项的成绩提高，文中都没有提到。"
+    },
+    {
+      "type": "细节",
+      "q": "When does part-time work begin to cause trouble?",
+      "options": [
+        "When students stop watching television.",
+        "When students have to serve difficult customers.",
+        "When students spend their pay too quickly.",
+        "When it takes away time for rest and study."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第三段第四句：打工时间变长后开始挤占睡眠和学习，麻烦由此开始。D 项是同义改写。A 项说的是起初放弃看电视，原文说这“没什么坏处”；B 项是第二段讲的锻炼而非麻烦；C 项文中没有提到。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred about students who have a small job?",
+      "options": [
+        "Having less free time pushes them to use it well.",
+        "They usually earn more than they really need.",
+        "They get higher grades than all other students.",
+        "They sleep less than students who do not work."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第四段第二句：因为空闲时间有限，他们仔细规划一周、浪费更少。由此可推出 A 项。B 项无中生有；C 项把“更会安排时间”偷换成“成绩最高”，说法也过于绝对；D 项说的是第三段打工过多的学生，张冠李戴。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “spare” in the last paragraph is closest in meaning to",
+      "options": [
+        "count up",
+        "waste",
+        "afford to give",
+        "wish to rest"
+      ],
+      "answer": 2,
+      "explain": "词义题，定位到最后一段第二句：先决定每周能 spare 多少个小时，再把打工安排进去。这里指“抽得出、匀得出”，所以选 C。A“数一数”、B“浪费”、D“想休息”代入后，都与“先定上限、再安排工作”的语境不符。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the author's main point about part-time work?",
+      "options": [
+        "Students should avoid it until they graduate.",
+        "It matters more than what is learned in class.",
+        "It is mainly a way to help parents save money.",
+        "It is useful as long as the hours are kept under control."
+      ],
+      "answer": 3,
+      "explain": "主旨题。全文先讲打工的好处，再讲代价，第四段点明“问题不在打工本身，而在打工时间过长”，末段建议先定上限。D 项概括了这一观点。A、B 两项都与末句“兼职应为学业服务，而不是取代它”不符；C 项文中没有提到。"
+    }
+  ]
+}

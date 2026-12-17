@@ -1,0 +1,99 @@
+{
+  "title": "What the Home Office Leaves Out",
+  "titleZh": "居家办公漏掉了什么",
+  "topic": "职场",
+  "paragraphs": [
+    [
+      {"en": "Not long ago, working from home was a privilege granted to a trusted few.", "zh": "就在不久以前，居家办公还是只给少数受信任的人的一种特权。"},
+      {"en": "Today, in many office-based industries, it has become an ordinary arrangement, and employees who are asked to return to their desks five days a week often treat the request as an insult.", "zh": "如今，在许多以办公室工作为主的行业里，它已成为寻常的安排；被要求每周五天回到办公桌前的员工，往往把这种要求视为一种冒犯。"},
+      {"en": "The advantages are too obvious to need much defence: no crowded trains, more time with the family, and the freedom to live far from an expensive city centre.", "zh": "它的好处显而易见，无须多加辩护：不用挤拥挤的列车，陪伴家人的时间更多，还可以自由地住在远离昂贵市中心的地方。"}
+    ],
+    [
+      {"en": "Managers who were once sceptical have been reassured by the fact that the work still gets done.", "zh": "曾经持怀疑态度的管理者，因为工作照样能完成而放下了心。"},
+      {"en": "Reports are written, calls are answered and deadlines are met, sometimes more reliably than before.", "zh": "报告照写，电话照接，任务如期完成，有时甚至比以前更可靠。"},
+      {"en": "Supporters conclude that the office was never much more than a costly habit, and that firms clinging to it are simply reluctant to trust their staff.", "zh": "支持者由此断定，办公室从来不过是一种代价高昂的习惯，而那些死守着它不放的公司，只不过是不愿意信任自己的员工。"}
+    ],
+    [
+      {"en": "Yet a growing number of researchers suspect that this conclusion measures the wrong thing.", "zh": "然而，越来越多的研究者怀疑，这个结论衡量错了对象。"},
+      {"en": "What remote work preserves is the output that can be counted today; what it may erode is harder to see and slower to appear.", "zh": "远程办公保住的，是今天数得出来的产出；它可能侵蚀的东西，却更难看见，显现得也更慢。"},
+      {"en": "Much of what a newcomer learns in an office is never formally taught.", "zh": "新人在办公室里学到的东西，有许多从来不是正式教的。"},
+      {"en": "It is picked up by overhearing how a senior colleague calms an angry client, or by asking a quick question that would seem too trivial to justify a scheduled video call.", "zh": "这些东西是在无意中听到资深同事如何安抚发火的客户时学来的，或是在随口问一个小问题时学来的，而那种问题似乎太琐碎，不值得专门约一次视频通话。"},
+      {"en": "Deprived of such chances, junior staff may perform their assigned tasks perfectly well while developing more slowly than they otherwise would.", "zh": "失去了这样的机会，初级员工也许能把分配给自己的任务完成得很好，成长的速度却比本来应有的要慢。"}
+    ],
+    [
+      {"en": "There are other hidden costs.", "zh": "隐性的代价还有别的。"},
+      {"en": "Ideas that arise from unplanned conversations between people in different departments become rarer when every meeting has an agenda.", "zh": "当每次会议都有既定议程时，那些从不同部门的人之间不期而遇的交谈中产生的想法，就变得更少了。"},
+      {"en": "Those who stay at home, moreover, risk being overlooked when promotions are decided, not because they contribute less but because their efforts are less visible to those in charge.", "zh": "此外，留在家里的人在决定晋升时有被忽视的风险，这并不是因为他们贡献少，而是因为他们的努力不那么容易被主管看到。"},
+      {"en": "And the boundary between work and rest, which the daily journey used to mark, tends to dissolve, leaving some employees feeling that they are never entirely off duty.", "zh": "而工作与休息之间那条过去由每天的通勤来划定的界线，往往会消失，让一些员工觉得自己从来没有真正下过班。"}
+    ],
+    [
+      {"en": "None of this means that the old arrangement should be restored.", "zh": "这一切并不意味着应当恢复旧的安排。"},
+      {"en": "The gains in flexibility are real, and few workers would willingly surrender them.", "zh": "灵活性上的收获是实实在在的，没有多少员工会心甘情愿地放弃。"},
+      {"en": "The sensible question is not whether people should come to the office but what the office is for.", "zh": "明智的问法不是人们该不该来办公室，而是办公室是用来做什么的。"},
+      {"en": "If the days spent together are devoted to the things that are difficult to do apart, such as training newcomers, settling disagreements and exchanging half-formed ideas, a mixed arrangement may offer the best of both worlds.", "zh": "如果大家聚在一起的日子，用来做那些分开时难以做好的事，比如培养新人、化解分歧、交流尚未成形的想法，那么混合式的安排也许能两全其美。"},
+      {"en": "If they are spent sitting silently in front of the same screens, the journey will have been wasted.", "zh": "如果这些日子只是用来默默地坐在同样的屏幕前，那么这一趟路就白跑了。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "What has persuaded once-doubtful managers to accept working from home?",
+      "options": [
+        "Employees have threatened to resign if called back.",
+        "Staff have promised to work longer hours at home.",
+        "Tasks continue to be completed as well as before.",
+        "Researchers have proved that offices are unnecessary."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段首句：原先持怀疑态度的管理者之所以放心，是因为工作照样完成。C 项是同义改写。A 项把第一段“员工视之为冒犯”夸大成以辞职相威胁；B 项文中未提；D 项张冠李戴，研究者在第三段恰恰对此提出了怀疑。"
+    },
+    {
+      "type": "细节",
+      "q": "According to the researchers, what do junior employees lose when they work remotely?",
+      "options": [
+        "Chances to learn informally from experienced colleagues.",
+        "The ability to finish the tasks assigned to them.",
+        "Formal training courses provided by their employers.",
+        "The right to ask questions during video meetings."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段第三至五句：新人学到的许多东西并非正式传授，而是靠旁听资深同事、随口提问得来，远程办公使他们失去这些机会。A 项正确。B 项与“任务完成得很好”相反；C 项与“从来不是正式教的”不符；D 项无中生有。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred about promotion from Paragraph 4?",
+      "options": [
+        "Remote workers generally contribute less than office workers.",
+        "Managers deliberately punish those who refuse to return.",
+        "Employees working at home care little about promotion.",
+        "Being seen by one’s superiors improves one’s chances."
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第四段第三句：居家者可能在晋升时被忽视，不是因为贡献少，而是因为努力不易被主管看到，可见“被看见”影响晋升，选 D。A 项与“并非贡献少”相反；B 项“故意惩罚”文中没有依据；C 项无中生有。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “erode” in Paragraph 3 is closest in meaning to",
+      "options": [
+        "suddenly reveal",
+        "gradually damage",
+        "carefully record",
+        "greatly improve"
+      ],
+      "answer": 1,
+      "explain": "词义题，定位到第三段第二句。该句前后对照：远程办公“保住”的是眼前数得出的产出，而可能 erode 的东西“更难看见、显现更慢”，可见 erode 与 preserve 相对，指慢慢地损害，选 B。A 项“突然”与“显现更慢”矛盾；C、D 两项与语境不符。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarises the author’s view?",
+      "options": [
+        "Firms should bring all employees back to the office full time.",
+        "Remote work has no real drawbacks as long as tasks are completed.",
+        "The office is merely a costly habit that firms ought to abandon.",
+        "Office days are worthwhile only if used for what is hard to do apart."
+      ],
+      "answer": 3,
+      "explain": "主旨题，定位到最后一段：问题不在于该不该来办公室，而在于办公室用来做什么；聚在一起的日子用于分开时难做的事，才能两全其美。D 项概括了这一立场。A 项与“不应恢复旧安排”相反；B、C 两项是第二段支持者的看法，作者并不赞同。"
+    }
+  ]
+}

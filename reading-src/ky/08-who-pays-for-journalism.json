@@ -1,0 +1,98 @@
+{
+  "title": "The Reporter Nobody Pays For",
+  "titleZh": "没人出钱养的记者",
+  "topic": "媒体",
+  "paragraphs": [
+    [
+      {"en": "When the last reporter assigned to a town’s council meetings is made redundant, nothing dramatic happens the following morning.", "zh": "当最后一名专门跑镇议会会议的记者被裁掉时，第二天早上并不会发生什么惊天动地的事。"},
+      {"en": "The meetings go on, the budget is approved and contracts are awarded as before; all that has changed is that nobody paid to ask awkward questions is any longer in the room.", "zh": "会照开，预算照批，合同照样发包；唯一的变化是，那个拿着薪水专门提尴尬问题的人，已经不在会议室里了。"},
+      {"en": "It is in this quiet fashion, rather than through any spectacular collapse, that serious journalism is vanishing from places that once took it for granted.", "zh": "严肃新闻正是以这种悄无声息的方式，而不是通过什么轰轰烈烈的崩塌，从那些曾经把它视为理所当然的地方消失的。"}
+    ],
+    [
+      {"en": "The prevailing opinion is that readers have simply grown unwilling to pay for news, but this flatters the past.", "zh": "通行的看法是，读者干脆不愿意再为新闻掏钱了，但这种说法美化了过去。"},
+      {"en": "Readers seldom paid anything like the full cost of the reporting they consumed; the bill was settled by advertisers, who had no other means of reaching a whole city at once.", "zh": "读者付的钱，向来远远抵不上他们所读报道的全部成本；账是广告主结的，因为除了报纸，他们没有别的办法能一下子让全城人都看到。"},
+      {"en": "The scrutiny of public officials was, in effect, subsidized by notices for second-hand cars and vacant flats, a happy accident that lasted only as long as the papers’ monopoly over local attention.", "zh": "对公职人员的监督，实际上是靠二手车和空房招租的启事补贴的——这是一桩美妙的巧合，而报纸对本地注意力的垄断维持多久，它就只能维持多久。"},
+      {"en": "Once advertisers discovered that the internet could deliver the same audience at lower cost and with greater precision, the accident was over, and no amount of regret will revive it.", "zh": "一旦广告主发现，互联网能以更低的成本、更高的精准度把同一批受众送到他们面前，这桩巧合就结束了，再怎么惋惜也无法让它复活。"}
+    ],
+    [
+      {"en": "Of the remedies now on offer, the subscription is the most respectable, since a paper that depends on its readers at least depends on people who want it to be good.", "zh": "在眼下可供选择的种种对策当中，订阅制是最体面的一种，因为一份靠读者养活的报纸，至少是在靠希望它办得好的人养活。"},
+      {"en": "Yet the model works best for a handful of prestigious national titles whose readers are numerous, prosperous and scattered across the world; a local paper whose entire market is one small town cannot spread its costs so widely.", "zh": "然而，这种模式最适合少数几家声誉卓著的全国性大报，它们的读者人数众多、手头宽裕，而且遍布世界各地；一份地方报纸的全部市场不过是一座小镇，没法把成本摊给那么多人。"},
+      {"en": "There is, moreover, an uncomfortable consequence for everyone else.", "zh": "此外，这对其余所有人还有一个令人不安的后果。"},
+      {"en": "When reliable reporting retreats behind a paywall while rumour and celebrity gossip remain free, accurate information becomes a premium product, and those who cannot or will not pay are left with whatever costs nothing to produce.", "zh": "当可靠的报道退到付费墙后面，而谣言和明星八卦依旧免费时，准确的信息就成了一种高价商品，那些付不起或不愿付钱的人，就只能得到那些不花成本就能生产出来的东西。"}
+    ],
+    [
+      {"en": "Hence the growing appeal of patrons, whether wealthy individuals, charities or the state itself.", "zh": "于是，赞助人越来越有吸引力，不论是富有的个人、慈善机构，还是国家本身。"},
+      {"en": "Sceptics raise a legitimate objection: whoever pays the bill will inevitably expect a say in the coverage, and a newsroom dependent on a single donor, or on the favour of the very ministers it is supposed to scrutinize, will think twice before offending either.", "zh": "怀疑者提出了一个正当的异议：无论谁出钱，都免不了想对报道内容说上几句话；一个编辑部要是依赖单独一位捐助者，或者依赖它本该监督的那些部长的恩惠，那么在得罪其中任何一方之前都会三思。"},
+      {"en": "Advocates of public funding reply that the danger can be contained by handing the money to bodies independent of the government of the day, and that advertisers were never indifferent to what was printed about them.", "zh": "主张公共出资的人回应说，只要把钱交给独立于当届政府的机构来管，这种危险就可以控制住；再说，广告主对报上怎么写自己，也从来不是无动于衷的。"},
+      {"en": "The reply is a fair one, though it would be more reassuring had such arrangements not so often proved fragile at precisely the moments when independence mattered most.", "zh": "这个回应是有道理的，不过，假如这类安排不是屡屡在独立性最要紧的关头显得不堪一击，它会更让人放心些。"}
+    ],
+    [
+      {"en": "No source of money, then, comes without strings, and it would be naive to wait for one that does.", "zh": "可见，没有哪一种钱是不带附加条件的，而坐等一种不带条件的钱出现，未免天真。"},
+      {"en": "What can fairly be hoped for is not purity but variety: a newsroom financed partly by readers, partly by donors and partly by public grants owes something to each of them, but everything to none.", "zh": "可以合理指望的不是纯粹，而是多样：一个编辑部的经费如果一部分来自读者、一部分来自捐助者、一部分来自公共拨款，那么它对每一方都欠着几分情，却不必事事仰仗其中任何一方。"},
+      {"en": "Whether citizens will accept the premise on which all this rests, that reporting is less a commodity to be bought at will than a piece of public infrastructure, as dull and as necessary as drains, remains to be seen.", "zh": "这一切所依赖的前提是：报道与其说是一种人们兴之所至才去买的商品，不如说是一项公共基础设施，像下水道一样乏味，也一样不可或缺；至于公民会不会接受这个前提，还有待观察。"},
+      {"en": "They have, after all, rarely been asked to pay for it before.", "zh": "毕竟，以前很少有人要求他们为此付钱。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, the old way of financing news came to an end because",
+      "options": [
+        "readers were no longer prepared to bear the full cost of reporting",
+        "newspapers lost interest in examining the conduct of officials",
+        "advertisers found a cheaper and more accurate route to audiences",
+        "internet companies started to do local reporting of their own"
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段末句：广告主发现互联网能以更低成本、更精准地触达同一批受众，这桩“巧合”就结束了，C 项是同义改写。A 项是首句转述的流行看法，作者说它“美化了过去”，读者本来就没付过全部成本；B 项因果颠倒，监督报道是失去资助的受害者；D 项文中未提。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 3, subscriptions serve national titles better than local ones because national titles",
+      "options": [
+        "can share their costs among a far greater number of readers",
+        "depend on readers who want them to be good",
+        "carry less rumour and gossip than local papers do",
+        "have more to fear from the loss of advertising"
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段第二句：全国性大报读者众多、富裕且遍布各地，而地方报纸的市场只有一座小镇，“没法把成本摊给那么多人”，可见关键在于分摊成本的读者多得多，选 A。B 项是首句说的订阅制的普遍优点，并非两类报纸的差别；C 项把下文的谣言八卦张冠李戴；D 项文中没有依据。"
+    },
+    {
+      "type": "推断",
+      "q": "It can be inferred from Paragraph 3 that the spread of paywalls is likely to",
+      "options": [
+        "put an end to the free circulation of rumour",
+        "convince most people that accurate news is worth buying",
+        "make local papers as secure as national ones",
+        "leave the public more unequally informed than before"
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第三段末句：可靠报道退到付费墙后，谣言和八卦依旧免费，准确信息成了高价商品，不付钱的人只能得到零成本的内容。由此可推出公众获得的信息质量差距拉大，选 D。A 项与“谣言依旧免费”相反；B 项无依据，文中恰恰提到有人不愿付钱；C 项与本段第二句相悖，订阅制恰恰对地方报纸不利。"
+    },
+    {
+      "type": "态度",
+      "q": "The author’s attitude towards the reply made by advocates of public funding (Para. 4) is one of",
+      "options": [
+        "wholehearted approval",
+        "guarded sympathy",
+        "outright rejection",
+        "polite indifference"
+      ],
+      "answer": 1,
+      "explain": "态度题，定位到第四段末句：作者先肯定“这个回应是有道理的”，随即用 though 加虚拟语气指出，这类安排常在独立性最要紧的关头不堪一击。有认可又有保留，故选 B“有保留的赞同”。A 项忽略了让步之后的保留；C 项与 fair 一词矛盾；D 项不符，作者明显在认真权衡利弊。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following would be the best title for the text?",
+      "options": [
+        "Paying for the News: Why No Single Purse Will Do",
+        "Why Readers Have Stopped Paying for the News",
+        "Public Money: The Only Hope for Local Reporting",
+        "How Advertisers Came to Control the Press"
+      ],
+      "answer": 0,
+      "explain": "主旨题。全文先说广告补贴新闻的旧模式已经终结，再逐一分析订阅、赞助人和公共出资各自的局限，末段点明“没有哪种钱不带条件”，出路在于来源多样而非单一，A 项概括最全。B 项是第二段作者纠正的流行看法；C 项夸大，作者对公共出资有保留；D 项歪曲了第四段顺带一提的细节。"
+    }
+  ]
+}

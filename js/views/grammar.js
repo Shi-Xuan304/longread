@@ -60,39 +60,11 @@
   }
 
   function quizEl(lesson) {
-    const box = h('section.quiz', h('h2', '随堂测验'));
-    const state = { answered: 0, right: 0 };
-    const result = h('div.quiz-result');
-    lesson.quiz.forEach((q, qi) => {
-      const item = h('div.q', h('p.q-stem', h('b', (qi + 1) + '. '), q.q));
-      const opts = h('div.q-opts');
-      const explain = h('p.q-explain', { hidden: true }, q.explain);
-      q.options.forEach((o, oi) => {
-        const btn = h('button.q-opt', { onclick: () => {
-          if (item.dataset.done) return;
-          item.dataset.done = '1';
-          state.answered++;
-          const ok = oi === q.answer;
-          if (ok) state.right++;
-          btn.classList.add(ok ? 'right' : 'wrong');
-          opts.children[q.answer].classList.add('right');
-          explain.hidden = false;
-          if (state.answered === lesson.quiz.length) {
-            store.setLesson(lesson.id, { read: true, score: state.right, total: lesson.quiz.length });
-            result.textContent = '';
-            result.appendChild(h('b', '答对 ' + state.right + ' / ' + lesson.quiz.length));
-            result.appendChild(h('span.muted', state.right === lesson.quiz.length ? ' 全对，这一课掌握得不错。' : state.right >= 3 ? ' 还可以，把错题对应的小节再看一遍。' : ' 建议把这一课从头再读一遍。'));
-            result.appendChild(h('button.btn.small', { onclick: () => box.replaceWith(quizEl(lesson)) }, '重做'));
-          }
-        } }, h('i', 'ABCD'[oi]), h('span', o));
-        opts.appendChild(btn);
-      });
-      item.appendChild(opts);
-      item.appendChild(explain);
-      box.appendChild(item);
+    return ui.quiz(lesson.quiz, {
+      title: '随堂测验',
+      comment: (right, total) => (right === total ? ' 全对，这一课掌握得不错。' : right >= 3 ? ' 还可以，把错题对应的小节再看一遍。' : ' 建议把这一课从头再读一遍。'),
+      ondone: (right, total) => store.setLesson(lesson.id, { read: true, score: right, total }),
     });
-    box.appendChild(result);
-    return box;
   }
 
   function lessonBody(lesson, opts) {

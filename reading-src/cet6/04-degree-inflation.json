@@ -1,0 +1,100 @@
+{
+  "title": "When Everyone Has a Degree",
+  "titleZh": "当人人都有学位",
+  "topic": "高等教育",
+  "paragraphs": [
+    [
+      {"en": "A generation ago, a university degree was widely regarded as a reliable ticket to a professional career.", "zh": "一代人以前，大学学位还被普遍看作通往专业性职业的一张可靠门票。"},
+      {"en": "Today, in many countries, graduates can be found in jobs that their parents obtained straight from secondary school, and positions that once asked for a bachelor’s degree increasingly ask for a master’s.", "zh": "如今在许多国家，毕业生从事的一些工作，他们的父母当年中学一毕业就能得到；而过去要求学士学位的职位，越来越多地要求硕士学位。"},
+      {"en": "Economists call this process degree inflation: as more people hold a qualification, each individual diploma buys less.", "zh": "经济学家把这一过程称为“学历通胀”：持有某种学历的人越多，每一张文凭能换来的东西就越少。"}
+    ],
+    [
+      {"en": "Why should this happen, given that the work itself has often changed very little?", "zh": "既然工作本身往往没有多大变化，为什么会出现这种情况呢？"},
+      {"en": "One explanation is that employers treat such qualifications not as evidence of particular knowledge but as a convenient filter.", "zh": "一种解释是，雇主并不是把这类学历当作具备某种特定知识的证明，而是当作一个方便的筛子。"},
+      {"en": "Faced with hundreds of applications, a recruiter who cannot assess every candidate thoroughly will simply reject those without a degree, assuming that graduates are, on average, more disciplined and more capable.", "zh": "面对几百份求职申请，无法逐一透彻评估每位应聘者的招聘人员，会干脆把没有学位的人刷掉，因为他们认定毕业生总体上更自律、也更能干。"},
+      {"en": "Once most applicants have degrees, however, the filter no longer separates them, and the threshold is raised again.", "zh": "然而，一旦大多数求职者都有了学位，这个筛子就再也分不出高下，于是门槛又被抬高一次。"}
+    ],
+    [
+      {"en": "Critics see in this a wasteful race.", "zh": "批评者从中看到的是一场浪费的竞赛。"},
+      {"en": "Young people spend additional years and considerable sums of money acquiring credentials whose chief purpose is to place them ahead of their peers in the queue.", "zh": "年轻人多花好几年时间和大笔金钱去获取文凭，而这些文凭的主要用途，不过是让他们在求职的队伍里排到同龄人前面。"},
+      {"en": "Since everybody else is doing the same, nobody gains an advantage, yet nobody dares to drop out of the competition.", "zh": "既然人人都在这么做，谁也占不到便宜，可谁也不敢退出这场竞争。"},
+      {"en": "The situation resembles a concert at which the spectators in the front row stand up: soon everyone is standing, nobody sees any better, and all are less comfortable.", "zh": "这种情形好比音乐会上前排观众站了起来：很快所有人都站着，谁也没有看得更清楚，大家却都更不舒服了。"},
+      {"en": "The heaviest burden falls on students from poorer families, for whom each additional year of study means more debt and a longer wait before earning a wage.", "zh": "最沉重的负担落在家境较差的学生身上，对他们来说，每多读一年书，就意味着更多的债务，以及更晚才能挣到工资。"}
+    ],
+    [
+      {"en": "Defenders of mass higher education reply that this picture is too bleak.", "zh": "大众化高等教育的辩护者回应说，这幅图景过于灰暗。"},
+      {"en": "Graduates still enjoy higher earnings, on average, than those without degrees, and are less likely to be unemployed.", "zh": "平均而言，毕业生的收入仍然高于没有学位的人，失业的可能性也更小。"},
+      {"en": "Besides, they argue, the value of university cannot be measured in monetary terms alone.", "zh": "他们还主张，大学的价值不能只用金钱来衡量。"},
+      {"en": "A society whose citizens have learned to weigh evidence and to question what they are told is better off, whatever work those citizens end up doing.", "zh": "一个社会的公民如果学会了权衡证据、质疑别人告诉他们的话，这个社会就会更好，不管这些公民最后从事什么工作。"}
+    ],
+    [
+      {"en": "Both sides have a point, and the truth probably lies in distinguishing between kinds of benefit.", "zh": "双方都有道理，而真相大概在于区分不同种类的好处。"},
+      {"en": "That university study can improve the mind of the student is hardly in doubt.", "zh": "大学的学习能够提升学生的心智，这一点几乎无可置疑。"},
+      {"en": "What is questionable is whether a degree should serve as the entrance ticket to occupations that do not actually require it.", "zh": "值得怀疑的是，学位该不该充当进入那些其实并不需要它的职业的门票。"},
+      {"en": "Were employers to test directly for the skills they need, and were respectable vocational routes such as apprenticeships to be widened, fewer young people would feel compelled to attend university merely out of fear.", "zh": "假如雇主直接考查自己所需要的技能，假如学徒制这类受人尊重的职业教育途径得以拓宽，那么仅仅出于恐惧而觉得非上大学不可的年轻人就会少一些。"},
+      {"en": "Those who did attend would be there for the right reason: because they wanted to learn.", "zh": "而那些真去上大学的人，会是出于正确的理由：因为他们想学习。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "What does “degree inflation” refer to in the passage?",
+      "options": [
+        "The rapid rise in the cost of university tuition.",
+        "The growing number of universities in many countries.",
+        "The tendency of graduates to demand higher salaries.",
+        "The fall in a degree’s value as more people obtain one."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第一段末句：持有学历的人越多，每张文凭能换来的东西就越少，这就是学历通胀。D 项是同义改写。A 项把 inflation 误解为学费上涨；B、C 两项文中没有提到，均属无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, why do employers ask applicants for degrees?",
+      "options": [
+        "Most jobs have become far more complex than before.",
+        "Degrees offer a quick way to cut down the number of candidates.",
+        "Graduates possess the specific knowledge that each job demands.",
+        "Recruiters are required by law to give preference to graduates."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第二段第二、三句：雇主把学位当作方便的筛子，面对几百份申请时直接刷掉没有学位的人。B 项与此一致。A 项与首句“工作本身变化不大”相反；C 项与“不是特定知识的证明”相反；D 项无中生有。"
+    },
+    {
+      "type": "推断",
+      "q": "What do critics imply by calling the pursuit of qualifications “a wasteful race”?",
+      "options": [
+        "Students ought to complete their degrees in a shorter time.",
+        "Students from poorer families usually perform worse at university.",
+        "Much of the effort merely keeps people level with one another.",
+        "Employers should bear the cost of their workers’ education."
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第三段：人人都多读几年，谁也占不到便宜，却谁也不敢退出，如同前排观众站起来后大家都只好站着。可见这些投入多半只是为了不落后于人，选 C。A、D 两项文中未提；B 项偷换概念，原文说的是穷学生负担重，而非成绩差。"
+    },
+    {
+      "type": "态度",
+      "q": "What is the author’s attitude towards requiring degrees for jobs that do not really need them?",
+      "options": [
+        "Sceptical",
+        "Indifferent",
+        "Supportive",
+        "Enthusiastic"
+      ],
+      "answer": 0,
+      "explain": "态度题，定位到最后一段第三句：作者说“值得怀疑的是”学位该不该充当进入并不需要它的职业的门票，随后又建议雇主直接考查技能，可见持怀疑态度，选 A。C、D 两项与此相反；B 项“漠不关心”与作者提出改进建议不符。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarises the author’s position?",
+      "options": [
+        "University learning is valuable, but degrees are overused as a hiring filter.",
+        "Higher education is no longer worth the time and money that it costs.",
+        "Mass higher education benefits society far more than its critics admit.",
+        "Students from poorer families should be discouraged from seeking degrees."
+      ],
+      "answer": 0,
+      "explain": "主旨题，定位到最后一段：作者肯定上大学对心智的益处，却质疑把学位当作各种职业的入场券。A 项兼顾了这两层意思。B 项过于绝对，是对批评者观点的夸大；C 项只是辩护者一方的看法；D 项文中没有这样的主张。"
+    }
+  ]
+}

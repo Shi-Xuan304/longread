@@ -1,0 +1,99 @@
+{
+  "title": "The True Cost of a Cheap Shirt",
+  "titleZh": "一件便宜衬衫的真实代价",
+  "topic": "消费与环境",
+  "paragraphs": [
+    [
+      {"en": "Clothing has never been so cheap, nor has so much of it ever been thrown away.", "zh": "衣服从来没有这么便宜过，被扔掉的衣服也从来没有这么多过。"},
+      {"en": "Where shops once offered a new collection each season, the largest chains now deliver fresh designs every few weeks, at prices low enough to make buying on impulse almost painless.", "zh": "从前商店每季推出一个新系列，如今最大的几家连锁品牌每隔几周就送来新款，价格低到让冲动购物几乎毫无痛感。"},
+      {"en": "The result is a wardrobe that fills quickly and empties just as fast, many garments being discarded after they have been worn only a handful of times.", "zh": "结果是衣橱装满得快，清空得也一样快，许多衣服只穿了寥寥几次就被丢弃。"}
+    ],
+    [
+      {"en": "Defenders of the industry regard this abundance as a form of progress.", "zh": "为这个行业辩护的人把这种丰裕看作一种进步。"},
+      {"en": "Fashion, once a privilege of the rich, is now within reach of almost everyone, they point out, and the factories that supply it provide wages for vast numbers of workers in poorer countries who have few alternatives.", "zh": "他们指出，时尚曾是富人的特权，如今几乎人人都够得着；而供应这些服装的工厂，为较贫穷国家里大量别无多少出路的工人提供了工资。"},
+      {"en": "If customers choose to replace their clothes more often than their grandparents did, that is surely their own affair.", "zh": "如果顾客愿意比祖辈更频繁地更换衣服，那当然是他们自己的事。"}
+    ],
+    [
+      {"en": "Critics reply that the price on the label leaves out most of the cost.", "zh": "批评者回应说，标签上的价格漏掉了大部分成本。"},
+      {"en": "Growing cotton consumes enormous quantities of water, the dyes used in some factories release toxic chemicals into rivers, and synthetic materials shed tiny pieces of plastic whenever they are washed.", "zh": "种植棉花要消耗大量的水，一些工厂使用的染料把有毒的化学物质排进河流，合成材料每洗一次都会掉下细小的塑料碎屑。"},
+      {"en": "Clothes that are thrown away are seldom recycled, since fabrics blending several materials are difficult to separate, and most end up buried or burned.", "zh": "被扔掉的衣服很少得到回收利用，因为由几种材料混纺而成的面料很难分离，大多数最后不是被填埋就是被焚烧。"},
+      {"en": "Those who sew them, moreover, often work long hours for low pay in buildings of questionable safety.", "zh": "此外，缝制这些衣服的人常常在安全状况堪忧的厂房里长时间工作，报酬却很低。"},
+      {"en": "The bargain, in short, is cheap only because somebody else, somewhere else, is paying the rest of the bill.", "zh": "总之，这笔买卖之所以便宜，只是因为在别的什么地方，有别的什么人在替你付剩下的账。"}
+    ],
+    [
+      {"en": "What should be done about it is less clear.", "zh": "对此该怎么办，就不那么清楚了。"},
+      {"en": "One answer is to appeal to the conscience of consumers, urging them to buy less, choose durable items and repair or donate what they no longer want.", "zh": "一种回答是诉诸消费者的良知，敦促他们少买一些，挑选耐穿的物品，把不再想要的东西修一修或者捐出去。"},
+      {"en": "Many chains have responded with “green” ranges and pledges to cut emissions, though sceptics suspect that such publicity does more to ease the guilt of buyers than to reduce the volume of goods sold.", "zh": "许多连锁品牌的回应是推出“绿色”系列，并承诺削减排放，不过怀疑者认为，这类宣传与其说是减少了售出商品的数量，不如说是减轻了买家的负罪感。"},
+      {"en": "A firm whose profits depend on rapid turnover, after all, has little incentive to persuade its customers to buy fewer things.", "zh": "毕竟，一家利润靠快速周转的公司，没有多少动力去劝顾客少买东西。"},
+      {"en": "Appeals to individual virtue also sit awkwardly with the fact that a well-made coat may cost several times as much as a cheap one, a premium that poorer families cannot afford.", "zh": "诉诸个人美德的做法还碰上一个尴尬的事实：一件做工精良的大衣，价格可能是便宜货的好几倍，而这笔溢价是较贫困的家庭负担不起的。"}
+    ],
+    [
+      {"en": "For this reason, it seems unwise to leave the matter to private choice alone.", "zh": "因此，把这件事完全交给个人选择，似乎并不明智。"},
+      {"en": "If the damage caused by a garment were reflected in its price, whether through a levy on waste or a duty on producers to take back what they sell, the most wasteful option would no longer be the cheapest.", "zh": "如果一件衣服造成的损害能体现在它的价格里，不论是通过对废弃物征税，还是通过规定生产者有义务回收自己卖出的东西，那么最浪费的选择就不再是最便宜的了。"},
+      {"en": "Such rules would not end the pleasure of dressing well, nor should they.", "zh": "这样的规则不会终结穿得好看的乐趣，也不应该终结。"},
+      {"en": "They would merely ensure that the person who enjoys the bargain is also the person who pays for it.", "zh": "它们只是要确保，享受这笔便宜买卖的人，也正是为它付账的人。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "What change in the clothing trade is described in Paragraph 1?",
+      "options": [
+        "Customers have begun mending clothes rather than replacing them.",
+        "New styles now reach the shops far more often than before.",
+        "Garments are designed to last longer than they once did.",
+        "Prices have risen as the choice of designs has widened."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第一段第二句：过去商店每季推出一个新系列，如今大型连锁品牌每隔几周就上新款。B 项“新款上架比以前频繁得多”是同义改写。A 项与“大量衣服被扔掉”相反；C 项文中未提耐穿，且与“只穿几次就丢弃”不合；D 项与首句“从来没有这么便宜”相反。"
+    },
+    {
+      "type": "细节",
+      "q": "Which argument is put forward by defenders of the industry?",
+      "options": [
+        "Cheap clothes harm the environment less than costly ones do.",
+        "Factory workers abroad earn as much as those at home.",
+        "Fashion is now within the means of ordinary people.",
+        "Customers buy fewer garments than their grandparents did."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段第二句：辩护者指出，时尚曾是富人的特权，如今几乎人人都够得着。C 项是同义改写。A 项文中没有比较贵衣服和便宜衣服对环境的损害；B 项无中生有，文中只说工厂给工人提供了工资；D 项与第三句“比祖辈更频繁地更换衣服”相反。"
+    },
+    {
+      "type": "推断",
+      "q": "What do critics imply by saying that somebody else is “paying the rest of the bill”?",
+      "options": [
+        "Governments quietly subsidise the makers of cheap clothing.",
+        "Wealthy customers pay more so that others can pay less.",
+        "Chains make up their losses by selling goods overseas.",
+        "Low prices are possible because others bear the damage."
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第三段末句。前几句列举了耗水、污染河流、塑料碎屑、难以回收以及工人工时长而报酬低，末句用 in short 总结：便宜只是因为别处的别人在付剩下的账，即低价靠他人承担损害来维持，选 D。A 项政府补贴、B 项富人多付、C 项海外销售，文中均未提及。"
+    },
+    {
+      "type": "态度",
+      "q": "What is the author’s attitude towards relying on the conscience of consumers?",
+      "options": [
+        "It is unlikely to be sufficient on its own.",
+        "It is the fairest remedy now available.",
+        "It has already transformed the industry.",
+        "It ought to be rejected as dishonest."
+      ],
+      "answer": 0,
+      "explain": "态度题，定位到第四段末句和第五段首句：作者指出，诉诸个人美德碰上穷人家买不起好大衣的尴尬，又说把此事完全交给个人选择并不明智，可见认为单靠它不够，选 A。B 项与此相反；C 项文中没有依据；D 项过于绝对，作者只是说不能“只”靠它，并未全盘否定。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the author’s main proposal?",
+      "options": [
+        "Buyers should give up the pleasure of following fashion.",
+        "Cheap clothing ought to be banned to protect workers.",
+        "Chains can be trusted to reduce their harm voluntarily.",
+        "Prices should be made to reflect the harm clothes cause."
+      ],
+      "answer": 3,
+      "explain": "主旨题，定位到最后一段第二句：如果一件衣服造成的损害能通过废弃物税或生产者回收义务体现在价格里，最浪费的选择就不再是最便宜的。D 项概括了这一主张。A 项与“不会终结穿得好看的乐趣，也不应该”相反；B 项“禁止”过于极端，文中未提；C 项与第四段对企业动机的怀疑相反。"
+    }
+  ]
+}

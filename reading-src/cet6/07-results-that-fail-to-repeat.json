@@ -1,0 +1,101 @@
+{
+  "title": "When Results Refuse to Repeat",
+  "titleZh": "当实验结果无法重现",
+  "topic": "科学研究",
+  "paragraphs": [
+    [
+      {"en": "A scientific finding is supposed to hold true no matter who checks it.", "zh": "一项科学发现，不管由谁来检验，都应当成立。"},
+      {"en": "If one laboratory reports that a certain treatment improves memory, another laboratory following the same steps ought to obtain much the same result.", "zh": "如果一个实验室报告说某种疗法能改善记忆，那么另一个实验室按同样的步骤去做，就应当得到大致相同的结果。"},
+      {"en": "In recent years, however, researchers in several disciplines, psychology and medicine among them, have set out to repeat well-known experiments and have failed surprisingly often.", "zh": "然而近年来，心理学、医学等若干学科的研究者着手重做一些著名的实验，失败的次数却多得出人意料。"},
+      {"en": "Results that had been cited for decades and printed in textbooks turned out, on closer inspection, to be far weaker than claimed, or to vanish altogether.", "zh": "一些被引用了几十年、写进了教科书的结果，经过更仔细的检验，原来比所宣称的要弱得多，或者干脆消失不见。"}
+    ],
+    [
+      {"en": "It would be comforting to blame a handful of dishonest individuals, but outright fraud appears to be rare.", "zh": "把这归咎于少数几个不诚实的人会让人好受一些，但彻头彻尾的造假似乎很少见。"},
+      {"en": "A more plausible explanation lies in the incentives under which perfectly honest scientists work.", "zh": "更说得通的解释，在于那些完全诚实的科学家身处其中的激励机制。"},
+      {"en": "Jobs, promotion and funding all depend on publishing, and prestigious journals have long preferred surprising, positive results to careful reports that nothing happened.", "zh": "职位、晋升和经费全都取决于发表论文，而有名望的期刊长期以来偏爱出人意料的阳性结果，而不是那些认真地报告“什么也没发生”的文章。"},
+      {"en": "A researcher who tests twenty ideas and finds that one appears to work will naturally write up that one, although a result of this kind can easily arise by chance.", "zh": "一个检验了二十个想法、发现其中一个似乎有效的研究者，自然会把那一个写成论文，尽管这样的结果很容易纯属偶然。"},
+      {"en": "Nobody has told a lie, yet the published record ends up containing far more lucky accidents than anyone intended.", "zh": "谁也没有撒谎，可是发表出来的文献里，侥幸得来的结果却远比任何人所希望的多。"}
+    ],
+    [
+      {"en": "Flexibility of method makes matters worse.", "zh": "方法上的灵活性让情况雪上加霜。"},
+      {"en": "Faced with ambiguous data, a scientist must decide which participants to exclude, which measurements to report and when to stop collecting.", "zh": "面对模棱两可的数据，科学家必须决定剔除哪些受试者、报告哪些测量结果，以及什么时候停止收集数据。"},
+      {"en": "Each decision may be defensible in itself, but when it is taken after the results are known, there is a strong temptation, often unconscious, to prefer whichever option supports the original hypothesis.", "zh": "每一个决定本身也许都说得过去，但如果是在知道结果之后才作出的，就会有一种强烈的、往往是无意识的诱惑，去选择能支持原先假设的那个方案。"},
+      {"en": "This kind of bias is hard to detect precisely because those responsible sincerely believe that they are being careful.", "zh": "这种偏差之所以难以察觉，恰恰是因为当事人真诚地相信自己是严谨的。"}
+    ],
+    [
+      {"en": "How alarming all this is remains a matter of controversy.", "zh": "这一切究竟有多令人担忧，至今仍有争议。"},
+      {"en": "Some critics conclude that much of the published literature is flawed and that public trust in science has, with good reason, been shaken.", "zh": "一些批评者断定，已发表的文献中有很大一部分存在缺陷，公众对科学的信任受到动摇也是理所应当。"},
+      {"en": "Others reply that the alarm is premature.", "zh": "另一些人则回应说，现在就拉响警报为时过早。"},
+      {"en": "A failed repetition does not prove the original wrong, they argue, since the second team may have used different participants or slightly different materials.", "zh": "他们认为，一次重复失败并不能证明原来的研究是错的，因为第二个团队用的受试者可能不同，材料也可能略有差别。"},
+      {"en": "Besides, a discipline that exposes its own errors is arguably doing exactly what science is meant to do.", "zh": "况且，一门能揭露自身错误的学科，可以说恰恰是在做科学该做的事。"}
+    ],
+    [
+      {"en": "Both sides have a point, but the second must not become an excuse for doing nothing.", "zh": "双方都有道理，但后一种看法决不能成为无所作为的借口。"},
+      {"en": "Self-correction is real only if somebody is willing to do the correcting, and until recently few scientists had any incentive to spend months confirming a rival’s work.", "zh": "只有当有人愿意去做纠正的工作时，自我纠错才是真实的；而直到不久以前，几乎没有哪位科学家有动力花几个月去验证对手的研究。"},
+      {"en": "The reforms now being tried, such as requiring researchers to declare their methods before collecting data and rewarding those who repeat earlier studies, are tedious and win little glory.", "zh": "眼下正在尝试的改革，比如要求研究者在收集数据之前先公布自己的方法，以及奖励那些重做以往研究的人，既枯燥乏味，又赢不来多少荣耀。"},
+      {"en": "They deserve support all the same, for the validity of a finding lies not in the prestige of the journal that printed it but in its capacity to survive being tested again.", "zh": "尽管如此，这些改革仍然值得支持，因为一项发现是否可靠，不在于刊登它的期刊有多大名望，而在于它经不经得起再一次检验。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "What have researchers in several disciplines discovered in recent years?",
+      "options": [
+        "Textbooks have been leaving out important experiments.",
+        "Most laboratories no longer follow the same procedures.",
+        "Treatments for memory loss are less safe than once believed.",
+        "Many well-known results cannot be obtained a second time."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第一段第三、四句：若干学科的研究者重做著名实验，却出人意料地屡屡失败，被引用几十年的结果变弱甚至消失。D 项是同义改写。A 项无中生有，文中只说写进教科书的结果站不住脚；B 项文中未提；C 项把举例用的“改善记忆的疗法”当成事实，“安全”更无从谈起。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, why does the published record contain so many chance results?",
+      "options": [
+        "Researchers and journals favour results that look positive.",
+        "A few scientists have been deliberately inventing their data.",
+        "Most scientists test too few ideas to reach firm conclusions.",
+        "Journals decline to print work from little-known laboratories."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段第三至五句：职位和经费取决于发表，期刊偏爱出人意料的阳性结果，研究者自然只把“有效”的那一个写出来，于是文献里多了许多偶然结果。A 项正确。B 项与“造假很少见”“谁也没有撒谎”相反；C 项曲解了“检验二十个想法”的例子；D 项无中生有。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from Paragraph 3 about the bias described there?",
+      "options": [
+        "It results from scientists’ poor training in handling data.",
+        "It can affect researchers who have no intention of cheating.",
+        "It arises only when the data collected are unusually clear.",
+        "It is readily noticed by the scientists who are guilty of it."
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第三段最后两句：这种诱惑“往往是无意识的”，当事人还“真诚地相信自己是严谨的”，可见并无作弊之心的人同样会受它影响，选 B。A 项“训练不足”文中未提；C 项相反，偏差出现在数据模棱两可的时候；D 项与“难以察觉”直接矛盾。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “premature” in Paragraph 4 is closest in meaning to",
+      "options": [
+        "long overdue",
+        "fully justified",
+        "raised too early",
+        "widely shared"
+      ],
+      "answer": 2,
+      "explain": "词义题，定位到第四段第三句。上一句说批评者认为大量文献有缺陷，这一句用 Others 引出相反的看法，随后解释“一次重复失败并不能证明原研究是错的”，可见他们觉得现在就惊慌还太早，选 C。A 项“早该如此”、B 项“完全有理”都与这层转折相反；D 项“广为认同”与语境无关。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best expresses the author’s view?",
+      "options": [
+        "Science will correct itself only if checking is made worthwhile.",
+        "Failed repetitions prove that most published research is false.",
+        "The present alarm is exaggerated, so no reforms are required.",
+        "A finding printed in a leading journal can safely be trusted."
+      ],
+      "answer": 0,
+      "explain": "主旨题，定位到最后一段：双方都有道理，但自我纠错只有在有人愿意、也有动力去做时才是真的，所以那些枯燥的改革值得支持。A 项概括了这一立场。B 项是第四段批评者的看法，且被夸大；C 项与“不能成为无所作为的借口”相反；D 项与末句“不在于期刊的名望”相反。"
+    }
+  ]
+}

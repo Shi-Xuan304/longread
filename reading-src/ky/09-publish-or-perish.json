@@ -1,0 +1,99 @@
+{
+  "title": "Scholarship by the Dozen",
+  "titleZh": "按打计算的学问",
+  "topic": "学术",
+  "paragraphs": [
+    [
+      {"en": "Suppose a young physicist has an idea that might, after a decade of patient work, overturn a hypothesis her whole discipline takes for granted, or might equally come to nothing.", "zh": "假设一位年轻的物理学家有一个想法，经过十年耐心的工作，它也许能推翻整个学科视为理所当然的一个假说，也同样可能一无所获。"},
+      {"en": "Suppose, too, that her contract is to be reviewed in three years by a committee which, having no time to read her work, will count it instead.", "zh": "再假设，三年后将有一个委员会来审查她的聘用合同，而这个委员会没有时间读她的成果，只会去数有多少。"},
+      {"en": "One need not be cynical to predict what she will do: she will set the grand idea aside and turn out a series of modest, safe findings that can be published promptly.", "zh": "不必愤世嫉俗，也能料到她会怎么做：她会把那个宏大的想法搁在一边，转而拿出一连串不起眼、稳妥、能很快发表的成果。"},
+      {"en": "Such is the logic of “publish or perish”, the rule by which academics everywhere now live.", "zh": "这就是“不发表就出局”的逻辑，如今各地的学者都得照这条规矩过日子。"}
+    ],
+    [
+      {"en": "The system that places her in this position was not designed by fools.", "zh": "把她置于这种处境的那套制度，并不是蠢人设计出来的。"},
+      {"en": "Counting articles, and how often others cite them, came into favour as a remedy for something worse: appointments and promotions decided by the private preferences of eminent professors, who were apt to mistake resemblance to themselves for merit.", "zh": "数论文的篇数，数它们被别人引用的次数，这种做法当初之所以受到青睐，是因为它能纠正一种更糟的情形：聘任和晋升取决于知名教授的个人好恶，而这些教授往往把“像自己”错当成“有才能”。"},
+      {"en": "Numbers, whatever their defects, are impartial; they neither know nor care which university a candidate attended or whose student she was.", "zh": "数字纵有种种缺陷，却是不偏不倚的；一个候选人上过哪所大学、是谁的学生，它既不知道，也不在乎。"},
+      {"en": "And for officials who must allocate limited funding among fields they cannot hope to understand, a quantitative measure that appears to compare a chemist with a historian is hard to resist.", "zh": "况且，官员们必须在自己根本不可能弄懂的各个领域之间分配有限的经费，对他们来说，一个看上去能把化学家和历史学家放在一起比较的量化指标，实在难以抗拒。"}
+    ],
+    [
+      {"en": "The trouble is that a measure ceases to be reliable the moment those being measured discover that their careers depend on it.", "zh": "麻烦在于，一旦被衡量的人发现自己的前途取决于某项指标，这项指标就不再可靠了。"},
+      {"en": "Researchers, being intelligent, respond to the incentive rather than to the purpose behind it.", "zh": "研究者都是聪明人，他们回应的是激励本身，而不是激励背后的目的。"},
+      {"en": "A single study is cut into as many articles as editors will tolerate, colleagues cite one another by quiet agreement, and experiments that would merely confirm an earlier result go undone because prestigious journals, critics complain, prize novelty above all.", "zh": "一项研究被切成编辑所能容忍的最多篇数的文章，同事之间心照不宣地互相引用，而那些只能证实前人结果的实验则没人去做，因为按批评者的抱怨，有声望的期刊把新奇看得高于一切。"},
+      {"en": "In extreme cases the pressure has induced deliberate fraud, though the greater damage to the integrity of science is probably done by honest work that is premature, trivial or never checked by anyone.", "zh": "在极端的情况下，这种压力诱发了蓄意造假，不过，对科学的诚信损害更大的，恐怕是那些老老实实做出来、却不成熟、无足轻重或者从未有人核查过的研究。"},
+      {"en": "The literature swells; whether knowledge grows in proportion is questionable.", "zh": "文献越积越多；知识是否也在同步增长，却大可怀疑。"}
+    ],
+    [
+      {"en": "Reformers accordingly urge committees to stop counting and start reading, basing their appraisal of a candidate on a few chosen works rather than on the length of a list.", "zh": "改革者于是敦促各委员会别再数数，而要开始阅读，评价一位候选人时依据的是挑出来的几件作品，而不是清单有多长。"},
+      {"en": "It is an attractive proposal, and those who dismiss it as naive ought to explain what else a scholar’s peers are for.", "zh": "这是个很有吸引力的建议；那些斥之为天真的人应该解释一下，学者的同行不干这个，还能干什么。"},
+      {"en": "But careful reading takes time which referees, already overwhelmed, do not have, and subjective judgement, once released from the discipline of numbers, is prone to exactly the bias that numbers were brought in to restrain.", "zh": "但是，认真阅读需要时间，而本已不堪重负的评审人并没有这个时间；主观判断一旦摆脱了数字的约束，又恰恰容易染上当初引入数字想要遏制的那种偏见。"},
+      {"en": "To pretend otherwise is to forget why the old arrangement was abandoned.", "zh": "假装不是这样，就是忘了旧办法当初为什么被抛弃。"}
+    ],
+    [
+      {"en": "The sensible course is surely to treat the figures as a witness to be questioned, not as a judge whose verdict is final: they are useful for raising doubts about a candidate with nothing to show, and useless for choosing between two whose achievements differ in kind.", "zh": "明智的做法想必是把这些数字当作有待盘问的证人，而不是一锤定音的法官：对一个拿不出任何成果的候选人，数字足以让人生疑；而要在两个成就性质不同的人之间作取舍，数字则毫无用处。"},
+      {"en": "That would oblige institutions to admit that some of their decisions rest on judgement and may therefore be mistaken, an admission from which every bureaucracy instinctively shrinks.", "zh": "这就要求各机构承认，自己的有些决定凭的是判断，因而可能出错——而凡是官僚机构，都会本能地回避这样的承认。"},
+      {"en": "Until it is made, the young physicist will go on doing what is rational, and her discipline will go on wondering where the bold ideas have gone.", "zh": "在它们承认之前，那位年轻的物理学家还会继续做合乎理性的选择，而她所在的学科也还会继续纳闷：大胆的想法都到哪儿去了？"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, the counting of publications first won favour as a way to",
+      "options": [
+        "give an advantage to candidates from lesser-known universities",
+        "limit the part played by personal preference in appointments",
+        "spare busy committees the trouble of reading candidates’ work",
+        "help officials understand the fields they have to finance"
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第二段第二句：数论文和引用次数之所以受青睐，是因为它能纠正“聘任和晋升取决于知名教授个人好恶”这一更糟的情形，B 项是同义改写。A 项曲解了第三句，数字只是不问出身，并非偏袒谁；C 项是第一段委员会的情况，不是当初的目的；D 项不对，官员“根本不可能弄懂”这些领域，指标只是看上去便于比较。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “induced” (Para. 3) is closest in meaning to",
+      "options": [
+        "exposed",
+        "punished",
+        "concealed",
+        "caused"
+      ],
+      "answer": 3,
+      "explain": "词义题，定位到第三段第四句。主语是发表压力，宾语是蓄意造假，后半句接着比较哪一种“损害”更大，可见造假正是压力带来的后果之一，induced 意为“引起、诱发”，选 D。A“揭露”、B“惩罚”、C“掩盖”代入后，造假就不再是压力造成的损害，与 though 之后“更大的损害来自……”的比较接不上。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 3, researchers react to being measured by",
+      "options": [
+        "chasing the reward rather than the aim behind it",
+        "declining to mention the work of their closest colleagues",
+        "repeating experiments whose results are already well known",
+        "combining several small studies into one long article"
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段第二、三句：研究者“回应的是激励本身，而不是激励背后的目的”，随后列举拆分论文、互相引用等做法，A 项是对第二句的同义改写。B 项与“同事之间心照不宣地互相引用”相反；C 项相反，只能证实前人结果的实验恰恰没人去做；D 项相反，文中说的是把一项研究拆成尽可能多的文章。"
+    },
+    {
+      "type": "推断",
+      "q": "It can be inferred from Paragraph 4 that the author regards the reformers’ proposal as",
+      "options": [
+        "naive, because peers judge no better than numbers do",
+        "sufficient, provided that referees are allowed more time",
+        "appealing, yet likely to bring back an old weakness",
+        "mistaken, since counting was never the real difficulty"
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第四段。作者称这个建议“很有吸引力”，并反驳了说它天真的人，但随即指出评审人没有时间，主观判断又容易染上当初要用数字遏制的偏见，可见他认为建议动人，却可能让老毛病复发，选 C。A 项是作者反驳的看法；B 项过于乐观，时间只是障碍之一；D 项无依据，第三段已承认数数确有弊端。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarises the author’s view?",
+      "options": [
+        "Numerical measures of research ought to be abandoned altogether.",
+        "Young researchers are to blame for avoiding ambitious projects.",
+        "The judgement of peers is a fairer guide than any figure.",
+        "Publication counts should inform decisions, not settle them."
+      ],
+      "answer": 3,
+      "explain": "主旨题。末段首句把数字比作“有待盘问的证人，而不是一锤定音的法官”，即数字可作参考，却不能代替判断，D 项概括了全文立场。A 项接近第四段改革者的主张，作者指出了它的局限；B 项不对，作者说年轻学者的选择“合乎理性”，问题出在制度；C 项过于绝对，作者明说主观判断容易带偏见。"
+    }
+  ]
+}

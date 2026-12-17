@@ -1,0 +1,98 @@
+{
+  "title": "A Guess That Speaks in Numbers",
+  "titleZh": "用数字说话的猜测",
+  "topic": "法律与科技",
+  "paragraphs": [
+    [
+      {"en": "A magistrate deciding whether a defendant should await trial at home or in a cell has always been obliged to make a prediction: will this person return to court, and will he commit another offence in the meantime?", "zh": "一位治安法官要决定被告是回家候审还是在牢房里候审，从来都不得不作一个预测：这个人会不会按时回到法庭？在此期间会不会再次犯罪？"},
+      {"en": "In a growing number of courtrooms the prediction now arrives ready-made, as a score produced by software that has compared the defendant with thousands of others who once stood where he stands.", "zh": "如今，在越来越多的法庭上，这个预测是现成送来的：一套软件把被告同成千上万个曾经站在同一位置上的人作了比较，然后给出一个分数。"},
+      {"en": "The promise is that an algorithm, unlike a judge, is never tired, impatient or prejudiced, and will treat like cases alike.", "zh": "人们得到的许诺是：算法不像法官，它从不疲倦、从不急躁、从不带偏见，对相似的案件会一视同仁。"}
+    ],
+    [
+      {"en": "The promise deserves a hearing, for the complaint it answers is an old one.", "zh": "这个许诺值得一听，因为它所回应的是一桩由来已久的抱怨。"},
+      {"en": "That the outcome of a case may depend less on its facts than on which judge happens to hear it, and perhaps even on how well that judge has slept, has long embarrassed a system that claims to be impartial.", "zh": "一个案子的结果，与其说取决于案情，不如说取决于碰巧由哪位法官来审，甚至也许取决于这位法官睡得好不好——这一点长期以来都让一个自称不偏不倚的制度颇为难堪。"},
+      {"en": "A formula, whatever its flaws, applies the same criteria on Friday afternoon as on Monday morning.", "zh": "一个公式不管有什么缺陷，星期五下午用的标准和星期一上午用的总是同一套。"},
+      {"en": "Its errors, advocates contend, can at least be audited and corrected, whereas those of a human being are concealed even from himself.", "zh": "倡导者主张，它的错误至少可以查核、可以纠正，而人的错误连他自己都看不见。"}
+    ],
+    [
+      {"en": "But to be consistent is not necessarily to be just, and a rule may be applied with perfect regularity and still be wrong.", "zh": "但前后一致未必就是公正，一条规则完全可以被丝毫不差地反复适用，却依然是错的。"},
+      {"en": "The software, critics point out, learns from records of past arrests, which reflect where the police have chosen to patrol quite as much as where crimes have been committed.", "zh": "批评者指出，这种软件是从以往的逮捕记录中学习的，而这些记录既反映了哪里发生过犯罪，也同样反映了警察选择在哪里巡逻。"},
+      {"en": "A district patrolled heavily for decades will supply more arrests, hence higher scores, hence still more data to confirm the original suspicion; old bias thus returns to the court in the respectable dress of mathematics.", "zh": "一个几十年来警察密集巡逻的街区，会提供更多的逮捕记录，于是分数更高，于是又有更多的数据来印证当初的怀疑；旧有的偏见就这样披着数学这件体面的外衣回到了法庭。"},
+      {"en": "Worse, the score judges a man not by what he has done but by the statistical behaviour of the category into which he falls, so that his address or employment record, which no judge would dare cite openly, may quietly count against him.", "zh": "更糟的是，这个分数评判一个人，依据的不是他做过什么，而是他所属的那一类人在统计上的表现；于是，他的住址或就业记录——没有哪位法官敢公开援引这些东西——就可能悄悄地对他不利。"}
+    ],
+    [
+      {"en": "There is, moreover, the matter of secrecy.", "zh": "此外，还有保密的问题。"},
+      {"en": "A judge is required to give reasons, and reasons can be challenged on appeal; a score supplies none, and the firms that sell such software commonly decline to disclose how it works, pleading that this is a trade secret.", "zh": "法官必须说明理由，而理由是可以在上诉时受到质疑的；分数却不给任何理由，出售这类软件的公司通常还拒绝披露它如何运作，辩称这是商业秘密。"},
+      {"en": "It is a strange proceeding in which the defendant may question every witness except the one whose testimony carries most weight.", "zh": "被告可以质问每一位证人，唯独不能质问证词分量最重的那一位——这样的诉讼程序实在奇怪。"},
+      {"en": "In theory the number merely advises; in practice, few judges will care to release a defendant whom the machine has labelled dangerous, knowing who will be blamed should he offend again.", "zh": "理论上，这个数字只是供参考；实际上，被机器贴上“危险”标签的被告，没有几位法官愿意释放，因为他们清楚，万一此人再犯，挨骂的会是谁。"}
+    ],
+    [
+      {"en": "None of this amounts to a case for returning to intuition alone, which is itself a kind of formula, only one that nobody has ever been able to inspect.", "zh": "这一切并不构成回到单凭直觉办案的理由——直觉本身也是一种公式，只不过是一种从来没有人能够查验的公式。"},
+      {"en": "The proper comparison is not between the algorithm and an ideal of justice but between the algorithm and the flawed practice it would supplement.", "zh": "恰当的比较，不是拿算法同理想中的正义相比，而是拿算法同它要去补充的那套有缺陷的现行做法相比。"},
+      {"en": "Were such tools open to independent scrutiny, tested regularly against what actually becomes of those they assess, and presented to the court as evidence to be contested rather than a verdict to be adopted, they might well make decisions fairer.", "zh": "假如这类工具向独立的审查敞开，定期拿被评估者后来的实际情况加以检验，并且作为可以质证的证据、而不是作为照单全收的裁决提交给法庭，它们很可能真会让裁决变得更公平。"},
+      {"en": "Until then, what the courts have acquired is not an impartial judge but an old guess that has learned to speak in numbers.", "zh": "在那之前，法院得到的并不是一位不偏不倚的法官，而是一个学会了用数字说话的老猜测。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, the argument for such software starts from the observation that",
+      "options": [
+        "human judges do not decide similar cases in the same way",
+        "software can reach a decision faster than any court",
+        "judges are often ignorant of the facts of a case",
+        "a formula, once adopted, cannot make mistakes"
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段第二句：案件结果与其说取决于案情，不如说取决于由哪位法官来审，甚至取决于法官睡得好不好，这让自称公正的制度很难堪；软件的许诺正是回应这一抱怨。A 项“法官对相似案件的判法并不一样”是同义改写。B 项文中未提速度；C 项把“结果不大取决于案情”曲解成法官不了解案情；D 项与“不管有什么缺陷”相矛盾。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 3, records of past arrests may mislead because they",
+      "options": [
+        "contain too few cases to permit any prediction",
+        "leave out the districts where crime is most frequent",
+        "depend partly on where the police have chosen to look",
+        "are withheld from the judges who need to consult them"
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第三段第二句：逮捕记录既反映哪里发生过犯罪，也同样反映警察选择在哪里巡逻；下一句说巡逻密集的街区逮捕多、分数高，旧偏见由此披上数学的外衣。C 项“部分取决于警察选择盯住哪里”是同义改写。A 项文中没说数据太少；B 项无中生有；D 项把第四段“软件如何运作不公开”错安到了逮捕记录上。"
+    },
+    {
+      "type": "推断",
+      "q": "It can be inferred from Paragraph 4 that judges tend to follow the score because",
+      "options": [
+        "the law forbids them to depart from it",
+        "they have examined how it is calculated",
+        "defendants are unable to appeal against it",
+        "departing from it could bring blame upon them"
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第四段末句：理论上数字只供参考，实际上很少有法官愿意释放被机器标为“危险”的被告，因为他们知道万一此人再犯谁会挨骂。可推出法官顺从分数是怕担责任，选 D。A 项与“理论上只是供参考”相反；B 项与公司拒绝披露软件如何运作相矛盾；C 项文中只说分数不给理由，没说被告不能上诉，更不是法官顺从的原因。"
+    },
+    {
+      "type": "态度",
+      "q": "The author’s attitude towards the use of such software in court is best described as",
+      "options": [
+        "wholly dismissive",
+        "cautiously critical",
+        "quietly approving",
+        "largely indifferent"
+      ],
+      "answer": 1,
+      "explain": "态度题。作者用第三、四两段批评这类软件：重复旧偏见、按类别评判个人、运作保密、法官不敢不从；但末段又说这并不构成回到单凭直觉的理由，若能公开受审查、定期检验、只作证据，“很可能会让裁决更公平”。可见是有保留的批评，选 B。A“全盘否定”过头；C“暗自赞许”与末句的讽刺不符；D“漠不关心”显然不对。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following would be the best title for the text?",
+      "options": [
+        "Why a Formula Judges Better Than a Judge",
+        "The Case for Driving Software Out of the Courts",
+        "The Courtroom Score: Useful Evidence, Unfit Judge",
+        "How Police Records Came to Mislead the Courts"
+      ],
+      "answer": 2,
+      "explain": "主旨题。全文先摆出软件“一视同仁”的许诺，再指出它的偏见与保密问题，末段提出条件：分数应作为可以质证的证据，而不是照单全收的裁决。C 项“法庭上的分数：可作证据，不配当法官”与之吻合。A 项是作者质疑的许诺；B 项与末段“并不构成回到单凭直觉的理由”相反；D 项只涉及第三段，以偏概全。"
+    }
+  ]
+}

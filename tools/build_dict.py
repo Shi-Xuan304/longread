@@ -30,6 +30,13 @@ LINE_SEP = "¦"  # 释义内部的换行符
 PHON_MAP = str.maketrans({"ә": "ə", "є": "ɛ", "ɑ": "ɑ", "ʒ": "ʒ", "ŋ": "ŋ", "ɡ": "g"})
 
 
+# ECDICT 的两处疏漏，手工补上：
+# be 的变形里只列了 was，were 自己又因为没有词频数据没被收进来，于是文章里的 were 一个都查不到
+EXTRA_FORMS = {"were": ("be", "p")}
+# 没有任何考试标签、却是初中就学的词：标成中考词，免得被当成超纲词
+BASIC_WORDS = ("cannot",)
+
+
 def to_int(x):
     try:
         return int(x)
@@ -122,6 +129,13 @@ def main():
         for t in "pdi3rts":
             if t in parts:
                 add_form(parts[t], key, t)
+
+    for form, (lemma, types) in EXTRA_FORMS.items():
+        if lemma in entries and form not in entries:
+            add_form(form, lemma, types)
+    for w in BASIC_WORDS:
+        if w in entries:
+            entries[w]["bits"] |= TAG_BITS["zk"]
 
     rows = sorted(entries.values(), key=lambda r: r["w"])
     dict_lines = [

@@ -28,13 +28,16 @@
     let totalRead = 0, totalReviewed = 0;
     for (const k in daily) { totalRead += daily[k].read || 0; totalReviewed += daily[k].reviewed || 0; }
 
+    const quizzes = Object.keys(store.state.quiz).map((k) => store.state.quiz[k]);
+    const quizStat = quizzes.length ? Math.round((quizzes.reduce((n, q) => n + q.score, 0) / quizzes.reduce((n, q) => n + q.total, 0)) * 100) + '%' : '—';
+
     root.appendChild(h('header.page-head', h('h1', '我的')));
 
     // ---- 概况 ----
     const stat = (n, label) => h('div.stat', h('b', n), h('span', label));
     root.appendChild(h('section.panel',
       h('h2', '学习概况'),
-      h('div.stats', stat(ui.fmtNum(totalRead), '累计阅读词数'), stat(counts.learning, '生词本'), stat(counts.known, '亲手标记已掌握'), stat(ui.fmtNum(totalReviewed), '累计复习次数'), stat(store.streak(), '连续学习天数')),
+      h('div.stats', stat(ui.fmtNum(totalRead), '累计阅读词数'), stat(counts.learning, '生词本'), stat(counts.known, '亲手标记已掌握'), stat(ui.fmtNum(totalReviewed), '累计复习次数'), stat(quizStat, '读后练习正确率'), stat(store.streak(), '连续学习天数')),
       activityChart(daily)));
 
     // ---- 词表进度 ----
@@ -79,6 +82,24 @@
         set.appendChild(h('div.setting', h('div', h('b', '朗读语音'), h('p.muted.tiny', '这个浏览器里没有检测到英语语音。可以把上面的“朗读方式”改成在线发音；或在 Linux 上安装 speech-dispatcher 与 espeak-ng，或换用 Chrome / Edge。'))));
       }
     }
+    // 整句翻译：全应用唯一会把正文发到网上的功能，所以说明写清楚
+    const tr = RL.translate;
+    set.appendChild(segRow('整句翻译', '开启后，点句子旁的“译”，会把那一句英文发送到 ' + tr.PROVIDER.name + '（' + tr.PROVIDER.host + '）换取机器译文；译过的句子存在这台设备上，再看不用联网。仿真阅读自带参考译文，不联网也不受这个开关影响；选“关闭”后，其他读物不再显示“译”按钮。',
+      [['ask', '用时再问'], ['on', '开启'], ['off', '关闭']], cfg.trMode, (v) => { store.setSetting('trMode', v); rerender(); }));
+    if (cfg.trMode !== 'off') {
+      const email = h('input', { type: 'email', value: cfg.trEmail || '', placeholder: '可不填', autocomplete: 'off', spellcheck: 'false', 'aria-label': '用于提高翻译额度的邮箱' });
+      email.addEventListener('change', () => {
+        const v = email.value.trim();
+        if (v && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { ui.toast('邮箱格式不对，没有保存'); email.value = cfg.trEmail || ''; return; }
+        store.setSetting('trEmail', v);
+        ui.toast(v ? '已保存，之后的翻译请求会带上这个邮箱' : '已清除，之后的翻译请求不再带邮箱');
+      });
+      set.appendChild(h('div.setting', h('div', h('b', '翻译额度'), h('p.muted.tiny', '可选。不填每天能译约 5,000 个字符（三四十句）；填一个邮箱可提高到 50,000。这个邮箱会随每次翻译请求发给 ' + tr.PROVIDER.name + '，对方的说明是“出问题时用来联系你”。')), email));
+    }
+    if (tr.cacheSize()) {
+      set.appendChild(h('div.setting', h('div', h('b', '译文缓存'), h('p.muted.tiny', '这台设备上存了 ' + ui.fmtNum(tr.cacheSize()) + ' 句译文，最多保留 1,500 句。清空后再看这些句子需要重新联网翻译。')),
+        h('button.btn.small', { onclick: () => { tr.clearCache(); ui.toast('已清空译文缓存'); rerender(); } }, '清空')));
+    }
     root.appendChild(set);
 
     // ---- 数据 ----
@@ -96,7 +117,7 @@
     } });
     root.appendChild(h('section.panel',
       h('h2', '数据'),
-      h('p.muted', '所有学习记录都保存在这台设备的浏览器里，不会上传。换浏览器、换电脑或清除浏览数据前，请先导出备份。'),
+      h('p.muted', '所有学习记录都保存在这台设备的浏览器里，不会上传（只有你点“译”或用在线发音时，才会把那一句话发给对应的服务）。换浏览器、换电脑或清除浏览数据前，请先导出备份。'),
       h('div.row',
         h('button.btn', { onclick: () => {
           const blob = new Blob([store.exportAll()], { type: 'application/json' });
@@ -115,10 +136,10 @@
     src.appendChild(h('p', '内置读物：'));
     const ul = h('ul');
     ((window.RL_DATA && window.RL_DATA.texts) || []).forEach((t) => {
-      ul.appendChild(h('li', h('a', { href: t.url, target: '_blank', rel: 'noopener' }, t.title), t.author ? ' — ' + t.author : '', h('span.muted', '（' + t.license + '）')));
+      ul.appendChild(h('li', t.url ? h('a', { href: t.url, target: '_blank', rel: 'noopener' }, t.title) : h('span', t.title), t.author ? ' — ' + t.author : '', h('span.muted', '（' + t.license + '）')));
     });
     src.appendChild(ul);
-    src.appendChild(h('p.muted.tiny', '维基百科条目为节选，依 CC BY-SA 4.0 许可使用，原文及作者列表见各条目链接。语法课程为本应用原创内容。'));
+    src.appendChild(h('p.muted.tiny', '维基百科条目为节选，依 CC BY-SA 4.0 许可使用，原文及作者列表见各条目链接。语法课程和三组仿真阅读（文章、译文、题目）为本应用原创内容，不是真题。'));
     root.appendChild(src);
   }
 

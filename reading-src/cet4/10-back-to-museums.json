@@ -1,0 +1,102 @@
+{
+  "title": "Why the Museum Is Crowded Again",
+  "titleZh": "博物馆为什么又热闹起来了",
+  "topic": "文化",
+  "paragraphs": [
+    [
+      {"en": "Not long ago, many young people regarded museums as dull, dusty places that they visited only on school trips.", "zh": "不久以前，许多年轻人还把博物馆看作沉闷而积满灰尘的地方，只有学校组织参观时才会去。"},
+      {"en": "Today the picture is quite different.", "zh": "如今情况大不相同了。"},
+      {"en": "On weekends and holidays, long queues form outside the entrances, tickets for popular exhibitions are reserved days in advance, and many of the people waiting are in their twenties.", "zh": "在周末和节假日，入口外排起了长队，热门展览的门票要提前好几天预订，而排队等候的人当中有许多是二十多岁的年轻人。"},
+      {"en": "What has brought them back?", "zh": "是什么把他们吸引回来了？"}
+    ],
+    [
+      {"en": "Part of the answer is that museums themselves have been transformed.", "zh": "部分原因在于博物馆本身已经大变样了。"},
+      {"en": "Instead of merely displaying objects behind glass with a brief label, many now tell vivid stories through films, sound and screens that visitors can touch.", "zh": "许多博物馆不再仅仅是把展品陈列在玻璃后面、配上一张简短的说明牌，而是通过影片、声音和参观者可以触摸的屏幕来讲述生动的故事。"},
+      {"en": "Some stay open in the evening, and many offer creative souvenirs based on their collections, from notebooks to ice cream in the shape of an ancient building.", "zh": "有些博物馆晚上也开放，还有许多推出了以馆藏为基础的创意纪念品，从笔记本到做成古建筑形状的冰淇淋都有。"},
+      {"en": "A visit feels less like a lecture and more like an experience.", "zh": "参观博物馆感觉不再那么像听课，而更像一次体验。"}
+    ],
+    [
+      {"en": "Social media has also contributed to their popularity.", "zh": "社交媒体也为博物馆的走红出了一份力。"},
+      {"en": "A magnificent hall, a famous painting or an ancient sculpture makes a striking photo, and sharing it online encourages friends to come as well.", "zh": "一座宏伟的展厅、一幅名画或一尊古代雕塑能拍出引人注目的照片，把它分享到网上又会带动朋友们也来参观。"},
+      {"en": "Some critics complain that such visitors care more about images of themselves than about history.", "zh": "一些批评者抱怨说，这样的参观者更在乎自己的照片，而不是历史。"}
+    ],
+    [
+      {"en": "This criticism is not completely fair.", "zh": "这种批评并不完全公平。"},
+      {"en": "People may arrive for the photo, but many of them stay for the story.", "zh": "人们也许是为了拍照而来，但其中许多人却为了故事而留下。"},
+      {"en": "Standing in front of a bronze bowl that someone used three thousand years ago, a visitor often begins to ask questions that no textbook has ever made fascinating.", "zh": "站在一只三千年前有人用过的青铜碗面前，参观者常常会开始提出一些问题，而这些问题课本从来没能让人觉得引人入胜。"},
+      {"en": "After all, curiosity has to begin somewhere, and a photo is as good a starting point as any.", "zh": "毕竟，好奇心总得有个起点，而一张照片并不比别的起点差。"}
+    ],
+    [
+      {"en": "There may be a deeper reason too.", "zh": "也许还有一个更深层的原因。"},
+      {"en": "In an era of short videos and rapid change, young people are searching for something permanent.", "zh": "在一个充满短视频和快速变化的时代，年轻人在寻找某种恒久的东西。"},
+      {"en": "A museum offers a rare opportunity to slow down and feel connected to the generations who lived long before us.", "zh": "博物馆提供了一个难得的机会，让人放慢脚步，感受到自己与很久以前生活过的一代代人之间的联系。"},
+      {"en": "Knowing more about their own heritage, many visitors say, makes them more confident about who they are.", "zh": "许多参观者说，更多地了解自己的文化传承，让他们对自己是谁更有信心。"}
+    ],
+    [
+      {"en": "Museums should welcome this new enthusiasm and keep finding fresh ways to interpret the past.", "zh": "博物馆应该欢迎这股新的热情，并不断寻找新鲜的方式来解读过去。"},
+      {"en": "Visitors, for their part, can make the trip more rewarding by putting the phone away for a while and simply looking.", "zh": "至于参观者，则可以把手机收起来一会儿，只是静静地看，让这趟参观更有收获。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "How have museums changed, according to Paragraph 2?",
+      "options": [
+        "They have lowered their ticket prices.",
+        "They present their collections in livelier ways.",
+        "They have stopped using labels for objects.",
+        "They now open only in the evening."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第二段：博物馆不再只是把展品放在玻璃后面，而是用影片、声音和触摸屏来讲故事。B 项是同义概括。A 项文中没有提到票价；C 项曲解原文，原文只说不再“仅仅”靠说明牌；D 项夸大，原文是“有些晚上也开放”。"
+    },
+    {
+      "type": "细节",
+      "q": "What do some critics say about young visitors?",
+      "options": [
+        "They spend too much on creative products.",
+        "They make the halls noisy and crowded.",
+        "They are more interested in photos than in history.",
+        "They know more history than older visitors."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第三段末句：一些批评者抱怨这些参观者更在乎自己的照片，而不是历史。C 项是同义改写。A、B 两项文中没有人这样批评；D 项无中生有，文中没有比较不同年龄参观者的历史知识。"
+    },
+    {
+      "type": "态度",
+      "q": "What does the author think of the critics' complaint?",
+      "options": [
+        "It describes most young visitors correctly.",
+        "It should lead museums to ban cameras.",
+        "It comes from people who dislike history.",
+        "It misses the interest that a photo can lead to."
+      ],
+      "answer": 3,
+      "explain": "态度题，定位到第四段：作者说这种批评并不完全公平，人们为拍照而来，却有许多人为故事而留下，照片可以成为好奇心的起点。D 项与此一致。A 项与“不完全公平”相反；B、C 两项文中没有提到，属于无中生有。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from Paragraph 5 about young visitors?",
+      "options": [
+        "They hope to feel linked with the past.",
+        "They have lost interest in short videos.",
+        "They are less confident than their parents were.",
+        "They go to museums to escape from their studies."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第五段：年轻人在快速变化的世界里寻找长久的东西，博物馆让人感到与前人相连。由此可推出 A 项。B 项无中生有，原文没说他们不再喜欢短视频；C 项的两代人比较没有依据；D 项文中没有提到逃避学习。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the passage mainly about?",
+      "options": [
+        "How museums earn money from creative products.",
+        "Why social media is harmful to culture.",
+        "Why museums are attracting young people again.",
+        "How schools should organize museum trips."
+      ],
+      "answer": 2,
+      "explain": "主旨题。首段提出问题“是什么把年轻人吸引回博物馆”，之后依次给出博物馆自身的变化、社交媒体、对长久事物的需求三个原因。C 项概括全文。A 项只是第二段的一个细节；B 项与作者的态度相反；D 项文中没有提到。"
+    }
+  ]
+}
