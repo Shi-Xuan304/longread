@@ -48,9 +48,9 @@
   function renderIdle(root, start) {
     root.textContent = '';
     const counts = store.counts();
-    root.appendChild(h('header.page-head', h('h1', '复习')));
+    root.appendChild(ui.pageHead('复习'));
     if (!counts.learning) {
-      root.appendChild(h('div.empty', h('h3', '还没有要复习的词'), h('p.muted', '阅读时把不认识的词加入生词本，它们会按记忆曲线在这里出现：1 天后、3 天后、一周后……间隔越来越长。'), h('a.btn.primary', { href: '#/library' }, '去书架读一篇')));
+      root.appendChild(h('div.empty', h('h3', '还没有要复习的词'), h('p.muted', '加进生词本的词会按 1 天、3 天、一周……的间隔回到这里。'), h('a.btn.primary', { href: '#/library' }, '去书架读一篇')));
       return;
     }
     const words = store.state.words;
@@ -58,7 +58,7 @@
     const today = store.today();
     root.appendChild(h('div.empty',
       h('h3', '今天的复习做完了'),
-      h('p.muted', '今天复习了 ' + today.reviewed + ' 次。生词本里还有 ' + counts.learning + ' 个词在排队，最近的一个' + ui.fmtDue(words[upcoming[0]].due) + '。'),
+      h('p.muted', '今天复习了 ' + today.reviewed + ' 次。下一个' + ui.fmtDue(words[upcoming[0]].due) + '。'),
       h('div.row-center',
         h('a.btn.primary', { href: '#/library' }, '继续阅读'),
         h('button.btn', { onclick: () => { start(upcoming.slice(0, 20), true); bindKeys(); } }, '提前复习 ' + Math.min(20, upcoming.length) + ' 个'))));
@@ -115,7 +115,6 @@
     card.appendChild(back);
     card.appendChild(reveal);
     root.appendChild(card);
-    root.appendChild(h('p.muted.tiny.center', '先看着原句回想词义，再翻开核对。按自己的真实感觉打分，间隔会自动调整。'));
   }
 
   function grade(lemma, g) {
@@ -131,7 +130,7 @@
     session = null;
     root.appendChild(h('div.empty',
       h('h3', '这一轮复习完成'),
-      h('p.muted', '复习了 ' + s.done + ' 个词' + (s.again ? '，其中 ' + s.again + ' 次没想起来、已重新安排' : '') + (s.graduated ? '，有 ' + s.graduated + ' 个词毕业进入“已掌握”' : '') + '。'),
+      h('p.muted', '复习了 ' + s.done + ' 个词' + (s.again ? '，' + s.again + ' 次没想起来' : '') + (s.graduated ? '，' + s.graduated + ' 个词毕业' : '') + '。'),
       h('div.row-center', h('a.btn.primary', { href: '#/library' }, '继续阅读'), h('a.btn', { href: '#/words' }, '看生词本'))));
     RL.updateBadge();
   }

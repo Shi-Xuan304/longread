@@ -1,0 +1,61 @@
+长读 LongRead 离线词典（data/lexicon/）的数据来源与许可
+These files were built by tools/build_lexicon.py from the openly licensed sources below.
+Entries were selected, merged, truncated and reformatted (IPA notation normalised); the content is otherwise unchanged.
+
+ECDICT (Chinese definitions, phrases, British phonetics) — MIT License, Copyright (c) Linwei
+  https://github.com/skywind3000/ECDICT  (commit 39cfb9672c09)
+  ECDICT: see data/ECDICT-LICENSE.txt
+
+Open English Wordnet 2026 (English definitions, synonyms, antonyms) — CC BY 4.0
+  © The Open English WordNet Team, https://github.com/globalwordnet/english-wordnet  https://en-word.net/
+  License: https://creativecommons.org/licenses/by/4.0/
+  Derived from Princeton WordNet 3.0, © Princeton University, WordNet License: https://wordnet.princeton.edu/license-and-commercial-use
+
+ipa-dict, en_US list only (American IPA) — MIT License, Copyright (c) 2016 dohliam
+  https://github.com/open-dict-data/ipa-dict  (commit 972cd67dd5f9)
+  en_US is based on cmudict-ipa (MIT, https://github.com/lingz/cmudict-ipa), which is derived from the
+  CMU Pronouncing Dictionary (https://github.com/cmusphinx/cmudict); its license follows at the end of this file.
+
+Tatoeba (English–Chinese example sentences) — CC BY 2.0 FR
+  https://tatoeba.org  (exports from https://downloads.tatoeba.org/exports/)
+  License: https://creativecommons.org/licenses/by/2.0/fr/
+  Sentences by the Tatoeba contributors; each sentence and its authors can be found by searching tatoeba.org.
+
+OpenCC TSCharacters.txt — Apache License 2.0, https://github.com/BYVoid/OpenCC
+  Used at build time only, to prefer Simplified Chinese translations (and to convert the few
+  Traditional-only ones); not redistributed.
+
+---- CMU Pronouncing Dictionary license ----
+Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+   The contents of this file are deemed to be source code.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in
+   the documentation and/or other materials provided with the
+   distribution.
+
+This work was supported in part by funding from the Defense Advanced
+Research Projects Agency, the Office of Naval Research and the National
+Science Foundation of the United States of America, and by member
+companies of the Carnegie Mellon Sphinx Speech Consortium. We acknowledge
+the contributions of many volunteers to the expansion and improvement of
+this dictionary.
+
+THIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND
+ANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL CARNEGIE MELLON UNIVERSITY
+NOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

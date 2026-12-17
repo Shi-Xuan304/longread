@@ -425,16 +425,14 @@
     const cfg = store.settings;
     const names = { cet4: '四级', cet6: '六级', ky: '考研' };
     p.appendChild(h('div.panel-hint',
-      h('h4', '怎么读'),
-      h('p', '点任意单词看释义、所在句子和语法点' + (cfg.trMode === 'off' ? '' : '，句子旁的“译”可以看整句译文') + '。带下划线的是你的目标词：'),
+      h('p', '点任意单词查看释义和所在句子。'),
       h('ul.legend',
         h('li', h('span.w.hl.t-cet4', 'word'), ' 四级词'),
         h('li', h('span.w.hl.t-cet6', 'word'), ' 六级新增词'),
         h('li', h('span.w.hl.t-ky', 'word'), ' 考研新增词'),
         cfg.showBeyond ? h('li', h('span.w.hl.t-x', 'word'), ' 超纲词') : null,
         h('li', h('span.w.lrn.t-cet4', 'word'), ' 已加入生词本')),
-      h('p.muted', '当前目标：' + cfg.targets.map((t) => names[t]).join('、') + '。读完一页，在页尾把词分成“认识”和“生词”。'),
-      keepHint === true ? null : null));
+      h('p.muted.tiny', '高亮：' + cfg.targets.map((t) => names[t]).join('、'))));
   }
 
   // ---- 阅读设置 -----------------------------------------------------------

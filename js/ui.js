@@ -55,6 +55,18 @@
     flame: '<path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/>',
     link: '<path d="M10 14a4 4 0 0 0 5.700 0l3-3a4 4 0 0 0-5.700-5.700l-1 1"/><path d="M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1-1"/>',
     menu: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+    chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+    logout: '<path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 16l-4-4 4-4M6 12h10"/>',
+    sync: '<path d="M20 11a8 8 0 0 0-14.5-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M20 20v-4h-4"/>',
+    cloud: '<path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5z"/>',
+    lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+    users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 3-5.5 6.5-5.5s6.5 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.8c1.9.7 3 2.4 3 5.2"/>',
+    filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    external: '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
+    more: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
+    target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+    shuffle: '<path d="M4 7h3c4 0 6 10 10 10h3M4 17h3c1.5 0 2.7-1.4 3.7-3M14 10c1-1.7 2.2-3 3.3-3H20"/><path d="M17 4l3 3-3 3M17 14l3 3-3 3"/>',
   };
   function icon(name, size) {
     size = size || 18;
@@ -76,7 +88,7 @@
   // ---- 弹窗 ---------------------------------------------------------------
   const modalStack = [];
   function modal(opts) {
-    const box = h('div.modal' + (opts.wide ? '.wide' : ''), { role: 'dialog', 'aria-modal': 'true' });
+    const box = h('div.modal' + (opts.wide ? '.wide' : '') + (opts.cls ? '.' + opts.cls : ''), { role: 'dialog', 'aria-modal': 'true' });
     const closeBtn = h('button.icon-btn.modal-x', { 'aria-label': '关闭', html: icon('close'), onclick: () => close() });
     if (opts.title) box.appendChild(h('div.modal-head', h('h2', opts.title), closeBtn));
     else box.appendChild(closeBtn);
@@ -85,7 +97,10 @@
     box.appendChild(body);
     if (opts.actions) box.appendChild(h('div.modal-foot', opts.actions));
     const wrap = h('div.modal-wrap', { onmousedown: (e) => { if (e.target === wrap && !opts.sticky) close(); } }, box);
+    let closed = false;
     function close() {
+      if (closed) return;
+      closed = true;
       const i = modalStack.indexOf(close);
       if (i >= 0) modalStack.splice(i, 1);
       wrap.remove();
@@ -101,7 +116,7 @@
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && modalStack.length) { e.stopPropagation(); modalStack[modalStack.length - 1](); }
   }, true);
-  const closeModals = () => { while (modalStack.length) modalStack[modalStack.length - 1](); };
+  const closeModals = () => modalStack.slice().reverse().forEach((f) => f());
 
   // ---- 朗读 ---------------------------------------------------------------
   const synth = window.speechSynthesis;
@@ -114,40 +129,45 @@
     loadVoices();
     if (synth.addEventListener) synth.addEventListener('voiceschanged', loadVoices);
   }
-  function pickVoice() {
+  function pickVoice(lang) {
     const want = store.settings.ttsVoice;
+    if (lang) {
+      const re = new RegExp('^' + lang.replace('-', '[-_]'), 'i');
+      const pick = voices.find((v) => v.name === want && re.test(v.lang)) || voices.find((v) => re.test(v.lang) && /natural|google|daniel|serena|libby|sonia|aria|jenny|samantha/i.test(v.name)) || voices.find((v) => re.test(v.lang));
+      if (pick) return pick;
+    }
     return voices.find((v) => v.name === want) ||
       voices.find((v) => /en[-_]US/i.test(v.lang) && /natural|google|samantha|aria|jenny/i.test(v.name)) ||
       voices.find((v) => /en[-_]US/i.test(v.lang)) || voices[0] || null;
   }
   // 在线发音：有道词典的公开发音接口。只有用户明确开启后才会使用
   let audio = null;
-  function speakOnline(text) {
+  function speakOnline(text, lang) {
     if (!audio) audio = new Audio();
-    audio.src = 'https://dict.youdao.com/dictvoice?type=2&audio=' + encodeURIComponent(text.slice(0, 600));
+    audio.src = 'https://dict.youdao.com/dictvoice?type=' + (lang === 'en-GB' ? 1 : 2) + '&audio=' + encodeURIComponent(text.slice(0, 600));
     audio.playbackRate = Math.max(0.7, Math.min(1.3, (store.settings.ttsRate || 0.95) / 0.95));
     audio.play().catch(() => toast('在线发音播放失败，请检查网络'));
   }
   let askedOnline = false;
   function offerOnline(text) {
-    if (askedOnline) { toast('没有可用的英语语音，可在“我的 → 朗读方式”里开启在线发音'); return; }
+    if (askedOnline) { toast('没有可用的英语语音，可以在设置里改用在线发音'); return; }
     askedOnline = true;
     const close = modal({
       title: '没有找到英语语音',
       body: h('div', h('p', '这个浏览器没有可用的英语朗读语音。可以改用在线发音。'),
-        h('p.muted.tiny', { style: { marginTop: '8px' } }, '开启后，每次点朗读都会把要读的单词或句子发送到有道词典（dict.youdao.com）换取音频。其他功能仍然完全离线。随时可在“我的”里关闭。')),
+        h('p.muted.tiny', { style: { marginTop: '8px' } }, '在线发音会把要读的单词或句子发给有道词典。可以在设置里关掉。')),
       actions: [h('button.btn', { onclick: () => close() }, '不用'),
         h('button.btn.primary', { onclick: () => { store.setSetting('ttsMode', 'online'); close(); speakOnline(text); } }, '使用在线发音')],
     });
   }
-  function speak(text) {
-    if (store.settings.ttsMode === 'online') { speakOnline(text); return; }
+  function speak(text, lang) {
+    if (store.settings.ttsMode === 'online') { speakOnline(text, lang); return; }
     if (!synth) { offerOnline(text); return; }
     if (!voices.length) loadVoices();
     if (!voices.length) { offerOnline(text); return; }
     synth.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    const v = pickVoice();
+    const v = pickVoice(lang);
     if (v) u.voice = v;
     u.lang = v ? v.lang : 'en-US';
     u.rate = store.settings.ttsRate || 0.95;
@@ -243,6 +263,9 @@
     renderActions();
     root.refresh = renderActions;
 
+    if (!opts.noDictLink) {
+      actions.after(h('a.wc-dict', { href: '#/dict/' + encodeURIComponent(e.w), onclick: () => closeModals() }, '完整释义', h('span', { html: icon('next', 13) })));
+    }
     if (opts.alts && opts.alts.length) {
       const box = h('div.wc-alts', h('span.muted', '也可能是：'));
       opts.alts.forEach((a) => {
@@ -341,5 +364,64 @@
     return box;
   }
 
-  RL.ui = { h, esc, icon, iconEl, toast, modal, closeModals, speak, speakBtn, fmtPhon, fmtNum, fmtDue, fmtIvl, TIER_NAME, tagPills, defList, wordCard, markWord, openWord, quiz };
+  // ---- 弹出菜单 -------------------------------------------------------------
+  // 宽屏上贴着按钮弹出；窄屏上改成从底部升起的面板
+  const pops = [];
+  const narrow = () => window.matchMedia('(max-width: 820px)').matches;
+  function popover(anchor, content, opts) {
+    opts = opts || {};
+    closePopovers();
+    if (narrow() && !opts.inline) {
+      const close = modal({ body: content, title: opts.title, cls: 'sheet' + (opts.cls ? '.' + opts.cls : ''), noFocus: true,
+        onclose: () => { const i = pops.indexOf(close); if (i >= 0) pops.splice(i, 1); if (opts.onclose) opts.onclose(); } });
+      pops.push(close);
+      return close;
+    }
+    const box = h('div.popover' + (opts.cls ? '.' + opts.cls : ''), { role: 'menu' }, content);
+    document.body.appendChild(box);
+    const r = anchor.getBoundingClientRect();
+    const w = box.offsetWidth, hgt = box.offsetHeight;
+    const below = r.bottom + 8 + hgt < window.innerHeight || r.top < hgt + 16;
+    box.style.top = (below ? r.bottom + 8 : r.top - hgt - 8) + 'px';
+    const left = opts.align === 'right' ? r.right - w : r.left;
+    box.style.left = Math.max(8, Math.min(left, window.innerWidth - w - 8)) + 'px';
+    box.classList.add(below ? 'from-top' : 'from-bottom');
+    const away = (e) => { if (!box.contains(e.target) && !anchor.contains(e.target)) close(); };
+    const esc = (e) => { if (e.key === 'Escape') { e.stopPropagation(); close(); } };
+    function close() {
+      box.remove();
+      document.removeEventListener('pointerdown', away, true);
+      document.removeEventListener('keydown', esc, true);
+      const i = pops.indexOf(close);
+      if (i >= 0) pops.splice(i, 1);
+      if (opts.onclose) opts.onclose();
+    }
+    setTimeout(() => { document.addEventListener('pointerdown', away, true); document.addEventListener('keydown', esc, true); }, 0);
+    pops.push(close);
+    return close;
+  }
+  const closePopovers = () => pops.slice().reverse().forEach((f) => f());
+
+  // 菜单里的一行
+  const menuItem = (ic, label, onclick, extra) => h('button.menu-item', { type: 'button', onclick: (e) => { closePopovers(); onclick(e); } },
+    h('span.mi-ico', { html: ic ? icon(ic, 17) : '' }), h('span.mi-label', label), extra ? h('span.mi-extra', extra) : null);
+
+  // 头像：账号颜色的圆，写名字的第一个字；游客显示人形
+  function avatar(acct, size) {
+    size = size || 28;
+    const guest = !acct || acct.guest || !acct.name;
+    const el = h('span.avatar' + (guest ? '.guest' : ''), { style: { width: size + 'px', height: size + 'px', fontSize: Math.round(size * 0.46) + 'px', background: guest ? '' : acct.color } });
+    if (guest) el.innerHTML = icon('user', Math.round(size * 0.6));
+    else el.textContent = Array.from(acct.name.trim())[0].toUpperCase();
+    return el;
+  }
+
+  // 页面标题栏。窄屏时右上角多一个头像，点开是账号菜单（宽屏上账号入口在侧边栏左下角）
+  function pageHead(title, ...right) {
+    const side = h('div.ph-right', right);
+    if (RL.account) side.appendChild(RL.account.mobileButton());
+    return h('header.page-head', h('h1', title), side);
+  }
+
+  RL.ui = { h, esc, icon, iconEl, toast, modal, closeModals, speak, speakBtn, fmtPhon, fmtNum, fmtDue, fmtIvl, TIER_NAME, tagPills, defList, wordCard, markWord, openWord, quiz, popover, closePopovers, menuItem, avatar, pageHead };
 })();

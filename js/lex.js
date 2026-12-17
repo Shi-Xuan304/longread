@@ -213,22 +213,41 @@
     return listCache;
   }
 
+  // 前缀联想：常用词排前面，差不多常用时短的在前，词组靠后
   function prefixSearch(q, limit) {
     q = q.toLowerCase();
+    if (!q) return [];
     const out = [];
-    if (!q) return out;
-    for (const w of lines.keys()) {
-      if (w.startsWith(q)) {
-        out.push(w);
-        if (out.length >= 400) break;
-      }
-    }
-    out.sort((a, b) => (a.length - b.length) || (rankOf(a) - rankOf(b)));
-    return out.slice(0, limit || 30);
+    lines.forEach((line, w) => {
+      if (!w.startsWith(q)) return;
+      const rank = +line.split('\t', 6)[5] || 99999;
+      out.push([rank + (w.length - q.length) * 40 + (/[-' ]/.test(w) ? 20000 : 0), w]);
+    });
+    out.sort((a, b) => a[0] - b[0]);
+    return out.slice(0, limit || 30).map((x) => x[1]);
+  }
+
+  // 用中文意思反查英文：释义里出现这个词的都算，正好是其中一个义项的排前面，再按考试词、词频排
+  function searchZh(q, limit) {
+    q = String(q).trim();
+    if (!q) return [];
+    const sep = '\\s,，;；.。¦()（）\\[\\]<>、';
+    const exactRe = new RegExp('(^|[' + sep + '])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[' + sep + '])');
+    const hits = [];
+    lines.forEach((line, w) => {
+      const t1 = line.indexOf('\t'), t2 = line.indexOf('\t', t1 + 1), t3 = line.indexOf('\t', t2 + 1);
+      const defs = line.slice(t2 + 1, t3);
+      if (defs.indexOf(q) < 0) return;
+      const bits = +line.slice(t3 + 1, line.indexOf('\t', t3 + 1));
+      const score = (exactRe.test(defs) ? 0 : 50000) + defs.indexOf(q) * 300 + rankOf(w) / 8 - (bits & EXAM_BITS ? 3000 : 0) + (/[-']/.test(w) ? 8000 : 0);
+      hits.push([score, w]);
+    });
+    hits.sort((a, b) => a[0] - b[0]);
+    return hits.slice(0, limit || 20).map((x) => x[1]);
   }
 
   RL.lex = {
-    BIT, EXAM_BITS, TAG_LABEL, FORM_LABEL,
+    BIT, EXAM_BITS, TAG_LABEL, FORM_LABEL, searchZh,
     size: lines.size,
     has: (w) => lines.has(w),
     entry, resolve, lookup, normalize, tagsOf, posOf, shortDef, rankOf,

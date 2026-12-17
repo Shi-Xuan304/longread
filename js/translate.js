@@ -1,7 +1,5 @@
-/* 整句翻译：把一句英文发给在线翻译接口换取中文译文，译过的句子缓存在本机。
-   这是全应用唯一会把正文内容发到网上的地方，所以只有用户明确开启后才会联网。
-   接口用的是 MyMemory（mymemory.translated.net）的免费公开接口：
-   单次最多 500 字符；匿名每天 5,000 字符，带邮箱每天 50,000 字符。 */
+/* 整句翻译。优先顺序：读物自带的参考译文 → 译过的缓存 → 浏览器自带的本机翻译（新版 Chrome，离线可用）
+   → 在线翻译 MyMemory（要用户同意；单次最多 500 字符，匿名每天 5,000 字符，带邮箱 50,000）。 */
 (function () {
   'use strict';
   const RL = (window.RL = window.RL || {});
@@ -16,17 +14,18 @@
   const TIMEOUT = 15000;
 
   // ---- 缓存 ---------------------------------------------------------------
-  // Map 记得写入顺序：每次命中都挪到末尾，于是开头的就是最久没看的
-  const cache = new Map(store.loadKey('tr', []));
+  // Map 记得写入顺序：每次命中都挪到末尾，于是开头的就是最久没看的。数据在 store 初始化后才有，所以用到时再读
+  let cacheMap = null;
+  const C = () => cacheMap || (cacheMap = new Map(store.getGlobal('tr', [])));
   let saveTimer = null;
   function saveSoon() {
     clearTimeout(saveTimer);
-    saveTimer = setTimeout(() => store.saveKey('tr', [...cache]), 300);
+    saveTimer = setTimeout(() => { saveTimer = null; store.setGlobal('tr', [...C()]); }, 300);
   }
   window.addEventListener('pagehide', () => {
     if (saveTimer == null) return;
     clearTimeout(saveTimer);
-    store.saveKey('tr', [...cache]);
+    store.setGlobal('tr', [...C()]);
   });
 
   const norm = (text) => String(text).replace(/\s+/g, ' ').trim();
@@ -47,6 +46,7 @@
   // 已经译过就返回译文，否则返回 null。不联网
   function peek(text) {
     const k = keyOf(text);
+    const cache = C();
     if (!cache.has(k)) return null;
     const zh = cache.get(k);
     cache.delete(k);
@@ -54,9 +54,38 @@
     return zh;
   }
   function remember(text, zh) {
+    const cache = C();
     cache.set(keyOf(text), zh);
     while (cache.size > CACHE_MAX) cache.delete(cache.keys().next().value);
     saveSoon();
+  }
+
+  // ---- 浏览器自带的本机翻译 -----------------------------------------------
+  // Chrome 138 起桌面版有 Translator 接口：模型下载到本机后，翻译不联网、不限次数
+  const withTimeout = (p, ms) => Promise.race([p, new Promise((r) => setTimeout(() => r(null), ms))]);
+  const LANGS = { sourceLanguage: 'en', targetLanguage: 'zh' };
+  async function localStatus() {
+    if (!('Translator' in self)) return 'unsupported';
+    try { return (await withTimeout(self.Translator.availability(LANGS), 3000)) || 'unknown'; } catch (e) { return 'unsupported'; }
+  }
+  let localTr = null;
+  function localTranslator() {
+    if (!localTr) {
+      localTr = (async () => {
+        if ((await localStatus()) !== 'available') return null;
+        try { return await withTimeout(self.Translator.create(LANGS), 8000); } catch (e) { return null; }
+      })();
+    }
+    return localTr;
+  }
+  // 下载本机翻译模型。必须在点击事件里调用
+  async function downloadLocal(onProgress) {
+    if (!('Translator' in self)) throw new Error('这个浏览器没有本机翻译功能');
+    const t = await self.Translator.create(Object.assign({
+      monitor(m) { m.addEventListener('downloadprogress', (e) => { if (onProgress) onProgress(e.loaded); }); },
+    }, LANGS));
+    localTr = Promise.resolve(t);
+    return t;
   }
 
   // ---- 读物自带的参考译文 -------------------------------------------------
@@ -131,7 +160,7 @@
     if (status === 429 || res.status === 429 || /^MYMEMORY WARNING/i.test(raw)) {
       const m = /NEXT AVAILABLE IN\s+(\d+)\s+HOURS?\s+(\d+)\s+MINUTES?/i.exec(raw);
       const wait = m ? '，大约 ' + (+m[1] ? +m[1] + ' 小时 ' : '') + (+m[2]) + ' 分钟后恢复' : '';
-      throw fail('quota', '今天的免费翻译额度用完了' + wait + '。' + (email ? '' : '在“我的 → 翻译额度”里填一个邮箱，每天的额度可以从 5,000 字符提高到 50,000。'));
+      throw fail('quota', '今天的免费翻译额度用完了' + wait + '。' + (email ? '' : '在“设置 → 朗读与翻译”里填一个邮箱，每天的额度可以从 5,000 字符提高到 50,000。'));
     }
     if (status !== 200 || !raw) throw fail('service', '翻译服务报错：' + ((data && data.responseDetails) || raw || 'HTTP ' + res.status));
     // 返回里既有机器翻译，也可能有别人上传的“翻译记忆”条目，后者质量参差，所以有机器翻译就用机器翻译
@@ -146,9 +175,17 @@
     const k = keyOf(text);
     if (pending.has(k)) return pending.get(k);
     const job = (async () => {
-      const out = [];
-      for (const part of pieces(norm(text))) out.push(await fetchPiece(part));
-      const zh = out.join('');
+      let zh = '';
+      const lt = await localTranslator();
+      if (lt) {
+        try { zh = String(await lt.translate(norm(text))).trim(); } catch (e) { zh = ''; }
+      }
+      if (!zh) {
+        if (navigator.onLine === false) throw fail('network', '现在没有网络。离线时只能看读物自带的参考译文；用新版 Chrome 可以在设置里下载本机翻译。');
+        const out = [];
+        for (const part of pieces(norm(text))) out.push(await fetchPiece(part));
+        zh = out.join('');
+      }
       remember(text, zh);
       return zh;
     })();
@@ -166,7 +203,7 @@
         title: '开启整句翻译',
         body: h('div',
           h('p', '整句翻译需要联网。开启后，每次点“译”，会把那一句英文发送到 ' + PROVIDER.name + '（' + PROVIDER.host + '）换取机器译文。'),
-          h('p.muted.tiny', { style: { marginTop: '8px' } }, '只发送你点了“译”的那一句，不发送生词本或其他学习记录。译过的句子存在这台设备上，再看不用联网。免费额度每天约 5,000 个字符（三四十句）。随时可以在“我的”里关闭。')),
+          h('p.muted.tiny', { style: { marginTop: '8px' } }, '只发送那一句，不发送其他学习记录。译过的句子存在本机。每天免费约 5,000 个字符。可以在设置里关闭。')),
         actions: [h('button.btn', { onclick: () => close() }, '不用'),
           h('button.btn.primary', { onclick: () => { ok = true; store.setSetting('trMode', 'on'); close(); } }, '开启翻译')],
         onclose: () => resolve(ok),
@@ -205,16 +242,15 @@
         open(true);
         return;
       }
-      // 已经译过的句子直接显示，不用联网，也就不用先问
-      if (peek(text) == null && store.settings.trMode !== 'on' && !(await consent())) return;
+      // 译过的句子、本机能翻译的句子都不联网，不用先问
+      if (peek(text) == null && store.settings.trMode !== 'on' && !(await localTranslator()) && !(await consent())) return;
       busy = true;
       btn.classList.add('busy');
       fill(h('p.tr-wait', '翻译中…'));
       open(true);
       try {
         const zh = await get(text);
-        fill(h('p.tr-zh', { lang: 'zh-CN' }, zh),
-          h('p.tr-note', '机器翻译，仅供参考 · ', h('a', { href: PROVIDER.url, target: '_blank', rel: 'noopener' }, PROVIDER.name)));
+        fill(h('p.tr-zh', { lang: 'zh-CN' }, zh), h('p.tr-note', '机器翻译'));
         loaded = true;
       } catch (e) {
         fill(h('p.tr-err', e && e.code ? e.message : '翻译失败，稍后再试。'),
@@ -235,7 +271,9 @@
     get,
     widget,
     pieces,
-    cacheSize: () => cache.size,
-    clearCache() { cache.clear(); clearTimeout(saveTimer); saveTimer = null; store.saveKey('tr', []); },
+    localStatus,
+    downloadLocal,
+    cacheSize: () => C().size,
+    clearCache() { C().clear(); clearTimeout(saveTimer); saveTimer = null; store.setGlobal('tr', []); },
   };
 })();

@@ -12,11 +12,11 @@
   const KINDS = { exam: '考试仿真', science: '科普说明文', story: '短篇小说', book: '整本书', essay: '思想论著', mine: '我的导入' };
   // 不筛选时书架分成这几栏
   const SHELVES = [
-    { kinds: ['mine'], name: '我的导入', note: '你自己导入的文章和书，只保存在这台设备上。' },
-    { kinds: ['exam'], name: '考试仿真阅读', note: '仿真题写的原创文章，每篇配五道选择题、逐句参考译文和中文解析。' },
-    { kinds: ['science'], name: '科普说明文', note: '说明文和科普文章，文体最接近考试阅读。' },
-    { kinds: ['story', 'book'], name: '小说与整本书', note: '情节推着你往下读，用来练“一口气读几千词”。' },
-    { kinds: ['essay'], name: '思想论著', note: '论证严密、长句多，考研长难句的原产地。' },
+    { kinds: ['mine'], name: '我的导入' },
+    { kinds: ['exam'], name: '考试仿真阅读' },
+    { kinds: ['science'], name: '科普说明文' },
+    { kinds: ['story', 'book'], name: '小说与整本书' },
+    { kinds: ['essay'], name: '思想论著' },
   ];
   const filter = { level: 'all', kind: 'all' };
 
@@ -66,7 +66,7 @@
   function openImport(done) {
     const imp = RL.importer;
     const title = h('input', { type: 'text', placeholder: '标题，例如：2023 年考研英语一 Text 1', maxlength: 120 });
-    const area = h('textarea', { rows: 11, placeholder: '把英文文章粘贴到这里，段落之间空一行。\n\n真题可以连题目、选项和答案一起贴：一次贴好几篇也行，每篇前面留着 Text 1 / Passage One 这样的标题。\n整本书或 Word 文档请用下面的按钮选择文件。' });
+    const area = h('textarea', { rows: 11, placeholder: '粘贴英文文章，段落之间空一行。真题可以连题目和答案一起贴。' });
     const counter = h('span.muted', '0 词');
     const summary = h('div.import-book', { hidden: true });
     const areaLabel = h('label', '正文', area);
@@ -124,13 +124,12 @@
       areaLabel, summary,
       h('div.import-foot', h('button.btn.small', { type: 'button', onclick: () => file.click() }, h('span', { html: icon('upload', 15) }), '选择 .txt / .docx / .epub 文件'), file, counter),
       h('details.import-help', h('summary', '连题目一起导入真题'),
-        h('p', '把文章、题目、答案原样贴进来（或选一个 Word 文档），能认出来的题目会变成文章后面的“读后练习”，可以直接做、自动对答案。'),
+        h('p', '文章、题目、答案原样贴进来就行，认出来的题目会放在文章后面，可以直接做。'),
         h('ul',
           h('li', '一次贴好几篇时，每篇前面要有单独一行的 ', h('code', 'Text 1'), ' 或 ', h('code', 'Passage One'), '。'),
           h('li', '题目以题号开头，如 ', h('code', '21. …'), '；四个选项写成 ', h('code', '[A]'), '、', h('code', 'A)'), ' 或 ', h('code', 'A.'), ' 都行。'),
           h('li', '答案写成 ', h('code', '21-25 CADBA'), '、', h('code', '21.C 22.A'), ' 或 ', h('code', '答案：C A D B A'), '，放在每篇后面或全文最后。没有答案的题目会留在文章后面当普通文字。'),
-          h('li', '从 PDF 复制的文字常常没有空行，段落可能并在一起；在段落之间补一个空行最稳。'))),
-      h('p.muted.tiny', '可以导入：粘贴的文字、.txt 文件、Word 文档（.docx）、没有加密（无 DRM）的 .epub 电子书，整本书会自动分章。内容只保存在这台设备的浏览器里，不会上传，也不会进入这个项目的代码仓库。浏览器给每个网站的空间有限，大约能放两三本书。'));
+          h('li', '从 PDF 复制的文字常常没有空行，段落之间补一个空行最稳。'))));
     let close;
     const submit = h('button.btn.primary', { onclick: () => {
       const name = title.value.trim() || '未命名文章';
@@ -149,7 +148,7 @@
 
   function tierBar(st) {
     const total = st.cet4 + st.cet6 + st.ky + st.beyond || 1;
-    const bar = h('div.tierbar', { title: '文中出现的不重复词汇：四级 ' + st.cet4 + ' · 六级新增 ' + st.cet6 + ' · 考研新增 ' + st.ky + ' · 超纲 ' + st.beyond });
+    const bar = h('div.tierbar', { title: '文中的词：四级 ' + st.cet4 + ' · 六级 ' + st.cet6 + ' · 考研 ' + st.ky + ' · 超纲 ' + st.beyond });
     [['cet4', st.cet4], ['cet6', st.cet6], ['ky', st.ky], ['x', st.beyond]].forEach(([k, v]) => {
       if (v) bar.appendChild(h('i.bg-' + k, { style: { width: (v / total) * 100 + '%' } }));
     });
@@ -187,8 +186,7 @@
       h('div.tc-meta',
         h('span', ui.fmtNum(st.words) + ' 词'),
         t.chapters.length > 1 ? h('span', t.chapters.length + (isExam ? ' 篇' : ' 章')) : null,
-        isExam ? h('span', '每篇约 ' + Math.round(st.words / t.chapters.length / 10) * 10 + ' 词 · 5 题') : h('span', '约 ' + Math.max(1, Math.round(st.words / 150)) + ' 分钟'),
-        h('span', '句均 ' + Math.round(st.asl) + ' 词'),
+        isExam ? h('span', '每篇约 ' + Math.round(st.words / t.chapters.length / 10) * 10 + ' 词') : h('span', '约 ' + Math.max(1, Math.round(st.words / 150)) + ' 分钟'),
         practice),
       pct > 0 ? h('div.tc-prog', h('i', { style: { width: pct + '%' } }), h('span', pct >= 100 ? '已读完' : '已读 ' + pct + '%')) : null);
     return el;
@@ -199,21 +197,99 @@
     draw();
   }
 
+  // ---- 每日一句 -----------------------------------------------------------
+  let quoteShift = 0;
+  function quoteCard() {
+    const list = (window.RL_DATA && window.RL_DATA.quotes) || [];
+    if (!list.length) return null;
+    const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / store.DAY);
+    const box = h('section.quote');
+    const draw = () => {
+      const q = list[(((day + quoteShift) % list.length) + list.length) % list.length];
+      const zhFirst = q.orig === 'zh';
+      box.textContent = '';
+      box.appendChild(h('p.q-main' + (zhFirst ? '.zh' : ''), zhFirst ? { lang: 'zh-CN' } : { lang: 'en' }, zhFirst ? q.zh : q.en));
+      box.appendChild(h('p.q-sub', zhFirst ? { lang: 'en' } : { lang: 'zh-CN' }, zhFirst ? q.en : q.zh));
+      box.appendChild(h('div.q-foot',
+        h('span.q-by', q.by + (q.src ? ' · ' + q.src : '')),
+        ui.speakBtn(q.en, '朗读英文'),
+        h('button.icon-btn.sm', { type: 'button', title: '换一句', 'aria-label': '换一句', html: icon('shuffle', 15), onclick: () => { quoteShift += 1 + Math.floor(Math.random() * 7); draw(); } })));
+    };
+    draw();
+    return box;
+  }
+
+  // ---- 今天 ---------------------------------------------------------------
+  function ring(pct) { return h('span.ring.lg', { style: { '--p': Math.min(100, Math.round(pct)) } }); }
+  function todayStrip() {
+    const cfg = store.settings;
+    const t = store.today();
+    const due = store.dueCount();
+    const min = Math.round(t.secs / 60);
+    return h('section.today',
+      h('a.td', { href: '#/progress' }, ring((min / cfg.goalMinutes) * 100), h('div', h('b', min, h('small', ' 分钟')), h('span', '今天学习'))),
+      h('a.td', { href: '#/progress' }, ring((t.read / cfg.goalWords) * 100), h('div', h('b', ui.fmtNum(t.read), h('small', ' 词')), h('span', '今天阅读'))),
+      h('a.td' + (due ? '.due' : ''), { href: '#/review' }, h('span.td-ico', { html: icon('cards', 18) }), h('div', h('b', due), h('span', due ? '待复习' : '复习已清空'))),
+      h('a.td', { href: '#/progress' }, h('span.td-ico', { html: icon('flame', 18) }), h('div', h('b', store.streak(), h('small', ' 天')), h('span', '连续学习'))));
+  }
+
+  // ---- 筛选 ---------------------------------------------------------------
+  const KIND_OPTIONS = [['all', '全部'], ['exam', '考试仿真'], ['science', '科普说明文'], ['story', '短篇小说'], ['book', '整本书'], ['essay', '思想论著'], ['mine', '我的导入']];
+  function filterButton(onchange) {
+    const label = h('span');
+    const btn = h('button.btn.small', { type: 'button' }, h('span', { html: icon('filter', 15) }), label);
+    const sync = () => {
+      const n = (filter.level !== 'all') + (filter.kind !== 'all');
+      label.textContent = n ? '筛选 · ' + n : '筛选';
+      btn.classList.toggle('active', !!n);
+    };
+    sync();
+    btn.addEventListener('click', () => {
+      const hasMine = RL.allTexts().some((t) => t.kind === 'mine');
+      const box = h('div.filter-pop');
+      const draw = () => {
+        box.textContent = '';
+        const row = (title, key, options) => h('div.fp-row', h('span.fp-title', title), h('div.chips', options.map(([val, text]) => h('button.chip' + (filter[key] === val ? '.on' : ''), { type: 'button', onclick: () => { filter[key] = val; sync(); draw(); onchange(); } }, text))));
+        box.appendChild(row('难度', 'level', [['all', '全部']].concat(LEVEL_ORDER.map((k) => [k, LEVELS[k]]))));
+        box.appendChild(row('类型', 'kind', KIND_OPTIONS.filter(([k]) => k !== 'mine' || hasMine)));
+        box.appendChild(h('div.fp-foot',
+          h('span.fp-legend', h('i.dot.bg-cet4'), '四级', h('i.dot.bg-cet6'), '六级', h('i.dot.bg-ky'), '考研', h('i.dot.bg-x'), '超纲'),
+          filter.level !== 'all' || filter.kind !== 'all' ? h('button.linkish', { type: 'button', onclick: () => { filter.level = 'all'; filter.kind = 'all'; sync(); draw(); onchange(); } }, '清除') : null));
+      };
+      draw();
+      ui.popover(btn, box, { title: '筛选', align: 'right', cls: 'fp' });
+    });
+    return btn;
+  }
+
   function render(root, rerender) {
     const texts = RL.allTexts();
-    const today = store.today();
-    const due = store.dueCount();
-    const counts = store.counts();
+    const shelves = h('div.shelves');
+    const drawShelves = () => {
+      shelves.textContent = '';
+      const LV = { cet4: 0, cet6: 1, ky: 2, hard: 3 };
+      // 成套的读物排前面，其余由易到难；仿真阅读按四级、六级、考研的顺序
+      const order = (a, b) => (a.kind === 'exam' && b.kind === 'exam' ? LV[a.level] - LV[b.level] : 0) ||
+        (b.chapters.length > 1 && b.kind === 'science' ? 1 : 0) - (a.chapters.length > 1 && a.kind === 'science' ? 1 : 0) || a.stats.score - b.stats.score;
+      const shown = texts.filter((t) => (filter.level === 'all' || t.level === filter.level) && (filter.kind === 'all' || t.kind === filter.kind));
+      const gridOf = (items) => { const g = h('div.grid'); items.sort(order).forEach((t) => g.appendChild(card(t, rerender))); return g; };
+      if (!shown.length) { shelves.appendChild(h('div.empty', h('p.muted', '没有符合条件的读物。'))); return; }
+      if (filter.kind === 'all') {
+        SHELVES.forEach((shelf) => {
+          const items = shown.filter((t) => shelf.kinds.includes(t.kind));
+          if (items.length) shelves.appendChild(h('section.shelf', h('div.shelf-head', h('h2', shelf.name), h('span.muted', items.length)), gridOf(items)));
+        });
+      } else {
+        shelves.appendChild(gridOf(shown));
+      }
+    };
 
-    const stat = (num, label, extra) => h('div.stat', h('b', num), h('span', label), extra || null);
-    root.appendChild(h('section.dash',
-      h('div.dash-title', h('h1', '书架'), h('p.muted', '在长文章里遇见单词，比背词表记得牢。')),
-      h('div.stats',
-        stat(ui.fmtNum(today.read), '今日阅读词数'),
-        stat(today.added, '今日新增生词'),
-        stat(due, '待复习', due ? h('a.btn.small.primary', { href: '#/review' }, '开始复习') : null),
-        stat(counts.learning, '生词本'),
-        stat(store.streak(), '连续学习天数'))));
+    root.appendChild(ui.pageHead('书架',
+      filterButton(drawShelves),
+      h('button.btn.small', { type: 'button', onclick: () => openImport((item) => { location.hash = '#/read/' + item.id; }) }, h('span', { html: icon('plus', 15) }), '导入')));
+
+    const quote = quoteCard();
+    if (quote) root.appendChild(quote);
 
     // 继续阅读
     let last = null;
@@ -223,42 +299,13 @@
       const ch = t.chapters[Math.min(last.p.ch, t.chapters.length - 1)];
       const pct = Math.min(100, Math.round((store.wordsReadIn(t.id) / Math.max(1, t.stats.words)) * 100));
       root.appendChild(h('a.continue', { href: '#/read/' + t.id + '/' + last.p.ch },
-        h('div', h('span.muted', '继续阅读'), h('h3', { lang: 'en' }, t.title), h('p.muted', (t.chapters.length > 1 ? ch.title + ' · ' : '') + '第 ' + (last.p.page + 1) + ' 页 · 全书已读 ' + pct + '%')),
+        h('div', h('span.muted', '继续阅读'), h('h3', { lang: 'en' }, t.title), h('p.muted', (t.chapters.length > 1 ? ch.title + ' · ' : '') + '第 ' + (last.p.page + 1) + ' 页 · 已读 ' + pct + '%')),
         h('span.btn.primary', '接着读', h('span', { html: icon('next', 16) }))));
     }
 
-    // 筛选
-    const chipRow = (key, options) => {
-      const row = h('div.chips');
-      options.forEach(([val, label]) => row.appendChild(h('button.chip' + (filter[key] === val ? '.on' : ''), { onclick: () => { filter[key] = val; rerender(); } }, label)));
-      return row;
-    };
-    const hasMine = texts.some((t) => t.kind === 'mine');
-    root.appendChild(h('section.filters',
-      h('div.filter-line', h('span.muted', '难度'), chipRow('level', [['all', '全部']].concat(LEVEL_ORDER.map((k) => [k, LEVELS[k]])))),
-      h('div.filter-line', h('span.muted', '类型'), chipRow('kind', [['all', '全部'], ['exam', '考试仿真'], ['science', '科普说明文'], ['story', '短篇小说'], ['book', '整本书'], ['essay', '思想论著']].concat(hasMine ? [['mine', '我的导入']] : [])),
-        h('button.btn.small.import-btn', { onclick: () => openImport((item) => { location.hash = '#/read/' + item.id; }) }, h('span', { html: icon('plus', 15) }), '导入文章或书'))));
-
-    const LV = { cet4: 0, cet6: 1, ky: 2, hard: 3 };
-    // 成套的读物排前面，其余由易到难；仿真阅读按四级、六级、考研的顺序
-    const order = (a, b) => (a.kind === 'exam' && b.kind === 'exam' ? LV[a.level] - LV[b.level] : 0) ||
-      (b.chapters.length > 1 && b.kind === 'science' ? 1 : 0) - (a.chapters.length > 1 && a.kind === 'science' ? 1 : 0) || a.stats.score - b.stats.score;
-    const shown = texts.filter((t) => (filter.level === 'all' || t.level === filter.level) && (filter.kind === 'all' || t.kind === filter.kind));
-    const gridOf = (items) => { const g = h('section.grid'); items.sort(order).forEach((t) => g.appendChild(card(t, rerender))); return g; };
-    if (!shown.length) {
-      root.appendChild(h('div.empty', h('p.muted', '这个筛选条件下没有读物。')));
-    } else if (filter.kind === 'all') {
-      SHELVES.forEach((shelf) => {
-        const items = shown.filter((t) => shelf.kinds.includes(t.kind));
-        if (!items.length) return;
-        root.appendChild(h('section.shelf', h('div.shelf-head', h('h2', shelf.name), h('span.muted', items.length + ' 部 · ' + shelf.note)), gridOf(items)));
-      });
-    } else {
-      root.appendChild(gridOf(shown));
-    }
-    root.appendChild(h('p.muted.tiny.legend-line',
-      '色条表示文中不重复词汇的构成：', h('i.dot.bg-cet4'), '四级 ', h('i.dot.bg-cet6'), '六级新增 ', h('i.dot.bg-ky'), '考研新增 ', h('i.dot.bg-x'), '超纲。',
-      '难度按超纲词比例和平均句长估算。'));
+    root.appendChild(todayStrip());
+    root.appendChild(shelves);
+    drawShelves();
   }
 
   RL.views = RL.views || {};

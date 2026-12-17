@@ -1,4 +1,4 @@
-/* 应用入口：外观、路由、导航、首次使用引导 */
+/* 应用入口：启动、路由、侧边栏、快捷键、学习计时 */
 (function () {
   'use strict';
   const RL = window.RL;
@@ -8,13 +8,16 @@
 
   const NAV = [
     ['library', '书架', 'book'],
+    ['dict', '词典', 'search'],
     ['review', '复习', 'cards'],
     ['words', '生词本', 'list'],
     ['grammar', '语法', 'grammar'],
-    ['me', '我的', 'user'],
+    ['progress', '进度', 'chart'],
   ];
-  const ROUTES = { library: 'library', read: 'reader', review: 'review', words: 'words', grammar: 'grammar', me: 'me' };
+  const ROUTES = { library: 'library', read: 'reader', review: 'review', words: 'words', grammar: 'grammar', dict: 'dict', progress: 'progress' };
+  const LEARNING = new Set(['read', 'review', 'grammar', 'dict', 'words']);   // 停留在这些页面才计入学习时长
   let current = null;
+  let routeName = 'library';
 
   RL.applyAppearance = function () {
     const cfg = store.settings;
@@ -23,7 +26,6 @@
     root.dataset.theme = cfg.theme === 'auto' ? (dark ? 'dark' : 'light') : cfg.theme;
     root.style.setProperty('--read-size', cfg.fontSize + 'px');
     root.style.setProperty('--read-lh', cfg.lineHeight);
-    // 手机浏览器的地址栏、状态栏跟着主题变色
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.content = getComputedStyle(root).getPropertyValue('--bg').trim() || '#f5f5f7';
   };
@@ -37,102 +39,162 @@
     document.querySelectorAll('.nav-badge').forEach((el) => { el.textContent = n > 99 ? '99+' : n; el.hidden = !n; });
   };
 
+  // ---- 侧边栏 -------------------------------------------------------------
+  let recentBox = null;
   function buildNav() {
     const nav = document.getElementById('nav');
-    nav.appendChild(h('a.brand', { href: '#/library' }, h('b', '长读'), h('span', 'LongRead')));
+    nav.textContent = '';
+    nav.appendChild(h('div.nav-top',
+      h('a.brand', { href: '#/library' }, '长读'),
+      h('button.nav-search', { type: 'button', title: '查词（Ctrl+K）', onclick: () => RL.lookup.open() },
+        h('span', { html: icon('search', 15) }), h('span', '查词'), h('kbd', /Mac/.test(navigator.platform) ? '⌘K' : 'Ctrl K'))));
     const links = h('div.nav-links');
-    NAV.forEach(([route, label, ic]) => {
-      links.appendChild(h('a', { href: '#/' + route, dataset: { route } }, h('span', { html: icon(ic, 20) }), h('span.nav-label', label),
-        route === 'review' ? h('i.nav-badge', { hidden: true }) : null));
+    NAV.forEach(([r, label, ic]) => {
+      links.appendChild(h('a', { href: '#/' + r, dataset: { route: r } }, h('span.nav-ico', { html: icon(ic, 19) }), h('span.nav-label', label),
+        r === 'review' ? h('i.nav-badge', { hidden: true }) : null));
     });
     nav.appendChild(links);
-    nav.appendChild(h('p.nav-foot', '在长阅读里', h('br'), '学四六级考研单词'));
+    recentBox = h('div.nav-recent');
+    nav.appendChild(recentBox);
+    nav.appendChild(RL.account.button());
+    drawRecent();
   }
 
+  // 最近在读：点一下直接回到上次的位置
+  function drawRecent() {
+    if (!recentBox) return;
+    recentBox.textContent = '';
+    const items = [];
+    RL.allTexts().forEach((t) => { const p = store.progressOf(t.id); if (p && p.at) items.push({ t, p }); });
+    items.sort((a, b) => b.p.at - a.p.at);
+    if (!items.length) return;
+    recentBox.appendChild(h('div.nav-sub', '最近在读'));
+    items.slice(0, 5).forEach(({ t, p }) => {
+      const pct = Math.min(100, Math.round((store.wordsReadIn(t.id) / Math.max(1, t.stats.words)) * 100));
+      recentBox.appendChild(h('a.recent', { href: '#/read/' + t.id + '/' + p.ch, title: t.title },
+        h('span.ring', { style: { '--p': pct } }),
+        h('span.recent-t', t.titleZh || t.title)));
+    });
+  }
+
+  // ---- 路由 ---------------------------------------------------------------
+  function parse() {
+    return location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
+  }
   function route() {
-    const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
+    let parts = parse();
+    if (parts[0] === 'me') { location.replace('#/progress'); return; }
+    if (parts[0] === 'settings') {
+      const tab = parts[1];
+      history.replaceState(null, '', '#/library');
+      parts = ['library'];
+      setTimeout(() => RL.openSettings(tab), 0);
+    }
     const name = ROUTES[parts[0]] ? parts[0] : 'library';
     const view = RL.views[ROUTES[name]];
     const root = document.getElementById('view');
     if (current && current.unmount) current.unmount();
     ui.closeModals();
+    ui.closePopovers();
     root.textContent = '';
     root.className = 'view view-' + name;
+    routeName = name;
     document.body.classList.toggle('reading', name === 'read');
     document.querySelectorAll('#nav a[data-route]').forEach((a) => a.classList.toggle('on', a.dataset.route === (name === 'read' ? 'library' : name)));
     current = view;
     const text = name === 'read' && RL.findText ? RL.findText(parts[1]) : null;
     const label = text ? text.titleZh || text.title : (NAV.find((n) => n[0] === name) || [])[1];
-    document.title = (label ? label + ' · ' : '') + '长读 LongRead';
+    document.title = (label ? label + ' · ' : '') + '长读';
     try {
       view.mount(root, parts.slice(1));
     } catch (err) {
       console.error(err);
-      root.appendChild(h('div.empty', h('h2', '页面出错了'), h('p.muted', String(err && err.message || err)), h('a.btn', { href: '#/library' }, '回到书架')));
+      root.appendChild(h('div.empty', h('h2', '页面出错了'), h('p.muted', String((err && err.message) || err)), h('a.btn', { href: '#/library' }, '回到书架')));
     }
     if (name !== 'read') window.scrollTo(0, 0);
     RL.updateBadge();
+    drawRecent();
+  }
+  RL.rerender = () => { if (routeName !== 'read') route(); };
+
+  // ---- 学习计时 -----------------------------------------------------------
+  // 页面在前台、停留在学习页面、最近 90 秒内有操作，才算在学习。每 15 秒记一次
+  let lastActive = Date.now();
+  ['pointerdown', 'keydown', 'wheel', 'touchstart', 'scroll'].forEach((ev) => window.addEventListener(ev, () => { lastActive = Date.now(); }, { passive: true, capture: true }));
+  function tick() {
+    if (document.visibilityState !== 'visible' || !LEARNING.has(routeName) || Date.now() - lastActive > 90000) return;
+    store.addStudySeconds(15);
   }
 
-  function onboarding() {
-    const pick = { targets: ['cet4'], baseline: 1 };
-    const targets = h('div.ob-options');
-    [['cet4', '大学英语四级', '约 3,800 词'], ['cet6', '大学英语六级', '约 5,400 词'], ['ky', '考研英语', '约 4,800 词']].forEach(([k, name, note]) => {
-      const b = h('button.ob-opt' + (pick.targets.includes(k) ? '.on' : ''), { onclick: () => {
-        if (pick.targets.includes(k)) { if (pick.targets.length > 1) pick.targets = pick.targets.filter((x) => x !== k); } else pick.targets.push(k);
-        [...targets.children].forEach((c, i) => c.classList.toggle('on', pick.targets.includes(['cet4', 'cet6', 'ky'][i])));
-      } }, h('b', name), h('span', note));
-      targets.appendChild(b);
-    });
-    const base = h('div.ob-options');
-    [[1, '初中词汇', '高中及以上的词都标出来'], [2, '高中词汇', '只标高考范围以外的词'], [3, '四级词汇', '已过四级，备考六级或考研'], [4, '六级词汇', '已过六级，备考考研']].forEach(([v, name, note]) => {
-      base.appendChild(h('button.ob-opt' + (pick.baseline === v ? '.on' : ''), { onclick: (e) => {
-        pick.baseline = v;
-        [...base.children].forEach((c) => c.classList.remove('on'));
-        e.currentTarget.classList.add('on');
-      } }, h('b', name), h('span', note)));
-    });
-    const body = h('div.onboard',
-      h('p.lead', '长读把四六级和考研词汇标在真实的长文章里。你读文章，点生词，它们就进入生词本并按记忆曲线安排复习；句子里的语法点可以直接跳到对应的语法课。'),
-      h('h3', '你在准备哪个考试？', h('span.muted', '（可多选）')), targets,
-      h('h3', '哪些词你已经基本认识？'), base,
-      h('p.muted.tiny', '起点以内的词不会高亮。之后随时可以在“我的”里调整。'));
-    let close;
-    const go = h('button.btn.primary', { onclick: () => {
-      store.setSetting('targets', pick.targets);
-      store.setSetting('baseline', pick.baseline);
-      store.setSetting('onboarded', true);
-      close();
-      route();
-    } }, '开始阅读');
-    close = ui.modal({ title: '欢迎使用长读', body, actions: [go], sticky: true, noFocus: true });
-  }
+  // ---- 快捷键 -------------------------------------------------------------
+  document.addEventListener('keydown', (e) => {
+    const mod = e.metaKey || e.ctrlKey;
+    if (mod && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'k') { e.preventDefault(); RL.lookup.open(); return; }
+    if (mod && e.key === ',') { e.preventDefault(); RL.openSettings(); return; }
+    const typing = e.target.closest && e.target.closest('input, textarea, select, [contenteditable]');
+    if (!typing && !mod && e.key === '/' && !document.querySelector('.modal-wrap')) { e.preventDefault(); RL.lookup.open(); }
+  });
 
-  // 离线支持（sw.js）只在正式网址（https）上启用。本机调试时不启用，免得改了文件还拿到存下来的旧版
+  // ---- 离线支持（只在 https 的正式网址上启用） -----------------------------
   const canOffline = 'serviceWorker' in navigator && 'caches' in window && location.protocol === 'https:';
   if (canOffline) window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
-  // 返回 null（这里用不了）/ 'ready'（全部文件已存到这台设备）/ 'pending'（还在存）
+  // 离线状态：null（这里用不了）/ {core: bool, lexicon: [已存, 总数]}
   RL.offlineState = async function () {
     if (!canOffline) return null;
     try {
-      const saved = await (await caches.open('longread')).match(new URL('index.html', location.href.split('#')[0]).href);
-      return saved ? 'ready' : 'pending';
+      const cache = await caches.open('longread');
+      const base = location.href.split('#')[0].replace(/[^/]*$/, '');
+      const core = !!(await cache.match(base + 'index.html'));
+      const keys = (await cache.keys()).map((r) => r.url);
+      const shards = RL.lexicon ? RL.lexicon.files() : [];
+      const have = shards.filter((f) => keys.includes(base + f)).length;
+      return { core, lexicon: [have, shards.length] };
     } catch (e) {
       return null;
     }
   };
+  // 手动把完整词典存进离线缓存（后台也会自动补，这里给设置页的按钮用）
+  RL.downloadLexicon = async function (onProgress) {
+    const cache = await caches.open('longread');
+    const base = location.href.split('#')[0].replace(/[^/]*$/, '');
+    const files = RL.lexicon.files();
+    for (let i = 0; i < files.length; i++) {
+      const url = base + files[i];
+      if (!(await cache.match(url))) {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        await cache.put(url, res);
+      }
+      if (onProgress) onProgress(i + 1, files.length);
+    }
+  };
 
-  function start() {
+  // ---- 启动 ---------------------------------------------------------------
+  async function start() {
+    try {
+      await store.init();
+    } catch (e) {
+      console.error(e);
+      document.getElementById('view').appendChild(h('div.empty', h('h2', '读取学习记录时出错'), h('p.muted', String((e && e.message) || e))));
+      return;
+    }
     RL.applyAppearance();
     buildNav();
     window.addEventListener('hashchange', route);
-    store.on((type) => { if (type === 'word' || type === 'words') RL.updateBadge(); });
+    store.on((type) => {
+      if (type === 'word' || type === 'words' || type === 'data') RL.updateBadge();
+      if (type === 'account') { RL.applyAppearance(); buildNav(); route(); if (!store.settings.onboarded) RL.account.welcome(); }
+      if (type === 'data') { drawRecent(); RL.rerender(); }
+      if (type === 'change' && routeName !== 'read') drawRecent();
+    });
+    RL.sync.start();
+    setInterval(tick, 15000);
     route();
-    if (!store.settings.onboarded) onboarding();
+    if (!store.settings.onboarded) RL.account.welcome();
   }
 
   if (!window.RL_DATA || !window.RL_DATA.dict) {
-    document.getElementById('view').innerHTML = '<div class="empty"><h2>缺少词库数据</h2><p class="muted">没有找到 data/dict.js。请按 README 的说明运行 tools/build_dict.py 生成词库。</p></div>';
+    document.getElementById('view').innerHTML = '<div class="empty"><h2>缺少词库数据</h2><p class="muted">没有找到 data/dict.js，请按 README 运行 tools/build_dict.py。</p></div>';
   } else {
     start();
   }

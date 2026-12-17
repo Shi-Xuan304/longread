@@ -70,7 +70,7 @@
     const learning = [], known = [];
     for (const l in words) (words[l].s === 'l' ? learning : words[l].s === 'k' ? known : []).push(l);
 
-    root.appendChild(h('header.page-head', h('h1', '生词本'), searchBox()));
+    root.appendChild(ui.pageHead('生词本', searchBox()));
     const tabs = h('div.tabs');
     [['learning', '学习中 ' + learning.length], ['known', '已掌握 ' + known.length], ['lists', '考试词表'], ['sentences', '句子 ' + store.state.sentences.length]].forEach(([k, label]) => {
       tabs.appendChild(h('button' + (view.tab === k ? '.on' : ''), { onclick: () => { view.tab = k; view.page = 0; history.replaceState(null, '', '#/words/' + k); rerender(); } }, label));
@@ -79,7 +79,7 @@
 
     if (view.tab === 'learning') {
       if (!learning.length) {
-        root.appendChild(h('div.empty', h('h3', '生词本还是空的'), h('p.muted', '去读一篇文章，点击不认识的词，选“加入生词本”。'), h('a.btn.primary', { href: '#/library' }, '去书架')));
+        root.appendChild(h('div.empty', h('h3', '生词本还是空的'), h('p.muted', '读文章时点不认识的词，加进来。'), h('a.btn.primary', { href: '#/library' }, '去书架')));
         return;
       }
       const sorters = { due: (a, b) => words[a].due - words[b].due, added: (a, b) => words[b].a - words[a].a, alpha: (a, b) => (a < b ? -1 : 1) };
@@ -93,7 +93,7 @@
       root.appendChild(list);
     } else if (view.tab === 'known') {
       if (!known.length) {
-        root.appendChild(h('div.empty', h('p.muted', '这里列出你亲手标记为“已掌握”的词，以及复习间隔超过两个月自动毕业的词。按“起点”推定掌握的基础词不在此列。')));
+        root.appendChild(h('div.empty', h('p.muted', '标记为认识的词和复习毕业的词会出现在这里。')));
         return;
       }
       known.sort((a, b) => (words[b].k || 0) - (words[a].k || 0));
@@ -123,8 +123,7 @@
     const pct = (n) => (n / all.length) * 100 + '%';
     root.appendChild(h('div.listprog', { title: '已掌握 / 学习中 / 未掌握' },
       h('i.k', { style: { width: pct(buckets.known.length) } }), h('i.l', { style: { width: pct(buckets.learning.length) } })));
-    root.appendChild(h('p.muted.tiny', LIST_NAME[view.list] + '大纲词汇共 ' + ui.fmtNum(all.length) + ' 个，按词频从高到低排列。已掌握 ' +
-      Math.round((buckets.known.length / all.length) * 100) + '%（含按“起点”推定掌握的基础词，可在“我的”里调整起点）。'));
+    root.appendChild(h('p.muted.tiny', '按词频排列 · 已掌握 ' + Math.round((buckets.known.length / all.length) * 100) + '%'));
 
     const items = buckets[view.status];
     const pages = Math.max(1, Math.ceil(items.length / PAGE));
@@ -149,7 +148,7 @@
   function renderSentences(root, rerender) {
     const items = store.state.sentences;
     if (!items.length) {
-      root.appendChild(h('div.empty', h('p.muted', '阅读时点一个词，在右侧“所在句子”旁点星标，就能把值得反复看的长难句收藏到这里。')));
+      root.appendChild(h('div.empty', h('p.muted', '阅读时点句子旁的星标，就能收藏到这里。')));
       return;
     }
     const list = h('div.slist');

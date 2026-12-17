@@ -131,8 +131,7 @@
       return;
     }
     const done = all.filter((l) => store.lessonState(l.id).read).length;
-    root.appendChild(h('header.page-head',
-      h('div', h('h1', '语法与基础'), h('p.muted', '共 ' + all.length + ' 课，已学 ' + done + ' 课。阅读时点句子里的语法点，也会直接跳到对应的课。'))));
+    root.appendChild(ui.pageHead('语法', h('span.muted.ph-note', '已学 ' + done + ' / ' + all.length)));
     if (!all.length) {
       root.appendChild(h('div.empty', h('p.muted', '课程数据没有加载（缺少 data/grammar.js）。')));
       return;
