@@ -66,7 +66,7 @@
   function openImport(done) {
     const imp = RL.importer;
     const title = h('input', { type: 'text', placeholder: '标题，例如：2023 年考研英语一 Text 1', maxlength: 120 });
-    const area = h('textarea', { rows: 11, placeholder: '把英文文章粘贴到这里，段落之间空一行。\n\n真题阅读、外刊文章都可以——导入后同样按四六级 / 考研词表高亮。\n整本书请用下面的按钮选择 .txt 或 .epub 文件。' });
+    const area = h('textarea', { rows: 11, placeholder: '把英文文章粘贴到这里，段落之间空一行。\n\n真题可以连题目、选项和答案一起贴：一次贴好几篇也行，每篇前面留着 Text 1 / Passage One 这样的标题。\n整本书或 Word 文档请用下面的按钮选择文件。' });
     const counter = h('span.muted', '0 词');
     const summary = h('div.import-book', { hidden: true });
     const areaLabel = h('label', '正文', area);
@@ -81,22 +81,30 @@
       counter.textContent = ui.fmtNum(words) + ' 词';
       summary.hidden = false;
       summary.textContent = '';
-      summary.appendChild(h('p', h('b', fileName), h('span.muted', ' · ' + (b.author ? b.author + ' · ' : '') + b.chapters.length + ' 章 · ' + ui.fmtNum(words) + ' 词')));
+      const nq = imp.quizCount(b.chapters);
+      summary.appendChild(h('p', h('b', fileName), h('span.muted', ' · ' + (b.author ? b.author + ' · ' : '') + b.chapters.length + ' 章 · ' + ui.fmtNum(words) + ' 词' + (nq ? ' · 认出 ' + nq + ' 道题' : ''))));
       const ol = h('ol', { lang: 'en' });
-      b.chapters.slice(0, 8).forEach((c) => ol.appendChild(h('li', c.title, h('span.muted', '  ' + ui.fmtNum(imp.countWords(c.blocks)) + ' 词'))));
+      b.chapters.slice(0, 8).forEach((c) => ol.appendChild(h('li', c.title, h('span.muted', '  ' + ui.fmtNum(imp.countWords(c.blocks)) + ' 词' + (c.quiz ? ' · ' + c.quiz.length + ' 题' : '')))));
       summary.appendChild(ol);
       if (b.chapters.length > 8) summary.appendChild(h('p.muted.tiny', '…… 共 ' + b.chapters.length + ' 章'));
       summary.appendChild(h('button.linkish', { type: 'button', onclick: () => { book = null; summary.hidden = true; areaLabel.hidden = false; count(); } }, '改为粘贴文字'));
     };
 
-    const file = h('input', { type: 'file', accept: '.txt,.epub,text/plain,application/epub+zip', style: { display: 'none' }, onchange: async () => {
+    const file = h('input', { type: 'file', accept: '.txt,.docx,.epub,text/plain,application/epub+zip,application/vnd.openxmlformats-officedocument.wordprocessingml.document', style: { display: 'none' }, onchange: async () => {
       const f = file.files[0];
       file.value = '';
       if (!f) return;
       const name = f.name.replace(/\.[^.]+$/, '');
+      if (/\.(doc|pdf|mobi|azw3?)$/i.test(f.name)) {
+        ui.toast(/\.pdf$/i.test(f.name) ? 'PDF 读不了：请在 PDF 里选中文字复制，再粘贴到上面的输入框。' : /\.doc$/i.test(f.name) ? '老式的 .doc 读不了：请在 Word 里另存为 .docx 再选。' : '这种电子书格式读不了，只支持没有加密的 .epub。', 6000);
+        return;
+      }
       try {
         const buf = await f.arrayBuffer();
-        if (/\.epub$/i.test(f.name)) {
+        if (/\.docx$/i.test(f.name)) {
+          if (!title.value) title.value = name;
+          showBook({ author: '', chapters: imp.chaptersFromParagraphs(name, await imp.readDocx(buf)) }, f.name);
+        } else if (/\.epub$/i.test(f.name)) {
           const b = await imp.readEpub(buf);
           if (!title.value) title.value = b.title || name;
           showBook(b, f.name);
@@ -114,8 +122,15 @@
     const body = h('div.import-form',
       h('label', '标题', title),
       areaLabel, summary,
-      h('div.import-foot', h('button.btn.small', { type: 'button', onclick: () => file.click() }, h('span', { html: icon('upload', 15) }), '选择 .txt 或 .epub 文件'), file, counter),
-      h('p.muted.tiny', '可以导入：粘贴的文章、.txt 文件、没有加密（无 DRM）的 .epub 电子书，整本书会自动分章。内容只保存在这台设备的浏览器里，不会上传。浏览器给每个网站的空间有限，大约能放两三本书。'));
+      h('div.import-foot', h('button.btn.small', { type: 'button', onclick: () => file.click() }, h('span', { html: icon('upload', 15) }), '选择 .txt / .docx / .epub 文件'), file, counter),
+      h('details.import-help', h('summary', '连题目一起导入真题'),
+        h('p', '把文章、题目、答案原样贴进来（或选一个 Word 文档），能认出来的题目会变成文章后面的“读后练习”，可以直接做、自动对答案。'),
+        h('ul',
+          h('li', '一次贴好几篇时，每篇前面要有单独一行的 ', h('code', 'Text 1'), ' 或 ', h('code', 'Passage One'), '。'),
+          h('li', '题目以题号开头，如 ', h('code', '21. …'), '；四个选项写成 ', h('code', '[A]'), '、', h('code', 'A)'), ' 或 ', h('code', 'A.'), ' 都行。'),
+          h('li', '答案写成 ', h('code', '21-25 CADBA'), '、', h('code', '21.C 22.A'), ' 或 ', h('code', '答案：C A D B A'), '，放在每篇后面或全文最后。没有答案的题目会留在文章后面当普通文字。'),
+          h('li', '从 PDF 复制的文字常常没有空行，段落可能并在一起；在段落之间补一个空行最稳。'))),
+      h('p.muted.tiny', '可以导入：粘贴的文字、.txt 文件、Word 文档（.docx）、没有加密（无 DRM）的 .epub 电子书，整本书会自动分章。内容只保存在这台设备的浏览器里，不会上传，也不会进入这个项目的代码仓库。浏览器给每个网站的空间有限，大约能放两三本书。'));
     let close;
     const submit = h('button.btn.primary', { onclick: () => {
       const name = title.value.trim() || '未命名文章';
@@ -125,7 +140,8 @@
       const item = buildImported(name, chapters, book ? book.author : '');
       if (!store.addImport(item)) { ui.toast('浏览器的存储空间不够，放不下这些内容。可以先删掉以前导入的书，或只导入其中一部分。', 6000); return; }
       close();
-      ui.toast('已导入，共 ' + (item.chapters.length > 1 ? item.chapters.length + ' 章、' : '') + ui.fmtNum(item.stats.words) + ' 词');
+      const nq = imp.quizCount(item.chapters);
+      ui.toast('已导入，共 ' + (item.chapters.length > 1 ? item.chapters.length + ' 章、' : '') + ui.fmtNum(item.stats.words) + ' 词' + (nq ? '，认出 ' + nq + ' 道题' : ''), 3200);
       done(item);
     } }, '导入并开始阅读');
     close = ui.modal({ title: '导入文章或书', body, actions: [submit], wide: true });
@@ -147,11 +163,14 @@
     const prog = store.progressOf(t.id);
     const isExam = t.kind === 'exam';
     let practice = null;
-    if (isExam) {
-      const done = t.chapters.map((c, i) => store.quizResult(t.id, i)).filter(Boolean);
+    const withQuiz = t.chapters.filter((c) => c.quiz && c.quiz.length).length;
+    if (withQuiz) {
+      const done = t.chapters.map((c, i) => (c.quiz ? store.quizResult(t.id, i) : null)).filter(Boolean);
       if (done.length) {
         const right = done.reduce((n, r) => n + r.score, 0), all = done.reduce((n, r) => n + r.total, 0);
-        practice = h('span.tc-practice', '已练 ' + done.length + '/' + t.chapters.length + ' 篇 · 正确率 ' + Math.round((right / all) * 100) + '%');
+        practice = h('span.tc-practice', '已练 ' + done.length + '/' + withQuiz + ' 篇 · 正确率 ' + Math.round((right / all) * 100) + '%');
+      } else if (!isExam) {
+        practice = h('span.tc-practice', '带 ' + t.chapters.reduce((n, c) => n + (c.quiz ? c.quiz.length : 0), 0) + ' 道练习题');
       }
     }
     const el = h('a.tcard.lv-' + t.level, { href: '#/read/' + t.id + (prog ? '/' + prog.ch : '') },

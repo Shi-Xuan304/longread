@@ -57,7 +57,7 @@
       const ctx = rec.ctx && rec.ctx[0] ? rec.ctx[0].t : '';
       lines.push([l, e ? ui.fmtPhon(e.ph) : '', e ? e.defs.join('; ') : '', ctx].map((x) => String(x).replace(/[\t\n]/g, ' ')).join('\t'));
     });
-    const blob = new Blob(['﻿' + lines.join('\n')], { type: 'text/tab-separated-values;charset=utf-8' });
+    const blob = new Blob(['\ufeff' + lines.join('\n')], { type: 'text/tab-separated-values;charset=utf-8' });
     const a = h('a', { href: URL.createObjectURL(blob), download: 'longread-words-' + store.dayKey() + '.tsv' });
     document.body.appendChild(a);
     a.click();

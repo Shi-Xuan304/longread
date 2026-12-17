@@ -323,7 +323,7 @@
           if (ok) state.right++;
           btn.classList.add(ok ? 'right' : 'wrong');
           optsEl.children[q.answer].classList.add('right');
-          explain.hidden = false;
+          explain.hidden = !q.explain;
           if (state.answered < questions.length) return;
           if (opts.ondone) opts.ondone(state.right, questions.length);
           result.textContent = '';

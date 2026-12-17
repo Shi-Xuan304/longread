@@ -1,4 +1,5 @@
-/* 导入自己的文章和书：把纯文本或未加密的 EPUB 变成“章节 + 段落”。
+/* 导入自己的文章、真题和书：把纯文本、Word 文档（.docx）或未加密的 EPUB 变成“章节 + 段落”，
+   真题里的题目、选项和答案会认出来，变成可以直接做的练习。
    全部在浏览器里完成，文件不会离开这台设备。 */
 (function () {
   'use strict';
@@ -24,15 +25,100 @@
     }
   }
 
+  // ---- 真题里的题目、选项、答案长什么样 -----------------------------------
+  const Q_START = /^\s*(\d{1,3})\s*[.．、)）]\s*(\S[\s\S]*)$/;                    // “46. What does the author …”
+  const OPT_START = /^[\[(（【]?[A-D][\])）】.．、]\s*\S/;                          // 一行以 “[A]” “A)” “A.” 开头
+  const OPT_MARK = /(?:^|\s)[\[(（【]?([A-D])[\])）】.．、]\s*/g;
+  const EXAM_NOTE = /^Questions?\s+\d+\s*(?:to|and|[-–—~])\s*\d+\s+(?:are|is)\s+based\s+on/i;   // 四六级每篇前面的那句说明，不属于正文
+
+  // 把一道题的文字拆成题干和四个选项；不像一道题就返回 null
+  function splitOptions(seg) {
+    const marks = [];
+    OPT_MARK.lastIndex = 0;
+    let m;
+    while (marks.length < 4 && (m = OPT_MARK.exec(seg))) {
+      if (m[1] === 'ABCD'[marks.length]) marks.push({ at: m.index, end: OPT_MARK.lastIndex });
+    }
+    if (marks.length < 4) return null;
+    const stem = clean(seg.slice(0, marks[0].at));
+    const options = marks.map((mk, i) => clean(seg.slice(mk.end, i < 3 ? marks[i + 1].at : seg.length)));
+    return stem && options.every(Boolean) ? { stem, options } : null;
+  }
+  function questionOf(p) {
+    const m = Q_START.exec(p);
+    const q = m && splitOptions(m[2]);
+    return q ? { n: +m[1], stem: q.stem, options: q.options } : null;
+  }
+
+  // 一行是不是答案：返回 {pairs: [[题号, 字母], ...], seq: [字母, ...]} 或 null。
+  // 认 “46-50 ADCBB”“46.A 47.D”，以及带“答案 / Answers / Key”字样的 “答案：A D C B B”
+  function answersOf(p) {
+    const pairs = [];
+    let rest = p.replace(/(\d{1,3})\s*[-–—~～至到]\s*(\d{1,3})\s*[:：.．]?\s*((?:[A-D][\s,，、;；]*)+)(?![A-Za-z])/g, (all, from, to, letters) => {
+      (letters.match(/[A-D]/g) || []).forEach((ch, k) => pairs.push([+from + k, ch]));
+      return ' ';
+    });
+    rest = rest.replace(/(\d{1,3})\s*[.．、:：)）]?\s*([A-D])(?![A-Za-z])/g, (all, n, ch) => { pairs.push([+n, ch]); return ' '; });
+    const labelled = /答案|answers?\b|\bkeys?\b/i.test(p);
+    let seq = [];
+    if (labelled && !pairs.length) {
+      const body = rest.replace(/参考答案|答案|answers?|keys?/gi, ' ');
+      if (/^[\sA-D,，、;；:：.()（）]*$/.test(body)) seq = body.match(/[A-D]/g) || [];
+    }
+    const leftover = rest.replace(/参考答案|答案|answers?|keys?|text|passage|part|section|[\s\d:：,，、;；.()（）~-]/gi, '');
+    if (!(pairs.length || seq.length) || leftover.length > 6) return null;
+    return { pairs, seq };
+  }
+
   // ---- 纯文本：分段、找章节标题 -------------------------------------------
   function paragraphsOf(raw) {
-    const text = String(raw).replace(/\r\n?/g, '\n').replace(/[ 　]/g, ' ').replace(/[​﻿]/g, '');
-    const lines = text.split('\n').filter((l) => l.trim());
-    // 有不少很长的行：一行就是一段。否则是按固定宽度折行的文本，用空行分段
+    const text = String(raw).replace(/\r\n?/g, '\n').replace(/[\u00a0\u3000]/g, ' ').replace(/[\u200b\ufeff]/g, '');
+    const rawLines = text.split('\n');
+    const lines = rawLines.map((l) => l.trim()).filter(Boolean);
+    let paras;
     const long = lines.filter((l) => l.length > 160).length;
-    if (long >= 3 && long >= lines.length * 0.02) return lines.map(clean);
-    const paras = text.split(/\n\s*\n/).map(clean).filter(Boolean);
-    return paras.length < 3 && lines.length > 3 ? lines.map(clean) : paras;
+    if (long >= 3 && long >= lines.length * 0.02) {
+      paras = lines.map(clean);                         // 有不少很长的行：一行就是一段
+    } else {
+      // 按固定宽度折行的文本：靠空行分段。从 PDF 里复制出来的往往连空行都没有，这时靠两条线索找段落的结尾：
+      // 一是下一行有首行缩进；二是这一行以句末标点结束，而且明明还放得下下一行的第一个词却换了行
+      const special = (t) => Q_START.test(t) || OPT_START.test(t) || EXAM_NOTE.test(t) || !!answersOf(t) || !!(headingOf(t) || {}).exam;
+      const prose = lines.filter((l) => !special(l));                  // 题目、选项、答案本来就短，不参与估计行宽
+      const widths = prose.map((l) => l.length).sort((x, y) => x - y);
+      const full = widths[Math.floor(widths.length * 0.9)] || 0;
+      const noBlank = rawLines.length - lines.length < Math.max(2, lines.length * 0.04);
+      const indented = rawLines.filter((l) => /^(?: {2,}|\t)\S/.test(l)).length;
+      const useIndent = noBlank && indented >= 2 && indented <= lines.length * 0.4;
+      // “放得下却换了行”的门槛：等宽折行的文本（每一行都顶到同一个宽度）可以卡得很准；
+      // 比例字体的 PDF 每行字符数本来就有起伏，只能保守些，宁可漏掉个别分段也不乱拆
+      const firstWord = (i) => (rawLines[i] || '').trim().split(' ')[0];
+      const reach = rawLines.map((l, i) => (l.trim() ? l.trim().length + 1 + firstWord(i + 1).length : 0));
+      const maxLen = widths[widths.length - 1] || 0;
+      const fixedWidth = rawLines.filter((l, i) => l.trim() && !special(l.trim()) && reach[i] <= maxLen).length <= prose.length * 0.3;
+      const limit = fixedWidth ? maxLen : full * 0.9;
+      paras = [];
+      let cur = '';
+      const flush = () => { if (cur) paras.push(clean(cur)); cur = ''; };
+      rawLines.forEach((line, i) => {
+        const t = line.trim();
+        if (!t) { flush(); return; }
+        const own = special(t) && !OPT_START.test(t);          // 题目、真题的篇标题、答案各自另起一段
+        if (own || (useIndent && /^(?: {2,}|\t)/.test(line))) flush();
+        cur += (cur ? ' ' : '') + t;
+        if (own && !Q_START.test(t)) { flush(); return; }
+        if (!noBlank || useIndent || !/[.!?。？！”"’)\]]$/.test(t)) return;
+        if (reach[i] <= limit) flush();
+      });
+      flush();
+    }
+    // 选项单独成行的，并回它的题目里
+    const out = [];
+    paras.forEach((p) => {
+      const last = out.length - 1;
+      if (last >= 0 && OPT_START.test(p) && Q_START.test(out[last]) && !questionOf(out[last])) out[last] += ' ' + p;
+      else out.push(p);
+    });
+    return out;
   }
 
   const NUM_WORDS = new Set(('one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen ' +
@@ -44,6 +130,7 @@
   function headingOf(p) {
     if (p.length > 90) return null;
     let m;
+    if ((m = /^(?:text|passage)\s+(\S+?)[.:：]?$/i.exec(p)) && isNumber(m[1])) return { name: p.replace(/[.:：]$/, ''), bare: true, exam: true };   // 真题里的 Text 1 / Passage One
     if ((m = /^(?:chapter|part|book|section|volume)\s+(\S+)\s*(.*)$/i.exec(p))) {
       const num = m[1].replace(/[.:,—–-]+$/, '');
       if (!isNumber(num)) return null;
@@ -57,6 +144,7 @@
     if (/^\d{1,3}[.)]?$/.test(p)) return { name: p.replace(/[.)]$/, ''), bare: true };
     if (/^[IVXLC]{1,7}\.?$/.test(p) && p !== 'I' && isRoman(p.replace(/\.$/, ''))) return { name: p.replace(/\.$/, ''), bare: true };
     if ((m = /^\d{1,3}[.)]?\s+(\S.*)$/.exec(p)) && /^[A-Z“"‘']/.test(m[1]) && !/[.!?,;:]$/.test(p) && m[1].split(' ').length <= 9) return { name: p, bare: false };
+    if ((m = /^([IVXLC]{1,7})\.\s+(\S.*)$/.exec(p)) && isRoman(m[1]) && !/[.!?,;:]$/.test(p) && m[2].split(' ').length <= 9 && (m[1] !== 'I' || m[2] === m[2].toUpperCase())) return { name: p, bare: false };
     if (/^第\s*[0-9一二三四五六七八九十百零两]+\s*[章节回部卷篇]/.test(p) && p.length <= 40) return { name: p, bare: false };
     return null;
   }
@@ -80,29 +168,85 @@
     return out;
   }
 
+  /* 把每章里的题目和答案从正文里分出来。答案齐全的题目变成 chapter.quiz（阅读器里可以直接做）；
+     没有答案的题目留在正文后面当普通文字，一个字都不丢。返回认出来的题目数 */
+  function attachQuizzes(chapters) {
+    const found = chapters.map((ch) => {
+      const body = [], questions = [], keys = [];
+      ch.blocks.forEach((p) => {
+        if (EXAM_NOTE.test(p)) return;
+        const q = questionOf(p);
+        if (q) { questions.push(Object.assign(q, { raw: p })); return; }
+        const k = questions.length || !body.length ? answersOf(p) : null;      // 答案只会出现在题目后面，或者单独成一章
+        if (k) keys.push(Object.assign(k, { raw: p }));
+        else if (questions.length) questions[questions.length - 1].tail = (questions[questions.length - 1].tail || []).concat(p);
+        else body.push(p);
+      });
+      return { ch, body, questions, keys };
+    });
+    // 答案表：先用本章里的，没有再用全文的；同一个题号对应两个不同答案（几套题并在一起）就不敢用
+    const tableOf = (keys) => {
+      const map = new Map(), clash = new Set();
+      keys.forEach((k) => k.pairs.forEach(([n, letter]) => { if (map.has(n) && map.get(n) !== letter) clash.add(n); map.set(n, letter); }));
+      clash.forEach((n) => map.delete(n));
+      return map;
+    };
+    const allKeys = found.reduce((all, f) => all.concat(f.keys), []);
+    const globalTable = tableOf(allKeys);
+    const globalSeq = allKeys.reduce((all, k) => all.concat(k.seq), []);
+    const totalQuestions = found.reduce((n, f) => n + f.questions.length, 0);
+    let order = 0, made = 0;
+    found.forEach((f) => {
+      const { ch, body, questions, keys } = f;
+      const local = tableOf(keys);
+      const localSeq = keys.reduce((all, k) => all.concat(k.seq), []);
+      const answers = questions.map((q, i) => {
+        const letter = local.get(q.n) || (localSeq.length === questions.length ? localSeq[i] : null) || globalTable.get(q.n) ||
+          (globalSeq.length === totalQuestions ? globalSeq[order + i] : null);
+        return letter ? 'ABCD'.indexOf(letter) : -1;
+      });
+      order += questions.length;
+      ch.blocks = body;
+      if (questions.length && answers.every((x) => x >= 0)) {
+        ch.quiz = questions.map((q, i) => ({ q: q.stem, options: q.options, answer: answers[i], explain: '' }));
+        made += questions.length;
+      } else if (questions.length) {
+        ch.blocks = body.concat(['## Questions'], questions.reduce((all, q) => all.concat(q.raw, q.tail || []), []), keys.map((k) => k.raw));
+      } else if (keys.length) {
+        ch.blocks = body.concat(keys.map((k) => k.raw));
+      }
+    });
+    return made;
+  }
+
   function chaptersFromParagraphs(title, paras) {
     const total = countWords(paras);
     const heads = [];
-    if (total > 2500) paras.forEach((p, i) => { const hd = headingOf(p); if (hd) heads.push({ i, hd }); });
-    if (heads.length >= 2) {
+    paras.forEach((p, i) => { const hd = questionOf(p) ? null : headingOf(p); if (hd) heads.push({ i, hd }); });
+    const exam = heads.filter((x) => x.hd.exam).length >= 2;           // 真题：Text 1、Text 2 …… 每篇只有几百词
+    let chapters = null;
+    if (heads.length >= 2 && (total > 2500 || exam)) {
       const out = [];
-      const add = (name, blocks) => { if (countWords(blocks) >= 40) out.push({ title: name, blocks }); else if (out.length === 0 && blocks.length) pendingName = name; };
-      let pendingName = '';
-      if (heads[0].i > 0) add('开头', paras.slice(0, heads[0].i));
+      let pendingName = '', emptyRun = 0;
+      const min = exam ? 25 : 40;
+      if (heads[0].i > 0 && countWords(paras.slice(0, heads[0].i)) >= min) out.push({ title: '开头', blocks: paras.slice(0, heads[0].i) });
       heads.forEach(({ i, hd }, k) => {
         const end = k + 1 < heads.length ? heads[k + 1].i : paras.length;
         let name = hd.name, from = i + 1;
-        if (hd.bare && from < end && looksLikeTitle(paras[from]) && !headingOf(paras[from])) { name += ' · ' + paras[from]; from++; }
+        if (hd.bare && !hd.exam && from < end && looksLikeTitle(paras[from]) && !headingOf(paras[from])) { name += ' · ' + paras[from]; from++; }
         const blocks = paras.slice(from, end);
         // “Part One” 后面紧跟 “Chapter 1” 时，这个空壳的名字并进下一章
-        if (countWords(blocks) < 40) { pendingName = name; return; }
-        out.push({ title: pendingName && pendingName !== '开头' ? pendingName + ' · ' + name : name, blocks });
+        if (countWords(blocks) < min) { pendingName = ++emptyRun === 1 ? name : ''; return; }      // 连着几个空壳是目录页，名字不往后带
+        out.push({ title: pendingName && !hd.exam ? pendingName + ' · ' + name : name, blocks });
         pendingName = '';
+        emptyRun = 0;
       });
       // 平均每章太短，多半是把编号列表或页码当成了标题，这种不算
-      if (out.length >= 2 && countWords(paras) / out.length >= 350) return out;
+      if (out.length >= 2 && (exam || total / out.length >= 350)) chapters = out;
     }
-    return evenParts(title, paras);
+    if (!chapters) chapters = evenParts(title, paras);
+    attachQuizzes(chapters);
+    return chapters.filter((c) => c.blocks.length);
   }
   const chaptersFromText = (title, raw) => chaptersFromParagraphs(title, paragraphsOf(raw));
 
@@ -113,7 +257,7 @@
     for (let i = buf.byteLength - 22; i >= Math.max(0, buf.byteLength - 66000); i--) {
       if (dv.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
     }
-    if (eocd < 0) throw new Error('这不是一个有效的 EPUB 文件。');
+    if (eocd < 0) throw new Error('这个文件打不开，可能已损坏，或者不是它的扩展名所说的格式。');
     const files = new Map();
     let off = dv.getUint32(eocd + 16, true);
     for (let k = dv.getUint16(eocd + 10, true); k > 0 && off + 46 <= buf.byteLength && dv.getUint32(off, true) === 0x02014b50; k--) {
@@ -127,8 +271,8 @@
       const start = f.at + 30 + dv.getUint16(f.at + 26, true) + dv.getUint16(f.at + 28, true);
       const data = u8.subarray(start, start + f.size);
       if (f.method === 0) return data;
-      if (f.method !== 8) throw new Error('这个 EPUB 用了不支持的压缩方式。');
-      if (typeof DecompressionStream === 'undefined') throw new Error('这个浏览器太旧，读不了 EPUB。请换用新版的 Chrome、Edge、Firefox 或 Safari。');
+      if (f.method !== 8) throw new Error('这个文件用了不支持的压缩方式。');
+      if (typeof DecompressionStream === 'undefined') throw new Error('这个浏览器太旧，读不了这种文件。请换用新版的 Chrome、Edge、Firefox 或 Safari。');
       return new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
     }
     return { has: (name) => files.has(name), text: async (name) => { const b = await bytes(name); return b ? td.decode(b) : null; } };
@@ -212,5 +356,29 @@
     return { title: bookTitle, author: meta('creator'), chapters };
   }
 
-  RL.importer = { decodeText, paragraphsOf, headingOf, chaptersFromText, readEpub, countWords };
+  // ---- Word 文档（.docx）：也是一个 zip 包，正文在 word/document.xml 里 ---------
+  async function readDocx(buf) {
+    const src = await unzip(buf).text('word/document.xml');
+    if (!src) throw new Error('这不是一个有效的 Word 文档。只支持 .docx，老式的 .doc 请先在 Word 里另存为 .docx。');
+    const lines = [];
+    byTag(xml(src), 'p').forEach((p) => {
+      let text = '';
+      (function walk(node) {
+        node.childNodes.forEach((c) => {
+          if (c.nodeType !== 1) return;
+          if (c.localName === 't') text += c.textContent;
+          else if (c.localName === 'tab') text += ' ';
+          else if (c.localName === 'br' || c.localName === 'cr') text += '\n';
+          else if (c.localName !== 'p' && c.localName !== 'del' && c.localName !== 'instrText') walk(c);
+        });
+      })(p);
+      lines.push(text);
+    });
+    // Word 里一个自然段就是一行，交给纯文本那一套去分段、分篇、找题目
+    return paragraphsOf(lines.join('\n'));
+  }
+
+  const quizCount = (chapters) => chapters.reduce((n, c) => n + (c.quiz ? c.quiz.length : 0), 0);
+
+  RL.importer = { decodeText, paragraphsOf, headingOf, chaptersFromText, chaptersFromParagraphs, readEpub, readDocx, countWords, quizCount, questionOf, answersOf };
 })();

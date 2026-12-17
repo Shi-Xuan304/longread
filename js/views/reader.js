@@ -164,7 +164,7 @@
       const last = store.quizResult(id, ch);
       box.appendChild(ui.quiz(chapter.quiz, {
         title: '读后练习', lang: 'en',
-        hint: (last ? '上次答对 ' + last.score + ' / ' + last.total + '。' : '') + '读完再做，像考试一样先自己选；选了之后会显示答案和解析。',
+        hint: (last ? '上次答对 ' + last.score + ' / ' + last.total + '。' : '') + '读完再做，像考试一样先自己选；选了之后会显示' + (chapter.quiz.some((q) => q.explain) ? '答案和解析。' : '正确答案。'),
         comment: (right, total) => (right === total ? ' 全对。' : right >= total - 1 ? ' 不错，把错的那题的定位句再找一遍。' : ' 回到原文，把每道题的定位句找出来再做一遍。'),
         ondone: (right, total) => store.setQuizResult(id, ch, right, total),
       }));
