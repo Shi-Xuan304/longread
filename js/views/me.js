@@ -115,8 +115,19 @@
       };
       reader.readAsText(f);
     } });
+    // 离线使用的状态（只有在线上版里才有）
+    const offline = h('p.offline-state', { hidden: true });
+    RL.offlineState().then((st) => {
+      if (!st) return;
+      offline.hidden = false;
+      offline.textContent = st === 'ready'
+        ? '离线使用：已经准备好。以后没有网络、或者网站一时连不上，也能照常打开这个页面。手机上建议把它“添加到主屏幕”。'
+        : '离线使用：正在把程序存到这台设备上，保持联网，过一会儿刷新这一页再看。';
+      offline.classList.toggle('ok', st === 'ready');
+    });
     root.appendChild(h('section.panel',
       h('h2', '数据'),
+      offline,
       h('p.muted', '所有学习记录都保存在这台设备的浏览器里，不会上传（只有你点“译”或用在线发音时，才会把那一句话发给对应的服务）。换浏览器、换电脑或清除浏览数据前，请先导出备份。'),
       h('div.row',
         h('button.btn', { onclick: () => {

@@ -108,6 +108,20 @@
     close = ui.modal({ title: '欢迎使用长读', body, actions: [go], sticky: true, noFocus: true });
   }
 
+  // 离线支持（sw.js）只在正式网址（https）上启用。本机调试时不启用，免得改了文件还拿到存下来的旧版
+  const canOffline = 'serviceWorker' in navigator && 'caches' in window && location.protocol === 'https:';
+  if (canOffline) window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+  // 返回 null（这里用不了）/ 'ready'（全部文件已存到这台设备）/ 'pending'（还在存）
+  RL.offlineState = async function () {
+    if (!canOffline) return null;
+    try {
+      const saved = await (await caches.open('longread')).match(new URL('index.html', location.href.split('#')[0]).href);
+      return saved ? 'ready' : 'pending';
+    } catch (e) {
+      return null;
+    }
+  };
+
   function start() {
     RL.applyAppearance();
     buildNav();

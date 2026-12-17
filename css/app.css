@@ -474,6 +474,8 @@ tr:last-child td { border-bottom: 0; }
 .setting > div:first-child { flex: 1 1 260px; }
 .setting select { width: auto; max-width: 100%; }
 .setting input[type="email"] { width: 230px; max-width: 100%; padding: 8px 12px; border: 1px solid transparent; border-radius: 12px; background: var(--fill); color: var(--ink); }
+.offline-state { margin-bottom: 10px; padding: 10px 14px; border-radius: 12px; background: var(--fill); font-size: 14px; color: var(--ink-2); }
+.offline-state.ok { background: color-mix(in srgb, var(--ok) 12%, transparent); color: var(--ink); }
 .lp { display: grid; grid-template-columns: 1fr auto; gap: 6px 14px; align-items: center; padding: 10px 0; color: var(--ink); }
 .lp:hover { text-decoration: none; }
 .lp-head { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font-size: 13.500px; }
