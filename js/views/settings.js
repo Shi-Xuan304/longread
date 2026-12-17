@@ -56,56 +56,58 @@
   function account(pane) {
     const a = acc.active();
     const st = RL.sync.status;
+    const A = RL.account;
     if (a.guest) {
-      pane.appendChild(h('div.set-hero', ui.avatar(a, 52), h('div', h('b', '游客'), h('p', '学习记录只在这台设备上。创建账号后可以开启云同步，在手机和电脑之间接着学。')),
-        h('div.row', h('button.btn.primary', { type: 'button', onclick: () => RL.account.createFlow({ promote: true }) }, '创建账号'),
-          h('button.btn', { type: 'button', onclick: () => RL.account.loginFlow() }, '登录'))));
+      pane.appendChild(h('div.set-hero', ui.avatar(a, 52), h('div', h('b', '游客'), h('p', '记录只存在这台设备上')),
+        h('div.row', h('button.btn.primary', { type: 'button', onclick: () => A.createFlow({ promote: true }) }, '创建账号'),
+          h('button.btn', { type: 'button', onclick: () => A.loginFlow() }, '登录'))));
     } else {
-      const name = h('input.inline-input', { type: 'text', value: a.name, maxlength: 24, spellcheck: 'false', 'aria-label': '名字' });
-      name.addEventListener('change', async () => {
-        const v = name.value.trim();
-        if (!v) { name.value = a.name; return; }
-        await acc.rename(a.id, v);
-        ui.toast('已改名');
-      });
-      pane.appendChild(h('div.set-hero', ui.avatar(a, 52), h('div.grow', name, h('p', RL.account.statusLine(a)))));
-      pane.appendChild(group('', row('密码', h('button.btn.small', { type: 'button', onclick: () => passwordFlow(a) }, a.pw ? '修改' : '设置'),
-        a.pw ? '已设置。云端数据已加密。' : '没有设置。')));
+      pane.appendChild(h('div.set-hero', ui.avatar(a, 52),
+        h('div.grow',
+          h('div.hero-name', h('b', a.name), h('button.icon-btn.sm', { type: 'button', 'aria-label': '改名字和颜色', title: '改名字和颜色', html: icon('pen', 16), onclick: () => A.profileFlow(a) })),
+          h('p' + (A.inTrouble(a) ? '.warn-text' : ''), A.statusLine(a)))));
+      pane.appendChild(group('', row('密码', h('div.row', h('span.muted', a.pw ? '已设置' : '未设置'),
+        h('button.btn.small', { type: 'button', onclick: () => passwordFlow(a) }, a.pw ? '修改' : '设置')))));
     }
 
     // 云同步
     if (!a.guest) {
       if (a.cloud) {
-        const err = ['error', 'locked', 'oldkey'].includes(st.state)
-          ? h('div', h('p.set-err', st.error), st.detail ? h('p.muted.tiny.set-detail', st.detail) : null) : null;
+        const err = A.inTrouble(a)
+          ? h('div', h('p.set-err', st.error), st.detail ? h('details.set-detail', h('summary', '详情'), h('p', st.detail)) : null) : null;
+        const syncBtn = (primary) => h('button.btn.small' + (primary ? '.primary' : ''), { type: 'button', disabled: st.busy, onclick: () => RL.sync.now() },
+          h('span', { html: icon('sync', 14) }), st.busy ? '同步中…' : '立即同步');
+        let acts;
+        if (st.state === 'locked') acts = h('button.btn.small.primary', { type: 'button', onclick: () => A.unlockFlow() }, '输入密码');
+        else if (st.state === 'oldkey') {
+          acts = [h('button.btn.small' + (st.canOld ? '' : '.primary'), { type: 'button', onclick: () => overwriteFlow(a) }, '用本机数据覆盖'),
+            st.canOld ? h('button.btn.small.primary', { type: 'button', onclick: () => A.oldPasswordFlow() }, '输入旧密码') : null];
+        } else if (A.tokenBad()) acts = [syncBtn(false), h('button.btn.small.primary', { type: 'button', onclick: () => A.tokenFlow() }, '更换令牌')];
+        else acts = syncBtn(false);
         pane.appendChild(group('云同步',
           row('存放位置', h('a', { href: 'https://gitee.com/' + a.cloud.owner + '/' + a.cloud.repo, target: '_blank', rel: 'noopener' }, 'Gitee · ' + a.cloud.owner + '/' + a.cloud.repo)),
-          row('状态', h('div.row',
-            st.state === 'locked' ? h('button.btn.small.primary', { type: 'button', onclick: () => RL.account.unlockFlow() }, '输入密码')
-              : st.state === 'oldkey' ? [
-                h('button.btn.small' + (st.canOld ? '' : '.primary'), { type: 'button', onclick: () => overwriteFlow(a) }, '用本机数据覆盖'),
-                st.canOld ? h('button.btn.small.primary', { type: 'button', onclick: () => RL.account.oldPasswordFlow() }, '输入旧密码') : null]
-              : h('button.btn.small', { type: 'button', disabled: st.busy, onclick: () => RL.sync.now() }, h('span', { html: icon('sync', 14) }), st.busy ? '同步中…' : '立即同步')),
-          RL.account.statusLine(a)),
+          row('状态', h('div.row', acts), A.statusLine(a)),
           err,
-          row('断开同步', h('button.btn.small', { type: 'button', onclick: () => disconnectFlow(a) }, '断开'), '这台设备不再同步，云端数据保留。')));
+          row('断开同步', h('button.btn.small', { type: 'button', onclick: () => disconnectFlow(a) }, '断开'))));
       } else {
-        pane.appendChild(group('云同步', row('Gitee', h('button.btn.small.primary', { type: 'button', onclick: () => RL.account.connectFlow() }, '开启'), '数据存在你自己的 Gitee 私有仓库里。')));
+        pane.appendChild(group('云同步', row('同步到 Gitee', h('button.btn.small.primary', { type: 'button', onclick: () => A.connectFlow() }, '开启'))));
       }
     }
 
-    // 这台设备上的账号
+    // 这台设备上的账号。不是当前的可以切换，也可以从这台设备上移除
     const list = h('div.acct-list');
     acc.list().forEach((x) => {
       const isMe = x.id === a.id;
       list.appendChild(h('div.acct-row' + (isMe ? '.on' : ''),
         ui.avatar(x, 30),
-        h('div.grow', h('b', RL.account.displayName(x)), h('span', x.cloud ? '已开启同步' : x.guest ? '仅本机' : '未同步')),
-        isMe ? h('span.tag', '当前') : h('button.btn.small', { type: 'button', onclick: () => RL.account.switchFlow(x) }, '切换')));
+        h('div.grow', h('b', A.displayName(x), x.pw ? h('span.acct-lock', { html: icon('lock', 12) }) : null), h('span', x.cloud ? '已开启同步' : '只在本机')),
+        isMe ? h('span.tag', '当前') : [
+          h('button.btn.small', { type: 'button', onclick: () => A.switchFlow(x) }, '切换'),
+          h('button.icon-btn.sm.acct-del', { type: 'button', 'aria-label': '移除 ' + A.displayName(x), title: '从这台设备移除', html: icon('trash', 16), onclick: () => A.removeFlow(x) })]));
     });
     pane.appendChild(group('这台设备上的账号', list, h('div.set-actions',
-      h('button.btn.small', { type: 'button', onclick: () => RL.account.addFlow() }, h('span', { html: icon('plus', 14) }), '添加账号'),
-      a.guest ? null : h('button.btn.small.ghost', { type: 'button', onclick: () => RL.account.signOut(a) }, '退出登录'))));
+      h('button.btn.small', { type: 'button', onclick: () => A.addFlow() }, h('span', { html: icon('plus', 14) }), '添加账号'),
+      a.guest ? null : h('button.btn.small.ghost', { type: 'button', onclick: () => A.signOut(a) }, '退出登录'))));
   }
 
   // 旧密码想不起来时的退路：云端换成这台设备上的数据
@@ -119,30 +121,59 @@
     });
   }
 
+  // 设置、修改或取消密码。取消密码要点下面的链接切过去，不再靠“新密码留空”
   function passwordFlow(a) {
-    const old = h('input', { type: 'password', autocomplete: 'current-password', placeholder: '原密码' });
-    const nw = h('input', { type: 'password', autocomplete: 'new-password', placeholder: '新密码，留空表示取消密码' });
+    if (!store.secure.available) { ui.toast('当前地址不安全（http），不能设置密码'); return; }
+    const old = ui.pwInput({ autocomplete: 'current-password', placeholder: '原密码' });
+    const nw = ui.pwInput({ autocomplete: 'new-password', placeholder: '至少 4 位' });
     const err = h('p.form-err', { hidden: true });
-    let close = null;
+    const fail = (msg) => { err.textContent = msg; err.hidden = false; };
+    const title = h('h2', a.pw ? '修改密码' : '设置密码');
+    const newField = h('label.field', h('span.f-label', '新密码'), nw.wrap, h('span.f-note', '忘了密码就找不回云端数据'));
+    const dropNote = h('p.f-lead', { hidden: true }, a.cloud ? '云端的数据会改成不加密的。' : '切换到这个账号时不用再输入密码。');
     const go = h('button.btn.primary.wide', { type: 'button' }, '保存');
-    go.addEventListener('click', async () => {
-      if (nw.value && nw.value.length < 4) { err.textContent = '密码至少 4 位'; err.hidden = false; return; }
+    let removing = false;
+    const toggle = a.pw ? h('button.linkish.center-link', { type: 'button' }, '不再使用密码') : null;
+    if (toggle) {
+      toggle.addEventListener('click', () => {
+        removing = !removing;
+        newField.hidden = removing;
+        dropNote.hidden = !removing;
+        title.textContent = removing ? '取消密码' : '修改密码';
+        go.textContent = removing ? '取消密码' : '保存';
+        go.className = 'btn wide ' + (removing ? 'danger' : 'primary');
+        toggle.textContent = removing ? '改用新密码' : '不再使用密码';
+        err.hidden = true;
+        old.focus();
+      });
+    }
+    let close = null;
+    const save = async () => {
+      const next = removing ? '' : nw.value;
+      if (!removing && next.length < 4) { fail('密码至少 4 位'); nw.focus(); return; }
+      if (go.disabled) return;
+      go.disabled = true;
       try {
-        await acc.setPassword(a.id, old.value, nw.value);
+        await acc.setPassword(a.id, old.value, next);
         close();
-        ui.toast(nw.value ? '密码已更新' : '已取消密码');
+        ui.toast(next ? '密码已更新' : '已取消密码');
         if (a.cloud) RL.sync.full();
       } catch (e) {
-        err.textContent = e.message; err.hidden = false;
+        fail(e.message || String(e));
+        if (a.pw) old.select();
+      } finally {
+        go.disabled = false;
       }
-    });
-    if (!store.secure.available) { ui.toast('当前地址不安全（http），不能设置密码'); return; }
+    };
+    go.addEventListener('click', save);
+    [old, nw].forEach((el) => el.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); save(); } }));
     close = ui.modal({
-      body: h('div.acct-form', h('h2', a.pw ? '修改密码' : '设置密码'),
-        a.pw ? h('label.field', h('span.f-label', '原密码'), old) : null,
-        h('label.field', h('span.f-label', '新密码'), nw, h('span.f-note', '云端数据会用新密码重新加密。忘了密码就找不回云端数据。')), err, go),
+      body: h('div.acct-form', title, dropNote,
+        a.pw ? h('label.field', h('span.f-label', '原密码'), old.wrap) : null,
+        newField, err, go, toggle),
       noFocus: true, cls: 'form-modal',
     });
+    setTimeout(() => (a.pw ? old : nw).focus(), 30);
   }
 
   function disconnectFlow(a) {
@@ -172,13 +203,13 @@
     const cfg = store.settings;
     const set = (k, v) => { store.setSetting(k, v); redraw(); };
     pane.appendChild(group('词表',
-      row('目标词表', seg(Object.keys(LIST_NAME).map((k) => [k, LIST_NAME[k]]), cfg.targets, (k) => {
+      row('高亮哪些词', seg(Object.keys(LIST_NAME).map((k) => [k, LIST_NAME[k]]), cfg.targets, (k) => {
         let t = cfg.targets.slice();
         if (t.includes(k)) t = t.filter((x) => x !== k); else t.push(k);
         if (!t.length) { ui.toast('至少保留一个'); return; }
         set('targets', t);
-      }, true), '阅读时高亮这些词表里的词。'),
-      row('起点', seg([[1, '初中'], [2, '高中'], [3, '四级'], [4, '六级']], cfg.baseline, (v) => set('baseline', v)), '起点以内的词当作认识，不高亮。')));
+      }, true)),
+      row('已经认识', seg([[1, '初中'], [2, '高中'], [3, '四级'], [4, '六级']], cfg.baseline, (v) => set('baseline', v)))));
 
     const date = h('input', { type: 'date', value: cfg.examDate || '' });
     date.addEventListener('change', () => set('examDate', date.value));

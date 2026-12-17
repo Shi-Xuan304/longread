@@ -251,6 +251,9 @@
 
   // ---- 账号 ---------------------------------------------------------------
   const findAcct = (id) => registry.list.find((a) => a.id === id) || null;
+  async function leave() {
+    if (accounts.beforeLeave) { try { await accounts.beforeLeave(); } catch (e) { /* 同步不成功也照样切换 */ } }
+  }
   function makeAccount(opts) {
     const used = registry.list.map((a) => a.color);
     return {
@@ -290,6 +293,9 @@
       return a;
     },
 
+    // 离开当前账号之前调用（同步模块挂在这里：等正在跑的同步结束，把还没传上去的改动传完）
+    beforeLeave: null,
+
     // 换到另一个账号。有密码的账号要先输对密码
     async switchTo(id, password) {
       const a = findAcct(id);
@@ -300,6 +306,7 @@
         if (!bits) throw new Error('密码不对');
         await rememberKey(id, bits, a.pw);
       }
+      await leave();
       await flush();
       const prev = acctId;
       a.last = now();
@@ -402,7 +409,9 @@
     async remove(id) {
       const a = findAcct(id);
       if (!a) return;
-      if (id === acctId) {
+      const wasActive = id === acctId;
+      if (wasActive) {
+        await leave();
         let next = registry.list.find((x) => x.id !== id && !x.pw) || null;
         if (!next) next = await accounts.create({ guest: true });
         clearTimeout(saveTimer);
@@ -414,7 +423,8 @@
       await saveRegistry();
       await forgetKey(id);
       await dropAccountData(id);
-      emit('account', findAcct(acctId));
+      // 移除的不是当前账号时，当前页面不用重新加载
+      emit(wasActive ? 'account' : 'accounts', findAcct(acctId));
     },
 
     // 用一整份数据替换某个账号的数据（从云端登录、恢复备份时用）
@@ -432,6 +442,7 @@
   // ---- 对外接口 -----------------------------------------------------------
   const Store = {
     DAY,
+    COLORS,
     state,
     dayKey,
     bump,

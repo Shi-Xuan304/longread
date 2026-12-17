@@ -310,7 +310,7 @@
   const listeners = [];
   const emit = () => listeners.forEach((fn) => { try { fn(status); } catch (e) { console.error(e); } });
   function setStatus(patch) {
-    if (patch.state && patch.state !== 'oldkey') Object.assign(patch, { detail: '', canOld: false });
+    if (patch.state) patch = Object.assign({ code: '' }, patch.state === 'oldkey' ? null : { detail: '', canOld: false }, patch);
     Object.assign(status, patch);
     emit();
   }
@@ -417,7 +417,7 @@
     } catch (e) {
       console.warn('同步失败', e);
       if (e.code === 'badkey') await whyBadKey(cloud, acct, e);
-      else setStatus({ busy: false, state: e.code === 'network' ? 'offline' : e.code === 'locked' ? 'locked' : 'error', error: e.message || String(e) });
+      else setStatus({ busy: false, state: e.code === 'network' ? 'offline' : e.code === 'locked' ? 'locked' : 'error', error: e.message || String(e), code: e.code || '' });
     }
   }
 
@@ -486,6 +486,12 @@
     });
     window.addEventListener('online', () => schedule(1000));
     setInterval(() => { if (dirtySince && Date.now() - dirtySince > 15 * 60000 && document.visibilityState === 'visible') syncActive(); }, 60000);
+    // 换账号、退出之前：等正在跑的同步结束（它还在读写当前账号的数据），有没传上去的改动就再同步一次
+    store.accounts.beforeLeave = () => {
+      clearTimeout(timer);
+      const a = store.accounts.active();
+      return a && a.cloud && dirtySince ? syncActive() : queue;
+    };
     const a = store.accounts.active();
     if (a && a.cloud) { setStatus({ state: 'idle' }); schedule(1500); }
   }
@@ -543,6 +549,20 @@
     if (failed()) throw fail('sync', status.error);
   }
 
+  // 令牌失效或被删掉时换一个。必须是同一个 Gitee 账号的令牌
+  async function changeToken(token) {
+    const acct = store.accounts.active();
+    if (!acct || !acct.cloud) throw fail('off', '这个账号还没有开启同步');
+    // 先认人，不是同一个 Gitee 账号就不往下走，免得在别人的账号下建仓库
+    const me = await gitee.user({ token: String(token).trim() });
+    if (!me || !me.login) throw fail('auth', 'Gitee 令牌无效');
+    if (me.login !== acct.cloud.owner) throw fail('owner', '这是 Gitee 账号 ' + me.login + ' 的令牌，同步用的是 ' + acct.cloud.owner);
+    const found = await discover(token, true);
+    await store.accounts.update(acct.id, { cloud: Object.assign({}, acct.cloud, { token: found.cloud.token }) });
+    await syncActive();
+    if (failed()) throw fail('sync', status.error);
+  }
+
   // 只断开这台设备；云端的数据不动
   async function disconnect() {
     const acct = store.accounts.active();
@@ -571,6 +591,7 @@
     oldPassword,
     discover,
     connect,
+    changeToken,
     login,
     disconnect,
     deleteRemote,

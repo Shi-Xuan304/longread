@@ -67,6 +67,9 @@
     more: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
     target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
     shuffle: '<path d="M4 7h3c4 0 6 10 10 10h3M4 17h3c1.5 0 2.7-1.4 3.7-3M14 10c1-1.7 2.2-3 3.3-3H20"/><path d="M17 4l3 3-3 3M17 14l3 3-3 3"/>',
+    pen: '<path d="M15.5 4.5l4 4L8 20H4v-4z"/><path d="M13 7l4 4"/>',
+    eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    eyeOff: '<path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4.2M6.6 6.6C3.9 8.3 2 12 2 12s3.6 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
   };
   function icon(name, size) {
     size = size || 18;
@@ -406,6 +409,22 @@
   const menuItem = (ic, label, onclick, extra) => h('button.menu-item', { type: 'button', onclick: (e) => { closePopovers(); onclick(e); } },
     h('span.mi-ico', { html: ic ? icon(ic, 17) : '' }), h('span.mi-label', label), extra ? h('span.mi-extra', extra) : null);
 
+  // 密码输入框，右边的按钮切换显示和隐藏。返回 input，放进页面的是 input.wrap
+  function pwInput(attrs) {
+    const input = h('input', Object.assign({ type: 'password', spellcheck: 'false', autocapitalize: 'off' }, attrs));
+    const eye = h('button.pw-eye', { type: 'button', tabindex: '-1', 'aria-label': '显示密码', html: icon('eye', 17) });
+    eye.addEventListener('mousedown', (e) => e.preventDefault());
+    eye.addEventListener('click', () => {
+      const show = input.type === 'password';
+      input.type = show ? 'text' : 'password';
+      eye.innerHTML = icon(show ? 'eyeOff' : 'eye', 17);
+      eye.setAttribute('aria-label', show ? '隐藏密码' : '显示密码');
+      input.focus();
+    });
+    input.wrap = h('span.pw-wrap', input, eye);
+    return input;
+  }
+
   // 头像：账号颜色的圆，写名字的第一个字；游客显示人形
   function avatar(acct, size) {
     size = size || 28;
@@ -423,5 +442,5 @@
     return h('header.page-head', h('h1', title), side);
   }
 
-  RL.ui = { h, esc, icon, iconEl, toast, modal, closeModals, speak, speakBtn, fmtPhon, fmtNum, fmtDue, fmtIvl, TIER_NAME, tagPills, defList, wordCard, markWord, openWord, quiz, popover, closePopovers, menuItem, avatar, pageHead };
+  RL.ui = { h, esc, icon, iconEl, toast, modal, closeModals, speak, speakBtn, fmtPhon, fmtNum, fmtDue, fmtIvl, TIER_NAME, tagPills, defList, wordCard, markWord, openWord, quiz, popover, closePopovers, menuItem, pwInput, avatar, pageHead };
 })();
