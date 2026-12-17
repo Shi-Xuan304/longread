@@ -1,0 +1,163 @@
+{
+  "title": "Money with No Strings Attached",
+  "titleZh": "不附带任何条件的钱",
+  "topic": "经济政策",
+  "paragraphs": [
+    [
+      {
+        "en": "The proposal sounds almost too simple to be taken seriously: give every adult citizen a regular sum of money, with no conditions attached and no questions asked.",
+        "zh": "这个提议听起来简单得几乎让人没法当真：定期给每个成年公民发一笔钱，不附带任何条件，也不问任何问题。"
+      },
+      {
+        "en": "Yet universal basic income, as the scheme is known, has moved in recent years from the margins of political debate towards its centre.",
+        "zh": "然而，这种被称为“全民基本收入”的方案，近年来已经从政治辩论的边缘走向了中心。"
+      },
+      {
+        "en": "It has been endorsed by thinkers on both the left and the right, and tested on a small scale in a number of countries.",
+        "zh": "左右两派的思想者都有人赞成它，不少国家也做过小规模的试验。"
+      },
+      {
+        "en": "Its advocates envisage it as a foundation beneath every citizen rather than as a reward for particular behaviour.",
+        "zh": "倡导者设想它是垫在每个公民脚下的一块基石，而不是对某种行为的奖赏。"
+      }
+    ],
+    [
+      {
+        "en": "Much of its appeal lies in anxiety about automation.",
+        "zh": "它的吸引力很大程度上来自人们对自动化的焦虑。"
+      },
+      {
+        "en": "If machines come to perform a growing share of tasks, the argument runs, stable employment may no longer be available to everyone who wants it, and a society will need some mechanism other than wages for distributing income.",
+        "zh": "这种论证是这样的：如果机器承担的工作越来越多，稳定的就业也许就不再是人人想要就能得到的，社会将需要工资以外的某种机制来分配收入。"
+      },
+      {
+        "en": "Supporters add that existing welfare systems are complicated and humiliating.",
+        "zh": "支持者还说，现有的福利制度既复杂又让人难堪。"
+      },
+      {
+        "en": "Applicants must prove that they are poor enough, and frequently lose their benefits the moment they find work, which constitutes a penalty on effort.",
+        "zh": "申请人必须证明自己足够穷，而且常常一找到工作就失去补助，这等于是对努力的惩罚。"
+      },
+      {
+        "en": "A payment that everybody receives would abolish both the bureaucracy and the trap.",
+        "zh": "一笔人人都能领到的钱，会把官僚手续和这个陷阱一并废除。"
+      }
+    ],
+    [
+      {
+        "en": "Opponents raise two principal objections.",
+        "zh": "反对者提出了两个主要的异议。"
+      },
+      {
+        "en": "The first is cost.",
+        "zh": "第一个是成本。"
+      },
+      {
+        "en": "A sum large enough to live on, paid to an entire population, would require either substantially higher taxes or deep cuts in other public services.",
+        "zh": "一笔够人生活的钱，发给全体国民，要么得大幅加税，要么得大砍其他公共服务。"
+      },
+      {
+        "en": "The second is the fear that people who are guaranteed an income will simply stop working.",
+        "zh": "第二个是担心有了收入保障的人干脆就不工作了。"
+      },
+      {
+        "en": "If that happened on a significant scale, the economy that funds the scheme would shrink.",
+        "zh": "如果这种情况大规模发生，为这个方案提供资金的经济本身就会萎缩。"
+      }
+    ],
+    [
+      {
+        "en": "The evidence from trials offers some reassurance on the second point.",
+        "zh": "在第二点上，试验得到的证据让人稍感放心。"
+      },
+      {
+        "en": "In most experiments, recipients did not abandon their jobs; the modest reductions in working hours were concentrated among parents of young children and students who remained longer in education.",
+        "zh": "在大多数试验中，领钱的人并没有放弃工作；工作时间的小幅减少主要集中在有年幼孩子的父母，以及因此多读了几年书的学生身上。"
+      },
+      {
+        "en": "Many participants reported better health and less debt.",
+        "zh": "许多参与者反映健康状况改善了，债务也减少了。"
+      },
+      {
+        "en": "Critics reply, with some justification, that a temporary experiment involving a few thousand people reveals little about how a whole nation would behave if the payment were permanent, and nothing at all about how it would be financed.",
+        "zh": "批评者的回应不无道理：一项只涉及几千人的临时试验，几乎说明不了如果这笔钱是永久性的，整个国家的人会怎样行动，更完全说明不了钱从哪里来。"
+      }
+    ],
+    [
+      {
+        "en": "That last question remains the decisive one.",
+        "zh": "最后这个问题仍然是决定性的。"
+      },
+      {
+        "en": "A basic income small enough to be affordable would not free anybody from the need to work, while one generous enough to do so appears, at present, beyond the reach of any government's budget.",
+        "zh": "一笔小到负担得起的基本收入，并不能让任何人摆脱工作的需要；而一笔丰厚到能做到这一点的基本收入，目前看来是任何政府的预算都够不着的。"
+      },
+      {
+        "en": "The idea may nonetheless prove valuable less as a plan to be carried out than as a challenge, forcing societies to consider why their systems of support are so complex, and what they owe to citizens whose labour the economy no longer requires.",
+        "zh": "尽管如此，这个想法的价值也许并不在于它是一份有待执行的方案，而在于它是一个挑战，迫使各个社会去思考：自己的保障体系为什么如此复杂，以及对那些经济不再需要其劳动的公民，社会欠他们什么。"
+      }
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to supporters, what is wrong with existing welfare systems?",
+      "options": [
+        "They give too much money to people who do not need it.",
+        "They are run by private companies for profit.",
+        "They are available only to people who have never worked.",
+        "They are complex, embarrassing and discourage people from working."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第二段第三、四句：现有福利制度复杂又让人难堪，申请人得证明自己够穷，一找到工作就失去补助，等于惩罚努力。D 项是同义概括。A、B、C 三项文中都没有提到。"
+    },
+    {
+      "type": "细节",
+      "q": "What are the two main objections raised by opponents?",
+      "options": [
+        "The scheme is unfair to the rich and unpopular with the poor.",
+        "The scheme is too expensive and may reduce the will to work.",
+        "The scheme is too complicated and too slow to introduce.",
+        "The scheme has never been tried and cannot be tested."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第三段：第一个异议是成本，第二个是担心有了收入保障的人不再工作。B 项是同义概括。A、C 两项文中没有提到；D 项与第一段“不少国家做过小规模试验”相反。"
+    },
+    {
+      "type": "细节",
+      "q": "What did most of the trials find about the people who received the money?",
+      "options": [
+        "The majority of them went on working.",
+        "Most of them gave up their jobs within a year.",
+        "They spent the money mainly on luxuries.",
+        "Their health declined as they worked less."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第四段第二句：在大多数试验中，领钱的人并没有放弃工作。A 项是同义改写。B 项与原文相反；C 项文中没有提到；D 项与“健康状况改善”相反。"
+    },
+    {
+      "type": "推断",
+      "q": "Why do critics think the trials prove little?",
+      "options": [
+        "The participants were not told the purpose of the study.",
+        "The results were never made public.",
+        "A small, temporary scheme cannot show how a permanent national one would work.",
+        "The sums paid were larger than any government could afford."
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第四段末句：只涉及几千人的临时试验，说明不了永久发放时整个国家的人会怎样行动，也说明不了钱从哪来。C 项是同义概括。A、B、D 三项文中都没有提到。"
+    },
+    {
+      "type": "态度",
+      "q": "What is the author's view of universal basic income?",
+      "options": [
+        "It is a foolish idea that deserves no attention.",
+        "It will certainly be adopted within a few years.",
+        "It should replace all other public services.",
+        "It is hard to afford, but useful for the questions it raises."
+      ],
+      "answer": 3,
+      "explain": "态度题，定位到最后一段：负担得起的金额不够让人摆脱工作，足够的金额又超出任何政府的预算；但这个想法作为一个挑战仍有价值，迫使社会反思保障体系。D 项概括了这一有保留的态度。A 项与“仍有价值”相反；B、C 两项文中没有依据。"
+    }
+  ]
+}

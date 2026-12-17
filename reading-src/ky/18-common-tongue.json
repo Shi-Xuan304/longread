@@ -1,0 +1,100 @@
+{
+  "title": "The Price of a Common Tongue",
+  "titleZh": "一种共同语言的代价",
+  "topic": "语言与学术",
+  "paragraphs": [
+    [
+      {"en": "Science prides itself on being universal: the laws of physics are the same in every country, and a result obtained in one laboratory ought to be repeatable in any other.", "zh": "科学以自己的普遍性为荣：物理定律在每个国家都一样，一个实验室得到的结果，在任何别的实验室也应当能够重复。"},
+      {"en": "Its language, however, is anything but universal.", "zh": "然而，它的语言却绝非普遍。"},
+      {"en": "The overwhelming majority of research articles are now published in English, including those by authors for whom it is a second or third language, and a scientist who cannot write it with competence is, for practical purposes, invisible to the wider community.", "zh": "如今绝大多数研究论文都用英语发表，包括那些以英语为第二甚至第三语言的作者所写的论文；一位不能熟练地用英语写作的科学家，实际上在更广大的学术界里等于不存在。"}
+    ],
+    [
+      {"en": "The advantages of a shared language are too obvious to need much justification.", "zh": "共同语言的好处显而易见，用不着多加辩护。"},
+      {"en": "A chemist on one continent can read, without waiting for a translation, what a chemist on another discovered last week; conferences can be held, and collaborations formed, across every border.", "zh": "一个大洲的化学家不必等翻译，就能读到另一个大洲的化学家上周的发现；会议可以跨越每一条国界举行，合作也可以跨越每一条国界结成。"},
+      {"en": "Earlier centuries knew a similar convenience in Latin, and the period in which researchers published in half a dozen national languages is remembered by few with any affection.", "zh": "更早的几个世纪里，拉丁语提供过类似的便利；而研究者用五六种本国语言各自发表的那个时期，很少有人怀念。"},
+      {"en": "Had no common tongue emerged, something very like one would have had to be invented.", "zh": "假如没有出现一种共同语言，人们也不得不发明出一种非常类似的东西来。"}
+    ],
+    [
+      {"en": "The costs are less visible, because they fall on those least able to make themselves heard.", "zh": "代价则不那么显眼，因为承担代价的是那些最难让别人听见自己声音的人。"},
+      {"en": "A researcher working in a foreign language reads more slowly, takes longer to write and is more likely to have a manuscript rejected for reasons of expression rather than substance.", "zh": "用外语工作的研究者读得更慢，写得更久，稿件也更容易因为表达而不是因为内容被拒。"},
+      {"en": "Surveys of scientists consistently suggest that these burdens are substantial, and that they are borne chiefly by those at the start of their careers and in countries with fewer resources.", "zh": "对科学家的调查一再表明，这些负担相当沉重，而且主要压在刚起步的研究者和资源较少的国家的研究者身上。"},
+      {"en": "Talent, in other words, is being filtered by a criterion that has nothing to do with scientific ability.", "zh": "换句话说，人才正在被一条与科学能力毫无关系的标准筛选。"},
+      {"en": "How many promising investigators abandon the profession on this account cannot be known, which is precisely why the loss attracts so little publicity.", "zh": "有多少有前途的研究者因此放弃了这一行，无从知晓，而这恰恰是这种损失很少引起注意的原因。"}
+    ],
+    [
+      {"en": "There is a further, more subtle cost to knowledge itself.", "zh": "对知识本身来说，还有另一重更隐蔽的代价。"},
+      {"en": "Research published only in other languages is seldom consulted by the international community, and reviews that claim to summarise all the evidence on a question routinely ignore it.", "zh": "只用其他语言发表的研究很少被国际学术界查阅，那些自称汇总了某一问题全部证据的综述，照例对它视而不见。"},
+      {"en": "In fields such as ecology and public health, where findings depend on the local context, the omission can be serious: observations recorded by those closest to a problem are precisely the ones most likely to be overlooked.", "zh": "在生态学和公共卫生这类结论取决于当地情境的领域，这种遗漏可能很严重：离问题最近的人记录下来的观察，恰恰最容易被忽视。"},
+      {"en": "Conversely, results published in English may never reach the local officials and practitioners who could act on them.", "zh": "反过来，用英语发表的成果，也可能永远到不了那些本可以据此采取行动的当地官员和从业者手里。"}
+    ],
+    [
+      {"en": "Nobody seriously contends that science should return to a confusion of tongues.", "zh": "没有人认真主张科学应当回到语言各异、互不相通的状态。"},
+      {"en": "What can reasonably be asked is that the privileged share the expense of the arrangement from which they benefit.", "zh": "可以合理提出的要求是，让得天独厚的人分担这种让他们受益的安排所带来的成本。"},
+      {"en": "Journals might judge manuscripts on their content and provide assistance with their language, instead of treating clumsy prose as evidence of careless thought.", "zh": "期刊可以根据内容来评判稿件，并在语言上提供帮助，而不是把笨拙的文字当作思考草率的证据。"},
+      {"en": "Translation tools, which have improved substantially, could be accepted rather than regarded with suspicion.", "zh": "翻译工具已经有了很大的进步，可以予以接纳，而不是用怀疑的眼光看待。"},
+      {"en": "None of these measures would displace English; they would merely acknowledge that a common language is a convenience for everyone and an achievement only for some.", "zh": "这些措施没有一项会取代英语；它们只是承认，共同语言对所有人都是便利，但只对一部分人来说才是要付出努力才能取得的成就。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 1, what is the position of a scientist who cannot write English well?",
+      "options": [
+        "He or she is largely unnoticed by the international community.",
+        "He or she is forbidden to publish research at all.",
+        "He or she usually works in a less important field.",
+        "He or she can rely on colleagues to translate every article."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第一段末句：不能熟练用英语写作的科学家，实际上在更广大的学术界里等于不存在。A 项是同义改写。B 项夸大，原文没有说禁止发表；C、D 两项文中没有提到。"
+    },
+    {
+      "type": "推断",
+      "q": "The author mentions Latin in Paragraph 2 in order to show that",
+      "options": [
+        "English is certain to be replaced by another language",
+        "scientists of earlier centuries were better educated",
+        "a shared language of scholarship is neither new nor avoidable",
+        "national languages are unsuitable for scientific writing"
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第二段后两句：早先拉丁语提供过类似的便利，各用本国语言发表的时期没人怀念，没有共同语言也得发明一种。提到拉丁语是为了说明学术共同语言并非新事物，而且必不可少，选 C。A、B、D 三项文中都没有依据。"
+    },
+    {
+      "type": "细节",
+      "q": "Why, according to Paragraph 3, are the costs of a common language “less visible”?",
+      "options": [
+        "They are too small to be worth measuring.",
+        "They are deliberately hidden by scientific journals.",
+        "They affect only a handful of very senior scientists.",
+        "They are borne by people who have little voice in the community."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第三段第一句：代价不那么显眼，因为承担代价的是最难让别人听见自己声音的人，即第三句说的刚起步的研究者和资源较少国家的研究者。D 项是同义改写。A 项与“负担相当沉重”相反；B 项文中没有提到；C 项与原文相反。"
+    },
+    {
+      "type": "细节",
+      "q": "What further cost “to knowledge itself” is described in Paragraph 4?",
+      "options": [
+        "Too many articles are now published for anyone to read.",
+        "Findings published in other languages are often left out of account.",
+        "Research in ecology and public health receives too little funding.",
+        "Local officials refuse to act on scientific advice."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第四段第二、三句：只用其他语言发表的研究很少被查阅，综述照例忽略它，离问题最近的人记录的观察最容易被忽视。B 项是同义概括。A、C 两项文中没有提到；D 项歪曲了末句，原文说的是成果到不了当地官员手里，而不是他们拒绝采纳。"
+    },
+    {
+      "type": "主旨",
+      "q": "What does the author propose in the last paragraph?",
+      "options": [
+        "Science should return to publishing in many languages.",
+        "English should be replaced by a more neutral language.",
+        "English should remain, but those who benefit should help to carry its costs.",
+        "Journals should reject manuscripts written with the help of translation tools."
+      ],
+      "answer": 2,
+      "explain": "主旨题，定位到最后一段：没有人主张回到语言各异的状态；应当让得天独厚的人分担成本，期刊按内容评稿并提供语言帮助，接纳翻译工具，这些都不会取代英语。C 项概括了这一主张。A、B 两项与原文相反；D 项与“接纳翻译工具”相反。"
+    }
+  ]
+}

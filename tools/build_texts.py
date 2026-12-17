@@ -248,6 +248,15 @@ NIH_ARTICLES = [
     "2018/01/sound-health",
     "2021/06/mindfulness-your-health",
     "2025/01/working-out-stay-sharp",
+    # 第二批。新文章只往后面加：阅读进度是按章节序号记的，插到中间会让已有的进度对不上
+    "2019/03/practicing-gratitude",
+    "2019/03/skinny-fat",
+    "2020/03/maintain-your-muscle",
+    "2023/09/addressing-childhood-bullying",
+    "2024/03/persistence-plastics",
+    "2022/03/health-rural-america",
+    "2024/09/tired-achy-eyes",
+    "2019/09/preventing-falls",
 ]
 
 
@@ -282,10 +291,10 @@ def nih_item():
             raise SystemExit(f"NIH 文章解析结果过短: {slug}")
         chapters.append(dict(title=title, blocks=blocks, url=f"https://newsinhealth.nih.gov/{slug}"))
     return dict(
-        id="nih-health", kind="science", title="NIH News in Health: Ten Features", titleZh="NIH 健康科普十篇",
+        id="nih-health", kind="science", title="NIH News in Health: Selected Features", titleZh=f"NIH 健康科普{len(chapters)}篇",
         author="U.S. National Institutes of Health", year="2018–2025", license="无版权限制 · NIH News in Health",
         url="https://newsinhealth.nih.gov/",
-        intro="美国国立卫生研究院面向大众的健康科普：睡眠、习惯、压力、社交媒体、音乐与大脑……话题和文体最接近四六级阅读，句子短、用词规范，建议从这里起步。",
+        intro="美国国立卫生研究院面向大众的健康科普：睡眠、习惯、压力、社交媒体、感恩、饮食、运动、校园欺凌、塑料与健康……话题和文体最接近四六级阅读，句子短、用词规范，建议从这里起步。",
         chapters=chapters,
     )
 
@@ -307,6 +316,19 @@ WIKI_ARTICLES = [
     ("Behavioral economics", "行为经济学", "人并不总是理性的：行为经济学的核心概念与发展。经济类阅读练手。"),
     ("Scientific method", "科学方法", "假说、实验、证伪——科学如何获得可靠知识。考研科学哲学类文章的背景知识。"),
     ("Artificial intelligence", "人工智能", "人工智能的目标、技术与应用。科技话题，术语多。"),
+    # 第二批：考试阅读里反复出现的话题
+    ("Vaccine", "疫苗", "疫苗怎么起作用、有哪些种类、围绕它有哪些争议。医学与公共卫生话题。"),
+    ("Plastic pollution", "塑料污染", "塑料垃圾从哪里来、到哪里去、对生态和人有什么影响。环保话题的高频词都在这里。"),
+    ("Sustainable development", "可持续发展", "“可持续发展”这个说法的来历、三个支柱和它受到的批评。政策类文章的背景知识。"),
+    ("Mental health", "心理健康", "什么是心理健康，哪些因素影响它，社会如何看待和应对。"),
+    ("E-commerce", "电子商务", "网上买卖的各种形式、发展过程和对零售业、就业的影响。经济类话题。"),
+    ("Tourism", "旅游业", "旅游业的历史、类型和它给目的地带来的好处与代价。"),
+    ("Cultural heritage", "文化遗产", "什么算文化遗产，为什么要保护，保护中有哪些两难。文化类话题。"),
+    ("Water scarcity", "水资源短缺", "水为什么会不够用，哪些地方最严重，有哪些应对办法。资源与环境话题。"),
+    ("Space exploration", "太空探索", "从第一颗人造卫星到深空探测：太空探索的历程、目的和争论。"),
+    ("Privacy", "隐私", "隐私观念的由来、法律上的保护，以及数字时代的新问题。考研常考的法律与科技话题。"),
+    ("Advertising", "广告", "广告的历史、手法和它对消费者与社会的影响。商业与媒体话题。"),
+    ("Happiness", "幸福", "哲学、心理学和经济学分别怎样理解和衡量幸福。抽象词汇多，适合练议论文阅读。"),
 ]
 WIKI_STOP = {"see also", "references", "notes", "further reading", "external links", "citations", "sources",
              "bibliography", "footnotes", "explanatory notes", "works cited", "general and cited references"}

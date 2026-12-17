@@ -1,0 +1,96 @@
+{
+  "title": "The Sweetest Habit on Campus",
+  "titleZh": "校园里最甜的习惯",
+  "topic": "饮食与健康",
+  "paragraphs": [
+    [
+      {"en": "On almost any street near a university, the longest queue is not outside the bookshop but outside the milk-tea shop.", "zh": "几乎在任何一所大学附近的街上，队排得最长的都不是书店门口，而是奶茶店门口。"},
+      {"en": "For many young people, a cup of sweet tea has become a daily reward, a companion for studying and a way of relaxing with friends.", "zh": "对许多年轻人来说，一杯甜甜的奶茶已经成了每天的犒赏、学习时的陪伴，也是和朋友放松的方式。"},
+      {"en": "Few of them, however, consider how much sugar they are consuming.", "zh": "然而，很少有人想过自己到底摄入了多少糖。"}
+    ],
+    [
+      {"en": "The quantity is often surprising.", "zh": "这个量常常让人吃惊。"},
+      {"en": "A single large cup may contain more sugar than doctors recommend for an entire day, and because the sugar is dissolved in liquid, the body absorbs it very rapidly.", "zh": "一大杯里的糖可能比医生建议的一整天的量还多，而且因为糖溶在液体里，身体吸收得非常快。"},
+      {"en": "The drinker feels a burst of energy, followed an hour or two later by tiredness and a desire for something sweet again.", "zh": "喝的人会感到精力一下子涌上来，一两个小时后却是疲倦，并且又想吃甜的。"},
+      {"en": "This cycle explains why the habit is so difficult to break.", "zh": "这个循环说明了为什么这个习惯这么难戒。"}
+    ],
+    [
+      {"en": "The long-term consequences are well established.", "zh": "长期的后果早已得到证实。"},
+      {"en": "People who regularly consume sugary drinks are more likely to gain weight and to develop chronic diseases, and their teeth suffer as well.", "zh": "经常喝含糖饮料的人更容易发胖，也更容易患上慢性病，牙齿同样会受损。"},
+      {"en": "What makes drinks particularly harmful is that they do not satisfy hunger.", "zh": "饮料之所以特别有害，是因为它们不能让人觉得饱。"},
+      {"en": "Someone who eats a piece of cake will probably eat less at dinner, whereas someone who drinks the same amount of sugar usually eats just as much as before.", "zh": "吃了一块蛋糕的人晚饭多半会少吃一点，而喝下等量糖分的人通常还是吃得和原来一样多。"}
+    ],
+    [
+      {"en": "Some customers believe they have solved the problem by ordering their tea with “less sugar”.", "zh": "有些顾客以为点了“少糖”就解决了问题。"},
+      {"en": "Unfortunately, the standard varies from shop to shop, and the extra ingredients added to the cup frequently contain as much sugar as the tea itself.", "zh": "可惜各家店的标准并不一样，而且杯子里另加的配料含的糖常常和茶本身一样多。"},
+      {"en": "A drink that sounds healthy may therefore be only slightly better than the original.", "zh": "所以，一杯听起来健康的饮料，可能只比原来的好一点点。"}
+    ],
+    [
+      {"en": "None of this means that milk tea must be given up for ever.", "zh": "这一切并不是说奶茶必须永远戒掉。"},
+      {"en": "An occasional cup does little damage, and the pleasure it brings is real.", "zh": "偶尔喝一杯没什么害处，它带来的快乐也是实实在在的。"},
+      {"en": "The wiser strategy is to treat it as a dessert rather than as a substitute for water: choose a smaller size, drink it slowly and reserve it for special moments instead of every afternoon.", "zh": "更明智的办法是把它当成甜点，而不是水的替代品：选小杯，慢慢喝，留到特别的时刻再喝，而不是每天下午来一杯。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "Why does the sugar in a drink affect the body so quickly?",
+      "options": [
+        "Because it is taken together with other food.",
+        "Because it is of a stronger kind than the sugar in cakes.",
+        "Because drinkers usually finish the cup at once.",
+        "Because it is dissolved and therefore absorbed fast."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第二段第二句：糖溶在液体里，身体吸收得非常快。D 项是同义改写。A、B、C 三项文中都没有提到，属于无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "According to the passage, what makes sugary drinks particularly harmful?",
+      "options": [
+        "They do not make people eat less afterwards.",
+        "They cost more than other kinds of dessert.",
+        "They contain ingredients that damage the stomach.",
+        "They are usually drunk late at night."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段后两句：饮料不能让人觉得饱，喝下等量糖分的人晚饭还是吃得一样多。A 项是同义改写。B、C、D 三项文中都没有提到。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred about a tea ordered with “less sugar”?",
+      "options": [
+        "It always contains half as much sugar as a normal one.",
+        "It may still contain a good deal of sugar.",
+        "It is more expensive than the ordinary kind.",
+        "It is recommended by doctors as a daily drink."
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第四段：各家店的“少糖”标准不一，另加的配料含糖常常和茶一样多，所以听起来健康的饮料可能只好一点点。由此可推出 B 项。A 项与“标准不一”矛盾；C、D 两项文中没有依据。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “substitute” in the last paragraph is closest in meaning to",
+      "options": [
+        "reward",
+        "source",
+        "replacement",
+        "container"
+      ],
+      "answer": 2,
+      "explain": "词义题。原句说要把奶茶当成甜点，“而不是水的 substitute”。意思是不要拿它来代替水，所以 substitute 是“替代品”，选 C。A“犒赏”是第一段的说法；B“来源”、D“容器”代入后句子都不通。"
+    },
+    {
+      "type": "主旨",
+      "q": "What does the author suggest readers do about milk tea?",
+      "options": [
+        "Stop drinking it altogether.",
+        "Always order it with less sugar.",
+        "Drink it only after a full meal.",
+        "Enjoy it occasionally and in small amounts."
+      ],
+      "answer": 3,
+      "explain": "主旨题，定位到最后一段：不必永远戒掉，偶尔一杯无妨，应当把它当甜点，选小杯、慢慢喝、留到特别的时刻。D 项概括了这一建议。A 项与“不必永远戒掉”相反；B 项是第四段指出并不可靠的做法；C 项文中没有提到。"
+    }
+  ]
+}

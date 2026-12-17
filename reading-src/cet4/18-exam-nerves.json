@@ -1,0 +1,163 @@
+{
+  "title": "Making Friends with Exam Nerves",
+  "titleZh": "和考前紧张做朋友",
+  "topic": "心理与学习",
+  "paragraphs": [
+    [
+      {
+        "en": "The night before an important examination, your heart beats faster, your hands feel cold and sleep refuses to come.",
+        "zh": "重要考试的前一天晚上，你心跳加快，双手发凉，怎么也睡不着。"
+      },
+      {
+        "en": "Most students regard these reactions as an enemy.",
+        "zh": "大多数学生把这些反应当成敌人。"
+      },
+      {
+        "en": "They assume that the calmer they are, the better they will perform, and so they become anxious about being anxious.",
+        "zh": "他们认定自己越平静就发挥得越好，于是又为自己的焦虑而焦虑。"
+      },
+      {
+        "en": "Some even lie awake counting the hours of sleep they are losing.",
+        "zh": "有些人甚至睁着眼躺在床上，数着自己少睡了几个小时。"
+      }
+    ],
+    [
+      {
+        "en": "Psychologists take a different view.",
+        "zh": "心理学家的看法不一样。"
+      },
+      {
+        "en": "A moderate degree of tension, they point out, is the body's way of preparing for a challenge.",
+        "zh": "他们指出，适度的紧张是身体为迎接挑战所做的准备。"
+      },
+      {
+        "en": "It sharpens attention, speeds up thinking and provides extra energy.",
+        "zh": "它让注意力更集中，让思维更快，还提供额外的能量。"
+      },
+      {
+        "en": "Athletes and musicians rely on precisely this state before a competition or a concert.",
+        "zh": "运动员和音乐家在比赛或演出之前，靠的正是这种状态。"
+      },
+      {
+        "en": "A performer who felt completely relaxed would probably give a dull performance.",
+        "zh": "一个完全放松的表演者，演出多半会平淡无奇。"
+      },
+      {
+        "en": "Trouble arises only when the pressure becomes so intense that the mind can no longer concentrate on the task.",
+        "zh": "只有当压力大到让人无法专注于眼前的任务时，才会出问题。"
+      }
+    ],
+    [
+      {
+        "en": "What separates helpful tension from harmful panic is often the way we interpret it.",
+        "zh": "把有益的紧张和有害的恐慌区分开来的，往往是我们怎样解读它。"
+      },
+      {
+        "en": "In a number of experiments, students were told before a test that a racing heart is a signal of readiness rather than of fear.",
+        "zh": "在一些实验中，研究者在考试前告诉学生：心跳加速是做好了准备的信号，而不是害怕的信号。"
+      },
+      {
+        "en": "Those students tended to achieve higher scores than classmates who had received no such explanation, although the physical symptoms of the two groups were identical.",
+        "zh": "这些学生的成绩往往高于没有听到这番解释的同学，尽管两组人的身体症状一模一样。"
+      },
+      {
+        "en": "The body had not changed; the meaning attached to it had.",
+        "zh": "身体没有变，变的是人们赋予它的含义。"
+      }
+    ],
+    [
+      {
+        "en": "Practical preparation matters as well.",
+        "zh": "实实在在的准备同样重要。"
+      },
+      {
+        "en": "Anxiety grows when a task seems vague and enormous, and it shrinks when the task is divided into specific steps.",
+        "zh": "任务显得模糊而庞大时，焦虑就会加重；把任务分成具体的步骤，焦虑就会减轻。"
+      },
+      {
+        "en": "Reviewing according to a realistic schedule, practising under timed conditions and sleeping adequately in the final week all reduce the sense of being out of control.",
+        "zh": "按照切合实际的计划复习、在限时条件下练习、最后一周保证充足的睡眠，都能减少那种失控的感觉。"
+      },
+      {
+        "en": "Even a simple routine, such as packing your bag the evening before, removes one more source of worry.",
+        "zh": "哪怕是一个简单的惯例，比如头天晚上把书包收拾好，也能再去掉一个让人担心的来源。"
+      }
+    ],
+    [
+      {
+        "en": "The aim, then, is not to eliminate nervousness but to cooperate with it.",
+        "zh": "所以，目标不是消除紧张，而是与它合作。"
+      },
+      {
+        "en": "A student who feels nothing before an examination probably does not care about the result.",
+        "zh": "一个考前毫无感觉的学生，多半并不在乎结果。"
+      },
+      {
+        "en": "The one who feels nervous, understands why and has prepared properly is in the best position of all.",
+        "zh": "感到紧张、明白紧张的原因、又做了充分准备的那个学生，处境才是最好的。"
+      }
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "How do most students regard the physical reactions they have before an examination?",
+      "options": [
+        "As a sign that they have studied enough.",
+        "As something that will damage their performance.",
+        "As a normal state that needs no attention.",
+        "As an illness that requires medical treatment."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第一段第二、三句：学生把这些反应当成敌人，认定越平静发挥越好。B 项是同义改写。A、C 两项与“当成敌人”相反；D 项文中没有提到。"
+    },
+    {
+      "type": "细节",
+      "q": "According to psychologists, what does a moderate degree of tension do?",
+      "options": [
+        "It prevents students from sleeping for several days.",
+        "It shows that the task is too difficult.",
+        "It helps the mind and body to work better.",
+        "It makes people forget what they have learned."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段第二、三句：适度的紧张是身体迎接挑战的准备，让注意力更集中、思维更快、提供额外能量。C 项是同义概括。A、B、D 三项文中都没有这样的说法。"
+    },
+    {
+      "type": "细节",
+      "q": "In the experiments described in Paragraph 3, what was the difference between the two groups?",
+      "options": [
+        "One group interpreted its reactions in a positive way.",
+        "One group had weaker physical symptoms.",
+        "One group was given more time to prepare.",
+        "One group took an easier test."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段：一组学生被告知心跳加速是准备好的信号，两组人身体症状一模一样，变的只是赋予它的含义。A 项与之相符。B 项与“症状一模一样”相反；C、D 两项文中没有提到。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “vague” in Paragraph 4 is closest in meaning to",
+      "options": [
+        "boring",
+        "urgent",
+        "simple",
+        "unclear"
+      ],
+      "answer": 3,
+      "explain": "词义题。原句前后对照：任务 vague 而庞大时焦虑加重，“分成具体的步骤”时焦虑减轻。vague 与 specific（具体的）相对，意思是“模糊、不清楚”，选 D。A“乏味”、B“紧急”、C“简单”都不能与“具体”构成对比。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the main idea of the passage?",
+      "options": [
+        "Calm students always get the best results.",
+        "Nervousness can be useful if it is understood and prepared for.",
+        "Examinations do more harm than good to students.",
+        "Athletes handle pressure better than students do."
+      ],
+      "answer": 1,
+      "explain": "主旨题，定位到最后一段：目标不是消除紧张而是与它合作，紧张、明白原因又准备充分的学生处境最好。B 项概括了全文。A 项是第一段作者要纠正的看法；C 项文中没有提到；D 项的比较文中没有依据。"
+    }
+  ]
+}

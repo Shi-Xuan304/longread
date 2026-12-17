@@ -1,0 +1,99 @@
+{
+  "title": "When the Measure Becomes the Target",
+  "titleZh": "当衡量标准变成了目标",
+  "topic": "管理与社会",
+  "paragraphs": [
+    [
+      {"en": "A hospital is told that it will be judged by how long patients wait before being seen, and waiting times promptly fall.", "zh": "一家医院被告知，它将按病人候诊时间的长短接受考核，候诊时间立刻就缩短了。"},
+      {"en": "Only later does it emerge that some patients were kept in ambulances outside the building, where the clock had not yet started.", "zh": "直到后来人们才发现，有些病人被留在了楼外的救护车里，因为在那里计时还没有开始。"},
+      {"en": "A school rewarded for its examination results discovers the advantages of discouraging weaker pupils from sitting the examination.", "zh": "一所因考试成绩而受奖的学校发现，劝成绩差的学生不要参加考试是有好处的。"},
+      {"en": "Such stories are told in every sector, and although they are usually presented as scandals, they would be better understood as the predictable outcome of a particular way of managing.", "zh": "这样的故事各行各业都有，虽然通常被当作丑闻来讲，但把它们理解为某种管理方式的必然结果，要更准确一些。"}
+    ],
+    [
+      {"en": "The appeal of numbers is not hard to explain.", "zh": "数字的吸引力不难解释。"},
+      {"en": "Figures seem objective where judgement seems arbitrary; they permit comparison between institutions that an outsider could not otherwise evaluate; and they promise accountability to taxpayers and investors who have no time to inspect the work themselves.", "zh": "数字显得客观，而判断显得随意；数字让外人得以比较那些他们本来无从评价的机构；数字还许诺向那些没有时间亲自检查工作的纳税人和投资者作出交代。"},
+      {"en": "In large organisations, moreover, those at the top of the hierarchy are remote from what actually happens, and a set of indicators offers them the reassurance that they can see.", "zh": "况且，在大型组织里，处在等级顶端的人离实际发生的事情很远，而一套指标让他们放心，觉得自己看得见。"},
+      {"en": "It is small wonder that the measurement of performance has spread from factories, where output is easily counted, to universities, police forces and charities, where it is not.", "zh": "难怪绩效衡量已经从产出容易计数的工厂，扩散到了产出并不容易计数的大学、警察部门和慈善机构。"}
+    ],
+    [
+      {"en": "The trouble is that people respond to what is measured rather than to what is meant.", "zh": "麻烦在于，人们回应的是被衡量的东西，而不是衡量背后的本意。"},
+      {"en": "An indicator is chosen because it has a correlation with some underlying good: short waits with good care, high marks with good teaching.", "zh": "一项指标之所以被选中，是因为它与某种深层的好处相关：候诊时间短与医疗质量好相关，分数高与教学质量好相关。"},
+      {"en": "But once incentives are attached to the indicator, people learn to manipulate the number by whatever means are cheapest, and the correlation that justified it begins to diminish.", "zh": "可是一旦把激励挂在指标上，人们就学会用最省事的办法操纵数字，而当初使这项指标显得合理的那种相关性也就开始减弱。"},
+      {"en": "Tasks that are not counted, such as guiding a junior colleague or thinking about a problem for a long time, are inevitably neglected.", "zh": "那些不计数的工作，比如指导年轻同事，或者长时间思考一个问题，就不可避免地被忽略了。"},
+      {"en": "Worse, the figures remain seemingly healthy, so that those in charge are the last to learn that anything is wrong.", "zh": "更糟的是，数字看上去依然健康，于是管事的人反而最后一个知道出了问题。"}
+    ],
+    [
+      {"en": "It does not follow that measurement should be abolished, as some of its critics seem to wish.", "zh": "但这并不意味着应当废除衡量，尽管一些批评者似乎希望如此。"},
+      {"en": "An organisation that counts nothing is not thereby wiser; it is merely blind in a different way.", "zh": "一个什么都不统计的组织并不因此就更明智；它只是换了一种方式失明而已。"},
+      {"en": "Numbers are indispensable for detecting problems and for triggering questions, but they cannot answer those questions on their own, and the error lies in treating them as a verdict rather than as evidence.", "zh": "数字对于发现问题和引出疑问是不可或缺的，但它们无法独自回答这些疑问，而错误就在于把数字当成了判决，而不是证据。"}
+    ],
+    [
+      {"en": "The remedy is, accordingly, a modest one.", "zh": "因此，补救办法也很平实。"},
+      {"en": "Indicators should be few, since every additional target distracts attention; they should be used chiefly to inform those who do the work rather than to impose penalties on them; and they should be interpreted by people who know enough about the activity to recognise when a figure has been achieved at the expense of its purpose.", "zh": "指标应当少，因为每多一个目标都会分散注意力；指标应当主要用来给做事的人提供信息，而不是用来惩罚他们；指标还应当由足够了解这项工作的人来解读，这样才看得出某个数字是不是以牺牲它本来的目的为代价换来的。"},
+      {"en": "This demands something that the enthusiasm for metrics was meant to render unnecessary, namely trust in the competence and integrity of professionals.", "zh": "这就需要一样东西，而当初对量化指标的热衷本是为了让它变得多余的，那就是对专业人员的能力和操守的信任。"},
+      {"en": "Experience consistently suggests that there is no substitute for it.", "zh": "经验一再表明，这种信任是无可替代的。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "推断",
+      "q": "The examples of the hospital and the school in Paragraph 1 are used to illustrate that",
+      "options": [
+        "public institutions are generally short of funds",
+        "patients and pupils are treated worse than in the past",
+        "managers in every sector are dishonest by nature",
+        "an institution may improve its figures without improving what the figures stand for"
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第一段：医院把病人留在救护车里以缩短“候诊时间”，学校劝差生不考以提高成绩，作者说这是某种管理方式的必然结果。两个例子说明数字变好了，实质却没有改善，选 D。A、B 两项文中没有提到；C 项与“与其当作丑闻，不如看作管理方式的结果”的意思相反。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, why are indicators attractive to those at the top of large organisations?",
+      "options": [
+        "They give a comforting sense of knowing what is happening below.",
+        "They reduce the number of staff who need to be supervised.",
+        "They allow managers to avoid responsibility for failures.",
+        "They are cheaper to collect than they used to be."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段第三句：处在等级顶端的人离实际发生的事情很远，一套指标让他们放心，觉得自己看得见。A 项是同义改写。B、C、D 三项文中都没有提到。"
+    },
+    {
+      "type": "细节",
+      "q": "What happens, according to Paragraph 3, once incentives are attached to an indicator?",
+      "options": [
+        "Staff begin to ignore the indicator altogether.",
+        "The indicator gradually ceases to reflect the good it was chosen to represent.",
+        "Managers quickly notice that something has gone wrong.",
+        "Work that is not counted receives more attention than before."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第三段第三句：激励一挂上指标，人们就学会用最省事的办法操纵数字，使这项指标显得合理的那种相关性开始减弱。B 项是同义改写。A 项与原文相反；C 项与“管事的人最后一个知道”相反；D 项与“不计数的工作被悄悄忽略”相反。"
+    },
+    {
+      "type": "态度",
+      "q": "What is the author's attitude towards measurement, as shown in Paragraph 4?",
+      "options": [
+        "It should be given up in organisations whose output is hard to count.",
+        "It is a reliable basis for final judgements.",
+        "It is valuable as evidence but should not be taken as a verdict.",
+        "It does more harm than good in every case."
+      ],
+      "answer": 2,
+      "explain": "态度题，定位到第四段：不应放弃衡量，什么都不统计的组织只是换一种方式失明；数字对发现问题不可或缺，但错误在于把它当成判决而不是证据。C 项概括了这一态度。A、D 两项是作者不赞同的批评者立场（废除衡量）；B 项与“不能当判决”相反。"
+    },
+    {
+      "type": "主旨",
+      "q": "On what does the author's proposed remedy ultimately depend?",
+      "options": [
+        "A larger number of more precise indicators.",
+        "Stricter punishment for those who miss their targets.",
+        "Independent inspectors from outside each organisation.",
+        "Confidence in the judgement of people who know the work."
+      ],
+      "answer": 3,
+      "explain": "主旨题，定位到最后一段：指标要少，主要用来提供信息而不是惩罚，并由了解这项工作的人解读；这需要对专业人员能力和操守的信任，而这种信任无可替代。D 项是同义概括。A 项与“指标应当少”相反；B 项与“而不是用来惩罚”相反；C 项文中没有提到。"
+    }
+  ]
+}

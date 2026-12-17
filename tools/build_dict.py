@@ -31,8 +31,10 @@ PHON_MAP = str.maketrans({"ә": "ə", "є": "ɛ", "ɑ": "ɑ", "ʒ": "ʒ", "ŋ": 
 
 
 # ECDICT 的两处疏漏，手工补上：
-# be 的变形里只列了 was，were 自己又因为没有词频数据没被收进来，于是文章里的 were 一个都查不到
-EXTRA_FORMS = {"were": ("be", "p")}
+# be 的变形里只列了 was，were 自己又因为没有词频数据没被收进来，于是文章里的 were 一个都查不到；
+# 另外几个是英式或不太常用的过去式、过去分词
+EXTRA_FORMS = {"were": ("be", "p"), "borne": ("bear", "d"), "dreamt": ("dream", "dp"), "gotten": ("get", "d"),
+               "leant": ("lean", "dp"), "learnt": ("learn", "dp")}
 # 没有任何考试标签、却是初中就学的词：标成中考词，免得被当成超纲词
 BASIC_WORDS = ("cannot",)
 

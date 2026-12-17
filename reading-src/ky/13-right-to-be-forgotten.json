@@ -1,0 +1,100 @@
+{
+  "title": "The Mercy of Forgetting",
+  "titleZh": "遗忘是一种仁慈",
+  "topic": "法律与隐私",
+  "paragraphs": [
+    [
+      {"en": "A man who went bankrupt twenty years ago, and has long since paid his debts, discovers that the first thing a search engine reports about him is that old failure.", "zh": "一个人二十年前破过产，债也早已还清，却发现搜索引擎关于他给出的第一条信息还是当年那次失败。"},
+      {"en": "A woman cleared of a crime by a court finds that the accusation, unlike the verdict, lives on indefinitely online.", "zh": "一名女子被法庭判定无罪，却发现那项指控——而不是那份判决——在网上无限期地流传下去。"},
+      {"en": "It was to relieve cases of this kind that judges and legislators in a number of countries devised what has come to be called the “right to be forgotten”, under which individuals may require that links to outdated or irrelevant information about them be removed from search results.", "zh": "正是为了解决这类情形，不少国家的法官和立法者设计出了后来被称为“被遗忘权”的制度：个人可以要求把指向与自己有关的过时或无关信息的链接从搜索结果中移除。"}
+    ],
+    [
+      {"en": "The principle has an obvious moral appeal.", "zh": "这一原则在道德上的吸引力显而易见。"},
+      {"en": "Human societies have always practised a kind of merciful forgetting: memories fade, newspapers turn yellow, and a person who has made a mistake is eventually permitted to become someone else.", "zh": "人类社会历来都在实行一种仁慈的遗忘：记忆会淡去，报纸会发黄，一个犯过错的人终究被允许变成另一个人。"},
+      {"en": "The internet abolished that mercy almost by accident.", "zh": "互联网几乎是在无意之间废除了这种仁慈。"},
+      {"en": "Nobody decided that every embarrassment should be permanently available to any stranger with a keyboard; it simply became easy to do.", "zh": "从来没有人决定过，每一件难堪的事都应该让任何一个有键盘的陌生人永远查得到；只不过这件事变得轻而易举了。"},
+      {"en": "Seen in this light, the new right does not so much invent a privilege as restore a condition that prevailed until very recently.", "zh": "这样看来，这项新权利与其说是发明了一种特权，不如说是恢复了一种直到不久前还普遍存在的状态。"}
+    ],
+    [
+      {"en": "Yet the objections deserve more respect than its champions usually grant them.", "zh": "然而，反对意见值得的尊重，比这项权利的拥护者通常给予的要多。"},
+      {"en": "The information concerned is, by definition, true, and it was published within the law.", "zh": "这里涉及的信息，按定义来说就是真实的，而且是合法发布的。"},
+      {"en": "To suppress access to it is to interfere with the historical record, however gently.", "zh": "限制人们接触它，无论做得多么温和，都是在干预历史记录。"},
+      {"en": "Nor is it obvious who should judge what has become “irrelevant”.", "zh": "况且，什么信息已经变得“无关”，该由谁来判断，也并不清楚。"},
+      {"en": "In practice the decision falls, in the first instance, to the search companies themselves, which have every incentive to comply with requests rather than contest them, since refusing invites a lawsuit while agreeing costs nothing.", "zh": "在实践中，最初作决定的是搜索公司自己，而它们完全有理由顺从请求而不是加以反驳，因为拒绝会招来诉讼，同意却毫无成本。"},
+      {"en": "A procedure intended to protect the vulnerable can thus be exploited by the powerful: the politician with an awkward past, or the businessman who would prefer that investors not learn of an earlier fraud.", "zh": "于是，一套本想保护弱者的程序，可能被强者利用：比如有着不光彩过去的政客，或者不愿让投资者知道自己早年欺诈行为的商人。"}
+    ],
+    [
+      {"en": "Defenders reply that the rules contain an exception for matters of public interest, and that the original article is not deleted but merely made harder to find.", "zh": "辩护者回应说，规则里为涉及公共利益的事项留了例外，而且原始文章并没有被删除，只是变得更难找到。"},
+      {"en": "Both points are true, and neither is wholly reassuring.", "zh": "这两点都是事实，但哪一点都不能让人完全放心。"},
+      {"en": "An exception is only as reliable as the person applying it, and a document that cannot be found is, for most practical purposes, a document that does not exist.", "zh": "一项例外是否可靠，全看执行它的人；而一份找不到的文件，就大多数实际用途而言，等于一份不存在的文件。"}
+    ],
+    [
+      {"en": "What the controversy exposes is a genuine clash between two goods, privacy and the free circulation of facts, neither of which can be given absolute priority.", "zh": "这场争论暴露出的，是两种正当价值之间真实的冲突：隐私，以及事实的自由流通；二者谁也不能被赋予绝对的优先地位。"},
+      {"en": "A sensible regime would differentiate sharply between private citizens and those who seek public trust, would require decisions to be reasoned and open to appeal, and would treat the passage of time as a consideration rather than a decisive argument.", "zh": "一套合理的制度会把普通公民和谋求公众信任的人严格区分开来，会要求每项决定说明理由并允许申诉，还会把时间的流逝当作一个考虑因素，而不是一锤定音的论据。"},
+      {"en": "That is a more modest ambition than either camp proclaims.", "zh": "这样的目标，比双方阵营各自宣称的都要谦逊。"},
+      {"en": "It is also, in all probability, the only one that can be defended.", "zh": "而它也极有可能是唯一站得住脚的目标。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 1, the “right to be forgotten” allows individuals to",
+      "options": [
+        "have court records about them destroyed",
+        "ask that links to old information about them be taken out of search results",
+        "prevent newspapers from reporting on their private lives",
+        "demand compensation from search companies"
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第一段末句：个人可以要求把指向与自己有关的过时或无关信息的链接从搜索结果中移除。B 项是同义改写。A 项偷换概念，移除的是链接而不是法庭记录；C、D 两项文中没有提到。"
+    },
+    {
+      "type": "推断",
+      "q": "By speaking of “merciful forgetting” in Paragraph 2, the author suggests that the new right",
+      "options": [
+        "gives people a privilege that no earlier society enjoyed",
+        "is technically impossible to put into practice",
+        "brings back something that used to happen naturally",
+        "mainly benefits those who have committed crimes"
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第二段末句：这项新权利与其说发明了一种特权，不如说恢复了一种不久前还普遍存在的状态，即记忆自然淡去的“仁慈的遗忘”。C 项是同义改写。A 项正是作者否定的说法；B、D 两项文中没有依据。"
+    },
+    {
+      "type": "细节",
+      "q": "Why, according to Paragraph 3, do search companies tend to agree to removal requests?",
+      "options": [
+        "Refusing exposes them to legal action, whereas agreeing is free.",
+        "They are paid a fee for every link they remove.",
+        "They believe most of the information is false.",
+        "Governments punish them for keeping old links."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段第五句：搜索公司有充分理由顺从请求，因为拒绝会招来诉讼，同意却毫无成本。A 项是同义改写。B、D 两项文中没有提到；C 项与“这些信息按定义是真实的”相反。"
+    },
+    {
+      "type": "态度",
+      "q": "The author's remark that “neither is wholly reassuring” (Para. 4) shows that he",
+      "options": [
+        "considers the defenders' two points to be untrue",
+        "is fully persuaded by the defenders' reply",
+        "believes the original articles ought to be deleted",
+        "accepts the defenders' facts but doubts that they remove the danger"
+      ],
+      "answer": 3,
+      "explain": "态度题，定位到第四段：作者先承认“这两点都是事实”，接着说例外是否可靠全看执行的人，找不到的文件等于不存在。可见他承认事实，却认为担忧并未消除，选 D。A 项与“都是事实”相反；B 项与“不能让人完全放心”相反；C 项文中没有这样的主张。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best expresses the author's position?",
+      "options": [
+        "Privacy should always outweigh the public's access to facts.",
+        "A limited right is defensible if it separates private from public figures and its decisions can be challenged.",
+        "The right to be forgotten should be abolished as a threat to history.",
+        "Search companies are the proper judges of what is relevant."
+      ],
+      "answer": 1,
+      "explain": "主旨题，定位到最后一段：隐私与事实流通谁也不能绝对优先；合理的制度应区分普通公民与谋求公众信任的人，决定要说明理由并可申诉，时间只是考虑因素之一。B 项概括了这一立场。A、C 两项各走一个极端，正是作者说的“双方阵营”；D 项与第三段对搜索公司的担忧相反。"
+    }
+  ]
+}

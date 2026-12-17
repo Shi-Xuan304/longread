@@ -1,0 +1,97 @@
+{
+  "title": "Four Bins and One Empty Cup",
+  "titleZh": "四个垃圾桶和一个空杯子",
+  "topic": "环境保护",
+  "paragraphs": [
+    [
+      {"en": "A few years ago, throwing something away required no thought at all.", "zh": "几年前，扔东西根本不用动脑子。"},
+      {"en": "Now many communities require residents to separate their waste into several categories, and standing in front of four differently coloured bins with an empty milk-tea cup can feel like taking an examination.", "zh": "如今许多社区要求居民把垃圾分成好几类，手里拿着一个空奶茶杯站在四个颜色不同的垃圾桶前，感觉就像在考试。"},
+      {"en": "Does the cup belong with the plastic, and what about the lid, the straw and the liquid left inside?", "zh": "杯子算不算塑料？那盖子、吸管和剩在里面的液体又该怎么办？"}
+    ],
+    [
+      {"en": "The purpose behind these rules is easy to understand.", "zh": "这些规定背后的用意不难理解。"},
+      {"en": "When all rubbish is mixed together, materials that could be used again, such as paper, glass and metal, become dirty and lose their value.", "zh": "所有垃圾混在一起时，纸张、玻璃、金属这些本来可以再利用的材料就会被弄脏，失去价值。"},
+      {"en": "Food waste, which makes up a considerable proportion of what families throw away, is even more troublesome.", "zh": "厨余垃圾在家庭丢弃的东西里占了相当大的比例，它更加麻烦。"},
+      {"en": "Buried underground, it releases gases that pollute the atmosphere, yet treated separately it can be converted into fertilizer or energy.", "zh": "埋在地下，它会释放出污染大气的气体；可如果单独处理，它能转化成肥料或能源。"},
+      {"en": "Sorting at home is therefore the cheapest and most efficient stage at which to tackle the problem.", "zh": "因此，在家里分类是解决这个问题成本最低、效率最高的一个环节。"}
+    ],
+    [
+      {"en": "Knowing this, however, does not guarantee that people will cooperate.", "zh": "然而，明白这个道理并不能保证人们就会配合。"},
+      {"en": "Surveys consistently indicate that most citizens approve of waste sorting in principle, but far fewer actually practise it every day.", "zh": "一项又一项调查都表明，大多数市民原则上赞成垃圾分类，可真正每天照做的人要少得多。"},
+      {"en": "The gap is seldom caused by laziness alone.", "zh": "这种落差很少只是因为懒。"},
+      {"en": "Many people are simply confused by complicated categories, and others doubt whether their effort matters when they suspect that the collection truck mixes everything together again.", "zh": "很多人只是被复杂的分类弄糊涂了，还有些人怀疑垃圾车会把所有东西重新混在一起，于是觉得自己的努力没有意义。"}
+    ],
+    [
+      {"en": "Communities that have succeeded tend to rely on convenience rather than punishment.", "zh": "做得成功的社区，靠的往往是方便，而不是惩罚。"},
+      {"en": "They place clearly labelled bins close to every building, fix regular hours for collection and send volunteers to offer guidance during the first few months.", "zh": "他们在每栋楼附近摆上标识清楚的垃圾桶，固定收运时间，并在最初几个月派志愿者现场指导。"},
+      {"en": "Some also publish how much waste has been recycled, so that residents can witness the outcome of their efforts.", "zh": "有些社区还公布回收了多少垃圾，让居民能亲眼看到自己努力的成果。"}
+    ],
+    [
+      {"en": "The lesson reaches beyond rubbish.", "zh": "这个道理不只适用于垃圾。"},
+      {"en": "People rarely alter a habit because they are told to; they change when the new behaviour is easy, when the reason is obvious and when they can see that it works.", "zh": "人们很少因为别人要求就改掉一个习惯；只有当新的做法简单易行、理由一目了然、又看得见效果时，他们才会改变。"},
+      {"en": "Fines may attract attention initially, but it is trust and convenience that keep the bins in order.", "zh": "罚款一开始也许能引起注意，但让垃圾桶保持井然有序的，是信任和方便。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to the passage, what happens when all rubbish is mixed together?",
+      "options": [
+        "Food waste can no longer be buried safely.",
+        "Reusable materials are spoiled and lose their worth.",
+        "Collection trucks need more time to do their work.",
+        "Residents become confused about the categories."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第二段第二句：垃圾混在一起时，纸张、玻璃、金属等可再利用的材料会被弄脏、失去价值。B 项是同义改写。A、C 两项文中没有提到；D 项说的是第三段人们不配合的原因，与“混在一起的后果”无关，张冠李戴。"
+    },
+    {
+      "type": "细节",
+      "q": "What does the passage say about food waste?",
+      "options": [
+        "It is only a small part of household rubbish.",
+        "It is the easiest kind of waste to recycle.",
+        "It should be buried as deeply as possible.",
+        "It can be useful if it is handled on its own."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第二段第三、四句：厨余垃圾埋在地下会释放污染气体，但单独处理可以转化成肥料或能源。D 项与之相符。A 项与“占相当大的比例”相反；B 项与“更加麻烦”相反；C 项与原文说的填埋有害相反。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred about people who approve of sorting but do not do it?",
+      "options": [
+        "Some of them are unsure how to sort or doubt that it helps.",
+        "Most of them are too lazy to walk to the bins.",
+        "They have never heard why sorting is necessary.",
+        "They are waiting for the fines to become heavier."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第三段后两句：落差很少只是因为懒，很多人被复杂的分类弄糊涂，另一些人怀疑分了也白分。由此可推出 A 项。B 项与“很少只是因为懒”相反；C 项与“原则上赞成”不符；D 项文中没有依据。"
+    },
+    {
+      "type": "词义",
+      "q": "The word “witness” in Paragraph 4 is closest in meaning to",
+      "options": [
+        "improve",
+        "doubt",
+        "see",
+        "share"
+      ],
+      "answer": 2,
+      "explain": "词义题。原句说社区公布回收了多少垃圾，“以便居民能 witness 自己努力的成果”。公布数字是为了让人看到结果，所以 witness 在这里是“亲眼看到”，选 C。A“改进”、D“分享”都不是公布数字的直接目的；B“怀疑”与句意相反。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the main point of the passage?",
+      "options": [
+        "Waste sorting fails because the rules are too strict.",
+        "People keep a new habit when it is easy and clearly worthwhile.",
+        "Heavier fines are the key to cleaner communities.",
+        "Recycling food waste is more important than recycling paper."
+      ],
+      "answer": 1,
+      "explain": "主旨题，定位到最后一段：人们只有在新做法简单易行、理由明显、看得见效果时才会改变，靠的是信任和方便而不是罚款。B 项概括了全文。A 项文中没有说规定太严；C 项与“靠方便而不是惩罚”相反；D 项的比较文中没有。"
+    }
+  ]
+}

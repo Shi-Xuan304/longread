@@ -1,0 +1,171 @@
+{
+  "title": "Under the Floor of the Clean Car",
+  "titleZh": "清洁汽车的地板下面",
+  "topic": "能源与环境",
+  "paragraphs": [
+    [
+      {
+        "en": "Electric vehicles are widely regarded as one of the few clear success stories of environmental policy.",
+        "zh": "电动汽车被普遍看作环境政策中为数不多的明确的成功案例之一。"
+      },
+      {
+        "en": "They produce no exhaust, they are quiet, and their sales are soaring in many countries as prices fall.",
+        "zh": "它们不排废气，很安静，而且随着价格下降，在许多国家销量猛增。"
+      },
+      {
+        "en": "In several markets they already account for a substantial share of new cars.",
+        "zh": "在好几个市场上，它们已经占到新车的相当大一部分。"
+      },
+      {
+        "en": "Governments have encouraged the transition with subsidies and with deadlines after which petrol cars may no longer be sold.",
+        "zh": "各国政府用补贴推动这一转变，还定下了期限，过了期限就不得再销售汽油车。"
+      },
+      {
+        "en": "A driver who makes the switch has good reason to feel that he or she is doing the planet a favour.",
+        "zh": "换了电动车的驾车人完全有理由觉得，自己是在帮地球一个忙。"
+      }
+    ],
+    [
+      {
+        "en": "The picture becomes more complicated when one looks beneath the floor of the car, where the battery sits.",
+        "zh": "可是，往车的地板下面——也就是电池所在的地方——看一眼，情况就变得复杂了。"
+      },
+      {
+        "en": "Manufacturing a large battery requires substantial quantities of metals, and extracting them consumes enormous amounts of water and energy, frequently in regions where both are scarce.",
+        "zh": "制造一块大电池需要大量金属，而开采这些金属要消耗巨量的水和能源，而且常常是在水和能源都稀缺的地区。"
+      },
+      {
+        "en": "Mining can also leave toxic waste behind.",
+        "zh": "采矿还可能留下有毒的废料。"
+      },
+      {
+        "en": "As a result, an electric car begins its life having already caused far more emissions than a conventional one of similar size.",
+        "zh": "结果是，一辆电动车还没上路，造成的排放就已经比同等大小的传统汽车多出许多。"
+      }
+    ],
+    [
+      {
+        "en": "This does not mean that the critics who dismiss electric cars as a fraud are right.",
+        "zh": "这并不意味着那些把电动车斥为骗局的批评者是对的。"
+      },
+      {
+        "en": "Once on the road, the electric vehicle steadily repays its initial debt, since generating electricity, even from fossil fuels, typically releases less carbon per kilometre than burning petrol in an engine.",
+        "zh": "一旦上路，电动车就开始稳步偿还最初欠下的这笔债，因为发电——哪怕是用化石燃料发电——每公里释放的碳通常也比在发动机里烧汽油要少。"
+      },
+      {
+        "en": "Most assessments conclude that after a few years of normal use the electric car is ahead, and that its advantage widens as power networks incorporate more wind and solar energy.",
+        "zh": "大多数评估的结论是，正常使用几年之后电动车就占了上风，而且随着电网接入更多风能和太阳能，它的优势还会扩大。"
+      },
+      {
+        "en": "Over its whole lifetime it remains the cleaner option by a clear margin.",
+        "zh": "从整个使用寿命来看，它仍然是明显更清洁的选择。"
+      }
+    ],
+    [
+      {
+        "en": "The real lesson is that the benefit depends on decisions made far from the showroom.",
+        "zh": "真正的启示在于，好处有多大，取决于远离汽车展厅的地方所做的决定。"
+      },
+      {
+        "en": "A battery charged with electricity from coal is much less green than one charged by the wind.",
+        "zh": "用煤电充的电池，远不如用风电充的那么环保。"
+      },
+      {
+        "en": "A very heavy electric vehicle with a battery far bigger than most journeys require may be responsible for more pollution than a small, efficient petrol car.",
+        "zh": "一辆超重的电动车，配着一块远超日常出行所需的大电池，造成的污染可能比一辆小巧省油的汽油车还多。"
+      },
+      {
+        "en": "And unless old batteries are collected and recycled, the demand for metal from new mines will simply continue to grow.",
+        "zh": "而且，除非把旧电池收集起来回收利用，否则对新矿山所产金属的需求只会继续增长。"
+      },
+      {
+        "en": "None of these factors is visible to the buyer, yet together they determine how green the vehicle really is.",
+        "zh": "这些因素买车的人一样也看不见，可它们加在一起，决定了这辆车到底有多环保。"
+      }
+    ],
+    [
+      {
+        "en": "Policy, critics contend, has so far concentrated on persuading consumers to buy and has paid inadequate attention to these underlying questions.",
+        "zh": "批评者主张，迄今为止的政策一直集中在劝说消费者购买上，对这些深层问题关注不足。"
+      },
+      {
+        "en": "Subsidising the purchase is straightforward and popular; cleaning up the power supply, regulating mining and building recycling plants is slow and costly.",
+        "zh": "补贴购车简单直接，也受欢迎；而清洁电力供应、监管采矿、建设回收工厂则又慢又贵。"
+      },
+      {
+        "en": "The former wins votes within months, whereas the latter may take a decade to show results.",
+        "zh": "前者几个月内就能赢得选票，后者却可能要十年才见成效。"
+      },
+      {
+        "en": "Yet without the second kind of effort, the first will deliver far less than its supporters promise.",
+        "zh": "然而，没有后一类努力，前一类努力带来的成效会远远低于支持者的许诺。"
+      },
+      {
+        "en": "The electric car is a necessary part of the solution, but it is not a solution in itself.",
+        "zh": "电动车是解决方案中必不可少的一部分，但它本身并不就是解决方案。"
+      }
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "Why does an electric car begin its life with more emissions than a conventional one?",
+      "options": [
+        "It is usually transported over longer distances.",
+        "Its battery requires metals that are costly to the environment to obtain.",
+        "It is tested for longer before being sold.",
+        "Its body is made of heavier materials than a petrol car's."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第二段：制造大电池需要大量金属，开采要消耗巨量的水和能源，还可能留下有毒废料，所以电动车上路前排放就已更多。B 项是同义概括。A、C、D 三项文中都没有提到。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 3, what happens after an electric car has been used for a few years?",
+      "options": [
+        "Its battery has to be replaced with a new one.",
+        "It begins to cause as much pollution as a petrol car.",
+        "It loses most of its advantage as it grows older.",
+        "It has made up for the extra emissions caused in producing it."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第三段第二、三句：电动车上路后稳步偿还最初欠下的“债”，正常使用几年后就占了上风。D 项是同义改写。A 项文中没有提到；B、C 两项与“优势还会扩大”相反。"
+    },
+    {
+      "type": "推断",
+      "q": "What does the example of the very heavy electric vehicle in Paragraph 4 suggest?",
+      "options": [
+        "An electric car is not automatically cleaner than a petrol one.",
+        "Petrol cars will remain popular for many years.",
+        "Large batteries are safer than small ones.",
+        "Heavy vehicles should be banned from city roads."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第四段第三句：电池远超所需的超重电动车，造成的污染可能比小巧省油的汽油车还多。这个例子说明电动车是否更清洁要看具体情况，可推出 A 项。B、C、D 三项文中都没有依据。"
+    },
+    {
+      "type": "态度",
+      "q": "What is the author's attitude towards electric cars?",
+      "options": [
+        "Hostile",
+        "Uncritically enthusiastic",
+        "Approving, with reservations",
+        "Indifferent"
+      ],
+      "answer": 2,
+      "explain": "态度题。作者一方面否定“电动车是骗局”的说法，认为它全寿命明显更清洁、是必不可少的一部分；另一方面强调好处取决于电从哪来、电池如何制造和回收，不能把它本身当成解决方案。这是有保留的肯定，选 C。A、B 各走一个极端；D 项与全文认真讨论不符。"
+    },
+    {
+      "type": "主旨",
+      "q": "What is the main idea of the passage?",
+      "options": [
+        "Subsidies for electric cars should be ended at once.",
+        "Electric cars cause more pollution than they prevent.",
+        "Consumers are being misled by car manufacturers.",
+        "The benefit of electric cars depends on cleaner power, mining and recycling as well."
+      ],
+      "answer": 3,
+      "explain": "主旨题，定位到第四、五段：好处取决于用什么电充电、车有多重、电池是否回收；政策只顾补贴购车，忽视了清洁电力、监管采矿和回收。D 项概括了全文。A 项夸大，原文没有主张取消补贴；B 项与第三段相反；C 项文中没有提到。"
+    }
+  ]
+}

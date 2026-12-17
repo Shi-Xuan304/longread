@@ -1,0 +1,167 @@
+{
+  "title": "Is Friday Really Necessary?",
+  "titleZh": "星期五真的非上班不可吗？",
+  "topic": "工作与效率",
+  "paragraphs": [
+    [
+      {
+        "en": "For most of the last century, the five-day week was treated as a law of nature rather than as an arrangement that somebody once invented.",
+        "zh": "在上个世纪的大部分时间里，五天工作制被当成自然规律，而不是某个人当初发明出来的一种安排。"
+      },
+      {
+        "en": "That assumption is now being questioned.",
+        "zh": "这个假定如今受到了质疑。"
+      },
+      {
+        "en": "In a number of countries, enterprises ranging from small software firms to large manufacturers have experimented with paying staff a full salary for four days of work, and the results have attracted considerable publicity.",
+        "zh": "在不少国家，从小型软件公司到大型制造商，各类企业都试行过上四天班、发全额工资的做法，试验结果引起了相当大的关注。"
+      },
+      {
+        "en": "What began as a curiosity is now discussed seriously by economists and trade unions alike.",
+        "zh": "起初只是件新鲜事，如今经济学家和工会都在认真讨论它。"
+      }
+    ],
+    [
+      {
+        "en": "Advocates cite an impressive array of benefits.",
+        "zh": "倡导者列举了一长串令人印象深刻的好处。"
+      },
+      {
+        "en": "Employees who took part in such trials consistently reported less stress and better sleep, and far fewer of them said they intended to resign.",
+        "zh": "参加这类试验的员工一致反映压力小了、睡得好了，表示打算辞职的人也少了很多。"
+      },
+      {
+        "en": "More striking still, productivity did not decline: in most participating firms output remained stable, and in some it rose.",
+        "zh": "更引人注目的是，生产率并没有下降：大多数参与试验的公司产出保持稳定，有些还上升了。"
+      },
+      {
+        "en": "The explanation, supporters contend, is straightforward.",
+        "zh": "支持者主张，其中的道理很简单。"
+      },
+      {
+        "en": "A good deal of the conventional week is consumed by unnecessary meetings and by the fatigue that makes afternoon hours far less valuable than morning ones.",
+        "zh": "传统的一周里，有相当一部分时间被不必要的会议消耗掉了，也被疲劳消耗掉了——疲劳使下午的工时远不如上午的值钱。"
+      },
+      {
+        "en": "Given a strong incentive to finish early, people simply waste less time.",
+        "zh": "有了早点干完的强烈动力，人们浪费的时间自然就少了。"
+      }
+    ],
+    [
+      {
+        "en": "Sceptics, nonetheless, are not persuaded that these findings can be applied everywhere.",
+        "zh": "尽管如此，怀疑者并不相信这些结论可以到处套用。"
+      },
+      {
+        "en": "Firms that volunteer for an experiment, they point out, are hardly a random sample; they tend to be office-based businesses whose work can be compressed, and whose managers were already sympathetic to the idea.",
+        "zh": "他们指出，自愿参加试验的公司很难算是随机样本；这些公司多半以办公室工作为主，工作可以压缩，而且管理者原本就赞同这个想法。"
+      },
+      {
+        "en": "A hospital, a restaurant or a delivery service cannot serve its customers in four-fifths of the time, and would have to recruit additional staff, which is costly.",
+        "zh": "医院、餐馆或快递公司没法用五分之四的时间服务顾客，只能多招人手，而这很花钱。"
+      },
+      {
+        "en": "There is also the question of whether the initial enthusiasm lasts, or whether the old habits, and the old exhaustion, return once the excitement has faded.",
+        "zh": "还有一个问题：最初的热情能不能持续？等新鲜劲一过，老习惯和老样子的疲惫会不会又回来？"
+      },
+      {
+        "en": "A trial lasting a few months, they add, cannot settle the matter.",
+        "zh": "他们还说，只进行几个月的试验解决不了这个问题。"
+      }
+    ],
+    [
+      {
+        "en": "A further concern is that the shorter week might widen an existing gap.",
+        "zh": "另一层担忧是，缩短工作周可能会拉大一条已经存在的鸿沟。"
+      },
+      {
+        "en": "If it becomes a privilege enjoyed mainly by well-paid professionals, those in manual and service occupations, who are already the most likely to work irregular hours, could be left further behind.",
+        "zh": "如果它成了主要由高薪专业人士享受的特权，那些从事体力劳动和服务业的人——他们本来就最容易上班时间不固定——可能会被甩得更远。"
+      },
+      {
+        "en": "A reform intended to improve the balance between work and life would then end up reinforcing the hierarchy it was supposed to soften.",
+        "zh": "这样一来，一项本想改善工作与生活平衡的改革，到头来反而强化了它原本要缓和的等级差别。"
+      }
+    ],
+    [
+      {
+        "en": "None of this amounts to a reason for abandoning the idea.",
+        "zh": "这些都不构成放弃这个想法的理由。"
+      },
+      {
+        "en": "It does suggest that the question should be formulated differently.",
+        "zh": "不过它确实说明，这个问题应该换一种提法。"
+      },
+      {
+        "en": "What the trials demonstrate most clearly is not that four is a magic number but that the length of the working week is a choice, and that long hours and high output are less closely linked than we assumed.",
+        "zh": "这些试验最清楚地证明的，并不是“四”这个数字有什么魔力，而是一周工作多久是一种选择，长工时和高产出之间的联系也没有我们以为的那么紧密。"
+      },
+      {
+        "en": "How each sector uses that knowledge will, inevitably, differ.",
+        "zh": "至于各个行业怎样运用这一认识，必然会各不相同。"
+      }
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "What did the trials of the four-day week find about productivity?",
+      "options": [
+        "It fell sharply in most of the firms involved.",
+        "It rose only where staff worked longer each day.",
+        "It was generally maintained and sometimes increased.",
+        "It could not be measured in office-based firms."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段第三句：生产率没有下降，多数参与公司产出保持稳定，有些还上升了。C 项是同义改写。A 项与原文相反；B、D 两项文中没有提到，属于无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "How do supporters explain the results of the trials?",
+      "options": [
+        "People waste less time when they have a reason to finish early.",
+        "Managers supervise their staff more closely on shorter weeks.",
+        "Employees secretly continue working on their extra day off.",
+        "Firms replace the lost hours by recruiting more staff."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段后三句：传统工作周里有不少时间被不必要的会议和疲劳消耗，有了早点干完的动力，人们浪费的时间就少了。A 项是同义改写。B、C 两项文中没有提到；D 项是第三段怀疑者说的医院、餐馆的情况，张冠李戴。"
+    },
+    {
+      "type": "推断",
+      "q": "Why do sceptics doubt that the findings apply to all employers?",
+      "options": [
+        "The trials lasted for too short a period to be reported.",
+        "The employees involved were paid more than usual.",
+        "The results were published by the firms themselves.",
+        "The firms that took part were not typical of the whole economy."
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第三段第二、三句：自愿参加的公司不是随机样本，多是工作可以压缩的办公室型企业，而医院、餐馆、快递做不到。可推出 D 项。A 项歪曲了原文，原文只是问热情能否持续；B 项与“发全额工资”不符，并没有多发；C 项文中没有提到。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 4, what risk does the shorter week carry?",
+      "options": [
+        "It may reduce the salaries of professional workers.",
+        "It may benefit mainly those who are already well off.",
+        "It may lead to longer hours for office staff.",
+        "It may make service workers unwilling to work."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第四段第二句：如果它成了主要由高薪专业人士享受的特权，体力劳动者和服务业从业者会被甩得更远。B 项是同义概括。A、C、D 三项文中都没有这样的说法。"
+    },
+    {
+      "type": "主旨",
+      "q": "What does the author consider the most important lesson of the trials?",
+      "options": [
+        "Every sector should adopt a four-day week at once.",
+        "Shorter weeks are suitable only for software firms.",
+        "Working hours are a matter of choice, and more hours do not simply mean more output.",
+        "Experiments on working time are too unreliable to be useful."
+      ],
+      "answer": 2,
+      "explain": "主旨题，定位到最后一段第三句：试验最清楚地证明的不是“四”有魔力，而是工作周的长度是一种选择，长工时与高产出的联系没有想象的紧密。C 项是同义改写。A 项与“各行业必然不同”相反；B 项以偏概全；D 项与作者“不是放弃的理由”的态度不符。"
+    }
+  ]
+}

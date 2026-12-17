@@ -1,0 +1,97 @@
+{
+  "title": "A Business Before the Degree",
+  "titleZh": "还没毕业，先当老板",
+  "topic": "就业与创业",
+  "paragraphs": [
+    [
+      {"en": "Not long ago, the dream of most graduates was a stable position in a large company.", "zh": "不久以前，大多数毕业生的梦想还是在大公司里谋一个稳定的职位。"},
+      {"en": "Today a growing number of students would rather create a job than apply for one.", "zh": "如今，越来越多的学生宁愿自己创造一份工作，也不去应聘一份。"},
+      {"en": "They open online shops, design mobile applications or sell products they have made themselves, often before they have received their degrees.", "zh": "他们开网店、设计手机应用、卖自己做的东西，而且往往在拿到学位之前就开始了。"}
+    ],
+    [
+      {"en": "Universities and local governments have encouraged this trend.", "zh": "高校和地方政府一直在鼓励这股潮流。"},
+      {"en": "Many campuses now provide free office space, training courses and small amounts of funding, and competitions for young entrepreneurs attract thousands of participants every year.", "zh": "现在很多校园提供免费的办公场地、培训课程和小额资金，面向青年创业者的比赛每年都吸引成千上万人参加。"},
+      {"en": "Supporters argue that such experience develops abilities which no lecture can teach, including how to manage a budget, persuade a customer and recover from a mistake.", "zh": "支持者认为，这样的经历能培养任何课堂都教不了的本领，比如怎样管理预算、说服顾客、从失误中恢复过来。"}
+    ],
+    [
+      {"en": "Yet the reality is less romantic than the posters suggest.", "zh": "然而，现实并不像海报上说的那么浪漫。"},
+      {"en": "The majority of student businesses close within a year or two, usually because their founders lack experience, capital or a clear idea of what customers actually want.", "zh": "大多数学生创办的企业一两年内就关门了，通常是因为创办人缺乏经验、缺少资金，或者并不清楚顾客真正想要什么。"},
+      {"en": "Others find that a clever product is useless without a reliable way to deliver it.", "zh": "还有些人发现，产品再巧妙，没有可靠的办法送到顾客手里也是白搭。"},
+      {"en": "Running a company also consumes an enormous amount of time, and some students discover too late that their academic performance has declined sharply.", "zh": "经营公司还要耗费大量时间，有些学生发现自己的学业成绩大幅下滑时，已经太晚了。"}
+    ],
+    [
+      {"en": "Does this mean that students should abandon the idea?", "zh": "这是不是意味着学生应该放弃这个念头呢？"},
+      {"en": "Not necessarily.", "zh": "不一定。"},
+      {"en": "Failure in business is rarely a waste if it happens early and cheaply.", "zh": "生意上的失败，如果来得早、代价小，就很少是白白浪费。"},
+      {"en": "A student who has lost a small sum of money but learned how a market operates may be better prepared for a career than a classmate who has merely studied theories.", "zh": "一个亏了一小笔钱、却弄懂了市场怎么运转的学生，可能比一个只学过理论的同学为职业生涯做了更好的准备。"},
+      {"en": "Employers frequently say that they value this kind of practical judgement.", "zh": "雇主们常说，他们看重的正是这种实际的判断力。"}
+    ],
+    [
+      {"en": "The sensible approach is to treat a first business as an experiment rather than a destiny.", "zh": "明智的做法是把第一次创业看成一次实验，而不是命运的归宿。"},
+      {"en": "Start with a modest project that requires little investment, set a limit on the hours it may occupy and seek advice from people with genuine experience.", "zh": "从一个投入不大的小项目做起，给它能占用的时间定个上限，并向真正有经验的人请教。"},
+      {"en": "Ambition is admirable, but it works best when it is combined with caution.", "zh": "有抱负值得赞赏，但抱负只有和谨慎结合起来，效果才最好。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "What kind of support do many campuses offer to student entrepreneurs?",
+      "options": [
+        "Guaranteed jobs in large companies after graduation.",
+        "Extra marks in their regular examinations.",
+        "A place to work, training and a little money.",
+        "Customers for the products they design."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段第二句：很多校园提供免费办公场地、培训课程和小额资金。C 项是同义概括。A、B、D 三项文中都没有提到，属于无中生有。"
+    },
+    {
+      "type": "细节",
+      "q": "According to the passage, why do most student businesses close quickly?",
+      "options": [
+        "Their founders are short of experience, money or market knowledge.",
+        "Universities stop supporting them after one year.",
+        "Large companies copy their products.",
+        "Students lose interest once they graduate."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第三段第二句：创办人缺乏经验、资金，或者不清楚顾客真正想要什么。A 项是同义改写（market knowledge 对应“顾客想要什么”）。B、C、D 三项文中都没有提到。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from Paragraph 4 about an early business failure?",
+      "options": [
+        "It usually ruins a student's future career.",
+        "It proves that theories are useless in business.",
+        "It is acceptable only when no money is lost.",
+        "It can be a valuable form of preparation for work."
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到第四段：失败如果来得早、代价小，就很少是浪费；亏了小钱却懂了市场的学生可能准备得更好，雇主也看重这种判断力。由此可推出 D 项。A 项与原文相反；B 项夸大，原文只是说“只学过理论”不够；C 项与“亏了一小笔钱”矛盾。"
+    },
+    {
+      "type": "态度",
+      "q": "What is the author's attitude towards students starting businesses?",
+      "options": [
+        "Strongly opposed",
+        "Cautiously supportive",
+        "Completely enthusiastic",
+        "Entirely indifferent"
+      ],
+      "answer": 1,
+      "explain": "态度题。作者既指出大多数学生企业会失败、还可能耽误学业，又说不必放弃，早期的小失败有价值，最后建议从小项目做起、限定时间、多请教。这是有保留的支持，选 B。A、C 都只取了一面；D 项与全文认真权衡利弊不符。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following best summarises the author's advice?",
+      "options": [
+        "Wait until graduation before starting any business.",
+        "Invest as much as possible to make sure of success.",
+        "Begin small and treat the first attempt as a way of learning.",
+        "Choose a stable job in a large company instead."
+      ],
+      "answer": 2,
+      "explain": "主旨题，定位到最后一段：把第一次创业当作实验，从投入不大的小项目做起，限定时间，向有经验的人请教。C 项概括了这一建议。A、D 两项与“不一定要放弃”不符；B 项与“投入不大”“谨慎”相反。"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "title": "A Market That Punishes Success",
+  "titleZh": "一个惩罚成功的市场",
+  "topic": "医药与经济",
+  "paragraphs": [
+    [
+      {"en": "Among the achievements of modern medicine, few have saved more lives than antibiotics, and few are being wasted with so little thought.", "zh": "在现代医学的成就中，很少有哪一项比抗生素挽救的生命更多，也很少有哪一项正被如此漫不经心地浪费。"},
+      {"en": "Bacteria evolve; each time a drug is used, the organisms that happen to resist it survive and multiply, so that a medicine which could once be relied upon to cure an infection may, a few decades later, fail to do so at all.", "zh": "细菌会进化；每用一次药，碰巧能抵抗它的那些细菌就存活下来并且繁殖，于是一种曾经稳稳治好某种感染的药，几十年后可能完全不起作用。"},
+      {"en": "Doctors have warned for years that routine operations could again become dangerous; what is less widely appreciated is that the obstacle to a solution is not scientific but economic.", "zh": "多年来医生们一直警告说，常规手术可能会再度变得危险；不那么为人所知的是，解决这个问题的障碍不在科学，而在经济。"}
+    ],
+    [
+      {"en": "The dilemma arises from the peculiar nature of the product.", "zh": "这个两难处境来自这种产品的特殊性质。"},
+      {"en": "A company that develops a new medicine ordinarily hopes to sell as much of it as possible before its patent expires.", "zh": "开发出一种新药的公司，通常希望在专利到期之前卖得越多越好。"},
+      {"en": "A new antibiotic, however, is most valuable precisely when it is used least.", "zh": "然而，一种新的抗生素恰恰是在用得最少的时候最有价值。"},
+      {"en": "Public-health authorities, with good reason, wish to hold it in reserve for infections that nothing else will cure, since every unnecessary prescription hastens the day when resistance emerges.", "zh": "公共卫生部门希望把它留作储备，用于别的药都治不了的感染，这完全正确，因为每开一张不必要的处方，都会让耐药性出现的那一天来得更早。"},
+      {"en": "The result is paradoxical: the better the drug, the smaller its sales.", "zh": "结果就出现了一个悖论：药越好，销量越小。"},
+      {"en": "A firm that allocates an enormous sum to research can expect, if it succeeds, to be asked to leave its product on the shelf.", "zh": "一家在研究上投入巨资的公司，如果成功了，等来的却是被要求把产品搁在架子上。"}
+    ],
+    [
+      {"en": "Confronted with such prospects, most large drug companies have quietly withdrawn from the field, and several small firms that did bring new antibiotics to market subsequently went bankrupt.", "zh": "面对这样的前景，大多数大型制药公司悄悄退出了这个领域，而几家确实把新抗生素推向市场的小公司随后破了产。"},
+      {"en": "It would be a mistake to attribute this to greed alone.", "zh": "把这只归咎于贪婪，是不对的。"},
+      {"en": "Managers who are responsible to investors cannot be expected to pour capital into ventures that are designed to yield no return, and to blame them is to mistake a defect in the rules for a defect in character.", "zh": "要对投资者负责的经理人，不可能把资金投进注定没有回报的事业；责怪他们，是把规则的缺陷错当成了品格的缺陷。"}
+    ],
+    [
+      {"en": "If the conventional incentive fails, another must be supplied.", "zh": "如果常规的激励失灵了，就必须提供另一种激励。"},
+      {"en": "The proposal that has attracted most support would separate a company's reward from the quantity it sells.", "zh": "得到支持最多的方案，是把公司的回报与销量脱钩。"},
+      {"en": "Under such a scheme a government would pay a fixed annual fee for access to an effective new antibiotic, much as a household pays for fire insurance, regardless of how many doses were actually administered.", "zh": "按照这种方案，政府每年支付一笔固定费用，以获得使用某种有效新抗生素的权利，就像一户人家交火灾保险费一样，不管实际用了多少剂。"},
+      {"en": "The manufacturer would be compensated for the value of having the drug available, and would have no motive to promote its overuse.", "zh": "制造商因为“这种药随时可用”的价值而得到补偿，也就没有动机去推动过度使用。"},
+      {"en": "One or two countries have initiated experiments along these lines.", "zh": "已经有一两个国家开始沿着这个思路进行试验。"}
+    ],
+    [
+      {"en": "Sceptics contend that the sums involved are large and the benefits invisible, since a disaster that is prevented leaves no evidence of itself.", "zh": "怀疑者主张，涉及的金额巨大，好处却看不见，因为一场被防住的灾难不会留下任何证据。"},
+      {"en": "That, of course, is true of insurance in general, and it has not prevented sensible societies from buying it.", "zh": "当然，保险本来就是这样，而这并没有妨碍明智的社会去购买保险。"},
+      {"en": "The more serious risk is that each nation will wait for the others to pay.", "zh": "更严重的风险是，每个国家都等着别的国家来出钱。"},
+      {"en": "Resistant bacteria cross borders without difficulty; the bill for stopping them, unfortunately, does not.", "zh": "耐药细菌跨越国界毫不费力；遗憾的是，阻止它们的账单却不会跨越国界。"},
+      {"en": "Unless governments can negotiate a way of sharing it, they may discover the cost of doing nothing in their own hospitals.", "zh": "除非各国政府能够商定分摊这笔费用的办法，否则它们可能会在自己的医院里体会到无所作为的代价。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "According to Paragraph 1, what chiefly stands in the way of solving the problem of resistance?",
+      "options": [
+        "Doctors' refusal to perform routine operations.",
+        "The inability of scientists to understand bacteria.",
+        "Patients' reluctance to take new medicines.",
+        "The economics of developing new antibiotics."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第一段末句：解决这个问题的障碍不在科学，而在经济。D 项是同义改写。A 项歪曲了“常规手术可能再度变得危险”；B 项与“不在科学”相反；C 项文中没有提到。"
+    },
+    {
+      "type": "推断",
+      "q": "The “paradoxical” result described in Paragraph 2 is that",
+      "options": [
+        "the more effective a new antibiotic is, the less of it is sold",
+        "new antibiotics lose their patents sooner than other drugs",
+        "public-health authorities prescribe antibiotics too freely",
+        "research on antibiotics costs less than research on other drugs"
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第二段第三至五句：新抗生素恰恰在用得最少时最有价值，卫生部门要把它留作储备，结果是药越好、销量越小。A 项是同义改写。B、D 两项文中没有提到；C 项与“把它留作储备”相反。"
+    },
+    {
+      "type": "态度",
+      "q": "How does the author regard the companies that have left the field?",
+      "options": [
+        "As greedy organisations that deserve public blame.",
+        "As firms responding understandably to badly designed rules.",
+        "As victims of unfair competition from small firms.",
+        "As businesses that never intended to make antibiotics."
+      ],
+      "answer": 1,
+      "explain": "态度题，定位到第三段后两句：把这只归咎于贪婪是不对的，经理人不可能把资金投进注定没有回报的事业，责怪他们是把规则的缺陷当成品格的缺陷。可见作者认为企业的选择情有可原，问题在规则，选 B。A 项正是作者否定的看法；C、D 两项文中没有依据。"
+    },
+    {
+      "type": "细节",
+      "q": "Under the scheme described in Paragraph 4, a manufacturer would be paid",
+      "options": [
+        "according to the number of doses doctors prescribe",
+        "only if resistance to its drug never appears",
+        "a set yearly amount for keeping the drug available",
+        "a bonus for persuading hospitals to use the drug"
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第四段第三、四句：政府每年支付固定费用以获得使用权，不管实际用了多少剂；制造商因药“随时可用”的价值得到补偿。C 项是同义改写。A 项与“与销量脱钩”相反；B 项文中没有提到；D 项与“没有动机推动过度使用”相反。"
+    },
+    {
+      "type": "推断",
+      "q": "It can be inferred from the last paragraph that the author believes",
+      "options": [
+        "the cost of new antibiotics is too high to be justified",
+        "insurance is a poor model for health policy",
+        "each country should deal with resistance on its own",
+        "the problem will be solved only if countries share the expense"
+      ],
+      "answer": 3,
+      "explain": "推断题，定位到最后一段后三句：更严重的风险是各国都等别人出钱；耐药细菌会跨越国界，账单却不会；除非各国同意分摊，否则将自食其果。可推出 D 项。A 项是怀疑者的看法，作者用保险的类比作了反驳；B 项与作者赞同保险类比相反；C 项与原文相反。"
+    }
+  ]
+}

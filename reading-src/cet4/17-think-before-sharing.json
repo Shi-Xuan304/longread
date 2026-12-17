@@ -1,0 +1,163 @@
+{
+  "title": "Thirty Seconds Before You Share",
+  "titleZh": "转发之前的三十秒",
+  "topic": "媒体素养",
+  "paragraphs": [
+    [
+      {
+        "en": "A message appears in a family chat group: a common vegetable can cure a serious disease, and doctors do not want you to know.",
+        "zh": "家庭群里冒出一条消息：某种常见的蔬菜能治好一种大病，而医生不想让你知道。"
+      },
+      {
+        "en": "Within an hour it has been forwarded to dozens of other groups.",
+        "zh": "不到一个小时，它已经被转发到了几十个别的群里。"
+      },
+      {
+        "en": "By the evening, an aunt has already bought two kilograms of the vegetable.",
+        "zh": "到了晚上，一位姑妈已经买了两公斤这种菜。"
+      },
+      {
+        "en": "Most of the people who passed it on were not trying to deceive anyone.",
+        "zh": "转发它的人，大多数并不是想骗谁。"
+      },
+      {
+        "en": "They believed they were helping.",
+        "zh": "他们以为自己是在帮忙。"
+      }
+    ],
+    [
+      {
+        "en": "False information spreads so easily because it is designed to.",
+        "zh": "假消息之所以传得这么容易，是因为它本来就是为了传播而编的。"
+      },
+      {
+        "en": "Rumours are usually short, surprising and emotional, and they often contain a warning that makes readers feel responsible for protecting others.",
+        "zh": "谣言通常简短、惊人、带着情绪，还常常附上一句警告，让读的人觉得自己有责任去保护别人。"
+      },
+      {
+        "en": "Accurate reports, by contrast, tend to be longer and more cautious, full of phrases such as “in some cases” and “further research is needed”.",
+        "zh": "相比之下，准确的报道往往更长、更谨慎，满是“在某些情况下”“还需要进一步研究”这样的说法。"
+      },
+      {
+        "en": "In the competition for attention, the dramatic story has a clear advantage.",
+        "zh": "在争夺注意力的竞赛里，耸人听闻的故事明显占上风。"
+      }
+    ],
+    [
+      {
+        "en": "The damage can be considerable.",
+        "zh": "它造成的损害可能相当大。"
+      },
+      {
+        "en": "People have wasted money on useless products, avoided necessary medical treatment and panicked over dangers that never existed.",
+        "zh": "有人把钱浪费在没用的产品上，有人放弃了必要的治疗，还有人为根本不存在的危险惊慌失措。"
+      },
+      {
+        "en": "Elderly relatives, who are less familiar with the internet, are particularly vulnerable to such claims.",
+        "zh": "对互联网不太熟悉的年长亲属，尤其容易轻信这类说法。"
+      },
+      {
+        "en": "Each false message also weakens public trust, so that when a real emergency occurs, some people no longer believe the official announcement.",
+        "zh": "每一条假消息还会削弱公众的信任，结果真正出现紧急情况时，有些人连官方通告也不信了。"
+      }
+    ],
+    [
+      {
+        "en": "Fortunately, a few simple habits offer effective protection.",
+        "zh": "幸好，几个简单的习惯就能提供有效的保护。"
+      },
+      {
+        "en": "Before forwarding anything, check where it originally came from, and be suspicious if no source is mentioned at all.",
+        "zh": "转发任何东西之前，先查查它最初是从哪里来的；如果根本没提来源，就要起疑心。"
+      },
+      {
+        "en": "Search for the same claim on a reliable news site.",
+        "zh": "到一个可靠的新闻网站上搜一搜同样的说法。"
+      },
+      {
+        "en": "If nobody else has reported it, the story is probably not worth passing on.",
+        "zh": "如果别处都没有报道，这条消息多半就不值得转发。"
+      },
+      {
+        "en": "Notice your own feelings as well: a message that makes you angry or frightened deserves a second look, since strong emotion is exactly what a rumour depends on.",
+        "zh": "还要留意自己的感受：一条让你愤怒或害怕的消息值得再看一眼，因为谣言靠的恰恰就是强烈的情绪。"
+      }
+    ],
+    [
+      {
+        "en": "Every user of social media is now a small publisher, with an audience of friends and relatives who trust what they receive.",
+        "zh": "如今每个社交媒体用户都是一个小小的发布者，受众是那些信任自己所收到内容的亲友。"
+      },
+      {
+        "en": "That trust is valuable, and it carries an obligation.",
+        "zh": "这份信任很宝贵，同时也带来一份责任。"
+      },
+      {
+        "en": "Spending thirty seconds to confirm a story is a modest price to pay for not misleading the people we care about.",
+        "zh": "花三十秒核实一条消息，是为了不误导我们在乎的人而付出的一点小小代价。"
+      }
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "What does the passage say about most people who forward false messages?",
+      "options": [
+        "They want to attract attention to themselves.",
+        "They are paid by companies selling useless products.",
+        "They know the messages are untrue.",
+        "They sincerely think they are doing good."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第一段后两句：转发的人大多不是想骗谁，他们以为自己是在帮忙。D 项是同义改写。A、B 两项文中没有提到；C 项与“不是想骗谁”相反。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, why do accurate reports attract less attention than rumours?",
+      "options": [
+        "They are written by people nobody trusts.",
+        "They are longer, more careful and less dramatic.",
+        "They are published much later than rumours.",
+        "They are hidden by social media companies."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第二段后两句：准确的报道更长、更谨慎，而在争夺注意力时耸人听闻的故事占上风。B 项是同义概括。A、C、D 三项文中都没有提到，属于无中生有。"
+    },
+    {
+      "type": "推断",
+      "q": "What can be inferred from Paragraph 3 about the spread of false messages?",
+      "options": [
+        "It makes it harder for true warnings to be believed.",
+        "It mainly harms people who are already ill.",
+        "It has little effect apart from wasting time.",
+        "It encourages people to read official announcements."
+      ],
+      "answer": 0,
+      "explain": "推断题，定位到第三段末句：假消息削弱公众信任，以致真正出现紧急情况时，有些人连官方通告也不信。由此可推出 A 项。B 项以偏概全；C 项与“损害相当大”相反；D 项与原文相反。"
+    },
+    {
+      "type": "细节",
+      "q": "Which of the following does the author advise readers to do?",
+      "options": [
+        "Stop using family chat groups.",
+        "Forward a message only after a friend has shared it.",
+        "Look for the origin of a message before passing it on.",
+        "Trust messages that include a clear warning."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第四段第二句：转发之前先查它最初从哪里来，没提来源就要起疑心。C 项是同义改写。A 项文中没有提到；B 项无依据；D 项与第二段“谣言常附警告”相反，带警告恰恰是谣言的特征。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which of the following is the best title for the passage?",
+      "options": [
+        "How Doctors Fight Dangerous Rumours",
+        "The Decline of Trust in Official News",
+        "Why Young People Leave Social Media",
+        "Checking a Story Before Passing It On"
+      ],
+      "answer": 3,
+      "explain": "主旨题。全文先讲假消息为什么容易传、危害何在，再给出核实的办法，结尾说花三十秒核实是对亲友的责任。D 项概括了中心。A 项文中没有讲医生如何辟谣；B 项只是第三段的一个细节，以偏概全；C 项文中没有提到。"
+    }
+  ]
+}

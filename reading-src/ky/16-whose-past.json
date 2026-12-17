@@ -1,0 +1,100 @@
+{
+  "title": "Whose Past Is It?",
+  "titleZh": "这是谁的过去？",
+  "topic": "文化与伦理",
+  "paragraphs": [
+    [
+      {"en": "The great museums of Europe and North America like to portray themselves as “universal”: places where the achievements of every civilization may be seen side by side by anyone who cares to visit.", "zh": "欧洲和北美的大博物馆喜欢把自己描绘成“普世的”：在这里，每一种文明的成就都可以并排展出，供任何愿意来的人观看。"},
+      {"en": "It is a noble conception, and it sits uneasily with the manner in which many of the objects were obtained.", "zh": "这是个高尚的理念，可它与许多藏品的获取方式放在一起，却很不协调。"},
+      {"en": "A considerable number were removed during periods of colonial rule, some by purchase on terms the sellers were in no position to refuse, others by plain force.", "zh": "其中相当多是在殖民统治时期被运走的，有些是买来的，但条件由不得卖方拒绝，另一些则干脆是靠武力夺取的。"},
+      {"en": "The countries from which they came are now asking, with increasing persistence, to have them back.", "zh": "这些物品的来源国如今正在要求归还，而且态度越来越坚决。"}
+    ],
+    [
+      {"en": "Those who resist such claims advance several arguments, not all of them selfish.", "zh": "抵制这类要求的人提出了几条理由，并非每一条都出于私心。"},
+      {"en": "Objects in a major museum, they contend, are seen by millions, studied by scholars from every nation and preserved under conditions that few institutions can match.", "zh": "他们主张，大博物馆里的藏品有数百万人参观，有各国学者研究，保存条件也是少有机构比得上的。"},
+      {"en": "To return them would be to break up collections whose value lies in their completeness, and to set a precedent that would eventually empty the galleries.", "zh": "归还它们就会拆散那些价值在于完整性的收藏，并且开一个最终会把展厅搬空的先例。"},
+      {"en": "Besides, they add, the states that now demand the objects did not exist when the objects were made; who, precisely, is the legitimate successor of a kingdom that vanished centuries ago?", "zh": "他们还说，如今提出要求的这些国家，在这些物品被制作出来的时候并不存在；一个几百年前就消失了的王国，究竟谁才是它正当的继承者？"}
+    ],
+    [
+      {"en": "These arguments are weaker than they appear.", "zh": "这些理由其实没有看上去那么有力。"},
+      {"en": "The claim of superior care, whatever validity it once had, grows harder to sustain as countries of origin build museums of their own, and it was in any case never a principle the holders would have accepted if applied against themselves: nobody supposes that a thief may keep a painting because he has hung it in a better room.", "zh": "“我们保管得更好”这个说法，不管从前有多少道理，随着来源国建起自己的博物馆，已经越来越难站住脚；况且，这个原则如果用到持有者自己头上，他们是绝不会接受的：没有人认为小偷可以留下一幅画，只因为他把画挂在了一间更好的屋子里。"},
+      {"en": "The fear of empty galleries is exaggerated, since the objects in dispute constitute a small fraction of any great collection.", "zh": "对展厅被搬空的担心是夸大其词，因为有争议的物品在任何一家大博物馆的收藏中都只占很小一部分。"},
+      {"en": "And the question of who inherits a vanished kingdom, though genuinely difficult, is a reason for careful negotiation rather than for doing nothing.", "zh": "至于谁来继承一个消失了的王国，这个问题确实难办，但它是认真谈判的理由，而不是无所作为的理由。"}
+    ],
+    [
+      {"en": "What has shifted the debate, however, is less philosophy than practice.", "zh": "然而，真正改变这场争论的，与其说是哲学，不如说是实践。"},
+      {"en": "Several institutions have recently returned contested pieces, and the sky has not fallen.", "zh": "已有几家机构在近年归还了有争议的藏品，天并没有塌下来。"},
+      {"en": "In a number of cases the transfer of ownership has been accompanied by long-term loans in the opposite direction, so that the object continues to be displayed abroad while belonging, legally and symbolically, to the people who made it.", "zh": "在不少案例中，所有权移交的同时，对方又把物品长期借展回来，于是这件物品继续在国外展出，而在法律上和象征意义上，它已属于制作它的那个民族。"},
+      {"en": "Such arrangements suggest that the choice between keeping everything and losing everything was always a false dilemma.", "zh": "这样的安排说明，“要么全留下、要么全失去”的选择，从来就是一个虚假的两难。"}
+    ],
+    [
+      {"en": "It would be naive to expect the controversy to be settled quickly.", "zh": "指望这场争议很快了结，未免天真。"},
+      {"en": "Laws in some countries forbid national museums to dispose of their holdings, and every case turns on a history that must be patiently established.", "zh": "有些国家的法律禁止国家博物馆处置自己的馆藏，而且每一个案子都取决于一段必须耐心查证的历史。"},
+      {"en": "But the direction of travel is clear.", "zh": "但前进的方向是清楚的。"},
+      {"en": "An institution that aspires to tell the story of all humanity cannot indefinitely refuse to listen when a part of humanity asks for its own story back.", "zh": "一家立志讲述全人类故事的机构，当人类的一部分要求拿回属于自己的故事时，不可能永远拒绝倾听。"},
+      {"en": "The museums that grasp this first are likely to find that generosity costs them fewer treasures than they feared, and earns them more trust than they had.", "zh": "最先明白这一点的博物馆很可能会发现，慷慨让它们失去的珍宝比原先担心的少，赢得的信任却比原先拥有的多。"}
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "Why, according to Paragraph 1, does the idea of the “universal” museum sit uneasily with reality?",
+      "options": [
+        "Many objects were acquired under colonial rule by unequal purchase or by force.",
+        "Few visitors from other continents can afford to travel to such museums.",
+        "The museums display the achievements of only a few civilizations.",
+        "Most of the objects were made in Europe and North America."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第一段第二、三句：这一理念与藏品的获取方式不协调，相当多藏品是在殖民统治时期以卖方无法拒绝的条件买来或靠武力夺取的。A 项是同义概括。B、D 两项文中没有提到；C 项与“每一种文明的成就并排展出”相反。"
+    },
+    {
+      "type": "细节",
+      "q": "Which of the following is an argument advanced by those who resist returning the objects?",
+      "options": [
+        "The countries of origin have no interest in their own history.",
+        "The objects were originally made for European collectors.",
+        "The objects are better looked after and more widely seen where they are.",
+        "Returning them would be forbidden by international law."
+      ],
+      "answer": 2,
+      "explain": "细节题，定位到第二段第二句：大博物馆里的藏品有数百万人参观、各国学者研究，保存条件少有机构比得上。C 项是同义概括。A、B 两项文中没有提到；D 项歪曲了第五段，原文说的是某些国家的国内法禁止博物馆处置馆藏。"
+    },
+    {
+      "type": "推断",
+      "q": "The comparison with a thief and a painting in Paragraph 3 is intended to show that",
+      "options": [
+        "museums have often been the victims of theft",
+        "taking better care of an object does not justify keeping what was wrongly taken",
+        "paintings are harder to preserve than other objects",
+        "the holders treat their collections more carefully than thieves would"
+      ],
+      "answer": 1,
+      "explain": "推断题，定位到第三段第二句：没有人认为小偷可以因为把画挂在更好的屋子里就把画留下。这个类比用来反驳“我们保管得更好”的理由，即保管得好不能成为占有不当所得的依据，选 B。A、C、D 三项都按字面曲解了类比的用意。"
+    },
+    {
+      "type": "细节",
+      "q": "What do the recent arrangements described in Paragraph 4 suggest?",
+      "options": [
+        "Museums that return objects soon lose their visitors.",
+        "Ownership matters less than the place where an object is kept.",
+        "Countries of origin prefer money to the objects themselves.",
+        "Ownership can be handed back without the objects disappearing from display abroad."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第四段后两句：所有权移交的同时又长期借展回来，物品继续在国外展出，这说明“全留下或全失去”是虚假的两难。D 项是同义概括。A 项与“天并没有塌下来”相反；B、C 两项文中没有依据。"
+    },
+    {
+      "type": "态度",
+      "q": "What is the author's attitude towards returning contested objects?",
+      "options": [
+        "He regards it as a threat to scholarship.",
+        "He thinks the question cannot be answered.",
+        "He believes it is right and likely to benefit the museums themselves.",
+        "He supports it only where the law already requires it."
+      ],
+      "answer": 2,
+      "explain": "态度题，定位到最后一段后三句：方向是清楚的，立志讲述全人类故事的机构不可能永远拒绝倾听，最先明白的博物馆失去的比担心的少、赢得的信任更多。可见作者赞成归还，并认为这对博物馆自身有利，选 C。A 项是第二段抵制者的立场；B 项与“方向是清楚的”相反；D 项文中没有依据。"
+    }
+  ]
+}

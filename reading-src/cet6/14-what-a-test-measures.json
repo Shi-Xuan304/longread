@@ -1,0 +1,167 @@
+{
+  "title": "What a Test Can and Cannot Measure",
+  "titleZh": "一场考试量得出什么，量不出什么",
+  "topic": "教育公平",
+  "paragraphs": [
+    [
+      {
+        "en": "Few subjects provoke more heated controversy in education than the standardised entrance examination.",
+        "zh": "在教育领域，很少有哪个话题比标准化入学考试引起的争议更激烈。"
+      },
+      {
+        "en": "To its critics, it reduces years of learning to a single score and rewards those families who can afford private tutoring.",
+        "zh": "在批评者看来，它把多年的学习压缩成一个分数，还让请得起家教的家庭占了便宜。"
+      },
+      {
+        "en": "A teenager’s whole future, they complain, may be decided by a few hours on a single morning.",
+        "zh": "他们抱怨说，一个十几岁孩子的整个前途，可能就由某个上午的几个小时决定了。"
+      },
+      {
+        "en": "To its defenders, it remains the least unfair instrument available.",
+        "zh": "在辩护者看来，它仍然是现有办法里最不失公平的一种。"
+      },
+      {
+        "en": "Both sides, it is worth noting, appeal to the same value, which is equality of opportunity.",
+        "zh": "值得注意的是，双方诉诸的是同一种价值：机会平等。"
+      }
+    ],
+    [
+      {
+        "en": "The critics' case rests on a well-documented correlation between scores and family background.",
+        "zh": "批评者的理由建立在一个证据充分的相关性上：分数与家庭背景有关。"
+      },
+      {
+        "en": "Children from wealthier households tend to perform better, partly because their parents can purchase coaching and partly because they have grown up surrounded by books and by adults with academic qualifications.",
+        "zh": "富裕家庭的孩子往往考得更好，一部分是因为父母买得起辅导，一部分是因为他们从小身边就是书和有学历的大人。"
+      },
+      {
+        "en": "A test that claims merely to measure ability therefore also measures advantage.",
+        "zh": "因此，一场自称只衡量能力的考试，其实也在衡量优势。"
+      },
+      {
+        "en": "Some universities have responded by making examination results optional and by placing greater weight on essays, interviews and records of activities outside the classroom.",
+        "zh": "一些大学的应对办法是不再强制要求提交考试成绩，同时更看重文书、面试和课外活动记录。"
+      },
+      {
+        "en": "The intention is to judge the whole person rather than a number.",
+        "zh": "这样做的用意是评价一个完整的人，而不是一个数字。"
+      }
+    ],
+    [
+      {
+        "en": "Yet this alternative has subtle flaws of its own.",
+        "zh": "然而，这种替代办法也有它自己不易察觉的毛病。"
+      },
+      {
+        "en": "An impressive list of activities is at least as dependent on money as a high score is: music lessons, overseas volunteering and unpaid work experience are scarcely within the reach of a poor family.",
+        "zh": "一份漂亮的活动清单对钱的依赖，至少不亚于一个高分：音乐课、海外志愿服务、无薪实习，穷人家几乎够不着。"
+      },
+      {
+        "en": "Personal essays can be polished, or even written, by paid consultants.",
+        "zh": "个人文书可以请收费的顾问润色，甚至代写。"
+      },
+      {
+        "en": "And interviews invite precisely the kind of bias, conscious or otherwise, that a written paper marked by a stranger was designed to exclude.",
+        "zh": "而面试恰恰会招来那种偏见——不管是有意的还是无意的——而由陌生人批阅的笔试本来就是为了排除这种偏见而设计的。"
+      },
+      {
+        "en": "Several researchers have concluded that, of all the criteria currently in use, the examination score is the one least distorted by wealth.",
+        "zh": "有几位研究者得出结论：在目前使用的所有标准当中，考试分数是受财富扭曲最少的一个。"
+      }
+    ],
+    [
+      {
+        "en": "What the argument reveals is that no method of selection can compensate for inequalities that arise long before the age of eighteen.",
+        "zh": "这场争论揭示的是：没有哪种选拔方法能弥补早在十八岁之前就已形成的不平等。"
+      },
+      {
+        "en": "A test does not create the gap between rich and poor pupils; it records it.",
+        "zh": "考试并没有制造贫富学生之间的差距；它只是把差距记录了下来。"
+      },
+      {
+        "en": "By the time candidates sit down in the examination hall, most of the difference has already been made.",
+        "zh": "等考生在考场里坐下的时候，大部分差距早已形成。"
+      },
+      {
+        "en": "Abolishing the test removes the evidence without removing the problem, rather as breaking a thermometer does nothing to cure a fever.",
+        "zh": "废除考试只是抹掉了证据，却没有消除问题，就像打碎体温计治不好发烧一样。"
+      }
+    ],
+    [
+      {
+        "en": "The more constructive response, many educators now believe, is to keep the examination but to interpret its results in context, considering what a candidate has achieved relative to the opportunities that were available.",
+        "zh": "许多教育工作者现在认为，更有建设性的办法是保留考试，但要结合背景来解读成绩，看一名考生相对于他所拥有的机会取得了多少成就。"
+      },
+      {
+        "en": "A good score obtained at a school with little funding is a stronger signal of ability than the same score from an elite one.",
+        "zh": "在一所经费不足的学校里取得的好成绩，比名校里同样的成绩更能说明能力。"
+      },
+      {
+        "en": "Such an approach is harder to administer than a single cut-off line, but it takes seriously both the value of the test and its limits.",
+        "zh": "这种做法比划一条分数线更难操作，但它既认真对待了考试的价值，也认真对待了它的局限。"
+      }
+    ]
+  ],
+  "quiz": [
+    {
+      "type": "细节",
+      "q": "What do the critics and the defenders of entrance examinations have in common?",
+      "options": [
+        "They both wish to abolish private tutoring.",
+        "They both believe that scores measure only ability.",
+        "They both prefer interviews to written papers.",
+        "They both claim to be defending equal opportunity."
+      ],
+      "answer": 3,
+      "explain": "细节题，定位到第一段末句：双方诉诸的是同一种价值，即机会平等。D 项是同义改写。A、C 两项文中没有提到；B 项只是考试“自称”的说法，批评者恰恰反对这一点。"
+    },
+    {
+      "type": "细节",
+      "q": "According to Paragraph 2, why do children from wealthier families tend to score higher?",
+      "options": [
+        "They benefit from paid coaching and an educated home.",
+        "They are given easier papers by their schools.",
+        "They spend more hours on activities outside class.",
+        "They are allowed to take the examination repeatedly."
+      ],
+      "answer": 0,
+      "explain": "细节题，定位到第二段第二句：父母买得起辅导，孩子从小身边是书和有学历的大人。A 项是同义概括。B、D 两项文中没有提到；C 项说的课外活动是第三段的内容，并不是高分的原因。"
+    },
+    {
+      "type": "细节",
+      "q": "What weakness of essays and activity records does the author point out?",
+      "options": [
+        "They take admissions staff too long to read.",
+        "They are no less open to the influence of money.",
+        "They are of little interest to most universities.",
+        "They reveal nothing about a candidate's character."
+      ],
+      "answer": 1,
+      "explain": "细节题，定位到第三段第二、三句：活动清单对钱的依赖不亚于高分，文书还可以请收费顾问润色甚至代写。B 项概括了这一点。A、C、D 三项文中都没有提到；C 项还与第二段“大学更看重这些材料”相反。"
+    },
+    {
+      "type": "推断",
+      "q": "The comparison with a thermometer in Paragraph 4 is used to show that",
+      "options": [
+        "tests are as accurate as scientific instruments",
+        "inequality is a kind of illness that cannot be cured",
+        "getting rid of the test would hide the problem rather than solve it",
+        "poor pupils are more likely to fall ill before examinations"
+      ],
+      "answer": 2,
+      "explain": "推断题，定位到第四段末句：废除考试只是抹掉证据而没有消除问题，就像打碎体温计治不好发烧。体温计对应考试，发烧对应不平等，所以选 C。A 项文中没有比较准确度；B 项曲解了比喻，原文没有说不平等无法解决；D 项按字面误读。"
+    },
+    {
+      "type": "主旨",
+      "q": "Which approach does the passage present as the most constructive?",
+      "options": [
+        "Replacing the examination with interviews.",
+        "Keeping the examination and reading scores in the light of a candidate's circumstances.",
+        "Making the examination optional for all applicants.",
+        "Admitting students by a single cut-off line."
+      ],
+      "answer": 1,
+      "explain": "主旨题，定位到最后一段第一句：更有建设性的办法是保留考试，但结合背景解读成绩，看考生相对于其机会取得了多少成就。B 项是同义改写。A、C 两项是第三段指出有缺陷的替代办法；D 项是末句拿来对比的简单做法。"
+    }
+  ]
+}
