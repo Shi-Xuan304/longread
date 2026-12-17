@@ -56,28 +56,39 @@
     return new Uint8Array(await new Response(s).arrayBuffer());
   }
 
-  // 文件格式：第 1 个字节 'J' 原样 JSON、'Z' gzip、'E' 加密（随后 12 字节 iv，解密后又是 'J' 或 'Z' 开头）
-  async function pack(text, key) {
+  // 文件格式：第 1 个字节 'J' 原样 JSON、'Z' gzip。
+  // 加密的是 'K' + 密码指纹（11 字节）+ iv（12 字节）+ 密文，解密后又是 'J' 或 'Z' 开头。
+  // 早先的加密文件是 'E' + iv + 密文，没有指纹，读的时候把手上的密钥挨个试一遍
+  async function pack(text, key, fp) {
     let body = enc.encode(text), flag = 'J';
     if (self.CompressionStream) { body = await pipe(body, CompressionStream, 'gzip'); flag = 'Z'; }
     const plain = concat(enc.encode(flag), body);
     if (!key) return plain;
     const iv = crypto.getRandomValues(new Uint8Array(12));
     const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, plain));
-    return concat(enc.encode('E'), iv, ct);
+    return concat(enc.encode('K' + fp), iv, ct);
   }
-  async function unpack(u8, key) {
+  async function unpack(u8, ring) {
     if (u8[0] === 0x7b) return JSON.parse(dec.decode(u8));      // 以 { 开头：普通 JSON（accounts.json）
     let flag = String.fromCharCode(u8[0]);
     let body = u8.subarray(1);
-    if (flag === 'E') {
-      if (!key) throw fail('locked', '这个账号的云端数据加了密，要先输入密码');
-      let plain;
-      try {
-        plain = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: body.subarray(0, 12) }, key, body.subarray(12)));
-      } catch (e) {
-        throw fail('locked', '密码和云端数据对不上，解不开');
+    if (flag === 'E' || flag === 'K') {
+      ring = ring || {};
+      if (!Object.keys(ring).length) throw fail('locked', '这个账号的云端数据加了密，要先输入密码');
+      let tries = Object.values(ring);
+      if (flag === 'K') {
+        const k = ring[dec.decode(body.subarray(0, 11))];
+        tries = k ? [k] : [];
+        body = body.subarray(11);
       }
+      let plain = null;
+      for (const k of tries) {
+        try {
+          plain = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: body.subarray(0, 12) }, k, body.subarray(12)));
+          break;
+        } catch (e) { /* 换下一把 */ }
+      }
+      if (!plain) throw fail('badkey', '云端有数据是用别的密码加密的');
       flag = String.fromCharCode(plain[0]);
       body = plain.subarray(1);
     }
@@ -129,7 +140,7 @@
       const r = await call(cloud, 'GET', repoPath(cloud) + '/contents/' + P(dir));
       return Array.isArray(r) ? r.filter((f) => f.type === 'file') : [];
     },
-    async read(cloud, path, key) {
+    async read(cloud, path, ring) {
       const r = await call(cloud, 'GET', repoPath(cloud) + '/contents/' + P(path));
       if (!r || Array.isArray(r)) return null;
       let content = r.content;
@@ -138,7 +149,7 @@
         content = blob && blob.content;
       }
       if (!content) return { sha: r.sha, value: null };
-      return { sha: r.sha, value: await unpack(sec.unb64(String(content).replace(/\s+/g, '')), key) };
+      return { sha: r.sha, value: await unpack(sec.unb64(String(content).replace(/\s+/g, '')), ring) };
     },
     async write(cloud, path, bytes, sha) {
       const body = { content: sec.b64(bytes), message: '长读同步' };
@@ -253,7 +264,8 @@
   }
 
   // ---- 账号列表 accounts.json --------------------------------------------
-  const publicInfo = (a) => ({ id: a.id, name: a.name, color: a.color, created: a.created, pw: a.pw || null, updated: Math.max(a.renamed || 0, a.pwChanged || 0, a.created || 0) });
+  // pwPrev 是改密码前的密码信息：别的设备还没跟上、云端还留着旧数据时，凭它验证旧密码
+  const publicInfo = (a) => ({ id: a.id, name: a.name, color: a.color, created: a.created, pw: a.pw || null, pwPrev: a.pwPrev || null, updated: Math.max(a.renamed || 0, a.pwChanged || 0, a.created || 0) });
   async function readRegistry(cloud) {
     const r = await gitee.read(cloud, 'accounts.json', null);
     return { sha: r ? r.sha : null, list: (r && r.value && r.value.accounts) || [] };
@@ -294,22 +306,25 @@
     const cloud = acct.cloud;
     const key = acct.pw ? store.accounts.key(acct.id) : null;
     if (acct.pw && !key) { setStatus({ state: 'locked', error: '需要重新输入这个账号的密码才能同步' }); return; }
+    const ring = store.accounts.keyring(acct.id);
+    const fp = key ? store.secure.fp(acct.pw) : null;
     setStatus({ busy: true, state: 'syncing', error: '' });
     const id = acct.id;
     try {
       const st = (await RL.kv.get(stateKey(id))) || { shas: {}, hashes: {} };
-      const full = !!(opts.full || cloud.repush);
+      const full = !!(opts.full || opts.overwrite || cloud.repush);
       const listing = await gitee.list(cloud, id);
       const remote = {};
       listing.forEach((f) => { remote[f.name.replace(/\.bin$/, '')] = f.sha; });
       const d = store._data();
       const cols = new Set();
 
-      // 1. 拉取远端有变化的文件
+      // 1. 拉取远端有变化的文件。用本机数据覆盖时一个都不读，只记下它们现在的样子，以后变了再读
       for (const name of Object.keys(remote)) {
+        if (opts.overwrite) { st.shas[name] = remote[name]; continue; }
         if (!full && st.shas[name] === remote[name]) continue;
         if (name.startsWith('text-') && (d.texts[name.slice(5)] || d.tombs.imp[name.slice(5)])) { st.shas[name] = remote[name]; continue; }
-        const r = await gitee.read(cloud, id + '/' + name + '.bin', key);
+        const r = await gitee.read(cloud, id + '/' + name + '.bin', ring);
         if (!r) continue;
         absorb(d, name, r.value).forEach((c) => cols.add(c));
         st.shas[name] = r.sha;
@@ -331,7 +346,7 @@
         if (!remote[name] && name.startsWith('text-') && st.hashes[name] === h) continue;
         for (let attempt = 0; ; attempt++) {
           try {
-            const sha = await gitee.write(cloud, id + '/' + name + '.bin', await pack(text, key), remote[name] || null);
+            const sha = await gitee.write(cloud, id + '/' + name + '.bin', await pack(text, key, fp), remote[name] || null);
             remote[name] = sha;
             st.shas[name] = sha;
             st.hashes[name] = h;
@@ -339,7 +354,7 @@
           } catch (e) {
             if (e.code !== 'conflict' || attempt >= 2) throw e;
             // 别的设备刚刚改过这个文件：读回来合并后再传
-            const r = await gitee.read(cloud, id + '/' + name + '.bin', key);
+            const r = await gitee.read(cloud, id + '/' + name + '.bin', ring);
             remote[name] = r ? r.sha : null;
             if (r) {
               const c2 = absorb(d, name, r.value);
@@ -351,9 +366,11 @@
         }
       }
 
-      // 3. 已删除的导入文章，删掉云端的正文
+      // 3. 已删除的导入文章，删掉云端的正文。用本机数据覆盖时，本机没有的文件也删掉：
+      //    它们解不开，留着下次还会卡住；别的设备下次同步会把自己的重新传上来
       for (const name of Object.keys(remote)) {
-        if (name.startsWith('text-') && d.tombs.imp[name.slice(5)] && remote[name]) {
+        const gone = name.startsWith('text-') && d.tombs.imp[name.slice(5)];
+        if (remote[name] && (gone || (opts.overwrite && !(name in files)))) {
           try { await gitee.remove(cloud, id + '/' + name + '.bin', remote[name]); } catch (e) { /* 下次再删 */ }
           delete st.shas[name];
           delete st.hashes[name];
@@ -372,9 +389,37 @@
       setStatus({ busy: false, state: 'idle', last: Date.now(), error: '' });
     } catch (e) {
       console.warn('同步失败', e);
-      setStatus({ busy: false, state: e.code === 'network' ? 'offline' : e.code === 'locked' ? 'locked' : 'error', error: e.message || String(e) });
+      if (e.code === 'badkey') await whyBadKey(cloud, acct);
+      else setStatus({ busy: false, state: e.code === 'network' ? 'offline' : e.code === 'locked' ? 'locked' : 'error', error: e.message || String(e) });
     }
     if (pendingAgain) { pendingAgain = false; schedule(5000); }
+  }
+
+  // 云端文件解不开：先看是不是别的设备改了密码；不是的话，就是改密码前的旧数据
+  async function whyBadKey(cloud, acct) {
+    const fp = store.secure.fp;
+    let r = null;
+    try { r = (await readRegistry(cloud)).list.find((x) => x.id === acct.id) || null; } catch (e) { /* 读不到就按旧数据处理 */ }
+    if (r && r.pw && fp(r.pw) !== fp(acct.pw) && (r.updated || 0) > (acct.pwChanged || 0)) {
+      await store.accounts.adoptPw(acct.id, r.pw, r.updated);
+      setStatus({ busy: false, state: 'locked', error: '这个账号的密码在别的设备上改过，请输入新密码' });
+    } else {
+      setStatus({ busy: false, state: 'oldkey', error: '云端有数据是用以前的密码加密的' });
+    }
+  }
+
+  // 输入以前的密码。返回 true 成功，false 密码不对，'none' 找不到旧密码的记录
+  async function oldPassword(password) {
+    const acct = store.accounts.active();
+    const fp = store.secure.fp;
+    let r = {};
+    try { r = (await readRegistry(acct.cloud)).list.find((x) => x.id === acct.id) || {}; } catch (e) { /* 只用本机记的 */ }
+    const seen = new Set([fp(acct.pw)]);
+    const infos = [acct.pwPrev, r.pw, r.pwPrev].filter((x) => x && !seen.has(fp(x)) && seen.add(fp(x)));
+    if (!infos.length) return 'none';
+    if (!(await store.accounts.addOldKey(acct.id, password, infos))) return false;
+    await syncActive({ full: true });
+    return true;
   }
 
   // ---- 自动同步 -----------------------------------------------------------
@@ -435,22 +480,32 @@
     await store.accounts.update(acct.id, { cloud: Object.assign(found.cloud, { since: Date.now() }) });
     await RL.kv.del(stateKey(acct.id));
     await syncActive({ full: true });
-    if (status.state === 'error' || status.state === 'locked') throw fail('sync', status.error);
+    if (failed()) throw fail('sync', status.error);
     return found;
   }
+  const failed = () => status.state === 'error' || status.state === 'locked' || status.state === 'oldkey';
 
   // 在新设备上登录云端已有的账号
   async function login(found, remoteAcct, password) {
-    if (store.accounts.find(remoteAcct.id)) {
-      await store.accounts.switchTo(remoteAcct.id, password);
+    const local = store.accounts.find(remoteAcct.id);
+    if (local) {
+      // 这台设备上本来就有，但密码可能在别处改过：以云端较新的为准
+      const fp = store.secure.fp;
+      if (fp(remoteAcct.pw) !== fp(local.pw) && (remoteAcct.updated || 0) > (local.pwChanged || 0)) await store.accounts.adoptPw(local.id, remoteAcct.pw, remoteAcct.updated);
+      if (store.accounts.active().id === local.id) {
+        if (local.pw && !(await store.accounts.unlock(local.id, password))) throw fail('password', '密码不对');
+      } else {
+        await store.accounts.switchTo(local.id, password);
+      }
+      if (!local.cloud) await store.accounts.update(local.id, { cloud: Object.assign({}, found.cloud, { since: Date.now() }) });
     } else {
       if (remoteAcct.pw && !(await sec.check(remoteAcct.pw, password || ''))) throw fail('password', '密码不对');
-      await store.accounts.create({ id: remoteAcct.id, name: remoteAcct.name, color: remoteAcct.color, created: remoteAcct.created, pw: remoteAcct.pw, cloud: Object.assign({}, found.cloud, { since: Date.now() }) });
+      await store.accounts.create({ id: remoteAcct.id, name: remoteAcct.name, color: remoteAcct.color, created: remoteAcct.created, pw: remoteAcct.pw, pwPrev: remoteAcct.pwPrev, cloud: Object.assign({}, found.cloud, { since: Date.now() }) });
       await store.accounts.switchTo(remoteAcct.id, password);
     }
     await RL.kv.del(stateKey(remoteAcct.id));
     await syncActive({ full: true });
-    if (status.state === 'error' || status.state === 'locked') throw fail('sync', status.error);
+    if (failed()) throw fail('sync', status.error);
   }
 
   // 只断开这台设备；云端的数据不动
@@ -477,6 +532,8 @@
     start,
     now: () => syncActive(),
     full: () => syncActive({ full: true }),
+    overwrite: () => syncActive({ overwrite: true }),
+    oldPassword,
     discover,
     connect,
     login,

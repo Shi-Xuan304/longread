@@ -76,11 +76,14 @@
     // 云同步
     if (!a.guest) {
       if (a.cloud) {
-        const err = st.state === 'error' || st.state === 'locked' ? h('p.set-err', st.error) : null;
+        const err = ['error', 'locked', 'oldkey'].includes(st.state) ? h('p.set-err', st.error) : null;
         pane.appendChild(group('云同步',
           row('存放位置', h('a', { href: 'https://gitee.com/' + a.cloud.owner + '/' + a.cloud.repo, target: '_blank', rel: 'noopener' }, 'Gitee · ' + a.cloud.owner + '/' + a.cloud.repo)),
           row('状态', h('div.row',
             st.state === 'locked' ? h('button.btn.small.primary', { type: 'button', onclick: () => RL.account.unlockFlow() }, '输入密码')
+              : st.state === 'oldkey' ? [
+                h('button.btn.small', { type: 'button', onclick: () => overwriteFlow(a) }, '用本机数据覆盖'),
+                h('button.btn.small.primary', { type: 'button', onclick: () => RL.account.oldPasswordFlow() }, '输入旧密码')]
               : h('button.btn.small', { type: 'button', disabled: st.busy, onclick: () => RL.sync.now() }, h('span', { html: icon('sync', 14) }), st.busy ? '同步中…' : '立即同步')),
           RL.account.statusLine(a)),
           err,
@@ -102,6 +105,17 @@
     pane.appendChild(group('这台设备上的账号', list, h('div.set-actions',
       h('button.btn.small', { type: 'button', onclick: () => RL.account.addFlow() }, h('span', { html: icon('plus', 14) }), '添加账号'),
       a.guest ? null : h('button.btn.small.ghost', { type: 'button', onclick: () => RL.account.signOut(a) }, '退出登录'))));
+  }
+
+  // 旧密码想不起来时的退路：云端换成这台设备上的数据
+  function overwriteFlow(a) {
+    let close = null;
+    close = ui.modal({
+      title: '用本机数据覆盖云端',
+      body: h('p', '云端 ' + a.name + ' 的数据会换成这台设备上的，用现在的密码加密。别的设备上还没同步上去的改动会丢掉。'),
+      actions: [h('button.btn', { type: 'button', onclick: () => close() }, '取消'),
+        h('button.btn.danger', { type: 'button', onclick: () => { close(); RL.sync.overwrite(); } }, '覆盖')],
+    });
   }
 
   function passwordFlow(a) {

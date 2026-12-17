@@ -45,7 +45,9 @@
   let device = '';
   let acctId = null;
   const globals = {};             // 不属于账号的小数据，比如译文缓存
-  const keys = {};                // 已解锁账号的加密密钥（只在内存和本机）
+  // 已解锁账号的密钥（只在内存和本机）：{cur: 当前密码的指纹, keys: {指纹: 密钥}}。
+  // 改过密码后旧密钥也留着，用来读云端还没重新加密的旧数据
+  const rings = {};
 
   Object.defineProperty(state, 'settings', { get: () => merged });
   Object.defineProperty(state, 'daily', { get: () => daily() });
@@ -226,15 +228,24 @@
       return (await secure.verifierOf(bits)) === info.verifier ? bits : null;
     },
     aesKey: (bits) => crypto.subtle.importKey('raw', bits, 'AES-GCM', false, ['encrypt', 'decrypt']),
+    // 密码的指纹：校验值的前 11 个字符。云端文件里记着它，读的时候就知道该用哪把密钥
+    fp: (info) => (info && info.verifier ? info.verifier.slice(0, 11) : null),
     b64, unb64,
   };
 
-  async function rememberKey(id, bits) {
-    keys[id] = await secure.aesKey(bits);
-    if (kv.kind === 'idb') { try { await kv.set(keyOf('ck', id), keys[id]); } catch (e) { /* 存不了就只留在内存 */ } }
+  const ringOf = (id) => rings[id] || (rings[id] = { cur: null, keys: {} });
+  async function saveRing(id) {
+    if (kv.kind === 'idb' && rings[id]) { try { await kv.set(keyOf('ck', id), rings[id]); } catch (e) { /* 存不了就只留在内存 */ } }
+  }
+  // current 为 false 时只是留着读旧数据，不拿来加密
+  async function rememberKey(id, bits, info, current) {
+    const r = ringOf(id), fp = secure.fp(info);
+    r.keys[fp] = await secure.aesKey(bits);
+    if (current !== false) r.cur = fp;
+    await saveRing(id);
   }
   async function forgetKey(id) {
-    delete keys[id];
+    delete rings[id];
     try { await kv.del(keyOf('ck', id)); } catch (e) { /* 忽略 */ }
   }
 
@@ -250,6 +261,7 @@
       created: opts.created || now(),
       last: now(),
       pw: opts.pw || null,
+      pwPrev: opts.pwPrev || null,
       cloud: opts.cloud || null,
     };
   }
@@ -258,7 +270,10 @@
     list: () => registry.list.slice(),
     active: () => findAcct(registry.active),
     find: findAcct,
-    key: (id) => keys[id || acctId] || null,
+    // 加密用的当前密钥
+    key: (id) => { const r = rings[id || acctId]; return r && r.cur ? r.keys[r.cur] || null : null; },
+    // 解密时可以试的全部密钥 {指纹: 密钥}
+    keyring: (id) => Object.assign({}, (rings[id || acctId] || {}).keys),
     get device() { return device; },
 
     async create(opts) {
@@ -266,7 +281,7 @@
       if (opts && opts.password) {
         const made = await secure.make(opts.password);
         a.pw = made.info;
-        await rememberKey(a.id, made.bits);
+        await rememberKey(a.id, made.bits, made.info);
       }
       registry.list.push(a);
       await saveRegistry();
@@ -283,7 +298,7 @@
       if (a.pw) {
         const bits = await secure.check(a.pw, password || '');
         if (!bits) throw new Error('密码不对');
-        await rememberKey(id, bits);
+        await rememberKey(id, bits, a.pw);
       }
       await flush();
       const prev = acctId;
@@ -312,28 +327,60 @@
       const a = findAcct(id);
       const bits = a && a.pw ? await secure.check(a.pw, password || '') : null;
       if (!bits) return false;
-      await rememberKey(id, bits);
+      await rememberKey(id, bits, a.pw);
       return true;
     },
 
-    // newPassword 为空表示取消密码。改了密码，云端的数据下次同步时全部重新上传
+    // 用以前的密码补上旧密钥（云端还有旧密码加密的数据时用）。infos 是可能的旧密码信息
+    async addOldKey(id, password, infos) {
+      for (const info of infos) {
+        const bits = await secure.check(info, password || '');
+        if (bits) { await rememberKey(id, bits, info, false); return true; }
+      }
+      return false;
+    },
+
+    // newPassword 为空表示取消密码。改了密码，云端的数据下次同步时全部重新上传。
+    // 旧密钥留着：重新上传之前还要用它把云端的数据读出来
     async setPassword(id, oldPassword, newPassword) {
       const a = findAcct(id);
       if (!a) throw new Error('没有这个账号');
-      if (a.pw && !(await secure.check(a.pw, oldPassword || ''))) throw new Error('原密码不对');
+      if (a.pw) {
+        const oldBits = await secure.check(a.pw, oldPassword || '');
+        if (!oldBits) throw new Error('原密码不对');
+        if (id === acctId) await rememberKey(id, oldBits, a.pw, false);
+        a.pwPrev = a.pw;
+      }
       if (newPassword) {
         const made = await secure.make(newPassword);
         a.pw = made.info;
-        if (id === acctId) await rememberKey(id, made.bits);
+        if (id === acctId) await rememberKey(id, made.bits, made.info);
       } else {
         a.pw = null;
-        await forgetKey(id);
+        if (rings[id]) { rings[id].cur = null; await saveRing(id); }
       }
       a.pwChanged = now();
       if (a.cloud) a.cloud.repush = true;
       await saveRegistry();
       emit('accounts');
       return a;
+    },
+
+    // 别的设备改了密码：换成云端记的密码信息，之后要输入新密码才能同步
+    async adoptPw(id, info, changedAt) {
+      const a = findAcct(id);
+      if (!a) return;
+      if (a.pw) a.pwPrev = a.pw;
+      a.pw = info || null;
+      a.pwChanged = changedAt || now();
+      const r = rings[id];
+      if (r) {
+        const fp = secure.fp(a.pw);
+        r.cur = fp && r.keys[fp] ? fp : null;
+        await saveRing(id);
+      }
+      await saveRegistry();
+      emit('accounts');
     },
 
     // 游客转成正式账号，数据原样保留
@@ -344,7 +391,7 @@
       if (password) {
         const made = await secure.make(password);
         a.pw = made.info;
-        await rememberKey(a.id, made.bits);
+        await rememberKey(a.id, made.bits, made.info);
       }
       await saveRegistry();
       emit('accounts');
@@ -423,7 +470,12 @@
       }
       if (!findAcct(registry.active)) registry.active = registry.list[0].id;
       const ck = await kv.get(keyOf('ck', registry.active));
-      if (ck) keys[registry.active] = ck;
+      if (ck && ck.keys) rings[registry.active] = ck;
+      else if (ck) {
+        // 旧版只存了一把 CryptoKey，就是当前密码的
+        const fp = secure.fp((findAcct(registry.active) || {}).pw);
+        if (fp) rings[registry.active] = { cur: fp, keys: { [fp]: ck } };
+      }
       await loadAccount(registry.active);
     },
 

@@ -27,6 +27,7 @@
     if (s.busy) return '正在同步…';
     if (s.state === 'offline') return '离线，联网后自动同步';
     if (s.state === 'locked') return '需要输入密码';
+    if (s.state === 'oldkey') return '需要旧密码';
     if (s.state === 'error') return '同步出错';
     return s.last ? '已同步 · ' + ago(s.last) : '已开启同步';
   }
@@ -41,7 +42,7 @@
     btn.appendChild(h('span.acct-text', h('b', displayName(a)), h('span', statusLine(a))));
     btn.appendChild(h('span.acct-more', { html: icon('more', 16) }));
     const s = RL.sync.status;
-    btn.classList.toggle('warn', !!(a && a.cloud && (s.state === 'error' || s.state === 'locked')));
+    btn.classList.toggle('warn', !!(a && a.cloud && ['error', 'locked', 'oldkey'].includes(s.state)));
     btn.title = s.error || '';
   }
   function button() {
@@ -347,6 +348,24 @@
     setTimeout(() => pw.focus(), 30);
   }
 
+  // 云端还有改密码之前的旧数据：输入旧密码解开，再用现在的密码重新加密
+  function oldPasswordFlow() {
+    const pw = h('input', { type: 'password', autocomplete: 'off', placeholder: '以前的密码' });
+    const err = errLine();
+    const go = h('button.btn.primary.wide', { type: 'button' }, '确定');
+    let close = null;
+    const run = busyButton(go, async () => {
+      const r = await RL.sync.oldPassword(pw.value);
+      if (r === 'none') { showErr(err, '没有找到旧密码的记录，只能用本机数据覆盖云端'); return; }
+      if (!r) { showErr(err, '旧密码不对'); pw.select(); return; }
+      close();
+    });
+    go.addEventListener('click', run);
+    pw.addEventListener('keydown', (e) => { if (e.key === 'Enter') run(); });
+    close = ui.modal({ body: h('div.acct-form', h('h2', '输入旧密码'), h('p.f-lead', '云端有数据是用改之前的密码加密的。解开以后会换成现在的密码重新加密。'), field('旧密码', pw), err, go), noFocus: true, cls: 'form-modal' });
+    setTimeout(() => pw.focus(), 30);
+  }
+
   // ---- 退出登录 -----------------------------------------------------------
   function signOut(a) {
     let close = null;
@@ -399,5 +418,5 @@
     setTimeout(() => token.focus(), 30);
   }
 
-  RL.account = { button, mobileButton, menu, welcome, createFlow, loginFlow, addFlow, switchFlow, unlockFlow, signOut, connectFlow, statusLine, displayName, ago };
+  RL.account = { button, mobileButton, menu, welcome, createFlow, loginFlow, addFlow, switchFlow, unlockFlow, oldPasswordFlow, signOut, connectFlow, statusLine, displayName, ago };
 })();
