@@ -76,14 +76,15 @@
     // 云同步
     if (!a.guest) {
       if (a.cloud) {
-        const err = ['error', 'locked', 'oldkey'].includes(st.state) ? h('p.set-err', st.error) : null;
+        const err = ['error', 'locked', 'oldkey'].includes(st.state)
+          ? h('div', h('p.set-err', st.error), st.detail ? h('p.muted.tiny.set-detail', st.detail) : null) : null;
         pane.appendChild(group('云同步',
           row('存放位置', h('a', { href: 'https://gitee.com/' + a.cloud.owner + '/' + a.cloud.repo, target: '_blank', rel: 'noopener' }, 'Gitee · ' + a.cloud.owner + '/' + a.cloud.repo)),
           row('状态', h('div.row',
             st.state === 'locked' ? h('button.btn.small.primary', { type: 'button', onclick: () => RL.account.unlockFlow() }, '输入密码')
               : st.state === 'oldkey' ? [
-                h('button.btn.small', { type: 'button', onclick: () => overwriteFlow(a) }, '用本机数据覆盖'),
-                h('button.btn.small.primary', { type: 'button', onclick: () => RL.account.oldPasswordFlow() }, '输入旧密码')]
+                h('button.btn.small' + (st.canOld ? '' : '.primary'), { type: 'button', onclick: () => overwriteFlow(a) }, '用本机数据覆盖'),
+                st.canOld ? h('button.btn.small.primary', { type: 'button', onclick: () => RL.account.oldPasswordFlow() }, '输入旧密码') : null]
               : h('button.btn.small', { type: 'button', disabled: st.busy, onclick: () => RL.sync.now() }, h('span', { html: icon('sync', 14) }), st.busy ? '同步中…' : '立即同步')),
           RL.account.statusLine(a)),
           err,

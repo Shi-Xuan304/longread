@@ -594,6 +594,7 @@ tr:last-child td { border-bottom: 0; }
 .inline-input { width: 100%; max-width: 300px; margin-left: -6px; padding: 3px 6px; border: 1px solid transparent; border-radius: 8px; background: transparent; font: 600 17px var(--ui-font); }
 .inline-input:hover { background: var(--fill); }
 .set-err { padding: 0 0 12px; font-size: 13px; color: var(--danger); }
+.set-detail { margin: -8px 0 12px; word-break: break-all; }
 .acct-list { display: flex; flex-direction: column; }
 .acct-row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--hair); }
 .acct-row:first-child { border-top: 0; }

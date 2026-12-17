@@ -51,6 +51,14 @@
     parts.forEach((p) => { out.set(p, o); o += p.length; });
     return out;
   }
+  // git 给文件内容算的 sha，Gitee 返回的就是它，用来核对文件有没有被改动
+  async function gitSha(u8) {
+    const d = await crypto.subtle.digest('SHA-1', concat(enc.encode('blob ' + u8.length + '\0'), u8));
+    return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  }
+  const fromB64 = (s) => sec.unb64(String(s).replace(/\s+/g, ''));
+  const sameBytes = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
+
   async function pipe(u8, Stream, kind) {
     const s = new Blob([u8]).stream().pipeThrough(new Stream(kind));
     return new Uint8Array(await new Response(s).arrayBuffer());
@@ -75,10 +83,10 @@
     if (flag === 'E' || flag === 'K') {
       ring = ring || {};
       if (!Object.keys(ring).length) throw fail('locked', '这个账号的云端数据加了密，要先输入密码');
-      let tries = Object.values(ring);
+      let tries = Object.values(ring), fileFp = '';
       if (flag === 'K') {
-        const k = ring[dec.decode(body.subarray(0, 11))];
-        tries = k ? [k] : [];
+        fileFp = dec.decode(body.subarray(0, 11));
+        tries = ring[fileFp] ? [ring[fileFp]] : [];
         body = body.subarray(11);
       }
       let plain = null;
@@ -88,7 +96,7 @@
           break;
         } catch (e) { /* 换下一把 */ }
       }
-      if (!plain) throw fail('badkey', '云端有数据是用别的密码加密的');
+      if (!plain) throw Object.assign(fail('badkey', '云端有数据是用别的密码加密的'), { fmt: flag === 'K' ? '指纹 ' + fileFp.slice(0, 4) : '旧格式', size: u8.length });
       flag = String.fromCharCode(plain[0]);
       body = plain.subarray(1);
     }
@@ -143,19 +151,27 @@
     async read(cloud, path, ring) {
       const r = await call(cloud, 'GET', repoPath(cloud) + '/contents/' + P(path));
       if (!r || Array.isArray(r)) return null;
-      let content = r.content;
-      if (!content && r.sha) {
+      let bytes = r.content ? fromB64(r.content) : null;
+      // 内容缺了（大文件）或者和 sha 对不上，改从 blobs 接口取
+      if (r.sha && (!bytes || (await gitSha(bytes)) !== r.sha)) {
         const blob = await call(cloud, 'GET', repoPath(cloud) + '/git/blobs/' + r.sha);
-        content = blob && blob.content;
+        if (blob && blob.content) bytes = fromB64(blob.content);
       }
-      if (!content) return { sha: r.sha, value: null };
-      return { sha: r.sha, value: await unpack(sec.unb64(String(content).replace(/\s+/g, '')), ring) };
+      if (!bytes) return { sha: r.sha, value: null };
+      return { sha: r.sha, value: await unpack(bytes, ring) };
     },
     async write(cloud, path, bytes, sha) {
       const body = { content: sec.b64(bytes), message: '长读同步' };
       if (sha) body.sha = sha;
       const r = await call(cloud, sha ? 'PUT' : 'POST', repoPath(cloud) + '/contents/' + P(path), body);
-      return (r && r.content && r.content.sha) || null;
+      const got = (r && r.content && r.content.sha) || null;
+      // Gitee 回的 sha 和上传的内容对不上时，读回来逐字节比一下，确认它没有改动文件
+      if (got && got !== (await gitSha(bytes))) {
+        const blob = await call(cloud, 'GET', repoPath(cloud) + '/git/blobs/' + got).catch(() => null);
+        const back = blob && blob.content ? fromB64(blob.content) : null;
+        if (back && !sameBytes(back, bytes)) throw fail('mangled', 'Gitee 存下的文件和上传的不一样');
+      }
+      return got;
     },
     remove: (cloud, path, sha) => call(cloud, 'DELETE', repoPath(cloud) + '/contents/' + P(path), { sha, message: '长读同步' }),
   };
@@ -293,15 +309,25 @@
   const status = { state: 'off', last: 0, error: '', busy: false };
   const listeners = [];
   const emit = () => listeners.forEach((fn) => { try { fn(status); } catch (e) { console.error(e); } });
-  function setStatus(patch) { Object.assign(status, patch); emit(); }
+  function setStatus(patch) {
+    if (patch.state && patch.state !== 'oldkey') Object.assign(patch, { detail: '', canOld: false });
+    Object.assign(status, patch);
+    emit();
+  }
 
   const stateKey = (id) => 'u:' + id + ':syncstate';
 
-  async function syncActive(opts) {
-    opts = opts || {};
+  // 同步排队做：手动的操作（输入旧密码、覆盖云端）要等正在跑的那次结束，再用最新的密钥跑自己的
+  let queue = Promise.resolve();
+  function syncActive(opts) {
+    const run = queue.then(() => runSync(opts || {}));
+    queue = run.catch(() => {});
+    return run;
+  }
+
+  async function runSync(opts) {
     const acct = store.accounts.active();
     if (!acct || !acct.cloud) { setStatus({ state: 'off' }); return; }
-    if (status.busy) { pendingAgain = true; return; }
     if (navigator.onLine === false) { setStatus({ state: 'offline' }); return; }
     const cloud = acct.cloud;
     const key = acct.pw ? store.accounts.key(acct.id) : null;
@@ -324,7 +350,8 @@
         if (opts.overwrite) { st.shas[name] = remote[name]; continue; }
         if (!full && st.shas[name] === remote[name]) continue;
         if (name.startsWith('text-') && (d.texts[name.slice(5)] || d.tombs.imp[name.slice(5)])) { st.shas[name] = remote[name]; continue; }
-        const r = await gitee.read(cloud, id + '/' + name + '.bin', ring);
+        let r;
+        try { r = await gitee.read(cloud, id + '/' + name + '.bin', ring); } catch (e) { e.file = name; throw e; }
         if (!r) continue;
         absorb(d, name, r.value).forEach((c) => cols.add(c));
         st.shas[name] = r.sha;
@@ -389,41 +416,49 @@
       setStatus({ busy: false, state: 'idle', last: Date.now(), error: '' });
     } catch (e) {
       console.warn('同步失败', e);
-      if (e.code === 'badkey') await whyBadKey(cloud, acct);
+      if (e.code === 'badkey') await whyBadKey(cloud, acct, e);
       else setStatus({ busy: false, state: e.code === 'network' ? 'offline' : e.code === 'locked' ? 'locked' : 'error', error: e.message || String(e) });
     }
-    if (pendingAgain) { pendingAgain = false; schedule(5000); }
   }
 
-  // 云端文件解不开：先看是不是别的设备改了密码；不是的话，就是改密码前的旧数据
-  async function whyBadKey(cloud, acct) {
+  // 还能试的旧密码信息：本机和云端记着的、手上还没有对应密钥的
+  function oldInfos(acct, r) {
+    const fp = store.secure.fp;
+    const seen = new Set([fp(acct.pw)].concat(Object.keys(store.accounts.keyring(acct.id))));
+    return [acct.pwPrev, r.pw, r.pwPrev].filter((x) => x && !seen.has(fp(x)) && seen.add(fp(x)));
+  }
+
+  // 云端文件解不开：先看是不是别的设备改了密码；不是的话，看还有没有旧密码可试
+  async function whyBadKey(cloud, acct, err) {
     const fp = store.secure.fp;
     let r = null;
     try { r = (await readRegistry(cloud)).list.find((x) => x.id === acct.id) || null; } catch (e) { /* 读不到就按旧数据处理 */ }
     if (r && r.pw && fp(r.pw) !== fp(acct.pw) && (r.updated || 0) > (acct.pwChanged || 0)) {
       await store.accounts.adoptPw(acct.id, r.pw, r.updated);
       setStatus({ busy: false, state: 'locked', error: '这个账号的密码在别的设备上改过，请输入新密码' });
-    } else {
-      setStatus({ busy: false, state: 'oldkey', error: '云端有数据是用以前的密码加密的' });
+      return;
     }
+    const canOld = oldInfos(acct, r || {}).length > 0;
+    // 排查用：哪个文件、什么格式、手上几把密钥、云端记的密码和本机是否相同
+    const detail = [(err.file || '?') + '.bin', err.fmt, (err.size || 0) + ' 字节', '本机 ' + Object.keys(store.accounts.keyring(acct.id)).length + ' 把钥匙',
+      r ? '云端密码' + (fp(r.pw) === fp(acct.pw) ? '相同' : '不同') + (r.pwPrev ? '，有旧密码记录' : '') : '读不到云端账号列表'].join(' · ');
+    setStatus({ busy: false, state: 'oldkey', canOld, error: canOld ? '云端有数据是用以前的密码加密的' : '云端有数据解不开', detail });
   }
 
-  // 输入以前的密码。返回 true 成功，false 密码不对，'none' 找不到旧密码的记录
+  // 输入以前的密码。返回 true 成功，false 密码不对，'none' 没有旧密码可试，'still' 密码对了但还有数据解不开
   async function oldPassword(password) {
     const acct = store.accounts.active();
-    const fp = store.secure.fp;
     let r = {};
     try { r = (await readRegistry(acct.cloud)).list.find((x) => x.id === acct.id) || {}; } catch (e) { /* 只用本机记的 */ }
-    const seen = new Set([fp(acct.pw)]);
-    const infos = [acct.pwPrev, r.pw, r.pwPrev].filter((x) => x && !seen.has(fp(x)) && seen.add(fp(x)));
+    const infos = oldInfos(acct, r);
     if (!infos.length) return 'none';
     if (!(await store.accounts.addOldKey(acct.id, password, infos))) return false;
     await syncActive({ full: true });
-    return true;
+    return status.state === 'idle' ? true : status.state === 'oldkey' ? 'still' : 'error';
   }
 
   // ---- 自动同步 -----------------------------------------------------------
-  let timer = null, lastRun = 0, dirtySince = 0, pendingAgain = false;
+  let timer = null, lastRun = 0, dirtySince = 0;
   function schedule(delay) {
     const acct = store.accounts.active();
     if (!acct || !acct.cloud) return;

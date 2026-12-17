@@ -27,7 +27,7 @@
     if (s.busy) return '正在同步…';
     if (s.state === 'offline') return '离线，联网后自动同步';
     if (s.state === 'locked') return '需要输入密码';
-    if (s.state === 'oldkey') return '需要旧密码';
+    if (s.state === 'oldkey') return s.canOld ? '需要旧密码' : '云端数据解不开';
     if (s.state === 'error') return '同步出错';
     return s.last ? '已同步 · ' + ago(s.last) : '已开启同步';
   }
@@ -357,8 +357,11 @@
     const run = busyButton(go, async () => {
       const r = await RL.sync.oldPassword(pw.value);
       if (r === 'none') { showErr(err, '没有找到旧密码的记录，只能用本机数据覆盖云端'); return; }
+      if (r === 'still') { showErr(err, '旧密码对了，但云端还有数据解不开。只在这台设备上用过的话，用本机数据覆盖就行。'); return; }
+      if (r === 'error') { showErr(err, RL.sync.status.error || '同步出错'); return; }
       if (!r) { showErr(err, '旧密码不对'); pw.select(); return; }
       close();
+      ui.toast('已解开，同步恢复正常');
     });
     go.addEventListener('click', run);
     pw.addEventListener('keydown', (e) => { if (e.key === 'Enter') run(); });

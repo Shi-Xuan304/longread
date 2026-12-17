@@ -5,6 +5,7 @@
 然后在浏览器控制台执行:
   localStorage.setItem('rl:syncApi', 'http://127.0.0.1:8790/api/v5')
 令牌 tok-a 对应用户 alice，tok-b 对应 bob。数据只在内存里，关掉就没了。
+tok-m 对应 mallory：存 .bin 文件时故意改掉一个字节，用来测试上传后的校验。
 
 只实现应用用到的接口：/user、/user/repos、/repos/{o}/{r}、contents 的增删改查、git/blobs。
 超过 200 KB 的文件读取时故意不给 content，用来测试改走 blobs 接口的分支。
@@ -17,10 +18,16 @@ import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, unquote, urlparse
 
-USERS = {"tok-a": "alice", "tok-b": "bob"}
+USERS = {"tok-a": "alice", "tok-b": "bob", "tok-m": "mallory"}
+MANGLE = {"mallory"}
 REPOS = {}            # (owner, repo) -> {"private": bool, "files": {path: (bytes, sha)}}
 LOCK = threading.Lock()
 BIG = 200 * 1024
+
+
+def blob_sha(data):
+    # 和 git、Gitee 一样的算法
+    return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
 
 
 def b64(data):
@@ -105,7 +112,9 @@ class Handler(BaseHTTPRequestHandler):
                         return self.send(404, {"message": "Not Found"})
                     if method in ("POST", "PUT"):
                         data = base64.b64decode(a.get("content", ""))
-                        sha = hashlib.sha1(data).hexdigest()
+                        if user in MANGLE and path.endswith(".bin") and data:
+                            data = data[:-1] + bytes([data[-1] ^ 1])
+                        sha = blob_sha(data)
                         if method == "POST" and path in files:
                             return self.send(400, {"message": "文件名已存在"})
                         if method == "PUT":
